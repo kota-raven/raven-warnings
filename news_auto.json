@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-78600",
+    "headline": {
+      "ja": "アゾフの元兵士が解放される",
+      "en": "Former Azov member released"
+    },
+    "summary": {
+      "ja": "rybarのアカウントで、マリウポリ包囲後に捕虜となっていたアゾフ大隊の元兵士が解放されて戻ってきたという投稿があった",
+      "en": "A post on Rybar's Telegram account claimed that a former Azov member who was captured during the Mariupol siege has been released"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-11-27T19:55:30+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/84986"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_azov_prisoner_release_2026-11",
+    "pushScore": 6
+  },
+  {
     "id": "auto-77857",
     "headline": {
       "ja": "フーシ派、サウジアラビアのジャザン製油所を攻撃",
@@ -2038,121 +2062,5 @@
     "reliability": "unconfirmed",
     "auto": true,
     "eventKey": "usa_iran_nuclear_agreement_2026-11-21"
-  },
-  {
-    "id": "auto-68949",
-    "headline": {
-      "ja": "イラン軍がF-16戦闘機にミサイルで命中したと主張",
-      "en": "Iranian army claims it targeted U.S. F-16 jet with missile over Gulf"
-    },
-    "summary": {
-      "ja": "イラン軍は、湾岸上空で米国のF-16戦闘機をミサイルで標的にして命中させたと主張している。",
-      "en": "The Iranian military claims to have successfully targeted a U.S. F-16 fighter jet with a missile over the Gulf."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-21T14:30:57+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3h4NFNQMzZWeHJ0ekdscGdEVjIwZk1DOXZRb3pDdGJpOTNOQm85ckdwTWs2N1lrTUh2MnQ0UzJ1OWoyOE1sT2dodFB6VkJYVWJkVzduX0c3Y2NuSjNPU2FLZVF3Qk5laVVhWXVIcHJnbEVyLWdobWZiYUhoWWc2YmtRNy13STd3UXZIejgxR29xSURuWlA2X0c5SXZOX1hsX0lQLWoyME80ZURzTjNyTg?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_f16_missile_claim_gulf_nov2026"
-  },
-  {
-    "id": "auto-68571",
-    "headline": {
-      "ja": "ロシア貨物船がフィンランド湾で無人機攻撃により火災",
-      "en": "Russian cargo ship catches fire after drone attack in Gulf of Finland"
-    },
-    "summary": {
-      "ja": "ロシアの貨物船がフィンランド湾で無人機による攻撃を受けて火災が発生した。ウクライナ関連の作戦の可能性も指摘されている。",
-      "en": "A Russian cargo ship caught fire in the Gulf of Finland following a drone attack, with potential links to Ukraine-related operations."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-11-21T14:28:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONFR6TTFqdlpqYjc2bGVHbmRXSVF0OE41c3NtUDh2eWRQYUQ2VWN1NDVmZ3RRUC1JcjA1MkxIM2RSaHp4NDV0MUdWTDdreFI4amNDX2JUTG54MWJ4MTE5SjZpWS1PNWtyUWEzSFhvZ29WaFB4WjBDbkpiMllxbzRVajNxSjQxdw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_cargo_ship_fire_gulf_finland_nov2026"
-  },
-  {
-    "id": "auto-68478",
-    "headline": {
-      "ja": "イラン軍、侵入した米国F-16戦闘機を撃破と発表",
-      "en": "Iran claims military hit and damaged intruding US F-16 fighter jet"
-    },
-    "summary": {
-      "ja": "イランの国防軍はペルシャ湾上空で侵入した米国のF-16戦闘機をミサイルで撃破し、地域内の基地への緊急着陸を余儀なくさせたと発表した。",
-      "en": "Iran's military announced it hit and damaged a US F-16 fighter jet intruding over Persian Gulf, forcing emergency landing at regional airfield."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-21T14:13:41+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86328498/Iranian-missile-hits-damages-intruding-US-warplane-over-Persian"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_us_f16_incident_2026-11-21",
-    "severity": 4
-  },
-  {
-    "id": "auto-69022",
-    "headline": {
-      "ja": "ロシアがウクライナ東部スロヴィャンスクの民間建築を空爆",
-      "en": "Russian airstrike hits residential buildings in Ukraine's Sloviansk"
-    },
-    "summary": {
-      "ja": "ロシア軍がウクライナ東部ドネツク州のスロヴィャンスクの民間住宅に空爆を行った。",
-      "en": "Russian forces conducted an airstrike on residential buildings in Sloviansk, eastern Ukraine."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 48.8497,
-    "lon": 37.5974,
-    "occurredAt": "2026-11-21T14:05:37+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlgxWjBLRnJZYW15Q3J5ZDdNYkVDMjBvOWlkbEZWUl9hMVBvamlmak5NOWM4ZUNFcVlPWHdBSlZQcE1hTEdwNHNqQXZYeWgxU2xUY25aVlIwY3RFTnFfM1ozWDJTRU9OdEgxemhIYnc5bldqSzBXY0tudVhfa3R0bXFMbFdMZ0R4X2NlRld6bjFsZnpoY0tpWHVZQmpRU0loOUFnbkdZak91VUcxUGh3UlZOOW1LblU?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_sloviansk_airstrike_ukraine_nov2026"
-  },
-  {
-    "id": "auto-68572",
-    "headline": {
-      "ja": "ロシア、ウクライナのエネルギー施設に夜間攻撃",
-      "en": "Russia strikes Ukrainian energy facilities overnight"
-    },
-    "summary": {
-      "ja": "ウクライナ国防省によると、ロシア軍がウクライナのエネルギー関連施設に対して夜間に攻撃を実施した。",
-      "en": "According to Ukrainian defense ministry, Russian forces conducted overnight strikes on Ukrainian energy infrastructure."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-21T11:16:45+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pbjBFZ1UxT3Q3V3NXN2F4U21rV1l4MmdGc1NSODVpOEtEaXVBcUdJMHppcjZsOF8xMW5xY0psalUtcm1hQjlJdVZhVXFPZjRxYWctWWdfV1FKdkRxT29Lc0M5VWoyRXdhOUZCU3V5dWh5MEFMLTF4UGNGT0E?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_ukraine_energy_strike_2026-11-21"
   }
 ]
