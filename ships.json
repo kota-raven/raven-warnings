@@ -124,6 +124,102 @@
     "observedAt": null
   },
   {
+    "id": "2026-11-27-us-000270",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "ロサンゼルス級原子力潜水艦",
+    "shipNumber": "SSN-769",
+    "shipType": "submarine",
+    "position": {
+      "area": "横須賀港",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米ロサンゼルス級原子力潜水艦「トレド」が横須賀港から出港",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37789/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-28T21:21:08+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T13:13:00Z"
+  },
+  {
+    "id": "2026-11-27-cn-000268",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "ミサイル駆逐艦",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍の艦艇3隻(駆逐艦2隻・フリゲット1隻)が対馬海峡を北東進し日本海へ向けて航行",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37792/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-28T21:21:08+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": "2026-11-27-cn-000269",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "フリゲット",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍の艦艇3隻(駆逐艦2隻・フリゲット1隻)が対馬海峡を北東進し日本海へ向けて航行",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37792/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-28T21:21:08+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": "2026-11-27-cn-000271",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "情報収集艦",
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "東シナ海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍情報収集艦「開陽星」が奄美大島と横当島の間を南西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37774/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-28T21:21:08+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
     "id": "2026-11-26-jp-000172",
     "recordType": "aggregate",
     "country": "JP",
