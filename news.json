@@ -134,28 +134,6 @@
     "reliability": "high"
   },
   {
-    "id": "2026-11-27-04",
-    "headline": {
-      "ja": "エジプト・カイロのリング道路で燃料タンカー横転・炎上、31人死亡 21歳の運転手を拘束(11月25日)",
-      "en": "Fuel tanker overturns and burns on Cairo's Ring Road in Egypt, killing 31; 21-year-old driver detained (Nov 25)"
-    },
-    "summary": {
-      "ja": "2026年11月25日(水)夜、エジプト・ギザ州アル・ワラーク地区のカイロ・リング道路で、燃料タンカーが横転し炎上する事故が発生し、エジプト保健省の最終集計で31人が死亡、26人が負傷したという。検察当局の発表によれば、21歳の運転手が時速110キロで走行中、車線変更の際にタンカーに接触してタイヤをパンクさせ、タンカーが中央分離帯のコンクリート壁に衝突して横転、燃料が流出して炎上したと説明しているという。運転手は事故後に拘束されたという。国営メディアは当初、タンカー前方に高圧電線が落下したことが原因だと報じていたが、検察の発表はこの説明を含んでいないという。負傷者数は報道間で21〜26人とばらつきがあるという。推測:事故原因について検察の説明と当初の国営メディア報道が一致しない点の真相は、本収集時点で確認できていない。[信頼性: 高](Al Jazeera、CBS News、ABC News、Arab News等複数の主要メディアが、エジプト検察・保健省の公式発表に基づき2026年11月25〜26日の出来事として報じている)",
-      "en": "On the evening of Wednesday, November 25, 2026, a fuel tanker overturned and caught fire on Cairo's Ring Road in the Al-Warraq district of Giza, Egypt. Egypt's Health Ministry gave a final toll of 31 dead and 26 injured. According to the public prosecutor's office, a 21-year-old driver confessed to driving at 110km/h (68mph) and clipping the tanker while changing lanes, bursting one of its tires; the tanker then hit a concrete median barrier, overturned, spilled fuel and caught fire. The driver was detained after the crash. State media had initially reported that a fallen high-voltage cable in front of the tanker caused the driver to lose control, but the prosecution's later account did not include that cause. Injury counts varied between 21 and 26 across outlets. Speculation: the discrepancy between the prosecution's account and the initial state-media report on the cause could not be resolved as of this collection. [Reliability: High] (Based on official statements from Egypt's public prosecutor and Health Ministry, reported Nov. 25-26, 2026 by multiple major outlets including Al Jazeera, CBS News, ABC News and Arab News)"
-    },
-    "category": "disaster",
-    "country": "エジプト",
-    "region": "ギザ県(アル・ワラーク、カイロ・リング道路)",
-    "lat": 30.118,
-    "lon": 31.184,
-    "occurredAt": "2026-11-25T18:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera / CBS News",
-      "url": "https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-11-27-05",
     "headline": {
       "ja": "感謝祭の暴風雨が米東海岸・中部を直撃、最大100万軒が停電・大規模な洪水(11月26〜27日)",
@@ -331,5 +309,27 @@
       "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-11-29-01",
+    "headline": {
+      "ja": "ウクライナ軍、露占領下ベルディアンスクのロシア精鋭ドローン部隊「ルビコン」基地を攻撃 ウクライナ側は「30人超死亡」と発表",
+      "en": "Ukraine strikes Russia's elite 'Rubicon' drone unit base in occupied Berdiansk; Kyiv claims over 30 killed"
+    },
+    "summary": {
+      "ja": "ウクライナ南部防衛軍などが11月28日、露占領下ザポリッジャ州ベルディアンスク(前線から約107km)にあるロシアの精鋭ドローン部隊「ルビコン」の拠点を、情報機関・保安庁等との共同作戦で攻撃したと発表した。訓練施設・兵舎・ドローン保管施設等が破壊されたとされる。ウクライナ側は「30人超が死亡した」としているが、この死者数はウクライナ側の発表のみに基づき、ロシア側の反応・独立した確認は得られていない。",
+      "en": "Ukraine's Southern Defense Forces, together with intelligence and security services, said on Nov. 28 they struck a base of Russia's elite 'Rubicon' drone unit in Russian-occupied Berdiansk, Zaporizhzhia Oblast (about 107 km behind the front line), destroying training facilities, barracks and drone storage. Kyiv claims over 30 were killed, but this figure is based solely on Ukrainian statements; there has been no Russian response or independent confirmation."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "ザポリッジャ州(ベルディアンスク)",
+    "lat": 46.76,
+    "lon": 36.79,
+    "occurredAt": "2026-11-28T00:00:00+00:00",
+    "source": {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+    },
+    "reliability": "medium"
   }
 ]
