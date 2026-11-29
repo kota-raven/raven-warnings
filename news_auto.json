@@ -1,5 +1,52 @@
 [
   {
+    "id": "auto-79873",
+    "headline": {
+      "ja": "イラン軍がホルムズ海峡上空で無人機を撃墜と発表",
+      "en": "Iranian army says it shot down enemy reconnaissance drone over Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イラン軍は、ホルムズ海峡上空で敵国の偵察無人機を撃墜したと発表した。",
+      "en": "Iran's military announced it shot down an enemy reconnaissance drone over the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-11-28T19:19:35+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWQwYnBpMFRkWHdxWERTb2kySEhwaXQtMU9BYVIyQzlnMjd3MVI3X3JJclVyMlZ5MUE5REpzR2RRdUszTVRKZmIwWWo0MVNQMHVSQ3pZVG1PcGE3d2gyZWdlNi1BR19NUjRMMDdmWDdvbXU1SENrcm9CN2F1SmdzdDdNRy01eDBSbGNVa2JNeE14UmxBVnpxN2IzV0NGWEN0YzRZT1VRdng3WXpockp6ckNwem9pM0x6dGRWS2x3Uk1xQQ?oc=5"
+    },
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "iran_hormuz_drone_shootdown_2026-11-28",
+    "pushScore": 7
+  },
+  {
+    "id": "auto-79760",
+    "headline": {
+      "ja": "ロシア・ウクライナがエネルギーインフラを攻撃、10人が被害",
+      "en": "Russia and Ukraine strike energy infrastructure, as attacks kill 10"
+    },
+    "summary": {
+      "ja": "ロシア・ウクライナ両国は、継続的かつ多様な形態の攻撃を展開しており、エネルギーインフラ攻撃により10人が殺害された。",
+      "en": "Russia and Ukraine have escalated attacks, including strikes on energy infrastructure resulting in 10 deaths."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-11-28T18:06:10+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_ukraine_energy_infrastructure_2026-11-28"
+  },
+  {
     "id": "auto-79565",
     "headline": {
       "ja": "中国軍がイエメンで軍事活動を展開",
@@ -22,6 +69,53 @@
     "auto": true,
     "eventKey": "yemen_chinese_military_activity_2026-11-28",
     "pushScore": 6
+  },
+  {
+    "id": "auto-79748",
+    "headline": {
+      "ja": "ミャンマー軍が結婚式会場と学校を空爆、多数の民間人が被害",
+      "en": "Dozens killed in Myanmar military strikes on wedding venue and school"
+    },
+    "summary": {
+      "ja": "ミャンマー軍政による空爆で、結婚式会場と学校が攻撃され、多数の民間人が殺害された。",
+      "en": "Myanmar's military government conducted air strikes on a wedding venue and school, killing dozens of civilians."
+    },
+    "category": "conflict",
+    "country": "ミャンマー",
+    "lat": 19.745,
+    "lon": 96.1297,
+    "occurredAt": "2026-11-28T16:53:20+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "myanmar_military_airstrike_2026-11-28"
+  },
+  {
+    "id": "auto-79794",
+    "headline": {
+      "ja": "ロシア・カムチャツカで6.7地震が発生",
+      "en": "6.7-magnitude quake hits Russia's Kamchatka region"
+    },
+    "summary": {
+      "ja": "ロシア・カムチャツカ半島でUSGS報告による6.7の地震が発生した。",
+      "en": "A 6.7-magnitude earthquake struck Russia's Kamchatka region according to USGS report."
+    },
+    "category": "disaster",
+    "country": "ロシア",
+    "lat": 53.2441,
+    "lon": 158.6522,
+    "occurredAt": "2026-11-28T13:44:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDJvV1VZMUsxbTJFMEk0eU51WXlMLWNYT3FsQzI3MzdGWUdWMHZlUjJGYk1WNE85Q2Q0MkxCMWFXYzVibS1iRFVJYmZ3ZE1PNDFGUHJBRlpWR21HN0dJY1VWZld3QnZuSVVfMFgzZkdlRUZfTUpmSS1tU1I5cUpOZHZkT2g2dw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_kamchatka_earthquake_2026-11-28",
+    "pushScore": 5
   },
   {
     "id": "auto-79533",
@@ -1994,28 +2088,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "ukraine_kyiv_russian_drone_attack_2026-11-22"
-  },
-  {
-    "id": "auto-69528",
-    "headline": {
-      "ja": "ウクライナ攻撃とみられる、ロシア貨物船バルト海で炎上",
-      "en": "Russian Cargo Ship Catches Fire in Gulf of Finland After Drone Attack"
-    },
-    "summary": {
-      "ja": "ロシア向けの貨物船がバルト海フィンランド沖でドローン攻撃を受けて炎上。フィンランド防衛軍はウクライナが犯人と見ている。",
-      "en": "A Russian cargo ship bound for Kaliningrad caught fire in the Gulf of Finland after a drone attack that Finnish defense forces attribute to Ukraine."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-11-22T11:25:14+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "finland_gulf_russian_ship_drone_attack_2026-11-22"
   }
 ]
