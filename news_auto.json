@@ -1,5 +1,98 @@
 [
   {
+    "id": "auto-80626",
+    "headline": {
+      "ja": "サウジ連合軍、フーシ派テロ攻撃への軍事対応を実施",
+      "en": "Saudi-led coalition launches military response to Houthi attacks"
+    },
+    "summary": {
+      "ja": "サウジアラビアが主導する連合軍がフーシ派のテロ攻撃に対する軍事対応を実施したと発表した。",
+      "en": "Saudi-led coalition announced it has launched military response against Houthi terrorist attacks on civilians."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-11-29T10:31:40+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHpjLTBUeXI1Z1VoTnVObEZwVElHbVY0aElrTDBESjNDbUtoRU1IY1ItRFctQWh4UDVTU0hERldEZkZVMFlrY0lyb2tMeUZqMF9DX1ZHcTJMdTJIRzY1VHgwMnJubERqTzBWLU5DV2psMUNJcWZXV09zTU53cE5KcndHT0dSWnFDdVN6TU43R3pBSWFIa3NDREtpWnp2YUpKUEpLaEtMbmFNeXgtWXlDalMweTJzbHB0Um5EWGhobGVnSXRPWEh3em9n?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "saudi_houthi_military_response_2026-11-29"
+  },
+  {
+    "id": "auto-80564",
+    "headline": {
+      "ja": "パキスタン軍、フーシ派対策でサウジアラビアに派遣",
+      "en": "Pakistan sends troops to Saudi Arabia to boost defenses against Houthis"
+    },
+    "summary": {
+      "ja": "パキスタンがフーシ派からの脅威に対するサウジアラビアの防御強化のため軍隊を派遣した。パキスタン国防相がサウジアラビア大使立ち会いの下、送別式が行われた。",
+      "en": "Pakistan deployed troops to Saudi Arabia to strengthen defense against Houthis. Send-off ceremony held with Pakistan defense minister and Saudi ambassador in attendance."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-11-29T10:19:27+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "pakistan_saudi_military_deployment_2026-11-29"
+  },
+  {
+    "id": "auto-80511",
+    "headline": {
+      "ja": "ミャンマー軍、相次ぎ空爆を実施",
+      "en": "Myanmar military conducts consecutive airstrikes"
+    },
+    "summary": {
+      "ja": "ミャンマー軍がミャンマー国内で相次いで空爆を実施し、内戦が激化している。",
+      "en": "Myanmar military conducts consecutive airstrikes, escalating internal civil war."
+    },
+    "category": "conflict",
+    "country": "ミャンマー",
+    "lat": 19.745,
+    "lon": 96.1297,
+    "occurredAt": "2026-11-29T00:06:57+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(国際)",
+      "url": "https://news.yahoo.co.jp/pickup/6604369?source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "myanmar_civil_war_airstrikes_2026-11-29"
+  },
+  {
+    "id": "auto-80553",
+    "headline": {
+      "ja": "イランが米軍攻撃でスターリンク衛星を無断使用",
+      "en": "Iran used Starlink in attacks on U.S. forces"
+    },
+    "summary": {
+      "ja": "イランが米軍に対する攻撃でSpaceXのスターリンク衛星ネットワークを無断使用したと報告された。イーロン・マスクCEOが激怒。",
+      "en": "Iran allegedly used SpaceX Starlink satellite network without authorization in attacks on U.S. forces, drawing angry response from Elon Musk."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-11-28T23:18:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "iran_us_attack_starlink_2026-11-29",
+    "severity": 4
+  },
+  {
     "id": "auto-79873",
     "headline": {
       "ja": "イラン軍がホルムズ海峡上空で無人機を撃墜と発表",
@@ -1973,120 +2066,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "russia_drone_attack_ukraine_deaths_2026-11-23"
-  },
-  {
-    "id": "auto-69918",
-    "headline": {
-      "ja": "スーダン・ハルツーム、ドローン攻撃で4人死亡・国連施設被害",
-      "en": "Drone attacks kill 4, damage UN facilities in Khartoum"
-    },
-    "summary": {
-      "ja": "スーダンの首都ハルツーム地域でドローン攻撃が行われ、4人が死亡し国連施設が被害を受けた。",
-      "en": "Drone attacks in Khartoum area resulted in 4 deaths and damage to UN premises."
-    },
-    "category": "conflict",
-    "country": "スーダン",
-    "lat": 15.5518,
-    "lon": 32.5324,
-    "occurredAt": "2026-11-22T17:08:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMFQ4YndQRm9sX1E4bzVXYVdRY3hLWDB5WWhTLW1PVjlGSFJEVi1tN1k2UEc5eVdaNzZYeE9POWVreHJYbmd1V0xyZU9oTmo5ck9peEFna3hjeXp0WDBabkhvc3I0QmxoUS1UbG1lem93eld0RHNQSW1HZlNubUY0d1ZJRThPZw?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "sudan_khartoum_drone_attacks_2026-11-22"
-  },
-  {
-    "id": "auto-69674",
-    "headline": {
-      "ja": "リビア港湾のロシア艦、ドローン攻撃被害か",
-      "en": "Russian ship at Libya port damaged in suspected drone attack"
-    },
-    "summary": {
-      "ja": "リビア東部政府がロシア艦への爆発をドローン攻撃と述べており、ロシア政府と共同で調査を進めている。",
-      "en": "Libya's eastern government says a Russian ship was hit by a drone attack at the port and is investigating with Russia."
-    },
-    "category": "conflict",
-    "country": "リビア",
-    "lat": 32.8874,
-    "lon": 13.1873,
-    "occurredAt": "2026-11-22T16:05:25+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "libya_russian_ship_drone_attack_2026-11-22"
-  },
-  {
-    "id": "auto-69739",
-    "headline": {
-      "ja": "イエメン各地の攻撃で5人死亡、18人負傷",
-      "en": "Five killed, 18 injured in Yemen attacks"
-    },
-    "summary": {
-      "ja": "イエメン各地での航空撃とHouthisドローン攻撃により5人が死亡し18人が負傷した。",
-      "en": "Airstrikes and Houthi drone attacks across Yemen killed five and injured 18 people."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-11-22T15:15:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HYmI1SkVEeHNJMmhRWlZlQVVNbDZ4djgtWFJZdzhtY043LVVPdjEtSFJzOFBMNXcwOFh4RU1PcFpudWozdzV1QWppVUoycXdIOFVXcHIyZ1FHRnhWaUpjdkViczRGaFpOdEMtLUpSWVItSDZ3OHhuczFuMGQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "yemen_airstrikes_houthi_drone_attack_2026-11-22"
-  },
-  {
-    "id": "auto-69678",
-    "headline": {
-      "ja": "スーダン首都ドローン攻撃で4人死亡、国連施設被害",
-      "en": "Four killed in drone attacks on Sudan's capital, UN building damaged"
-    },
-    "summary": {
-      "ja": "Rapid Support Forces（RSF）がハルツーム周辺にドローン攻撃を実施。4人が死亡し、国連事務所と政府建物が被害を受けた。",
-      "en": "Rapid Support Forces carried out drone attacks near Khartoum, killing four people and damaging UN and government buildings."
-    },
-    "category": "conflict",
-    "country": "スーダン",
-    "lat": 15.5518,
-    "lon": 32.5324,
-    "occurredAt": "2026-11-22T15:03:38+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "sudan_khartoum_rsf_drone_attack_2026-11-22"
-  },
-  {
-    "id": "auto-69680",
-    "headline": {
-      "ja": "ウクライナ、ロシアドローン攻撃で3人死亡",
-      "en": "Russia drone attacks kill three in Ukraine"
-    },
-    "summary": {
-      "ja": "ロシアのドローン攻撃によりキーウ近郊で2人、ザポロージャで1人が死亡した。ウクライナ大統領はPatriotミサイルの供給をアメリカに促促している。",
-      "en": "Russian drone attacks killed at least two people near Kyiv and one in Zaporizhzhia region. Zelenskyy urged the US to release Patriot missiles."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-22T14:48:50+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/22/zelenskyy-urges-us-to-release-patriot-missiles?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_kyiv_russian_drone_attack_2026-11-22"
   }
 ]
