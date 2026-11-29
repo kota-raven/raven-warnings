@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:50:51.478Z",
+  "generatedAt": "2026-11-29T00:28:48.025Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
   "count": 242,
   "warnings": [
@@ -304,16 +304,28 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
     },
     {
-      "id": "JAPANNW-264769",
+      "id": "JAPANNW-264771",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "その他",
+      "number": "4771",
+      "title": "アデン海湾、海賊に関する情報削除",
+      "publishedAt": "2026-11-29T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-4771   発表日時:2026年11月29日 08時\r\n\n\r\n★ アデン海湾、\r\r\n海賊に関する情報削除。\r\r\n(4764削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264771&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-264770",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
       "category": "航路標識",
-      "number": "4769",
-      "title": "ニュージーランド北島東岸、灯台信頼できない",
-      "publishedAt": "2026-11-28T20:00:00+09:00",
+      "number": "4770",
+      "title": "ニュージーランド北島東岸、灯台信頼できないに関する情報削除",
+      "publishedAt": "2026-11-29T08:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-4769   発表日時:2026年11月28日 20時\r\n\n\r\n★ ニュージーランド北島東岸、\r\r\nEAST CAPE灯台(37-41.34S 178-32.89E)信頼できない。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264769&LANG=JP"
+      "rawText": "番号:26-4770   発表日時:2026年11月29日 08時\r\n\n\r\n★ ニュージーランド北島東岸、\r\r\nEAST CAPE灯台信頼できないに関する情報削除。\r\r\n(4769削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264770&LANG=JP"
     },
     {
       "id": "JAPANNW-264768",
@@ -528,24 +540,6 @@
       },
       "rawText": "番号:26-4765   発表日時:2026年11月28日 20時\r\n\n\r\n浜田港北西、\r\r\n射撃、12月3日(予備4日)0700-2400、35-00N 131-55E\r\r\nを中心とする半径3海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264765&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264764",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "4764",
-      "title": "アデン海湾、海賊情報",
-      "publishedAt": "2026-11-28T17:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          47.96666666666667,
-          12.866666666666667
-        ]
-      },
-      "rawText": "番号:26-4764   発表日時:2026年11月28日 17時\r\n\n\r\n★ アデン海湾、\r\r\n海賊情報、報告によれば、11月28日0655Z、12-52N 047-58E\r\r\nにて船舶が武装した6名の海賊に乗り込まれたとの報告あり。\r\r\n付近航行船舶は注意されたい。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264764&LANG=JP"
     },
     {
       "id": "JAPANNW-264763",
