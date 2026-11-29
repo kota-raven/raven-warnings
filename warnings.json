@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-11-29T00:28:48.025Z",
+  "generatedAt": "2026-11-29T08:38:38.326Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 242,
+  "count": 244,
   "warnings": [
+    {
+      "id": "NAVAREA11-260532",
+      "type": "NAVAREA11",
+      "typeLabel": "NAVAREA XI",
+      "category": "海洋調査",
+      "number": "0532",
+      "title": "マレー半島北東、地質調査作業",
+      "publishedAt": "2026-11-29T09:00:00+09:00",
+      "geometry": null,
+      "rawText": "NO.26-0532    発表日時:2026年11月29日 09時\r\n\n\r\nGULF OF THAILAND AND SOUTH CHINA SEA,\r\r\nSOUTHERN PART.\r\r\nSEISMIC SURVEY WORKS BY M/V PXGEO 2\r\r\nTOWING CABLE, 7 MILE LONG.\r\r\nUNTIL 012359Z DEC. AREA BOUNDED BY\r\r\n06-12.31N 103-00.57E\r\r\n04-59.28N 104-34.14E\r\r\n04-33.38N 104-03.27E\r\r\n05-13.98N 103-23.94E\r\r\nCANCEL 0356/26.\r\r\nCANCEL THIS MSG 020059 DEC.",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260532&LANG=JP"
+    },
     {
       "id": "NAVAREA11-260530",
       "type": "NAVAREA11",
@@ -236,50 +248,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260386&LANG=JP"
     },
     {
-      "id": "NAVAREA11-260356",
-      "type": "NAVAREA11",
-      "typeLabel": "NAVAREA XI",
-      "category": "海洋調査",
-      "number": "0356",
-      "title": "マレー半島北東、地質調査作業",
-      "publishedAt": "2026-08-06T09:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            103.41666666666667,
-            6.55
-          ],
-          [
-            102.96666666666667,
-            6.833333333333333
-          ],
-          [
-            103.23333333333333,
-            6.916666666666667
-          ],
-          [
-            103.06666666666666,
-            7.033333333333333
-          ],
-          [
-            102.35,
-            6.833333333333333
-          ],
-          [
-            102.15,
-            6.466666666666667
-          ],
-          [
-            103.01666666666667,
-            5.9
-          ]
-        ]
-      },
-      "rawText": "NO.26-0356    発表日時:2026年08月06日 09時\r\n\n\r\nGULF OF THAILAND AND SOUTH CHINA SEA,\r\r\nSOUTHERN PART.\r\r\nSEISMIC SURVEY WORKS BY M/V PXGEO 2\r\r\nTOWING EIGHT CABLES, EACH 5 MILE LONG.\r\r\nUNTIL 31 DEC 2026. AREA BOUNDED BY\r\r\n06-33N 103-25E 06-50N 102-58E\r\r\n06-55N 103-14E 07-02N 103-04E\r\r\n06-50N 102-21E 06-28N 102-09E\r\r\n05-54N 103-01E.\r\r\nCANCEL THIS MSG 01 JAN 2027.",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260356&LANG=JP"
-    },
-    {
       "id": "NAVAREA11-260328",
       "type": "NAVAREA11",
       "typeLabel": "NAVAREA XI",
@@ -302,6 +270,18 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-264772",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海洋調査",
+      "number": "4772",
+      "title": "マレー半島北東、地質調査作業",
+      "publishedAt": "2026-11-29T09:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-4772   発表日時:2026年11月29日 09時\r\n\n\r\nマレー半島北東、\r\r\n長さ7海里の電線をえい航したM/V PXGEO 2による地質調査作業、\r\r\n12月1日2359Zまで、\r\r\n06-12.31N 103-00.57E 04-59.28N 104-34.14E\r\r\n04-33.38N 104-03.27E 05-13.98N 103-23.94E\r\r\nで囲まれる海面。\r\r\n(3085削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264772&LANG=JP"
     },
     {
       "id": "JAPANNW-264771",
@@ -3834,50 +3814,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=263145&LANG=JP"
     },
     {
-      "id": "JAPANNW-263085",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海洋調査",
-      "number": "3085",
-      "title": "マレー半島北東、地質調査作業",
-      "publishedAt": "2026-08-06T08:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            103.41666666666667,
-            6.55
-          ],
-          [
-            102.96666666666667,
-            6.833333333333333
-          ],
-          [
-            103.23333333333333,
-            6.916666666666667
-          ],
-          [
-            103.06666666666666,
-            7.033333333333333
-          ],
-          [
-            102.35,
-            6.833333333333333
-          ],
-          [
-            102.15,
-            6.466666666666667
-          ],
-          [
-            103.01666666666667,
-            5.9
-          ]
-        ]
-      },
-      "rawText": "番号:26-3085   発表日時:2026年08月06日 08時\r\n\n\r\nマレー半島北東、\r\r\n長さ5海里の電線8本をえい航したM/V PXGEO 2による地質調査作業、\r\r\n12月31日まで、06-33N 103-25E 06-50N 102-58E\r\r\n06-55N 103-14E 07-02N 103-04E\r\r\n06-50N 102-21E 06-28N 102-09E\r\r\n05-54N 103-01Eで囲まれる海面。\r\r\n(3052削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=263085&LANG=JP"
-    },
-    {
       "id": "JAPANNW-263027",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -4100,6 +4036,98 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262303",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "曳航",
+      "number": "2303",
+      "title": "瀬戸内海、新居浜港−関門航路東口、台船えい航",
+      "publishedAt": "2026-11-29T17:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          131.03333333333333,
+          33.96666666666667
+        ]
+      },
+      "rawText": "番号:26-2303    発表日時:2026年11月29日 17時\r\n\n\r\n新居浜港-関門航路東口、\r\r\nえい船(朋興丸、MMSI 432693000)による\r\r\n台船(神-25000-2、長さ120メートル)えい航、\r\r\n来島海峡航路11月29日1500通過、クダコ水道、八島南方、\r\r\n姫島北方経由、関門航路東口(33-58N 131-02E)\r\r\n30日1000通過予定、速力約6.5ノット、\r\r\n長さ約260メートル。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262303&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262302",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2302",
+      "title": "塩屋埼東南東、射撃",
+      "publishedAt": "2026-11-29T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2302    発表日時:2026年11月29日 13時\r\n\n\r\n塩屋埼東南東、\r\r\n射撃、12月4日(予備5日)0830-2400、\r\r\n36-55.8N 141-17.0Eを中心とする\r\r\n半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262302&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262301",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2301",
+      "title": "壱岐島北、射撃",
+      "publishedAt": "2026-11-29T13:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          129.78333333333333,
+          34.11666666666667
+        ]
+      },
+      "rawText": "番号:26-2301    発表日時:2026年11月29日 13時\r\n\n\r\n壱岐島北、\r\r\n射撃、12月4日0900-2400、\r\r\n34-07N 129-47Eを中心とする半径7海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262301&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262300",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2300",
+      "title": "沖縄島東南東、ロケット射撃",
+      "publishedAt": "2026-11-29T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128.8647222222222,
+            25.6875
+          ],
+          [
+            129.03861111111112,
+            25.810277777777777
+          ],
+          [
+            129.4311111111111,
+            25.7375
+          ],
+          [
+            130.1811111111111,
+            25.7375
+          ],
+          [
+            130.5977777777778,
+            25.723333333333333
+          ],
+          [
+            130.74777777777777,
+            25.6875
+          ],
+          [
+            130.06444444444446,
+            24.8875
+          ]
+        ]
+      },
+      "rawText": "番号:26-2300    発表日時:2026年11月29日 13時\r\n\n\r\n沖縄島東南東、\r\r\nロケット射撃、12月6日(予備4日、5日)\r\r\n0600-1700、\r\r\n25-41-15N 128-51-53E\r\r\n25-48-37N 129-02-19E\r\r\n25-44-15N 129-25-52E\r\r\n25-44-15N 130-10-52E\r\r\n25-43-24N 130-35-52E\r\r\n25-41-15N 130-44-52E\r\r\n24-53-15N 130-03-52Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262300&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262299",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -4128,30 +4156,6 @@
       "geometry": null,
       "rawText": "番号:26-2298    発表日時:2026年11月28日 13時\r\n\n\r\n佐渡島北東、\r\r\n射撃、12月3日0900-2400、38-22.0N\r\r\n138-52.2Eを中心とする半径5海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262298&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262297",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "漂流物等",
-      "number": "2297",
-      "title": "津軽海峡、漂流機関故障貨物船撤去",
-      "publishedAt": "2026-11-28T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2297    発表日時:2026年11月28日 13時\r\n\n\r\n津軽海峡、\r\r\n漂流機関故障貨物船撤去。\r\r\n(2295削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262297&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262296",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "制限禁止",
-      "number": "2296",
-      "title": "苫小牧港、出域勧告解除",
-      "publishedAt": "2026-11-28T09:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2296    発表日時:2026年11月28日 09時\r\n\n\r\n苫小牧港、\r\r\n出域勧告解除。\r\r\n(2294削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262296&LANG=JP"
     },
     {
       "id": "NAVTEX-262291",
