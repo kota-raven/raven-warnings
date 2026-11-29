@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-79565",
+    "headline": {
+      "ja": "中国軍がイエメンで軍事活動を展開",
+      "en": "Chinese military activity reported in Yemen"
+    },
+    "summary": {
+      "ja": "親ロシア系テレグラムチャネル「rybar」のアカウントで、中国軍がイエメン砂漠で軍事活動を開始したという報道があった。",
+      "en": "Telegram channel 'rybar' reported Chinese military activity in Yemen's desert region."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.3545,
+    "lon": 44.2065,
+    "occurredAt": "2026-11-28T17:36:20+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85003"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "yemen_chinese_military_activity_2026-11-28",
+    "pushScore": 6
+  },
+  {
     "id": "auto-79533",
     "headline": {
       "ja": "アフガニスタン爆発で10人死亡、100人以上負傷",
@@ -556,6 +580,29 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "africa_insurgents_drones_conflict_2026-11-26"
+  },
+  {
+    "id": "auto-75930",
+    "headline": {
+      "ja": "エジプトのトラック火災で30人が死亡",
+      "en": "30 killed in truck fire in Egypt"
+    },
+    "summary": {
+      "ja": "エジプトで大型トラックの火災が発生し、30人が死亡した。当局が調査を進めている。",
+      "en": "A truck fire in Egypt killed 30 people, with investigation ongoing by authorities."
+    },
+    "category": "disaster",
+    "country": "エジプト",
+    "lat": 30.0626,
+    "lon": 31.2497,
+    "occurredAt": "2026-11-26T01:57:17+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSjF0ektBU3pPVjE5MWFaY0FpUjFNSHlwVU9KWXBZYlhyNEp3TDRDRHhwbmdOLUxjZm1sQjM2T2gzOEMtTlYzMUJyci1lMjlhME9qdWYwUjhpb3JHZ1pfLWp6MUZ0Y0Y4ZEdZNnZHLVFKN1B6cWVCaGhfSmE?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "egypt_truck_fire_2026-11-26"
   },
   {
     "id": "auto-75649",
@@ -2041,51 +2088,5 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "mexico_drug_kingpin_capture_operation_nov2026"
-  },
-  {
-    "id": "auto-68319",
-    "headline": {
-      "ja": "クリミア橋攻撃、ロシアのロジスティクスネットワークに圧力",
-      "en": "Ukraine strains Russian logistics with Crimean bridge strikes"
-    },
-    "summary": {
-      "ja": "ウクライナのクリミア橋攻撃により、既に逼迫していたロシアの兵站ネットワークにさらなる負荷がかかり、ロシア側の対応能力に課題が生じている。",
-      "en": "Crimean bridge strikes increase pressure on Russia's already strained logistics network, complicating military supply operations."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-21T23:55:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_kyiv_bridge_attack_2026-11-20"
-  },
-  {
-    "id": "auto-68882",
-    "headline": {
-      "ja": "バハレーンの防空システムがイランの航空攻撃を撃退",
-      "en": "Bahrain's air defence systems intercept Iranian aerial attacks"
-    },
-    "summary": {
-      "ja": "バハレーンの防空システムが、イランからの航空攻撃を迎撃したと報告した。",
-      "en": "Bahrain reported that its air defence systems successfully intercepted aerial attacks from Iran."
-    },
-    "category": "conflict",
-    "country": "バーレーン",
-    "lat": 26.2279,
-    "lon": 50.5857,
-    "occurredAt": "2026-11-21T22:48:15+00:00",
-    "source": {
-      "name": "UAE 国営WAM通信(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2VvYXZCRmdjS1BpNkZ2TWRmUTdsRGVuc0paUk5uRWZUbUhxeTN6R21VMEVLMlpYaUIzYU5xY2I0cS00OWdoSElJWXV5V3AtdFFFc3VjV09LZUdLZ1dhMTF6ZDJKZlpEYUJvWnBVRldfWWlkZHUyNlRjMEJvM3hRdEptVWNQSWtVSHlWbA?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "bahrain_air_defense_iran_attacks_nov2026"
   }
 ]
