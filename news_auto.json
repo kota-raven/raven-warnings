@@ -48,6 +48,52 @@
     "severity": 4
   },
   {
+    "id": "auto-79195",
+    "headline": {
+      "ja": "エチオピア連邦軍がエリトリア国境近くで戦闘激化",
+      "en": "Fighting intensifies between Ethiopian federal forces and Tigrayan troops near Eritrean border"
+    },
+    "summary": {
+      "ja": "エリトリア国境近くでエチオピア連邦軍とティグレ地域勢力の戦闘が激化している状況を報じた。",
+      "en": "Fighting between Ethiopian federal forces and Tigrayan troops has intensified near the Eritrean border."
+    },
+    "category": "conflict",
+    "country": "エチオピア",
+    "lat": 9.025,
+    "lon": 38.7469,
+    "occurredAt": "2026-11-28T12:42:41+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUdwaENHYUhoS3Y1WmlyVmdDLW91OVBYWExnMnRuVWJjSEh2enpWa2F5ZGJfRXlQLUhtMmZnWTUtZGp1M0RMUW5zMU5IVWVOZ191dGZFZkhpdjdBVUJTNFlja3dUNDRkc1hfamYzMjFYZWw1SjdzQnZDVkJyMGhETTNOYnl4SGZPUTU2UEtiT1NjdDVvaW81ejk1NmlFU0tlSms1UVMzMnp0NWNXdzBzQ1VVQzllRkY2UFhtcDNtVGRnWG9zY1QxQl93?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ethiopia_tigray_military_2026-11-28"
+  },
+  {
+    "id": "auto-79198",
+    "headline": {
+      "ja": "ウクライナのロシア領内への攻撃距離がさらに拡大",
+      "en": "Ukraine's strikes on Russia reach farther"
+    },
+    "summary": {
+      "ja": "ウクライナ軍がロシア領内への攻撃距離をさらに延長し、より遠距離の目標への到達能力を示した。",
+      "en": "Ukraine has extended the range of its strikes into Russian territory."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-11-28T12:01:47+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pczROamRCRmQyMkxIT3ZwUWRWN0ZWSG5qUm1YMXZURUQ4VWVWUkZJZjJXbHZJdk83UUp4QlFWVXNTY1VrR2xMazBwc1ZPVHVGeGFTZmRsTjB1dWM?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_russia_military_2026-11-28"
+  },
+  {
     "id": "auto-79532",
     "headline": {
       "ja": "ガザの医療施設への空爆で2人死亡",
@@ -93,6 +139,29 @@
     "auto": true,
     "eventKey": "afghanistan_school_explosion_2026-11-28",
     "severity": 4
+  },
+  {
+    "id": "auto-79197",
+    "headline": {
+      "ja": "アフガニスタン学校近くの爆発で学生ら7名以上死亡",
+      "en": "Blast near Afghan middle school kills at least 7 students, injures 97 others"
+    },
+    "summary": {
+      "ja": "アフガニスタンの中学校近くで爆発が発生し、少なくとも7名の学生が死亡し、97名が負傷した。",
+      "en": "An explosion near a middle school in Afghanistan killed at least 7 students and injured 97 others."
+    },
+    "category": "disaster",
+    "country": "アフガニスタン",
+    "lat": 34.5281,
+    "lon": 69.1723,
+    "occurredAt": "2026-11-28T09:06:10+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFBxdjJkNENuLUxaV0tLMTlxR1IxczZkVzdCWUFoeVJwYXFfajNCT2tBOFFJbEw3RVRSMHM2LWJTbE1EVmp6MV94UEZwYTR2aFBMSnpUQ29qM2xsSlNKZDRFczRNT1RQWnlQcVNVaXpNQXpnVF8xck5zV1lPYUU0UGs5cEVid2lJZkVLTnhOb3piNW9jdElGNkxrTEt2SDg0OUdEeG91OWp6ZWk3U2RVd1ZSc2FNRVFLVmJ6b2ln?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "afghanistan_school_blast_2026-11-28"
   },
   {
     "id": "auto-79345",
@@ -1948,145 +2017,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "finland_gulf_russian_ship_drone_attack_2026-11-22"
-  },
-  {
-    "id": "auto-69290",
-    "headline": {
-      "ja": "イラン革命防衛隊が米軍ドローンを撃墜と発表",
-      "en": "Iran's IRGC Claims to Shoot Down U.S. MQ-1 Drone"
-    },
-    "summary": {
-      "ja": "イラン革命防衛隊は、ホルムズ海峡東方で米国のMQ-1延長航続型ドローンを撃墜したと発表した。イランが撃墜を主張する米ドローンはこれで20機目だという。",
-      "en": "Iran's Islamic Revolution Guards Corps (IRGC) announced it shot down a U.S. MQ-1 ER drone east of the Strait of Hormuz, claiming it was the 20th U.S. drone destroyed by Iran."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-22T09:20:39+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86329157/IRGC-shoots-down-20th-US-MQ-1-drone-east-of-Strait-of-Hormuz"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_us_drone_incident_2026-11-22"
-  },
-  {
-    "id": "auto-69150",
-    "headline": {
-      "ja": "ドライブレコーダーがウクライナ西部リヴィウへのロシアミサイル攻撃を捉える",
-      "en": "Dashcam captures Russian missile strike on Lviv, Ukraine"
-    },
-    "summary": {
-      "ja": "ウクライナ西部リヴィウへのロシアミサイル攻撃の瞬間がドライブレコーダーに記録された。",
-      "en": "Dashcam footage captured the moment a Russian missile struck a residential area in Lviv, western Ukraine."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 49.8383,
-    "lon": 24.0232,
-    "occurredAt": "2026-11-22T07:59:29+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/dashcam-captures-russian-missile-strike-on-lviv-ukraine?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_lviv_missile_strike_ukraine_nov2026"
-  },
-  {
-    "id": "auto-68467",
-    "headline": {
-      "ja": "イラン革命警衛隊、バーレーンの米国防衛レーダーを攻撃と発表",
-      "en": "IRGC claims strikes on US Patriot radars in Bahrain bases"
-    },
-    "summary": {
-      "ja": "イラン革命警衛隊（IRGC）は、バーレーンの米軍基地に配置された米国のパトリオット防空レーダー2基をミサイルとドローンの複合作戦で破壊したと発表した。",
-      "en": "Iran's Islamic Revolution Guards Corps announced strikes on two US Patriot air defense radars at military bases in Bahrain using combined missile and drone operation."
-    },
-    "category": "conflict",
-    "country": "バーレーン",
-    "lat": 26.2279,
-    "lon": 50.5857,
-    "occurredAt": "2026-11-22T06:05:58+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86328844/IRGC-hits-two-US-patriot-radar-systems-in-Bahrain"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_bahrain_us_radar_strike_2026-11-21",
-    "severity": 4
-  },
-  {
-    "id": "auto-68549",
-    "headline": {
-      "ja": "イラン防衛隊がバハレーンの米軍基地2カ所をミサイル攻撃と発表",
-      "en": "Iran's IRGC claims missile attack on two U.S. military bases in Bahrain"
-    },
-    "summary": {
-      "ja": "イランのイスラム革命防衛隊(IRGC)は、バハレーンにある米国の軍事基地2カ所をミサイルとドローンで攻撃したと発表した。",
-      "en": "Iran's Islamic Revolutionary Guard Corps announced striking two U.S. military bases in Bahrain with missiles and drones."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-22T03:11:16+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04aDBKWDJ2NUdDTjQ0Vy1qV1RTb29ENXcyMm9vSVZIa0ZIWExYaE5Od0tZdlp5WU9SWWdrWXlFVXdFVTNXQ1FfaFd5TldKMW1FdEVrdDlhSEtiaDVheE5Rd2JqM291LWQ5NlNBeDJQOVlJZ0UzZ0lULUpMLTM?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_irgc_us_bases_bahrain_attack_nov2026",
-    "severity": 4
-  },
-  {
-    "id": "auto-68555",
-    "headline": {
-      "ja": "インドネシアの菓子工場火災で約40人が行方不明",
-      "en": "Around 40 workers missing after candy factory fire in Indonesia"
-    },
-    "summary": {
-      "ja": "インドネシアで菓子工場の火災が発生し、約40人の労働者が行方不明になっている。火災原因と被害規模は調査中。",
-      "en": "A fire at a candy factory in Indonesia has left approximately 40 workers missing, with investigation ongoing into the cause and extent of damage."
-    },
-    "category": "disaster",
-    "country": "インドネシア",
-    "lat": -6.2146,
-    "lon": 106.8451,
-    "occurredAt": "2026-11-22T03:03:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zRzA0WFhhVTloZHFfU2V2amw2NlVpdjNwandBelc0ZEtReHQ5SWFUR28tVlpxMGNycWQtNE1nbjQ2dHpyc1k3LUlmdW9LYW9kNFBCREFMR1dLWGRibEJjTjA1eksxd3FleXd6VkpTbFBoT3FSbkxLMVBMcnI?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "indonesia_candy_factory_fire_nov2026"
-  },
-  {
-    "id": "auto-68582",
-    "headline": {
-      "ja": "メキシコが麻薬王逮捕作戦で11人が死亡と発表",
-      "en": "11 killed in Mexico's operation to capture top drug kingpin"
-    },
-    "summary": {
-      "ja": "メキシコ当局は、主要な麻薬密売人を逮捕するための作戦で11人が死亡したと発表した。",
-      "en": "Mexican authorities reported 11 deaths during an operation to capture a top drug trafficker."
-    },
-    "category": "conflict",
-    "country": "メキシコ",
-    "lat": 19.4285,
-    "lon": -99.1277,
-    "occurredAt": "2026-11-22T02:30:45+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTBfbVZJR3FMVUE1TEpwaG1rYUlBTFQwTFBYaGc4WFVrTW5yRC1RZFFQQVdncnJmbVJQTGtZRGNaVGNUOE1XRjVrNFk1b09rZXJYTy13WU9NNVotaXl6d2ZvUUU3VEtZeHRNalpsNkhvY2c0OTlDUXpOZWt0U2c0T1VXLWF0NERvTWxTaWRB?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "mexico_drug_kingpin_capture_operation_nov2026"
   }
 ]
