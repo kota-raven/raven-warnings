@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T23:59:25.438Z",
+  "generatedAt": "2026-11-30T07:57:25.409Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 237,
+  "count": 236,
   "warnings": [
     {
       "id": "NAVAREA11-260533",
@@ -288,6 +288,24 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-264783",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "自然現象",
+      "number": "4783",
+      "title": "アリューシャン列島、津波情報",
+      "publishedAt": "2026-11-30T12:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          177,
+          51.6
+        ]
+      },
+      "rawText": "番号:26-4783   発表日時:2026年11月30日 12時\r\n\n\r\n★ 津波情報、\r\r\nアリューシャン列島、気象庁によれば、51-36N 177-00E、\r\r\n11月30日0308Z頃、マグニチュード7.5の地震に伴い、\r\r\n震源近傍で津波発生のおそれあり。\r\r\n沿岸の船舶は注意されたい。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264783&LANG=JP"
     },
     {
       "id": "JAPANNW-264782",
@@ -790,38 +808,6 @@
       "geometry": null,
       "rawText": "番号:26-4758   発表日時:2026年11月28日 08時\r\n\n\r\n★ パキスタン、\r\r\n危険な訓練、12月1日-31日(土曜日と日曜日を除く。)\r\r\n毎日0300Z-1900Z、\r\r\n(1)24-24.30N 066-42.00E\r\r\n   24-19.00N 066-58.00E\r\r\n   24-00.00N 066-39.00E\r\r\n   24-11.00N 066-27.00E、\r\r\n(2)24-21.02N 24-36.02N\r\r\n   062-30.03E 063-15.03Eの各線、\r\r\n(3)24-21.02N 24-36.02N\r\r\n   061-45.03E 062-30.03Eの各線、\r\r\n(4)24-22.00N 066-27.00E\r\r\n   24-16.30N 066-33.00E\r\r\n   24-10.30N 066-27.00E\r\r\n   24-16.18N 066-20.50E、\r\r\nで囲まれる各海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264758&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264757",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "4757",
-      "title": "南太平洋、タヒチ島北北西、射撃",
-      "publishedAt": "2026-11-28T08:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            -150.13333333333333,
-            -16.616666666666667
-          ],
-          [
-            -149.6,
-            -16.5
-          ],
-          [
-            -149.6,
-            -17.166666666666668
-          ],
-          [
-            -149.8,
-            -17.216666666666665
-          ]
-        ]
-      },
-      "rawText": "番号:26-4757   発表日時:2026年11月28日 08時\r\n\n\r\n★ 南太平洋、タヒチ島北北西、\r\r\n射撃、11月29日1800Z-30日0001Z、\r\r\n16-37S 150-08W 16-30S 149-36W\r\r\n17-10S 149-36W 17-13S 149-48Wで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264757&LANG=JP"
     },
     {
       "id": "JAPANNW-264756",
@@ -2644,24 +2630,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264652&LANG=JP"
     },
     {
-      "id": "JAPANNW-264651",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "4651",
-      "title": "アンダマン海、射撃",
-      "publishedAt": "2026-11-24T08:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          96.66666666666667,
-          12.85
-        ]
-      },
-      "rawText": "番号:26-4651   発表日時:2026年11月24日 08時\r\n\n\r\n★ アンダマン海、\r\r\n射撃、11月25日0001Z-29日2359Z、\r\r\n11-51N 12-51N 096-40E 097-40Eの各線で囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264651&LANG=JP"
-    },
-    {
       "id": "JAPANNW-264642",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -3924,6 +3892,30 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262305",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2305",
+      "title": "八戸港東、射撃",
+      "publishedAt": "2026-11-30T13:00:00+09:00",
+      "geometry": {
+        "type": "line",
+        "coordinates": [
+          [
+            142.2,
+            40.6
+          ],
+          [
+            142.21666666666667,
+            40.483333333333334
+          ]
+        ]
+      },
+      "rawText": "番号:26-2305    発表日時:2026年11月30日 13時\r\n\n\r\n八戸港東、\r\r\n射撃、12月5日(予備7日)0700-2400、\r\r\n40-32.4N 142-07.4Eを中心とする\r\r\n半径5海里の円のうち、40-36N 142-12E\r\r\n40-29N 142-13Eを結ぶ線の西側海域。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262305&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262304",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3958,24 +3950,6 @@
       },
       "rawText": "番号:26-2304    発表日時:2026年11月29日 21時\r\n\n\r\n甑島列島南西、\r\r\nFRONT SURNA(160737トン)による\r\r\n船舶間貨物油積替作業、11月30日0600-当分の間、\r\r\n31-40N 128-25E 31-40N 129-23E\r\r\n31-15N 129-10E 30-45N 129-10E\r\r\n30-45N 128-25Eで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262304&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262303",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "曳航",
-      "number": "2303",
-      "title": "瀬戸内海、新居浜港−関門航路東口、台船えい航",
-      "publishedAt": "2026-11-29T17:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          131.03333333333333,
-          33.96666666666667
-        ]
-      },
-      "rawText": "番号:26-2303    発表日時:2026年11月29日 17時\r\n\n\r\n新居浜港-関門航路東口、\r\r\nえい船(朋興丸、MMSI 432693000)による\r\r\n台船(神-25000-2、長さ120メートル)えい航、\r\r\n来島海峡航路11月29日1500通過、クダコ水道、八島南方、\r\r\n姫島北方経由、関門航路東口(33-58N 131-02E)\r\r\n30日1000通過予定、速力約6.5ノット、\r\r\n長さ約260メートル。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262303&LANG=JP"
     },
     {
       "id": "NAVTEX-262302",
