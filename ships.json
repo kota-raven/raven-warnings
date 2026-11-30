@@ -969,8 +969,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-16T21:20:58.982709+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -993,8 +993,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-15T21:21:11.462258+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -1017,8 +1017,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-14T21:21:11.773188+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-14T00:00:00Z"
   },
   {
@@ -1041,8 +1041,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-14T21:21:11.773188+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-14T00:00:00Z"
   },
   {
@@ -1065,8 +1065,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-14T21:21:11.773188+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-14T00:00:00Z"
   },
   {
@@ -4976,6 +4976,78 @@
     "observedAt": null
   },
   {
+    "id": "-cn-000279",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "拉薩",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を北東進し日本海へ ミサイル艇「しらたか」等が警戒監視",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37792/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-cn-000280",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "西寧",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を北東進し日本海へ ミサイル艇「しらたか」等が警戒監視",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37792/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-cn-000281",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "塩城",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を北東進し日本海へ ミサイル艇「しらたか」等が警戒監視",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37792/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
     "id": "-cn-000073",
     "recordType": "individual",
     "country": "CN",
@@ -5218,6 +5290,30 @@
     "observedAt": null
   },
   {
+    "id": "-fr-000276",
+    "recordType": "individual",
+    "country": "FR",
+    "shipName": "Vendémière",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "2026年11月29日(日) フランス海軍フリゲート「ヴァンデミエール」、スールー海でフィリピン海軍・沿岸警備隊と海上協力活動を実施 ダバオに寄港 11月29日(日) フランス海軍フリゲート「ヴァンデミエール」、スールー海でフィリピン海軍・沿岸警備隊と海上協力活動を実施 ダバオに寄港",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37816/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
     "id": "-gb-000215",
     "recordType": "individual",
     "country": "GB",
@@ -5292,6 +5388,54 @@
     "periodEnd": null
   },
   {
+    "id": "-gb-000273",
+    "recordType": "individual",
+    "country": "GB",
+    "shipName": "British Nuclear Submarine",
+    "shipNumber": null,
+    "shipType": "submarine",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "2026年11月28日(土) 11月28日(土) 英国防省、イギリス海軍原子力潜水艦の整備・支援で約87億ポンドの契約 バブコックと締結 イギリス国防省は2026年11月26日(木)、イギリス海軍の原子力潜水艦の整備・支援体制を強化するため、同国の防衛企業であるバブコック・インターナショナル(Babcock International Group)と、総額 …",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37795/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-gb-000278",
+    "recordType": "individual",
+    "country": "GB",
+    "shipName": "British Nuclear Submarine",
+    "shipNumber": null,
+    "shipType": "submarine",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "英国防省、イギリス海軍原子力潜水艦の整備・支援で約87億ポンドの契約 バブコックと締結",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37795/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
     "id": "-in-000219",
     "recordType": "individual",
     "country": "IN",
@@ -5311,6 +5455,30 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-19T21:21:49.812099+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-it-000275",
+    "recordType": "individual",
+    "country": "IT",
+    "shipName": "Vulcano-class Supply Ship",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "フィンカンティエリ、イタリア海軍ヴルカーノ級補給艦3番艦の建造を受注 2030年までに引き渡しへ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37781/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": null
@@ -5577,6 +5745,102 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-07T21:21:27.623468+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-jp-000272",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "護衛艦たかなみ",
+    "shipNumber": "DD-110",
+    "shipType": "destroyer",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "2026年11月28日(土) 11月28日(土) 護衛艦たかなみ、フィリピン・スービック周辺海域で米比主催多国間共同訓練「SAMASAMA 2026」に参加へ 11月30日から 海上自衛隊は2026年11月27日(金)、フィリピンのスービックとその周辺海空域において、11月30日(月)から12月4日(金)まで実施される米比主催多国間共同訓練「SAMASAMA 2026」に、護衛艦「たかなみ(DD",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37797/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-jp-000274",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "護衛艦たかなみ",
+    "shipNumber": "DD-110",
+    "shipType": "destroyer",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "2026年11月28日(土) 11月28日(土) 護衛艦たかなみ、アデン湾の派遣海賊対処行動から帰還 12月12日に横須賀へ帰港 アデン湾における派遣海賊対処行動・中東地域における情報収集活動を終えた海上自衛隊の護衛艦「たかなみ(DD-110)」は、2026年12月12日(土)、横須賀へ帰港する。防衛省統合幕僚監部が11月27日(金)付で公表した。 …",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37791/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-jp-000277",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "護衛艦たかなみ",
+    "shipNumber": "DD-110",
+    "shipType": "destroyer",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "護衛艦たかなみ、フィリピン・スービック周辺海域で米比主催多国間共同訓練「SAMASAMA 2026」に参加へ 11月30日から",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37797/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-jp-000282",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "護衛艦たかなみ",
+    "shipNumber": "DD-110",
+    "shipType": "destroyer",
+    "position": {
+      "area": "不明",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "護衛艦たかなみ、アデン湾の派遣海賊対処行動から帰還 12月12日に横須賀へ帰港",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37791/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-29T21:21:14.163347+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": null
