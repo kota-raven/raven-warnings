@@ -1,5 +1,29 @@
 [
   {
+    "id": "2038-12-31-fr-000284",
+    "recordType": "individual",
+    "country": "FR",
+    "shipName": "France Libre",
+    "shipNumber": null,
+    "shipType": "carrier",
+    "position": {
+      "area": null,
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "フランス次期原子力空母「France Libre」が2038年にフランス海軍に引き渡し予定。排水量80,000トン。フランス海軍史上最大の戦艦として、欧州の防衛体制強化の一環。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/27/80000-tons-of-liberte"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
     "id": "2027-11-30-jp-000173",
     "recordType": "aggregate",
     "country": "JP",
@@ -124,6 +148,30 @@
     "observedAt": null
   },
   {
+    "id": "2026-11-29-jp-000283",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "いらぶ",
+    "shipNumber": "PL-97",
+    "shipType": "coast_guard",
+    "position": {
+      "area": "下関（建造地）",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "日本の新造巡視船PL-97「いらぶ」がくにがみ型として三菱重工下関造船所で命名・進水した。2027年度に海上保安庁へ引き渡し予定。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37771/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-29T00:00:00Z"
+  },
+  {
     "id": "2026-11-27-us-000270",
     "recordType": "individual",
     "country": "US",
@@ -143,8 +191,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T13:13:00Z"
   },
   {
@@ -217,6 +265,30 @@
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": "2026-11-27-us-000288",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Toledo",
+    "shipNumber": null,
+    "shipType": "submarine",
+    "position": {
+      "area": "横須賀港",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米ロサンゼルス級原子力潜水艦「Toledo」が横須賀港を出港。11月17日から10日間寄港後の出港。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37789/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
   },
   {
@@ -294,6 +366,54 @@
     "count": 17,
     "periodStart": "2026-11-16T00:00:00Z",
     "periodEnd": "2026-11-26T00:00:00Z"
+  },
+  {
+    "id": "2026-11-25-us-000285",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Makin Island",
+    "shipNumber": "LHD-8",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "シンガポール・センバワン",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米駆逐艦「Makin Island」(LHD-8)がシンガポール・センバワンを出港。第13海兵遠征部隊が搭乗。マラッカ海峡を経由してインド洋へ向かった。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-25T00:00:00Z"
+  },
+  {
+    "id": "2026-11-25-us-000286",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "John P. Murtha",
+    "shipNumber": "LPD-26",
+    "shipType": "transport",
+    "position": {
+      "area": "シンガポール・センバワン",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米揚陸輸送艦「John P. Murtha」(LPD-26)がシンガポール・センバワンを出港。第13海兵遠征部隊が搭乗。マラッカ海峡を経由してインド洋へ向かった。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-25T00:00:00Z"
   },
   {
     "id": "2026-11-25-us-000253",
@@ -490,6 +610,30 @@
     "count": 102,
     "periodStart": "2026-11-23T00:00:00Z",
     "periodEnd": "2026-11-23T00:00:00Z"
+  },
+  {
+    "id": "2026-11-22-fr-000289",
+    "recordType": "individual",
+    "country": "FR",
+    "shipName": "Vandemiaire",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "スールー海・ダバオ",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "フランス海軍フリゲート「Vandemiaire」がフィリピン南部のスールー海でフィリピン海軍・沿岸警備隊と海上協力活動を実施。ダバオに寄港。これはフィリピンとの3回目の海上協力活動。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37816/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
   },
   {
     "id": "2026-11-22-ru-000242",
@@ -727,8 +871,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-20T21:21:28.258292+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-17T00:00:00Z"
   },
   {
@@ -751,8 +895,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-21T21:21:56+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-17T00:00:00Z"
   },
   {
@@ -775,8 +919,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-17T10:00:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -799,8 +943,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-17T10:00:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -823,8 +967,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -847,8 +991,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -871,8 +1015,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-17T10:00:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -921,8 +1065,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-17T10:00:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -945,8 +1089,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-17T10:00:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-16T00:00:00Z"
   },
   {
@@ -3716,7 +3860,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T09:00:00Z"
   },
   {
@@ -3740,7 +3884,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-21T21:21:50.593702+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T09:00:00Z"
   },
   {
@@ -4150,7 +4294,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-16T09:00:00Z"
   },
   {
@@ -6209,6 +6353,30 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-26T21:20:50+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-us-000287",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Anchorage",
+    "shipNumber": "LPD-23",
+    "shipType": "transport",
+    "position": {
+      "area": "シンガポール周辺",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米揚陸輸送艦「Anchorage」(LPD-23)がMakin Island Amphibious Ready Group(ARG)に属し、第13海兵遠征部隊が搭乗。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-11-30T02:00:00Z",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": null
