@@ -23,28 +23,6 @@
     "severity": 3
   },
   {
-    "id": "2026-11-30-05",
-    "headline": {
-      "ja": "米インディアナ州のユナイテッド・フィデリティ銀行が破綻 2024年以降最大の米銀行破綻、ファースト・シチズンズが預金等を引受",
-      "en": "United Fidelity Bank of Indiana fails in biggest US bank failure since 2024; First Citizens to assume deposits"
-    },
-    "summary": {
-      "ja": "米インディアナ州エバンズビルに本店を置くユナイテッド・フィデリティ銀行(United Fidelity Bank, fsb)が11月27日(金)、通貨監督庁(OCC)により業務遂行上「不安全・不健全な状態」にあると認定され閉鎖されたという。連邦預金保険公社(FDIC)が管財人に指定され、ファースト・シチズンズ銀行(First Citizens Bank & Trust)が預金とほとんどの資産を引き継いだという。FDICによれば、同行の資産は約59億ドル、預金は約54億ドル(9月時点)で、破綻処理に伴う預金保険基金の負担は約18.3億ドルと見込まれるという。これは2024年以降で最大の米銀行破綻で、今年7件目の銀行破綻とされる。インディアナ・イリノイ・フロリダ・コロラド各州と米領ヴァージン諸島の既存店舗は、ファースト・シチズンズの支店として営業を継続する見通しという。推測:なし。[信頼性: 高](CNBC・ブルームバーグ・NPR・CNN・ABCニュース・FDIC公式サイトが一致して報じている)",
-      "en": "United Fidelity Bank, fsb, headquartered in Evansville, Indiana, was closed on Friday, Nov. 27 after the Office of the Comptroller of the Currency found it was in an unsafe or unsound condition, reports said. The FDIC was named receiver, and First Citizens Bank & Trust assumed the bank's deposits and most assets. The FDIC put the bank's assets at about $5.9 billion and deposits at about $5.4 billion as of September, and estimated the failure would cost the Deposit Insurance Fund about $1.83 billion. It is the largest US bank failure since 2024 and the seventh bank failure this year. Existing branches in Indiana, Illinois, Florida, Colorado and the US Virgin Islands are expected to continue operating as First Citizens branches. Speculation: none. [Reliability: High] (Reported consistently by CNBC, Bloomberg, NPR, CNN, ABC News and the FDIC's own website)"
-    },
-    "category": "economy",
-    "country": "米国",
-    "region": "インディアナ州",
-    "lat": 39.8494,
-    "lon": -86.2583,
-    "occurredAt": "2026-11-27T22:00:00+00:00",
-    "source": {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-11-30-06",
     "headline": {
       "ja": "米カリフォルニア州ロサンゼルス近郊でM5.0地震 LAX空港で窓破損、2014年以来最大規模の揺れ",
@@ -111,94 +89,6 @@
     },
     "reliability": "medium",
     "severity": 3
-  },
-  {
-    "id": "2026-11-28-07",
-    "headline": {
-      "ja": "米国株、金曜に急反発 ダウ・S&P500・ナスダックが週間で大幅高",
-      "en": "US stocks surge Friday; Dow, S&P 500, Nasdaq post big weekly gains"
-    },
-    "summary": {
-      "ja": "11月27日(金)の米国株式市場で、ダウ工業株30種平均は591.99ポイント(1.18%)高の50774.94、S&P500指数は1.6%高の7297.49、ナスダック総合指数は2.31%高の24129.50で取引を終えたという。ダウは2022年10月以来の週間最大の上昇率、ナスダックは2025年4月以来最良の週間パフォーマンスを記録したという。推測:市場分析の一部では、S&P500が直近の最大11.6%の下落(コレクション入り)から4日間で6.7%まで縮小し、コレクション圏を脱したとの見方も報じられているが、これは単一の市場分析記事によるもので確証は得られていない。[信頼性: 高](CNBC等が報じた終値の数値自体は複数メディアで確認できるが、コレクション脱却の評価は一部分析記事のみに基づく)",
-      "en": "US stocks rallied on Friday, Nov. 27: the Dow Jones Industrial Average rose 591.99 points (1.18%) to 50,774.94, the S&P 500 gained 1.6% to 7,297.49, and the Nasdaq Composite climbed 2.31% to 24,129.50. The Dow posted its biggest weekly gain since October 2022, and the Nasdaq its best week since April 2025. Speculation: one market analysis claims the S&P 500 has pulled back from an 11.6% peak drawdown to 6.7% over four days, exiting correction territory, but this specific characterization comes from a single market commentary and is not independently confirmed. [Reliability: High] (The closing index figures are confirmed across multiple outlets including CNBC; the 'exiting correction' characterization rests on a single analysis piece)"
-    },
-    "category": "economy",
-    "country": "米国",
-    "region": "",
-    "lat": 37.0902,
-    "lon": -95.7129,
-    "occurredAt": "2026-11-27T21:00:00+00:00",
-    "source": {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-11-28-04",
-    "headline": {
-      "ja": "米ブラックフライデー、オンライン売上が過去最高の130億ドル超へ(Adobe)",
-      "en": "US Black Friday online sales set to top $13 billion, a record, Adobe says"
-    },
-    "summary": {
-      "ja": "Adobe Analyticsのデータによれば、11月27日(金)の米ブラックフライデーのオンライン売上は、同日午後6時30分(米東部時間)までに97億ドルに達し、前年同時点比12.8%増となったという。ロイター通信は、最終的な総額が130億〜134億ドルに達する見通しだと報じているという。これは2025年の実績(118億ドル)を上回り、過去最高となる見込みだという。Adobeは今年9月の事前予測で、ブラックフライデーのオンライン売上を前年比9.2%増の129億ドルと見込んでいた。推測:最終的な確定額は本収集時点で未発表であり、上記は速報値・予測に基づく。[信頼性: 高](Adobe Analyticsのデータに基づくロイター通信の報道を、複数の媒体(WHBL等)が2026年11月27日の出来事として配信している)",
-      "en": "Adobe Analytics data showed U.S. Black Friday (Nov. 27, 2026) online sales reached $9.7 billion by 6:30 p.m. ET, up 12.8% year over year. Reuters reported the day's final total is projected to reach $13-13.4 billion, which would top 2025's actual $11.8 billion and set a new record. Adobe's pre-season forecast in September had projected Black Friday online sales of $12.9 billion, up 9.2% year over year. Speculation: the final confirmed total had not been published as of this collection; the figures above are preliminary/projected. [Reliability: High] (Based on Adobe Analytics data reported via Reuters, carried by multiple outlets including WHBL as an event of Nov. 27, 2026)"
-    },
-    "category": "economy",
-    "country": "米国",
-    "region": "",
-    "lat": 37.0902,
-    "lon": -95.7129,
-    "occurredAt": "2026-11-27T23:30:00+00:00",
-    "source": {
-      "name": "Reuters (via WHBL)",
-      "url": "https://whbl.com/2026/11/27/us-black-friday-online-sales-to-cross-13-billion-adobe-says/"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-11-29-01",
-    "headline": {
-      "ja": "ウクライナ軍、露占領下ベルディアンスクのロシア精鋭ドローン部隊「ルビコン」基地を攻撃 ウクライナ側は「30人超死亡」と発表",
-      "en": "Ukraine strikes Russia's elite 'Rubicon' drone unit base in occupied Berdiansk; Kyiv claims over 30 killed"
-    },
-    "summary": {
-      "ja": "ウクライナ南部防衛軍などが11月28日、露占領下ザポリッジャ州ベルディアンスク(前線から約107km)にあるロシアの精鋭ドローン部隊「ルビコン」の拠点を、情報機関・保安庁等との共同作戦で攻撃したと発表した。訓練施設・兵舎・ドローン保管施設等が破壊されたとされる。ウクライナ側は「30人超が死亡した」としているが、この死者数はウクライナ側の発表のみに基づき、ロシア側の反応・独立した確認は得られていない。",
-      "en": "Ukraine's Southern Defense Forces, together with intelligence and security services, said on Nov. 28 they struck a base of Russia's elite 'Rubicon' drone unit in Russian-occupied Berdiansk, Zaporizhzhia Oblast (about 107 km behind the front line), destroying training facilities, barracks and drone storage. Kyiv claims over 30 were killed, but this figure is based solely on Ukrainian statements; there has been no Russian response or independent confirmation."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "ザポリッジャ州(ベルディアンスク)",
-    "lat": 46.76,
-    "lon": 36.79,
-    "occurredAt": "2026-11-28T00:00:00+00:00",
-    "source": {
-      "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-11-29-03",
-    "headline": {
-      "ja": "ロシア軍、ウクライナ各地に大規模ドローン・ミサイル攻撃 チェルニーヒウ州ニージンで7人死亡、全土で9人超死亡(11月27日夜〜28日)",
-      "en": "Russia launches large-scale drone and missile attack across Ukraine; 7 killed in Nizhyn, 9+ killed nationwide (night of Nov. 27-28)"
-    },
-    "summary": {
-      "ja": "ロシア軍は11月27日夜から28日にかけて、ウクライナ各地にドローン・ミサイルによる大規模攻撃を実施したという。ウクライナ国家緊急事態庁(DSNS)によれば、チェルニーヒウ州ニージンの企業施設への攻撃で7人が死亡・7人が負傷し、キーウ州ビラツェルクヴァでは熱電併給(CHP)施設がドローン攻撃を受け複数人が負傷したという。AP通信は、ウクライナ全土で少なくとも9〜10人が死亡したと報じた。推測:ロシア国防省はウクライナ側のドローン1,246機を撃墜したと発表しているが、この数字はロシア側発表のみに基づくものであり、独立した確認はできていない。本件は前回(2026-11-29 05:00 JST)の収集時点では死傷者数が確証できず採用を見送ったが、AP通信の確定報道により今回採用した。[信頼性: 中](AP通信の配信記事(ABC News・The Hill等複数媒体で配信)に基づくが、クラウド環境の制約(WebSearchのみ)により原文記事・配信時刻の直接確認、ウクライナ現地メディアでの独立した裏付けはできていない)",
-      "en": "Russian forces carried out a large-scale drone and missile attack across Ukraine overnight from Nov. 27 into Nov. 28, reports said. Ukraine's State Emergency Service (DSNS) said a strike on an enterprise in Nizhyn, Chernihiv Oblast, killed 7 and wounded 7, while a drone strike hit a combined heat and power (CHP) facility in Bila Tserkva, Kyiv Oblast, wounding several people. The AP reported at least 9-10 people were killed nationwide. Speculation: Russia's Defense Ministry claimed to have shot down 1,246 Ukrainian drones overnight, but that figure rests solely on the Russian side's own statement and has not been independently confirmed. This event was considered but not adopted at the prior collection (2026-11-29 05:00 JST) for lack of a confirmed casualty count; it is adopted now following the AP's confirmed report. [Reliability: Medium] (Based on an AP wire dispatch carried by multiple outlets including ABC News and The Hill; due to this cloud environment's WebSearch-only constraint, the original article, its exact publication time, and independent corroboration from Ukrainian local media could not be directly verified)"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "チェルニーヒウ州(ニージン)・キーウ州(ビラツェルクヴァ)",
-    "lat": 51.0486,
-    "lon": 31.8858,
-    "occurredAt": "2026-11-28T02:00:00+00:00",
-    "source": {
-      "name": "AP (via ABC News / The Hill)",
-      "url": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462"
-    },
-    "reliability": "medium"
   },
   {
     "id": "2026-11-30-02",
@@ -352,44 +242,214 @@
     "reliability": "high"
   },
   {
-    "id": "2026-12-01-05",
+    "id": "2026-12-01-07",
     "headline": {
-      "ja": "米、中国・EU・日本など14の貿易相手国・地域に新たな関税を提案",
-      "en": "US proposes new tariffs on 14 trading partners including China, EU and Japan"
+      "ja": "ドゥテルテ前比大統領、ICC裁判で「無罪」を主張",
+      "en": "Ex-Philippine leader Duterte pleads not guilty at ICC trial"
     },
     "summary": {
-      "ja": "トランプ米政権は11月25日(水)、通商法301条に基づく過剰生産能力の調査を踏まえ、中国・EU・日本・インド・韓国・タイ・シンガポール・スイス・インドネシア・マレーシア・カンボジア・ベトナム・台湾・バングラデシュの計14の貿易相手国・地域を対象に、新たな関税を提案したという。関税率は国・地域ごとに最大20%程度とされ、インドは交渉が不成立の場合最大25%になる可能性があるという。この措置は、最高裁が無効と判断した従来の関税の代替とされる。米通商代表部(USTR)代表のジェイミーソン・グリア氏は、追加の公聴会・意見公募期間を経るため、発効は早くても来年1月以降になるとCNBCに述べたという。推測:発効後に既存関税と重複(積み増し)されるかどうかについては報道間で一致していない。[信頼性: 高](CNBC、NBC News、ワシントン・ポストなど複数の独立した報道が2026年11月25日の出来事として伝えている)",
-      "en": "The Trump administration proposed on Wednesday, Nov 25, new tariffs on 14 trading partners — China, the EU, Japan, India, South Korea, Thailand, Singapore, Switzerland, Indonesia, Malaysia, Cambodia, Vietnam, Taiwan and Bangladesh — based on a Section 301 investigation into excess manufacturing capacity. Rates run up to about 20% depending on the country, with India potentially facing up to 25% if talks fail. The move replaces earlier tariffs the Supreme Court struck down. USTR Jamieson Greer told CNBC the tariffs would not take effect until after further hearings and a comment period, likely no earlier than January. Speculation: reports disagree on whether the new duties will stack on top of existing tariffs. [Reliability: High] (Reported by multiple independent outlets including CNBC, NBC News and the Washington Post, as of Nov 25, 2026)"
+      "ja": "ICC第3裁判部は11月30日、前日(11月30日)開始した裁判でドゥテルテ氏に起訴内容の認否を確認し、同氏は「人道に対する罪」(超法規的殺害等3件の訴因)について無罪を主張したという。検察側は2013〜2018年のダバオ市長時代から大統領時代にかけての80件超の殺害関与を立証するとされ、約100人の証人尋問を予定しているという。裁判は2027年以降も続き、判決は2028年より前にはならない見通しとされる。推測:米トランプ政権によるICC制裁(先月実施)が今後の裁判運営に影響する可能性があるが、具体的な支障は本収集時点で確認されていない。[信頼性: 高](ICCの手続きに基づく公式な認否手続きであり、Al Jazeeraが報じた)",
+      "en": "ICC Trial Chamber III opened the trial of Rodrigo Duterte on Nov 30, and the former Philippine president pleaded not guilty to three counts of crimes against humanity (murder/attempted murder) tied to the 2016-2022 'war on drugs'. Prosecutors are expected to address over 80 alleged killings from his time as Davao mayor (2013-2018) and president, and to call roughly 100 witnesses; the trial is expected to run into 2027, with no verdict likely before 2028. Speculation: US sanctions on the ICC imposed last month could affect the court's ability to function, but no concrete disruption has been confirmed as of this collection. [Reliability: High] (Official ICC arraignment proceeding, reported by Al Jazeera)"
     },
-    "category": "economy",
-    "country": "米国",
-    "lat": 37.0902,
-    "lon": -95.7129,
-    "occurredAt": "2026-11-25T18:00:00+00:00",
+    "category": "conflict",
+    "country": "フィリピン",
+    "lat": 12.8797,
+    "lon": 121.774,
+    "occurredAt": "2026-11-30T09:00:00+00:00",
     "source": {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
     },
     "reliability": "high"
   },
   {
-    "id": "2026-12-01-06",
+    "id": "2026-12-01-08",
     "headline": {
-      "ja": "コンゴ民主共和国のエボラ出血熱、死者5,900人超に 国際的な公衆衛生上の緊急事態が継続",
-      "en": "DRC Ebola outbreak deaths pass 5,900 as WHO keeps global health emergency status"
+      "ja": "スペイン・サンチェス氏、社会労働党(PSOE)党首を辞任",
+      "en": "Spain's Sánchez resigns as PSOE leader after election defeat"
     },
     "summary": {
-      "ja": "欧州疾病予防管理センター(ECDC)によれば、コンゴ民主共和国(DRC)で続くエボラ出血熱の流行は、11月25日時点で確定症例12,021件、関連死者5,904人に達したという。アフリカCDCは、この流行が「依然として深刻で、制御下にない」と述べているという。WHOは11月17日の第3回国際保健規則(IHR)緊急委員会を受け、18日付で「国際的に懸念される公衆衛生上の緊急事態(PHEIC)」の指定継続を確認したとされる。これは2014〜16年の西アフリカでの流行に次ぐ、史上2番目の規模・死者数のエボラ流行とされる。ケニア・ナイジェリアでは関連する小規模な感染者クラスターが報告されたが、いずれも隔離期間を終えたという。推測:流行終息の見通しは本収集時点では示されていない。[信頼性: 高](ECDC公式統計・Al Jazeera・WHO公式発表に基づく)",
-      "en": "According to the European Centre for Disease Prevention and Control (ECDC), the ongoing Ebola outbreak in the Democratic Republic of the Congo (DRC) had reached 12,021 confirmed cases and 5,904 related deaths as of Nov 25. Africa CDC said the outbreak remains \"serious\" and \"not under control.\" Following its third IHR Emergency Committee meeting on Nov 17, the WHO confirmed on Nov 18 that the outbreak continues to be a Public Health Emergency of International Concern (PHEIC). It is now the second-largest and second-deadliest Ebola outbreak on record, after the 2014-16 West Africa outbreak. Small related case clusters reported in Kenya and Nigeria have both completed their quarantine periods. Speculation: no timeline for containment has been given as of this collection. [Reliability: High] (Based on official ECDC statistics, Al Jazeera reporting and WHO statements)"
+      "ja": "サンチェス首相は11月30日、11月29日の総選挙敗北を受け、社会労働党(PSOE)党首を辞任すると発表したという。上院議員の地位も返上するとした。新政権発足までは首相を続けるとしている。演説では自身を「一党員に過ぎない」と述べたという。推測:今後の去就は本収集時点で本人から明らかにされていない。[信頼性: 高](本人の辞任表明に基づく。Al Jazeeraが報じた)",
+      "en": "Pedro Sánchez announced on Nov 30 that he is stepping down as leader of the Socialist Party (PSOE), a day after the party's defeat in Spain's Nov 29 snap election. He also said he would give up his Senate seat, while remaining acting prime minister until a new government is formed, describing himself in his farewell remarks as 'just another party militant.' Speculation: his future plans have not been disclosed as of this collection. [Reliability: High] (Based on his own resignation announcement, reported by Al Jazeera)"
+    },
+    "category": "conflict",
+    "country": "スペイン",
+    "lat": 40.4637,
+    "lon": -3.7492,
+    "occurredAt": "2026-11-30T18:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-09",
+    "headline": {
+      "ja": "仏控訴審、サルコジ前大統領への禁錮5年判決を維持",
+      "en": "French appeals court upholds Sarkozy's 5-year sentence in Libya funding case"
+    },
+    "summary": {
+      "ja": "パリ控訴院は11月30日、リビア資金提供事件でサルコジ前大統領に対する禁錮5年(共謀罪)の判決を維持したという。検察側は禁錮7年・罰金30万ユーロ・公民権5年停止を求めていたが、裁判長は即時収監は命じなかった(今後収監される可能性は残る)という。汚職罪など他の訴因(最大禁錮10年の可能性)については今後審理するとされる。サルコジ氏はパリ・ラサンテ拘置所に20日間収監された後、控訴審判断待ちで釈放されていたという。推測:同氏と妻カルラ・ブルーニ氏は別件で来年裁判が予定されているとされるが、本件への直接の影響は不明。[信頼性: 高](裁判所の公式判断。Al Jazeeraが報じた)",
+      "en": "A Paris appeals court on Nov 30 upheld former President Nicolas Sarkozy's five-year sentence for criminal conspiracy in the Libya campaign-financing case; prosecutors had sought seven years, a €300,000 fine and a five-year ban from public office, but presiding judge Olivier Geron ruled out immediate imprisonment (he could still be jailed later). The court must still rule on other charges, including corruption, which could carry up to 10 years. Sarkozy had served 20 days in Paris's La Santé prison before being released pending the appeal. Speculation: he and wife Carla Bruni reportedly face a separate trial next year, though its link to this case is unclear. [Reliability: High] (Official court ruling, reported by Al Jazeera)"
+    },
+    "category": "conflict",
+    "country": "フランス",
+    "lat": 46.6034,
+    "lon": 1.8883,
+    "occurredAt": "2026-11-30T11:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-10",
+    "headline": {
+      "ja": "フーシ派、サウジ南部ハミース・ムシャイトの民間ガス施設への攻撃を主張 限定的な火災発生",
+      "en": "Houthis claim drone attack on private gas facility in Saudi Arabia's Khamis Mushait; limited fire reported"
+    },
+    "summary": {
+      "ja": "イエメンのフーシ派は12月1日、サウジアラビア南部ハミース・ムシャイトの民間ガス施設への無人機攻撃を実施したと主張したという。サウジ主導連合は限定的な火災が発生したが負傷者はなく、操業への影響もないとしているという。これは11月29日に同派が主張した5箇所(ジェッダ港・アルアハサ州ガス施設・リヤド国家警備隊部隊・東部州燃料施設・ハミース・ムシャイトのレーダー施設、id: 2026-11-30-03として既報)とは別の、標的種別(民間ガス施設)が異なる新たな攻撃主張とみられる。推測:攻撃の実際の規模・損害は本収集時点で独立した検証ができていない。[信頼性: 中](フーシ派の攻撃主張とサウジ連合側の火災発生確認はAl Jazeeraのライブブログのみで確認、他媒体による独立検証は未確認)",
+      "en": "Yemen's Houthis claimed on Dec 1 to have carried out a drone attack on a private gas facility in Khamis Mushait, in southern Saudi Arabia. The Saudi-led coalition said the attack sparked a limited fire with no injuries and no impact on operations. This appears to be a separate claim from the five-site attack Houthis claimed on Nov 29 (Jeddah port, a gas facility in Al-Ahsa, a National Guard unit in Riyadh, an Eastern Province fuel facility, and a radar site in Khamis Mushait — already reported as id 2026-11-30-03), targeting a different facility type (a private gas facility). Speculation: the actual scale and damage have not been independently verified as of this collection. [Reliability: Medium] (Both the Houthi claim and the coalition's fire confirmation are sourced only to Al Jazeera's live blog; no independent corroboration found)"
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "region": "ハミース・ムシャイト",
+    "lat": 18.3,
+    "lon": 42.7333,
+    "occurredAt": "2026-12-01T01:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-01-11",
+    "headline": {
+      "ja": "米政府、中国の投資環境「著しく悪化」と警告",
+      "en": "US warns of 'significant deterioration' in China's investment climate"
+    },
+    "summary": {
+      "ja": "米政府は11月30日、企業向けの助言として、中国での事業運営に伴うリスクについて警告したという。4月以降に中国が発出した6件の政令を挙げ、外国企業の事業運営を統制する動きが強まっているとしているという。推測:具体的な追加の対中規制措置につながるかは本収集時点では明らかでない。[信頼性: 高](米政府の公式な企業向け助言に基づく。Al Jazeeraが報じた)",
+      "en": "The US government issued a business advisory on Nov 30 warning of risks to operating in China, citing six decrees Beijing has issued since April that it says increasingly govern how foreign-invested companies do business there. Speculation: whether this leads to further concrete US measures against China is not yet clear as of this collection. [Reliability: High] (Official US government business advisory, reported by Al Jazeera)"
+    },
+    "category": "economy",
+    "country": "中国",
+    "lat": 35.8617,
+    "lon": 104.1954,
+    "occurredAt": "2026-11-30T16:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-12",
+    "headline": {
+      "ja": "ユーロ圏、次期ECB総裁にスペインのエルナンデス・デコス氏を推薦",
+      "en": "Eurozone recommends Spain's Hernández de Cos as next ECB president"
+    },
+    "summary": {
+      "ja": "欧州理事会議長は11月26日、ユーロ圏加盟国が国際決済銀行(BIS)総裁を務めるパブロ・エルナンデス・デコス氏を次期欧州中央銀行(ECB)総裁に推薦することで合意したと発表したという。現職のラガルド総裁は任期満了(来年10月)より前の来年2月に退任する予定とされる。同氏はスペイン銀行の元総裁・バーゼル銀行監督委員会の元議長。推測:正式な任命手続きの完了時期は本収集時点では明らかでない。[信頼性: 高](欧州理事会議長の公式発表に基づく。Al Jazeeraが報じた)",
+      "en": "The European Council president announced on Nov 26 that eurozone member states had agreed to recommend Pablo Hernández de Cos, currently head of the Bank for International Settlements and formerly governor of the Bank of Spain, as the next European Central Bank president. Current ECB President Christine Lagarde is set to step down early, in February, ahead of her term's October expiry. Speculation: the timing of the formal appointment is not yet clear as of this collection. [Reliability: High] (Official European Council announcement, reported by Al Jazeera)"
+    },
+    "category": "economy",
+    "country": "欧州連合",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "occurredAt": "2026-11-26T12:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-13",
+    "headline": {
+      "ja": "フランス、2026年第3四半期にマイナス成長 「テクニカルリセッション」入りと報道",
+      "en": "France slips into technical recession in Q3 2026"
+    },
+    "summary": {
+      "ja": "仏国立統計経済研究所(INSEE)は11月29日、2026年第3四半期のGDPが前期比0.2%減(当初発表の0.1%増から下方修正)になったと発表したという。個人消費は0.3%増えたが、企業の設備投資が0.8%減少し、輸出減少により貿易が成長率を0.6ポイント押し下げたという。これにより政府目標の2026年年間成長率0.5%達成は困難になったと報じられているという。推測:2027年の大統領選を控え、ルコルニュ首相の少数与党政権による2027年度予算審議への政治的影響が注目されるが、具体的な展開は本収集時点では明らかでない。[信頼性: 高](INSEEの公式統計に基づく。Al Jazeeraが報じた)",
+      "en": "France's national statistics institute INSEE reported on Nov 29 that Q3 2026 GDP fell 0.2% quarter-on-quarter (revised down from an initial +0.1% estimate). Consumer spending rose 0.3%, but business investment fell 0.8%, and falling exports subtracted 0.6 percentage points from output, putting the government's 0.5% annual growth target for 2026 out of reach, according to the report. Speculation: how this affects PM Sébastien Lecornu's minority government's handling of the 2027 budget, ahead of next year's presidential election, is not yet clear as of this collection. [Reliability: High] (Official INSEE statistics, reported by Al Jazeera)"
+    },
+    "category": "economy",
+    "country": "フランス",
+    "lat": 46.6034,
+    "lon": 1.8883,
+    "occurredAt": "2026-11-29T07:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-14",
+    "headline": {
+      "ja": "韓国中銀、AI半導体輸出ブームで利上げ 政策金利3.25%に",
+      "en": "Bank of Korea hikes rate to 3.25% amid AI chip export boom"
+    },
+    "summary": {
+      "ja": "韓国銀行(中央銀行)は11月26日、政策金利を0.25ポイント引き上げ3.25%としたという。国内経済の強い成長と目標を上回る物価上昇を理由としているという。10月の輸出は前年同月比94%増の1153億ドルに達し、9月には過去最高の1209億ドルを記録したとされ、半導体が輸出全体のほぼ半分を占めるという。SKハイニックスとサムスン電子が高帯域幅メモリー(HBM)市場の約8割、DRAM市場の約6割を占めるとされる。推測:今後の追加利上げの有無は本収集時点では明らかでない。[信頼性: 高](韓国銀行の公式決定に基づく。Al Jazeeraが報じた)",
+      "en": "The Bank of Korea raised its policy rate by 0.25 percentage points to 3.25% on Nov 26, citing strong domestic growth and above-target inflation. October exports surged 94% year-on-year to $115.3bn after an all-time monthly record of $120.9bn in September, with semiconductors accounting for nearly half of total exports; SK Hynix and Samsung Electronics together hold roughly 80% of the global high-bandwidth memory market and 60% of the DRAM market. Speculation: whether further rate hikes follow is not yet clear as of this collection. [Reliability: High] (Official Bank of Korea decision, reported by Al Jazeera)"
+    },
+    "category": "economy",
+    "country": "韓国",
+    "lat": 35.9078,
+    "lon": 127.7669,
+    "occurredAt": "2026-11-26T01:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/26/south-koreas-central-bank-hikes-interest-rates-raises-gdp-growth-forecast"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-15",
+    "headline": {
+      "ja": "ロサンゼルス、冬季暴風雨でがけ崩れ・鉄砲水警戒の避難準備指示",
+      "en": "Los Angeles issues evacuation warnings ahead of winter storm, flash-flood risk"
+    },
+    "summary": {
+      "ja": "米国立気象局(NWS)は、南カリフォルニアに危険な鉄砲水をもたらす恐れがある暴風雨を予想し、ロサンゼルス市のラニョン・キャニオン、パシフィック・パリセーズ、ハースト火災の延焼跡地周辺の住民に避難準備指示(evacuation warning)を発令したという。避難準備は11月30日午後6時から12月2日午前8時(現地時間)まで。洪水注意報(flood watch)は12月1日午前1時から同日午後10時(現地時間)まで発令されているという。ロサンゼルス市のバス市長は11月30日、地方緊急事態を宣言し、12月1日の在宅勤務・運転控えを市民に呼びかけたという。推測:山火事跡地は土砂崩れのリスクが高いとされるが、実際の被害の有無は本収集時点では確認されていない。[信頼性: 高](NWS・ロサンゼルス市長の公式発表に基づく。Al Jazeeraが報じた)",
+      "en": "The US National Weather Service forecast a storm bringing dangerous flash-flood risk to Southern California, prompting evacuation warnings for Los Angeles residents near Runyon Canyon, Pacific Palisades and the Hurst fire burn scar, in effect from 6pm Nov 30 through 8am Dec 2 (local time); a flood watch is in effect from 1am to 10pm Dec 1 (local time). LA Mayor Karen Bass signed a local emergency declaration on Nov 30 and urged residents to work from home and avoid driving on Dec 1. Speculation: wildfire burn scars are considered highly prone to mudslides, but no actual damage has been confirmed as of this collection. [Reliability: High] (Official NWS forecast and mayoral declaration, reported by Al Jazeera)"
     },
     "category": "disaster",
-    "country": "コンゴ民主共和国",
-    "lat": -4.0383,
-    "lon": 21.7587,
-    "occurredAt": "2026-11-25T00:00:00+00:00",
+    "country": "米国",
+    "region": "カリフォルニア州",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "occurredAt": "2026-12-01T02:00:00+00:00",
     "source": {
-      "name": "ECDC",
-      "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-16",
+    "headline": {
+      "ja": "エルニーニョに伴う大雨でペルー・エクアドルで洪水 エクアドルで34人死亡",
+      "en": "El Niño-linked floods hit Peru and Ecuador; 34 dead in Ecuador"
+    },
+    "summary": {
+      "ja": "エクアドル危機管理当局によると、8月下旬以降の大雨により同国で少なくとも34人が死亡し、4万7000人が影響を受けたという(うち2人は金曜日に住宅を襲った土砂崩れによる死亡)。道路50カ所以上が損壊したという。ペルー北部ピウラ市では24時間に143ミリの記録的な降雨があり、路上が水没、大統領によれば400人が浸水家屋から救助され、約12人が取り残されていたという。ペルーでは約2000世帯が影響を受けたとされる。予報機関はピウラ・トゥンバス両州の「レッドアラート」を月曜まで延長し、エルニーニョは来年2月まで「極端な」強さを保つ見通しとしているという。推測:ペルー側の死者数は本収集時点で報じられていない。[信頼性: 高](エクアドル危機管理当局・ペルー大統領の発言に基づく。Al Jazeeraが報じた)",
+      "en": "According to Ecuador's risk management agency, heavy rains since late August have killed at least 34 people and affected 47,000 in the country (two of the deaths from a mudslide that hit homes on a Friday), damaging more than 50 road sections. In Peru's northern city of Piura, a record 143mm of rain fell in 24 hours, leaving streets under water; the president said 400 people were rescued from flooded homes with about a dozen still trapped, and roughly 2,000 families have been affected nationwide. Forecasters extended a 'red alert' for Piura and Tumbes through Monday and said El Niño would remain at 'extraordinary' strength until February. Speculation: no Peruvian death toll has been reported as of this collection. [Reliability: High] (Based on statements from Ecuador's risk management agency and Peru's president, reported by Al Jazeera)"
+    },
+    "category": "disaster",
+    "country": "エクアドル",
+    "lat": -1.8312,
+    "lon": -78.1834,
+    "occurredAt": "2026-11-28T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
     },
     "reliability": "high"
   }
