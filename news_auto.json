@@ -1,5 +1,192 @@
 [
   {
+    "id": "auto-83019",
+    "headline": {
+      "ja": "親ロシアのTelegramアカウントがチェルカッスィーの橋への攻撃について投稿",
+      "en": "rybar Telegram account reports on attack on Cherkasy bridge"
+    },
+    "summary": {
+      "ja": "親ロシアのTelegramアカウント rybar で、チェルカッスィーの橋への攻撃があったという投稿がなされた。",
+      "en": "A pro-Russian Telegram account reported on what it described as an attack on a bridge in Cherkasy."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 49.4445,
+    "lon": 32.0574,
+    "occurredAt": "2026-12-01T10:38:39+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85061"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_cherkasy_bridge_attack_2026-12-01",
+    "pushScore": 6,
+    "tags": [
+      "インフラ被害"
+    ]
+  },
+  {
+    "id": "auto-82030",
+    "headline": {
+      "ja": "ロシア軍がウクライナに対して巡航・弾道ミサイル攻撃を実施",
+      "en": "Russia strikes Ukraine with cruise and ballistic missiles"
+    },
+    "summary": {
+      "ja": "ロシア軍はウクライナに対して巡航ミサイルと弾道ミサイルを用いた多発的な攻撃を実施した。",
+      "en": "Russian forces conducted a strike against Ukraine using cruise missiles and ballistic missiles."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-01T09:36:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHNnVXlNUXBqVmZnaHRHc3ZQTGdrTXc2SGNoVFREQzdKY0J5Q1l1bzdIS3NZUEJoYkRvbjVkLUpzc2p0MGh5ZmswZ3JaMGt4cWN4ZkxWYV9LcE9qd0lXOXdmU1VGRGl3aHVkRnlTVHVBV05GLVBTNk5KaldpeG5wSDdjdW9xZw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_russia_missile_attack_2026-12-01",
+    "pushScore": 5,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
+  },
+  {
+    "id": "auto-81856",
+    "headline": {
+      "ja": "米国がイラン・チャバハル周辺の防空施設を空襲したと報告",
+      "en": "Reports of US airstrikes on air-defense facilities near Chabahar, Iran"
+    },
+    "summary": {
+      "ja": "Telegram 上で、米国がイラン南部の港湾都市チャバハル周辺の防空施設を空襲したという報告がなされた。",
+      "en": "Reports indicate that the United States conducted airstrikes on air-defense facilities in the vicinity of Chabahar, Iran."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 25.2919,
+    "lon": 60.643,
+    "occurredAt": "2026-12-01T07:49:44+00:00",
+    "source": {
+      "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+      "url": "https://t.me/OSINTdefender/20877"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "iran_us_airstrike_chabahar_2026-11-30",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
+  },
+  {
+    "id": "auto-81819",
+    "headline": {
+      "ja": "イエメン戦闘で37万人が避難、フーシ派が沙特アラビアのガス施設を攻撃",
+      "en": "Yemen fighting displaces 370,000 as Houthis attack Saudi gas station"
+    },
+    "summary": {
+      "ja": "イエメンの戦闘により37万人が避難を余儀なくされており、フーシ派はサウジアラビアのハミス・ムシャイト周辺のガス施設に対してドローン攻撃を実施した。",
+      "en": "Ongoing fighting in Yemen has displaced 370,000 people, with Houthis conducting drone attacks on Saudi Arabian facilities."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.3545,
+    "lon": 44.2065,
+    "occurredAt": "2026-12-01T03:47:08+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_houthis_saudi_attack_2026-12-01",
+    "tags": [
+      "エネルギー"
+    ]
+  },
+  {
+    "id": "auto-82061",
+    "headline": {
+      "ja": "韓国政府が山火事対応で全国消防動員令を発令",
+      "en": "South Korea issues national firefighting mobilization order over wildfire"
+    },
+    "summary": {
+      "ja": "韓国政府は大規模な山火事に対応するため、全国的な消防動員令を発令した。",
+      "en": "South Korea's government issued a nationwide firefighting mobilization order in response to a major wildfire."
+    },
+    "category": "disaster",
+    "country": "韓国",
+    "lat": 37.566,
+    "lon": 126.9784,
+    "occurredAt": "2026-11-30T23:46:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGJZTnl0enNhTmY5UXNBbEFDRUxZUjlkeTBOX0hxVUdEUlVTWFJzT090cmg1MTFNbDZkUmpaeG1PZXZ2RS1xNnZDbVB1U2F1OUdWM3NSQlhXYl93cUtnaUdLYlZTV0xSYlJEOW9lWmo3WURzNVA4c3M0ZDJYcTRZSFhxMEJWOU5Da18zNg?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "south_korea_wildfire_mobilization_2026-11-30",
+    "pushScore": 5,
+    "tags": [
+      "戦争拡大・戒厳",
+      "火災"
+    ]
+  },
+  {
+    "id": "auto-81999",
+    "headline": {
+      "ja": "スーダンで激化する空襲により民間人が危機的状況に直面",
+      "en": "Sudan faces protection crisis as escalating airstrikes threaten civilians"
+    },
+    "summary": {
+      "ja": "スーダンでは空襲が激化し、民間人が深刻な保護の危機に直面しており、赤十字関係者によると状況はさらに悪化している。",
+      "en": "Sudan faces a protection crisis with escalating airstrikes threatening civilians, according to International Committee of the Red Cross officials."
+    },
+    "category": "disaster",
+    "country": "スーダン",
+    "lat": 15.5518,
+    "lon": 32.5324,
+    "occurredAt": "2026-11-30T18:47:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iVmZ2R0xCb1dpWE12MC1PZ3UxN2J3aGEtMGFMLVMtVy1nZkRabE1xNWtXWlVGZVJXQW5JcW5VNXV3OEQ3Uzd2RXFrNVNQV2syd011X3pUSW5Uc09Wa2U0WDdGMmNwMVlJZDRIRmlQcHlPdU9WSWNteWN3cDE?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "sudan_airstrikes_civilians_2026-11-30",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
+  },
+  {
+    "id": "auto-82482",
+    "headline": {
+      "ja": "メキシコ・チアパス州で6.8規模の地震が発生",
+      "en": "Magnitude 6.8 earthquake strikes Chiapas, Mexico"
+    },
+    "summary": {
+      "ja": "メキシコ南部のチアパス州で6.8規模の地震が発生し、首都でも揺れを感知した。",
+      "en": "A magnitude 6.8 earthquake struck Chiapas state in southern Mexico, with shaking felt in the capital."
+    },
+    "category": "disaster",
+    "country": "メキシコ",
+    "lat": 19.4285,
+    "lon": -99.1277,
+    "occurredAt": "2026-11-30T17:12:53+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlNYQVA2M2FBdjI5XzhoSjFJOFZyTnROZ1htZG8xQkNSY0xodEFOM2ZNZmRsUUx3Q21IMkg2RHBuWXpXN1g2NXVoc1c2MUxPcWdhREFtWGNQWjdZSG1QZGU0NVo5d2FocXIwb25iUkJET2VGLXh0TEk3TWdaWXRWLWN3bFdmZktSYnlITFNuRHkweUxaT0FMRHB0N0x6OU5ybTkxaXpR?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "mexico_chiapas_earthquake_2026-11-30",
+    "tags": [
+      "地震"
+    ],
+    "pushScore": 5
+  },
+  {
     "id": "auto-81692",
     "headline": {
       "ja": "オマン沖で第3の油送船が機雷に接触し火災",
@@ -68,7 +255,11 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "alaska_aleutian_earthquake_tsunami_2026-11-30",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "地震",
+      "津波"
+    ]
   },
   {
     "id": "auto-81683",
@@ -140,6 +331,10 @@
     "auto": true,
     "eventKey": "alaska_earthquake_magnitude7.5_2026-11-30",
     "severity": 4,
+    "tags": [
+      "地震",
+      "津波"
+    ],
     "pushScore": 5
   },
   {
@@ -373,7 +568,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "yemen_houthis_saudi_jeddah_attack_2026-11-29"
+    "eventKey": "yemen_houthis_saudi_jeddah_attack_2026-11-29",
+    "tags": [
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-81143",
@@ -396,7 +594,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "sudan_western_region_drone_attack_2026-11-29"
+    "eventKey": "sudan_western_region_drone_attack_2026-11-29",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-81584",
@@ -465,7 +666,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "iran_naval_blockade_military_response_2026-11-29"
+    "eventKey": "iran_naval_blockade_military_response_2026-11-29",
+    "tags": [
+      "空海封鎖"
+    ]
   },
   {
     "id": "auto-80626",
@@ -511,7 +715,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "pakistan_saudi_military_deployment_2026-11-29"
+    "eventKey": "pakistan_saudi_military_deployment_2026-11-29",
+    "tags": [
+      "軍事支援"
+    ]
   },
   {
     "id": "auto-80511",
@@ -534,7 +741,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "myanmar_civil_war_airstrikes_2026-11-29"
+    "eventKey": "myanmar_civil_war_airstrikes_2026-11-29",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-80553",
@@ -582,7 +792,11 @@
     "reliability": "low",
     "auto": true,
     "eventKey": "iran_hormuz_drone_shootdown_2026-11-28",
-    "pushScore": 7
+    "pushScore": 7,
+    "tags": [
+      "攻撃・ミサイル",
+      "要衝海域"
+    ]
   },
   {
     "id": "auto-79760",
@@ -652,7 +866,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "myanmar_military_airstrike_2026-11-28"
+    "eventKey": "myanmar_military_airstrike_2026-11-28",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-79794",
@@ -676,7 +893,10 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "russia_kamchatka_earthquake_2026-11-28",
-    "pushScore": 5
+    "pushScore": 5,
+    "tags": [
+      "地震"
+    ]
   },
   {
     "id": "auto-79533",
@@ -769,7 +989,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "gaza_medical_clinic_strike_2026-11-28"
+    "eventKey": "gaza_medical_clinic_strike_2026-11-28",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-79308",
@@ -839,7 +1062,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "russia_bryansk_drone_attack_2026-11-28"
+    "eventKey": "russia_bryansk_drone_attack_2026-11-28",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-79536",
@@ -862,7 +1088,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "peru_military_helicopter_crash_2026-11-28"
+    "eventKey": "peru_military_helicopter_crash_2026-11-28",
+    "tags": [
+      "事故"
+    ]
   },
   {
     "id": "auto-79508",
@@ -885,7 +1114,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "gaza_hamas_leader_son_strike_2026-11-28"
+    "eventKey": "gaza_hamas_leader_son_strike_2026-11-28",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-78600",
@@ -932,7 +1164,12 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "saudi_jazan_refinery_houthi_attack_2026-11-27"
+    "eventKey": "saudi_jazan_refinery_houthi_attack_2026-11-27",
+    "tags": [
+      "インフラ被害",
+      "代理勢力",
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-77916",
@@ -978,7 +1215,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "gaza_israeli_drone_strike_2026-11-27"
+    "eventKey": "gaza_israeli_drone_strike_2026-11-27",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-77261",
@@ -1024,7 +1264,11 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "north_korea_russia_military_support_halt_2026_11_26"
+    "eventKey": "north_korea_russia_military_support_halt_2026_11_26",
+    "tags": [
+      "攻撃・ミサイル",
+      "軍事支援"
+    ]
   },
   {
     "id": "auto-77376",
@@ -1071,7 +1315,10 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "kuwait_drone_strike_2026-11-26",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-77248",
@@ -1095,7 +1342,10 @@
     "reliability": "low",
     "auto": true,
     "eventKey": "iran_analyst_ukraine_false_flag_claim_2026-11-26",
-    "pushScore": 5
+    "pushScore": 5,
+    "tags": [
+      "開戦口実"
+    ]
   },
   {
     "id": "auto-77619",
@@ -1118,7 +1368,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "yemen_airstrikes_sanaa_hodeidah_2026-11-26"
+    "eventKey": "yemen_airstrikes_sanaa_hodeidah_2026-11-26",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-77148",
@@ -1141,7 +1394,11 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "bangkok_refinery_explosion_2026_11_26"
+    "eventKey": "bangkok_refinery_explosion_2026_11_26",
+    "tags": [
+      "インフラ被害",
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-77173",
@@ -1165,7 +1422,12 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "russia_krasnodar_refinery_drone_2026-11-26",
-    "pushScore": 7
+    "pushScore": 7,
+    "tags": [
+      "攻撃・ミサイル",
+      "インフラ被害",
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-76850",
@@ -1188,7 +1450,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "kuwait_drone_attack_2026_11_26"
+    "eventKey": "kuwait_drone_attack_2026_11_26",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-77613",
@@ -1234,7 +1499,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "israel_gaza_hamas_official_killed_2026_11_26"
+    "eventKey": "israel_gaza_hamas_official_killed_2026_11_26",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-77102",
@@ -1257,7 +1525,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "north_korea_nuclear_tactical_deployment_announcement_2026_11_26"
+    "eventKey": "north_korea_nuclear_tactical_deployment_announcement_2026_11_26",
+    "tags": [
+      "核"
+    ]
   },
   {
     "id": "auto-76033",
@@ -1326,7 +1597,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "egypt_truck_fire_2026-11-26"
+    "eventKey": "egypt_truck_fire_2026-11-26",
+    "tags": [
+      "火災"
+    ]
   },
   {
     "id": "auto-75649",
@@ -1350,7 +1624,10 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "yemen_houthis_saudi_attack_2026-11-25",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-76065",
@@ -1373,7 +1650,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "us_tariffs_china_eu_japan_overcapacity_2026-11-26"
+    "eventKey": "us_tariffs_china_eu_japan_overcapacity_2026-11-26",
+    "tags": [
+      "貿易・関税"
+    ]
   },
   {
     "id": "auto-75646",
@@ -1396,7 +1676,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "egypt_giza_tanker_fire_2026-11-25"
+    "eventKey": "egypt_giza_tanker_fire_2026-11-25",
+    "tags": [
+      "火災"
+    ]
   },
   {
     "id": "auto-75636",
@@ -1420,7 +1703,10 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "ukraine_war_casualties_estimate_2026-11-26",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-75999",
@@ -1466,7 +1752,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "israel_hamas_security_chief_assassination_2026-11-25"
+    "eventKey": "israel_hamas_security_chief_assassination_2026-11-25",
+    "tags": [
+      "政変・暗殺"
+    ]
   },
   {
     "id": "auto-75869",
@@ -1489,7 +1778,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "poland_nato_ukraine_missile_defense_2026-11-25"
+    "eventKey": "poland_nato_ukraine_missile_defense_2026-11-25",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-74940",
@@ -1512,7 +1804,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "ukraine_savasleyka_airfield_strike_2026-11-25"
+    "eventKey": "ukraine_savasleyka_airfield_strike_2026-11-25",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-74615",
@@ -1560,7 +1855,10 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "sudan_rsf_drone_attack_bluenile_2026-11-25",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-74468",
@@ -1584,7 +1882,10 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "gaza_hamas_official_killed_2026-11-25",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-74344",
@@ -1608,7 +1909,11 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "saudi_houthi_infrastructure_attack_2026-11-25",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "インフラ被害",
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-74154",
@@ -1654,7 +1959,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "gaza_palestinian_family_killed_2026-11-25"
+    "eventKey": "gaza_palestinian_family_killed_2026-11-25",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-73866",
@@ -1677,7 +1985,10 @@
     },
     "reliability": "low",
     "auto": true,
-    "eventKey": "iran_hormuz_strait_tanker_explosion_2026-11-25"
+    "eventKey": "iran_hormuz_strait_tanker_explosion_2026-11-25",
+    "tags": [
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-73612",
@@ -1700,7 +2011,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "indonesia_mining_pit_collapse_2026-11-25"
+    "eventKey": "indonesia_mining_pit_collapse_2026-11-25",
+    "tags": [
+      "事故"
+    ]
   },
   {
     "id": "auto-73505",
@@ -1815,7 +2129,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "us_new_tariffs_factory_capacity_2026-11-25"
+    "eventKey": "us_new_tariffs_factory_capacity_2026-11-25",
+    "tags": [
+      "貿易・関税"
+    ]
   },
   {
     "id": "auto-73673",
@@ -1908,7 +2225,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "us_tariff_increase_japan_eu_china_2026-11-25"
+    "eventKey": "us_tariff_increase_japan_eu_china_2026-11-25",
+    "tags": [
+      "貿易・関税"
+    ]
   },
   {
     "id": "auto-72255",
@@ -1931,7 +2251,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "gaza_hamas_chief_killed_2026-11-24"
+    "eventKey": "gaza_hamas_chief_killed_2026-11-24",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
   },
   {
     "id": "auto-72874",
@@ -2000,75 +2323,9 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "strait_of_hormuz_tanker_mine_2026-11"
-  },
-  {
-    "id": "auto-73333",
-    "headline": {
-      "ja": "イスラエル軍、レバノン南部を空爆・砲撃",
-      "en": "Israeli airstrikes, artillery shelling hit southern Lebanon"
-    },
-    "summary": {
-      "ja": "イスラエル軍がレバノン南部への空爆と砲撃を実施し、米国との合意に対する違反が継続している。",
-      "en": "Israeli forces carried out airstrikes and artillery shelling in southern Lebanon, as violations of a US-brokered deal continue."
-    },
-    "category": "conflict",
-    "country": "レバノン",
-    "lat": 33.8933,
-    "lon": 35.5016,
-    "occurredAt": "2026-11-24T10:07:21+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR053dGtHQVVkNjhnT1V1bnYybjhkRnB3LWhQTl9wc3Q2eVY0V3IyNHVhaXp2UEFCRGZIbk9ETEt0MzFZNjIxNzMzYWdSLWdicHBPcGl2UVhsN0p2YlBDMEM1R0w0NnhMQkk5SjAyOGtacTJXeFQ1a0JFWTY1LTV3eG1qakw3eVpKcUJSUHZJTlJ4eDdxcmdtUFdnTE44ZXJyTDlieW14MUhVamhMYndoZi03S1hmQjVfZlh4YWxWaXZaZlU1NjV1V0xxX1hGRmJFRmRF?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "lebanon_israeli_airstrikes_2026-11-24"
-  },
-  {
-    "id": "auto-73301",
-    "headline": {
-      "ja": "米国防総省、ウクライナへのパトリオット供給承認を遅延",
-      "en": "Pentagon delays approval for Patriot missile shipments to Ukraine"
-    },
-    "summary": {
-      "ja": "米国防総省がウクライナへのパトリオット ミサイル供給の承認を遅延させていると報じられている。",
-      "en": "The Pentagon has delayed approval for Patriot missile shipments to Ukraine, according to reports."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-24T08:26:50+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1FfUkJ1WC1GVThYdVNBbGNpeTFOeFlIb2l3bDZkcEQ0NmVzV1ZmWk5xTjV1UnNuRkZITXNXV19oYndLRVBkalBxckFlR2FpNGlKTjNzZmNaeHk1dUR0cjZQaXJKNDJlSEZ0NnljY0t4c2w3eWwxMnlKRVRkUWZtOXdUYkVPQkZHRXZ1MlQ2WTEzU1BrYVJCaFFiUktzZ1BEamJEZUJIcDJyVzV2RGEw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_patriot_missile_delay_2026-11-24"
-  },
-  {
-    "id": "auto-71499",
-    "headline": {
-      "ja": "イスラエルのドローン攻撃、ガザで5人のパレスチナ人が殺害",
-      "en": "Israeli drone strikes kill 5 Palestinians in Gaza"
-    },
-    "summary": {
-      "ja": "イスラエルのドローン攻撃によりガザでパレスチナ人5人が殺害された。",
-      "en": "Israeli drone strikes result in the deaths of five Palestinians in Gaza."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-11-24T01:59:46+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2VPV0dCN3pzUWhOdkEwZWVnUmFNZ25SdzRmWFk0M0tDaEZ1ZHRsNXVrZzNaZTlWM1hXbVpyRFFBRzN2R0hJdGtMNF9KNnpmcnRHNnJDSFhmM1BTWXlmUUVPYTdRUkVOa1Zza1FDb05zZGxUdndlSHBadFNaY2Fja1ZIQ2pwQzM3SDhEWGdYWDhoemtaWWc?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "gaza_drone_strikes_casualties_nov2026"
+    "eventKey": "strait_of_hormuz_tanker_mine_2026-11",
+    "tags": [
+      "エネルギー"
+    ]
   }
 ]
