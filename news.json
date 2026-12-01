@@ -1,47 +1,5 @@
 [
   {
-    "id": "2026-12-01-20",
-    "headline": {
-      "ja": "コンゴ民主共和国のエボラ出血熱、死者6,000人超に 東部の戦闘が対応を阻害",
-      "en": "DRC Ebola death toll surpasses 6,000 as fighting in the east disrupts response"
-    },
-    "summary": {
-      "ja": "事実:コンゴ民主共和国政府の11月28日発表データによれば、エボラ出血熱(ブンディブギョ株)の確定感染者数は12,254人、関連死者は6,025人に達した。感染者の半数近くが死亡しており、同株には承認されたワクチン・特効薬が存在しない。東部での戦闘により対応要員が被災地域からの撤退を強いられ、対応が阻害されているとされる。アフリカCDCは流行が依然制御下にないとしている。推測:終息の見通しは本収集時点では示されていない。[信頼性: 高](コンゴ民主共和国政府・アフリカCDCの公式データをAl Jazeeraが報じた)",
-      "en": "Fact: According to data released by the DRC government on Nov 28, confirmed Ebola (Bundibugyo strain) cases reached 12,254 with 6,025 associated deaths. Nearly half of confirmed infections have been fatal, and there is no approved vaccine or specific treatment for this strain. Fighting in the east has reportedly forced response workers to withdraw from affected areas, disrupting the response. Africa CDC says the outbreak remains not under control. Speculation: no timeline for containment has been indicated. [Reliability: high] (official DRC government and Africa CDC data reported by Al Jazeera)"
-    },
-    "category": "disaster",
-    "country": "コンゴ民主共和国",
-    "lat": -4.0383,
-    "lon": 21.7587,
-    "occurredAt": "2026-11-28T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-01-17",
-    "headline": {
-      "ja": "ミャンマー国軍、3日間の空爆で70人超死亡 結婚式場や学校を攻撃",
-      "en": "Myanmar military air raids over three days kill more than 70, hitting wedding venue and school"
-    },
-    "summary": {
-      "ja": "事実:ミャンマー国軍による11月26〜28日の一連の空爆で死者が70人超(子供含む)に達したと報じられた。シャン州の結婚式場への攻撃で地元当局は21人の民間人死亡を確認、中部ミャンマーでは宗教行事中の施設が戦闘機・砲撃・ドローンで攻撃され29人(民間人20人、抵抗勢力側9人)が死亡したと国民統一政府(NUG)が主張した。推測:死者数は今後さらに増える可能性があるが本収集時点では確証できない。[信頼性: 中](被害数は地元当局・反政府系団体の発表に基づき、独立した検証はできていない)",
-      "en": "Fact: A series of Myanmar military air raids between Nov 26-28 reportedly killed more than 70 people, including children. Local officials confirmed 21 civilian deaths in a strike on a wedding venue in Shan State; the opposition National Unity Government said a strike on a compound during a religious ceremony in central Myanmar killed 29 (20 civilians, 9 resistance fighters). Speculation: the toll may rise further but this could not be independently confirmed. [Reliability: medium] (casualty figures come from local officials and opposition-aligned groups without independent verification)"
-    },
-    "category": "conflict",
-    "country": "ミャンマー",
-    "lat": 21.9162,
-    "lon": 95.956,
-    "occurredAt": "2026-11-28T12:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
-    },
-    "reliability": "medium"
-  },
-  {
     "id": "2026-11-30-06",
     "headline": {
       "ja": "米カリフォルニア州ロサンゼルス近郊でM5.0地震 LAX空港で窓破損、2014年以来最大規模の揺れ",
@@ -495,5 +453,70 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-22",
+    "headline": {
+      "ja": "ロシア軍、ウクライナ各地に大規模攻撃 首都キーウなどで死傷者",
+      "en": "Russia launches large-scale strikes across Ukraine, casualties reported in Kyiv and other cities"
+    },
+    "summary": {
+      "ja": "通信社配信のニュースダイジェストによれば、ロシア軍が首都キーウを含むウクライナ各地にドローン・ミサイル攻撃を行い、死者5人、負傷者20人超が出たと伝えられた。個別の一次報道は本収集時点で確認できていない。",
+      "en": "According to a wire-service news digest, Russian drone and missile attacks hit Kyiv and other Ukrainian cities, reportedly killing 5 and wounding more than 20; an individual primary report could not be confirmed at the time of this collection."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "occurredAt": "2026-12-01T00:00:00+00:00",
+    "source": {
+      "name": "Yahoo News (Latest news bulletin, December 1st)",
+      "url": "https://ca.news.yahoo.com/latest-news-bulletin-december-1st-110015175.html"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-01-23",
+    "headline": {
+      "ja": "イラン革命防衛隊、ホルムズ海峡でタンカー3隻が機雷に接触と主張",
+      "en": "Iran's IRGC claims three tankers hit mines in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "推測混じりではなく伝聞:ニュースダイジェストによれば、イラン革命防衛隊(IRGC)海軍は、ホルムズ海峡から退出しようとしたタンカー3隻が機雷に接触したと発表したという。同様の主張は10月以降複数回繰り返されており、米側はこれまでIRGCの同種の主張の一部を否定している。",
+      "en": "Per a news digest, Iran's IRGC Navy reportedly said three tankers attempting to leave the Strait of Hormuz struck mines. Similar claims have recurred since October, and the US has previously disputed some of the IRGC's claims of this kind."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "region": "ホルムズ海峡",
+    "lat": 26.5,
+    "lon": 56.3,
+    "occurredAt": "2026-12-01T00:00:00+00:00",
+    "source": {
+      "name": "SBS News (Today's Major News, December 1, 2026)",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"
+    },
+    "reliability": "unconfirmed"
+  },
+  {
+    "id": "2026-12-01-24",
+    "headline": {
+      "ja": "韓国・江陵で山火事 約37ヘクタール焼損、住民500人避難",
+      "en": "Wildfire in Gangneung, South Korea burns about 37 hectares, 500 residents evacuated"
+    },
+    "summary": {
+      "ja": "伝聞:ニュースダイジェストによれば、韓国・江原特別自治道の江陵市で山火事が発生し、約37ヘクタールが焼損、周辺住民500人が避難したという。他の報道による独立した裏付けは本収集時点で確認できていない。",
+      "en": "Per a news digest, a wildfire in Gangneung, Gangwon province, South Korea reportedly burned about 37 hectares and forced roughly 500 residents to evacuate. Independent corroboration could not be found at the time of this collection."
+    },
+    "category": "disaster",
+    "country": "韓国",
+    "region": "江原特別自治道・江陵市",
+    "lat": 37.7519,
+    "lon": 128.8761,
+    "occurredAt": "2026-12-01T00:00:00+00:00",
+    "source": {
+      "name": "WYSO Today (December 1, 2026)",
+      "url": "https://wyso.org/podcast/wysotoday/2026-12-01/wyso-today-december-1-2026"
+    },
+    "reliability": "low"
   }
 ]
