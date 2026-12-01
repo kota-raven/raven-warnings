@@ -1,5 +1,86 @@
 [
   {
+    "id": "auto-83676",
+    "headline": {
+      "ja": "モーリタニア沖での移民船転覆、220人以上が死亡",
+      "en": "Over 220 migrants die as boat capsizes off Mauritania"
+    },
+    "summary": {
+      "ja": "モーリタニア沖でボート転覆により220人以上の移民が亡くなった。スペインのカナリア諸島への危険な移動ルートでの最新の悲劇。",
+      "en": "More than 220 migrants die as a boat capsizes off Mauritania in the latest tragedy along the dangerous migration route to Spain's Canary Islands."
+    },
+    "category": "disaster",
+    "country": "モーリタニア",
+    "lat": 18.0858,
+    "lon": -15.9785,
+    "occurredAt": "2026-12-01T17:24:49+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "mauritania_boat_capsize_2026-12-01",
+    "tags": [
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-83678",
+    "headline": {
+      "ja": "ロシア、ウクライナの主要な橋を昼間に攻撃",
+      "en": "Russia strikes key Ukrainian bridge in major daytime attack"
+    },
+    "summary": {
+      "ja": "ロシアが弾道ミサイルと巡航ミサイルでウクライナを攻撃し、キーウで5人が殺害され50人以上が負傷した。",
+      "en": "Russia launches ballistic and cruise missile strikes on Ukraine, killing 5 in Kyiv and injuring over 50."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-01T15:58:01+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_kyiv_bridge_strike_2026-12-01",
+    "severity": 4,
+    "pushScore": 7,
+    "tags": [
+      "インフラ被害"
+    ]
+  },
+  {
+    "id": "auto-83707",
+    "headline": {
+      "ja": "rybar のアカウントで、チェルカッシー近郊の橋への攻撃分析が投稿された",
+      "en": "rybar Telegram account posted analysis of bridge attack near Cherkassy"
+    },
+    "summary": {
+      "ja": "rybar のアカウントで、チェルカッシー地域の橋へのミサイル攻撃の戦術的意義に関する投稿があった。",
+      "en": "rybar account analyzed the tactical significance of a missile strike on a bridge near Cherkassy."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 49.4445,
+    "lon": 32.0574,
+    "occurredAt": "2026-12-01T14:39:55+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85068"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_cherkassy_bridge_strike_2026-12-01",
+    "pushScore": 6,
+    "tags": [
+      "インフラ被害"
+    ]
+  },
+  {
     "id": "auto-83595",
     "headline": {
       "ja": "カナダ、ロシアミサイル生産企業に制裁を発表",
@@ -2259,31 +2340,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "iraq_kurdish_oilfields_control_2026-11-25"
-  },
-  {
-    "id": "auto-73499",
-    "headline": {
-      "ja": "米国、日欧中などへの関税引き上げを準備",
-      "en": "US Administration Prepares Tariff Increases on Japan, Europe, China"
-    },
-    "summary": {
-      "ja": "米国政権が日本、欧州、中国などへの関税引き上げを準備しているとの報道。過度な生産を理由としている。",
-      "en": "The US administration is preparing to raise tariffs on Japan, Europe, China and other countries, citing overproduction as the reason."
-    },
-    "category": "economy",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-11-24T20:17:00+00:00",
-    "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026112500137&g=int&m=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_tariff_increase_japan_eu_china_2026-11-25",
-    "tags": [
-      "貿易・関税"
-    ]
   }
 ]
