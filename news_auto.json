@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-83691",
+    "headline": {
+      "ja": "イスラエルの攻撃がガザで4人を殺害、英国が援助拡大を促す",
+      "en": "Israeli attacks kill four in Gaza as UK urges entry of more aid"
+    },
+    "summary": {
+      "ja": "イスラエルの軍事攻撃によってガザで少なくとも4人が殺害された。英国外相はイスラエルに対して援助制限の解除を促し、ガザの人道的危機が避けられるものであると指摘した。",
+      "en": "Israeli military attacks killed at least four people in Gaza. The UK Foreign Secretary urged Israel to lift aid restrictions, citing an avoidable humanitarian crisis in Gaza."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-01T18:07:44+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_gaza_attacks_deaths_uk_aid_2026-12-01"
+  },
+  {
+    "id": "auto-83675",
+    "headline": {
+      "ja": "国連がイスラエルとヒズボラの戦争犯罪を報告",
+      "en": "UN reports Israel and Hezbollah may have committed war crimes in Lebanon"
+    },
+    "summary": {
+      "ja": "国連人権事務所は、イスラエルとヒズボラがレバノン紛争において戦争犯罪に該当する可能性のある行為を犯したと報告した。イスラエルは報告を偏見があると反発している。",
+      "en": "UN human rights office reported that Israel and Hezbollah may have committed acts constituting war crimes in the Lebanon conflict. Israel rejected the report as biased."
+    },
+    "category": "conflict",
+    "country": "レバノン",
+    "lat": 33.8933,
+    "lon": 35.5016,
+    "occurredAt": "2026-12-01T17:47:29+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "un_israel_hezbollah_war_crimes_lebanon_2026-12-01"
+  },
+  {
     "id": "auto-83676",
     "headline": {
       "ja": "モーリタニア沖での移民船転覆、220人以上が死亡",
@@ -137,6 +183,29 @@
     ]
   },
   {
+    "id": "auto-83721",
+    "headline": {
+      "ja": "国連人権責任者がイスラエルのレバノンでの行為を「人道に対する罪」と指摘",
+      "en": "UN human rights chief urges accountability for Israel 'crimes against humanity' in Lebanon"
+    },
+    "summary": {
+      "ja": "国連人権責任者ボルカー・トゥルク氏は、イスラエルに対し、レバノン南部からの強制退去されたレバノン人の帰宅を認めるよう緊急に促し、強制退去と多くの重大な虐待が人道に対する罪に該当する可能性があると主張した。",
+      "en": "UN human rights chief Volker Türk urged Israel to allow displaced Lebanese to return to their homes in the country's shattered south, alleging that forced displacement and grave abuses likely amount to crimes against humanity."
+    },
+    "category": "conflict",
+    "country": "レバノン",
+    "lat": 33.8933,
+    "lon": 35.5016,
+    "occurredAt": "2026-12-01T12:00:00+00:00",
+    "source": {
+      "name": "国連(UN News)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "un_israel_lebanon_crimes_against_humanity_2026-12-01"
+  },
+  {
     "id": "auto-83019",
     "headline": {
       "ja": "親ロシアのTelegramアカウントがチェルカッスィーの橋への攻撃について投稿",
@@ -162,6 +231,29 @@
     "tags": [
       "インフラ被害"
     ]
+  },
+  {
+    "id": "auto-83234",
+    "headline": {
+      "ja": "習近平国家主席が北朝鮮の指導者と会談",
+      "en": "Xi Jinping holds talks with DPRK leader"
+    },
+    "summary": {
+      "ja": "中国の習近平国家主席は、北朝鮮の指導者と会談した。中国国防部が発表した。",
+      "en": "Chinese President Xi Jinping held talks with the leader of the Democratic People's Republic of Korea (DPRK), announced by China's Ministry of National Defense."
+    },
+    "category": "conflict",
+    "country": "中国",
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "occurredAt": "2026-12-01T09:40:02+00:00",
+    "source": {
+      "name": "中国 国防部(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55V0FhZm53d2JPYkQxNnpHN2NpeVFGT2tuOGdESHRqejlKT0xpcDNxSmstcTFqRHB3em9SeHdFZ3M3RHBNTGVUcEM4ZTM5Nk5OcC1JTXY0SFh5UQ?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "china_dprk_xi_kim_meeting_2026-12-01"
   },
   {
     "id": "auto-82030",
