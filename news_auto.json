@@ -1,5 +1,84 @@
 [
   {
+    "id": "auto-85180",
+    "headline": {
+      "ja": "ロシアがウクライナ・ハルキウへの攻撃で最低6人が死亡",
+      "en": "At least six killed in Russian strike on Ukraine's Kharkiv"
+    },
+    "summary": {
+      "ja": "ロシアはウクライナ軍が852機のドローンを撃墜したと発表した。キーウはこの約5年間の戦争で最大規模の攻撃の1つを実施した。",
+      "en": "At least six were killed in Russian strikes on Kharkiv. Russia claimed to have shot down 852 Ukrainian drones overnight in one of Kyiv's largest assaults in the five-year war."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 49.9818,
+    "lon": 36.2548,
+    "occurredAt": "2026-12-02T09:08:20+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_kharkiv_russian_strike_2026-12-02",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-85140",
+    "headline": {
+      "ja": "中国が10月に衛星攻撃能力を持つ宇宙兵器の実験を実施",
+      "en": "China tested new space weapon in orbit in October"
+    },
+    "summary": {
+      "ja": "中国は低軌道衛星圏で、ミサイルまたは物理的投射体で他の衛星を攻撃可能な運動兵器システムの試験を10月に実施した。",
+      "en": "China conducted a test in low-Earth orbit in October of a kinetic weapon system capable of attacking another satellite with a missile or physical projectile."
+    },
+    "category": "conflict",
+    "country": "中国",
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "occurredAt": "2026-12-02T08:07:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "china_space_weapon_test_october_2026",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-85146",
+    "headline": {
+      "ja": "北朝鮮指導者の中国訪問、核保有国としての地位を強化",
+      "en": "Kim's state visit to China reinforces North Korea's nuclear weapons state status"
+    },
+    "summary": {
+      "ja": "北朝鮮の金指導者は中国の習近平主席と会談し、自国の核保有国としての地位を確固たるものにした。専門家は、これがトランプとの会談交渉の代償を高めると指摘している。",
+      "en": "North Korean leader Kim Jong-un's meeting with China's Xi Jinping reinforces his country's nuclear weapons state status and raises the stakes for a potential Trump meeting."
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 39.0339,
+    "lon": 125.7543,
+    "occurredAt": "2026-12-02T06:00:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/north-korea-china-kim-xi-trump/"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "north_korea_china_kim_xi_meeting_2026-12",
+    "tags": [
+      "核"
+    ]
+  },
+  {
     "id": "auto-84650",
     "headline": {
       "ja": "米国の台湾戦略はフィリピンの友好的な政治に依存",
@@ -66,7 +145,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "mexico_zacatecas_explosions_cartel_2026-12-02"
+    "eventKey": "mexico_zacatecas_explosions_cartel_2026-12-02",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-84488",
@@ -232,7 +314,8 @@
     "auto": true,
     "eventKey": "ukraine_russian_missile_threat_2026-12-01",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -256,7 +339,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "israel_gaza_attacks_deaths_uk_aid_2026-12-01"
+    "eventKey": "israel_gaza_attacks_deaths_uk_aid_2026-12-01",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-83675",
@@ -331,7 +417,8 @@
     "eventKey": "ukraine_cherkassy_bridge_undefended_2026-12-01",
     "severity": 4,
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "攻撃・その他"
     ]
   },
   {
@@ -359,7 +446,8 @@
     "severity": 4,
     "pushScore": 7,
     "tags": [
-      "インフラ被害"
+      "インフラ被害",
+      "攻撃・その他"
     ]
   },
   {
@@ -386,7 +474,8 @@
     "eventKey": "ukraine_cherkassy_bridge_strike_2026-12-01",
     "pushScore": 6,
     "tags": [
-      "インフラ被害"
+      "インフラ被害",
+      "攻撃・その他"
     ]
   },
   {
@@ -414,7 +503,8 @@
     "pushScore": 5,
     "tags": [
       "攻撃・ミサイル",
-      "制裁"
+      "制裁",
+      "攻撃・その他"
     ]
   },
   {
@@ -512,7 +602,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "westbank_church_attack_2026-12-01"
+    "eventKey": "westbank_church_attack_2026-12-01",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-83019",
@@ -538,7 +631,8 @@
     "eventKey": "ukraine_cherkasy_bridge_attack_2026-12-01",
     "pushScore": 6,
     "tags": [
-      "インフラ被害"
+      "インフラ被害",
+      "攻撃・その他"
     ]
   },
   {
@@ -588,7 +682,8 @@
     "eventKey": "ukraine_russia_missile_attack_2026-12-01",
     "pushScore": 5,
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -614,7 +709,8 @@
     "auto": true,
     "eventKey": "iran_us_airstrike_chabahar_2026-11-30",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -640,7 +736,8 @@
     "auto": true,
     "eventKey": "yemen_houthis_saudi_attack_2026-12-01",
     "tags": [
-      "エネルギー"
+      "エネルギー",
+      "攻撃・その他"
     ]
   },
   {
@@ -668,6 +765,7 @@
     "pushScore": 5,
     "tags": [
       "戦争拡大・戒厳",
+      "銃撃・地上攻撃",
       "火災"
     ]
   },
@@ -694,7 +792,8 @@
     "auto": true,
     "eventKey": "sudan_airstrikes_civilians_2026-11-30",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1037,7 +1136,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "yemen_houthis_saudi_coalition_attacks_2026-11-29"
+    "eventKey": "yemen_houthis_saudi_coalition_attacks_2026-11-29",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-81656",
@@ -1108,7 +1210,8 @@
     "auto": true,
     "eventKey": "yemen_houthis_saudi_jeddah_attack_2026-11-29",
     "tags": [
-      "エネルギー"
+      "エネルギー",
+      "攻撃・その他"
     ]
   },
   {
@@ -1134,7 +1237,8 @@
     "auto": true,
     "eventKey": "sudan_western_region_drone_attack_2026-11-29",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -1230,7 +1334,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "saudi_houthi_military_response_2026-11-29"
+    "eventKey": "saudi_houthi_military_response_2026-11-29",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-80564",
@@ -1281,7 +1388,8 @@
     "auto": true,
     "eventKey": "myanmar_civil_war_airstrikes_2026-11-29",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1306,7 +1414,10 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "iran_us_attack_starlink_2026-11-29",
-    "severity": 4
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-79873",
@@ -1333,7 +1444,8 @@
     "pushScore": 7,
     "tags": [
       "攻撃・ミサイル",
-      "要衝海域"
+      "要衝海域",
+      "ドローン攻撃"
     ]
   },
   {
@@ -1357,7 +1469,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "russia_ukraine_energy_infrastructure_2026-11-28"
+    "eventKey": "russia_ukraine_energy_infrastructure_2026-11-28",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-79565",
@@ -1406,7 +1521,8 @@
     "auto": true,
     "eventKey": "myanmar_military_airstrike_2026-11-28",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1504,7 +1620,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "ukraine_russia_military_2026-11-28"
+    "eventKey": "ukraine_russia_military_2026-11-28",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-79532",
@@ -1529,7 +1648,8 @@
     "auto": true,
     "eventKey": "gaza_medical_clinic_strike_2026-11-28",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1602,7 +1722,8 @@
     "auto": true,
     "eventKey": "russia_bryansk_drone_attack_2026-11-28",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -1654,7 +1775,8 @@
     "auto": true,
     "eventKey": "gaza_hamas_leader_son_strike_2026-11-28",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1706,7 +1828,8 @@
     "tags": [
       "インフラ被害",
       "代理勢力",
-      "エネルギー"
+      "エネルギー",
+      "攻撃・その他"
     ]
   },
   {
@@ -1730,7 +1853,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "saudi_houthi_conflict_2026-11-27"
+    "eventKey": "saudi_houthi_conflict_2026-11-27",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-77665",
@@ -1755,7 +1881,8 @@
     "auto": true,
     "eventKey": "gaza_israeli_drone_strike_2026-11-27",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -1779,7 +1906,10 @@
     },
     "reliability": "high",
     "auto": true,
-    "eventKey": "ukraine_russia_trump_diplomatic_engagement_2026_11_27"
+    "eventKey": "ukraine_russia_trump_diplomatic_engagement_2026_11_27",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-77088",
@@ -1805,6 +1935,7 @@
     "eventKey": "north_korea_russia_military_support_halt_2026_11_26",
     "tags": [
       "攻撃・ミサイル",
+      "攻撃・その他",
       "軍事支援"
     ]
   },
@@ -1855,7 +1986,8 @@
     "eventKey": "kuwait_drone_strike_2026-11-26",
     "severity": 4,
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -1882,7 +2014,8 @@
     "eventKey": "iran_analyst_ukraine_false_flag_claim_2026-11-26",
     "pushScore": 5,
     "tags": [
-      "開戦口実"
+      "開戦口実",
+      "攻撃・その他"
     ]
   },
   {
@@ -1908,7 +2041,8 @@
     "auto": true,
     "eventKey": "yemen_airstrikes_sanaa_hodeidah_2026-11-26",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1964,6 +2098,7 @@
     "tags": [
       "攻撃・ミサイル",
       "インフラ被害",
+      "ドローン攻撃",
       "エネルギー"
     ]
   },
@@ -1990,7 +2125,8 @@
     "auto": true,
     "eventKey": "kuwait_drone_attack_2026_11_26",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -2039,7 +2175,8 @@
     "auto": true,
     "eventKey": "israel_gaza_hamas_official_killed_2026_11_26",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -2164,7 +2301,8 @@
     "eventKey": "yemen_houthis_saudi_attack_2026-11-25",
     "severity": 4,
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -2243,7 +2381,8 @@
     "eventKey": "ukraine_war_casualties_estimate_2026-11-26",
     "severity": 4,
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "攻撃・その他"
     ]
   },
   {
@@ -2267,7 +2406,10 @@
     },
     "reliability": "medium",
     "auto": true,
-    "eventKey": "ukraine_kyiv_explosions_2026-11-26"
+    "eventKey": "ukraine_kyiv_explosions_2026-11-26",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-74955",
@@ -2318,7 +2460,8 @@
     "auto": true,
     "eventKey": "poland_nato_ukraine_missile_defense_2026-11-25",
     "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -2344,85 +2487,8 @@
     "auto": true,
     "eventKey": "ukraine_savasleyka_airfield_strike_2026-11-25",
     "tags": [
-      "攻撃・ミサイル"
-    ]
-  },
-  {
-    "id": "auto-74615",
-    "headline": {
-      "ja": "ロシア公式統計、ウクライナ戦争での死傷者は約50万人",
-      "en": "Russia's own figures show it has lost nearly 500,000 people in Ukraine war"
-    },
-    "summary": {
-      "ja": "ロシア当局から流出したデータからは、ウクライナへの全面侵攻がロシア国内の死亡パターンを根本的に変えたことが明らかになった。これまで公式には明かされていなかった規模の人的損失が示唆されている。",
-      "en": "Leaked Russian data reveals that the full-scale invasion of Ukraine has caused nearly 500,000 casualties and fundamentally altered mortality patterns within Russia, far exceeding previously acknowledged figures."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-11-25T12:21:49+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_russia_casualty_figures_2026-11-25",
-    "severity": 4
-  },
-  {
-    "id": "auto-74619",
-    "headline": {
-      "ja": "スーダン青ナイル州のRSFドローン攻撃、19人が死亡",
-      "en": "Overnight RSF drone attacks kill 19 in Sudan"
-    },
-    "summary": {
-      "ja": "スーダンの準軍事勢力RSFが青ナイル州でドローン攻撃を実施し、19人の民間人が殺害され、少なくとも20人が負傷した。ドローンを使用した紛争の急速なエスカレーションが見られている。",
-      "en": "RSF drone attacks in Sudan's Blue Nile State killed 19 and injured at least 20 civilians, as the drone war in the region rapidly escalates."
-    },
-    "category": "conflict",
-    "country": "スーダン",
-    "lat": 11.7589,
-    "lon": 34.3645,
-    "occurredAt": "2026-11-25T11:58:15+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "sudan_rsf_drone_attack_bluenile_2026-11-25",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル"
-    ]
-  },
-  {
-    "id": "auto-74468",
-    "headline": {
-      "ja": "イスラエル、ハマス幹部と家族を空襲で殺害",
-      "en": "Israeli strike kills Hamas official, his wife and children"
-    },
-    "summary": {
-      "ja": "イスラエル軍がガザの集合住宅を空襲し、ハマスの幹部と妻、子どもたちを殺害した。ガザ停戦の新たな違反となっている。",
-      "en": "Israeli airstrike on a Gaza apartment killed a Hamas official along with his family, marking another ceasefire violation."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-11-25T11:24:37+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/25/israeli-strike-kills-hamas-official-his-wife-and-children?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "gaza_hamas_official_killed_2026-11-25",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   }
 ]
