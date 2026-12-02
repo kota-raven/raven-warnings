@@ -1,93 +1,5 @@
 [
   {
-    "id": "2026-11-30-01",
-    "headline": {
-      "ja": "フーシ派、サウジ・ジェッダ等紅海沿岸港への攻撃を警告 各国海運に即時退避要求(ラスイサ港攻撃への報復)",
-      "en": "Houthis threaten Jeddah and other Saudi Red Sea ports, demand ships evacuate immediately, in retaliation for strike on Ras Isa port"
-    },
-    "summary": {
-      "ja": "サウジ主導連合軍が11月29日、イエメン・ホデイダ州のフーシ派支配下の燃料輸入拠点ラスイサ港への攻撃に先立ち住民に退避を呼びかけ、その後フーシ派系メディアは攻撃を受けたと報じたという。これに対しフーシ派軍事報道官ヤヒヤ・サリア氏は、報復としてジェッダを含むサウジの紅海沿岸の全港湾を攻撃対象にすると表明し、各国海運会社に対象港からの船舶の即時退避を要求したという。推測:ジェッダへの実際の攻撃は本収集時点では確認されておらず、威嚇・警告の段階である。[信頼性: 中](フーシ派報道官の声明自体はロイター通信配信としてRTÉ等複数媒体が一致して報じているが、ラスイサ港への攻撃の実施・被害はフーシ派系メディアの報道のみで独立した確認はない)",
-      "en": "Ahead of a strike on the Houthi-controlled Ras Isa fuel import terminal in Yemen's Hodeidah province on Nov. 29, the Saudi-led coalition reportedly urged civilians to evacuate; Houthi-run media then said the port had been struck. In response, Houthi military spokesman Yahya Saree said the group would target Jeddah and all Saudi Red Sea ports, and urged all shipping companies to immediately evacuate their vessels from those ports. Speculation: no actual strike on Jeddah has been confirmed as of this collection; this is a threat/warning stage. [Reliability: Medium] (Saree's statement itself is corroborated by multiple outlets via Reuters, but the Ras Isa strike and any damage rest only on Houthi-run media, without independent confirmation)"
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "region": "ジェッダ",
-    "lat": 21.4858,
-    "lon": 39.1653,
-    "occurredAt": "2026-11-29T12:00:00+00:00",
-    "source": {
-      "name": "RTÉ (Reuters)",
-      "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
-    },
-    "reliability": "medium",
-    "severity": 3
-  },
-  {
-    "id": "2026-11-30-02",
-    "headline": {
-      "ja": "OPEC+、2027年生産枠の最終決定を来年6月に延期 来年第1四半期は現行目標をおおむね維持",
-      "en": "OPEC+ defers final 2027 output-quota decision to June 2027, keeps Q1 targets broadly unchanged"
-    },
-    "summary": {
-      "ja": "OPEC+は11月29日の閣僚級会合(オンライン開催)で、2027年の生産枠(増産の基準となる生産能力のベースライン)の最終決定を2027年6月6日(またはそれ以前)まで延期したと複数の業界メディアが報じたという。2027年第1四半期については、現行の生産目標をおおむね維持する方向で一致したという。会合では各国の生産能力の算定基準として調査会社DeGolyer and MacNaughtonの評価を承認したが、イラクやカザフスタン等、割り当てられた生産能力の算定に異議を唱える国があり、これらの調整は2027年3月末までに持ち越されたという。推測:エネルギー分析会社リスタド・エナジーのホルヘ・レオン氏は、今回の結果を「決めないという決定」と評したと報じられている。[信頼性: 中](qncnews、mlq.ai、particle.news等の業界ニュースサイトが同様の内容を一致して報じているが、ロイター・ブルームバーグ等大手通信社の原記事を直接確認できておらず、クラウド環境の制約〔WebSearchのみ〕により独立した裏付けは限定的)",
-      "en": "OPEC+ ministers, meeting online on Nov. 29, postponed a final decision on 2027 output quotas (the capacity baselines used to set future increases) to June 6, 2027 or earlier, according to several industry news outlets. The group reportedly agreed to keep existing output targets broadly unchanged through the first quarter of 2027. Ministers endorsed an assessment by DeGolyer and MacNaughton as the benchmark for each country's production capacity, but some members, including Iraq and Kazakhstan, disputed their assigned capacity figures, pushing further reconciliation to end-March 2027. Speculation: Rystad Energy analyst Jorge Leon was quoted describing the outcome as 'a decision not to decide.' [Reliability: Medium] (Reported consistently by industry sites such as qncnews, mlq.ai and particle.news, but the original wire-service reporting could not be directly confirmed, and this cloud environment's WebSearch-only constraint limited independent corroboration)"
-    },
-    "category": "economy",
-    "country": "サウジアラビア",
-    "region": "",
-    "lat": 23.8859,
-    "lon": 45.0792,
-    "occurredAt": "2026-11-29T12:00:00+00:00",
-    "source": {
-      "name": "QNC News",
-      "url": "https://qncnews.com/2026/11/29/opec-plus-endorses-capacity-assessment-and-defers-output-decision-to-june-2027/"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-01-19",
-    "headline": {
-      "ja": "イランリアル、1ドル=300万リアルの新たな安値を記録",
-      "en": "Iran's rial hits new low of 3 million to the US dollar"
-    },
-    "summary": {
-      "ja": "事実:イランの非公式市場での為替レートが1ドル=300万リアルを超えた。1年前は約115万リアル、1週間前は約260万リアルだった。イラン中央銀行総裁は市場の混乱を認めた。推測:イランの経済学者は、財政赤字を埋めるための過剰な通貨発行が根本的な要因だとし、2027年3月頃には1ドル=400万リアルまで下落する可能性があると述べたが、確証はない。[信頼性: 高](イラン中央銀行総裁の発言・為替市場データをAl Jazeeraが報じた)",
-      "en": "Fact: Iran's open-market exchange rate surpassed 3 million rials to the US dollar, up from about 1.15 million a year ago and about 2.6 million a week earlier. The central bank governor acknowledged the market turmoil. Speculation: an Iranian economist cited excessive money printing to cover budget deficits as a root cause and projected a possible further drop to 4 million rials per dollar by around March 2027, though this is unconfirmed. [Reliability: high] (central bank statement and exchange rate data reported by Al Jazeera)"
-    },
-    "category": "economy",
-    "country": "イラン",
-    "lat": 32.4279,
-    "lon": 53.688,
-    "occurredAt": "2026-11-29T12:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-01-21",
-    "headline": {
-      "ja": "ミャンマーでスクールバスが谷に転落、生徒・職員ら24人死亡",
-      "en": "School bus plunges into ravine in Myanmar, killing 24 students and staff"
-    },
-    "summary": {
-      "ja": "事実:11月29日夜、高校生と教職員を乗せたバスがマンダレー近郊(約18km南東)の山道で谷に転落した。地元メディアによれば、死者は生徒10人・教員3人・副校長1人・運転手1人・調理スタッフ9人の計24人、負傷者14人(重傷7人)。生徒の年齢は16〜18歳。地元報道によれば、同じ路線では過去3カ月間に5件の事故で少なくとも30人が死亡している。推測:事故原因は本収集時点では確定していない。[信頼性: 中](地元メディア(Voice of Myanmar)の報道に基づき、当局による確定発表は本収集時点で確認できていない)",
-      "en": "Fact: On the night of Nov 29, a bus carrying high school students and staff went off a mountain road into a ravine about 18km southeast of Mandalay. Local media reported 24 dead (10 students, 3 teachers, a deputy headmaster, a driver and 9 kitchen staff) and 14 injured (7 critically); the students were aged 16-18. Local reports say the same route has seen at least 30 deaths in five crashes over the past three months. Speculation: the cause of the crash has not been determined at this time. [Reliability: medium] (based on local media (Voice of Myanmar) reporting; no confirmed official toll found at this time)"
-    },
-    "category": "disaster",
-    "country": "ミャンマー",
-    "region": "マンダレー",
-    "lat": 21.9588,
-    "lon": 96.0891,
-    "occurredAt": "2026-11-29T13:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24"
-    },
-    "reliability": "medium"
-  },
-  {
     "id": "2026-11-30-03",
     "headline": {
       "ja": "フーシ派、ジェッダ港など5箇所への攻撃実施を主張 サウジ側は確認せず",
@@ -497,5 +409,50 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-02-04",
+    "headline": {
+      "ja": "ガザで冬季暴風雨、テント2万張りが浸水 建物2000棟超に倒壊の恐れ",
+      "en": "Winter storm floods 20,000 tents in Gaza; over 2,000 buildings at risk of collapse"
+    },
+    "summary": {
+      "ja": "事実:ガザ地区政府メディア局は12月2日、大雨と強風を伴う冬季暴風雨により、避難民が入居するテント約2万張りが浸水・損壊したと発表したという。パレスチナ民間防衛隊によれば、ガザ各地で建物2000棟超が倒壊の危険にあるとしている。Al Jazeeraは、ガザ市タル・アル・ハワ地区で建物が崩落し3人が搬送されたと報じたという。保健省は複数の病院施設で雨水の浸水があったとし、ナセル医療複合施設は救急・放射線科の診療を一時停止したという。国連・支援団体は、テントや損壊した建物に住むパレスチナ人約170万人が浸水・建物倒壊・感染症リスクの悪化に直面していると警告しているという。推測:今後の降雨次第で被害がさらに拡大する可能性があるが、本収集時点で確定した死傷者数の報告はない。[信頼性: 高](Al Jazeera、Anadolu通信(AA)、Saudi Gazette、国連ニュースなど複数の独立媒体が12月2日の出来事として報じた。ただしテント数・建物数などガザ地区政府発表部分は紛争当事者発表であり、独立検証には限界がある)",
+      "en": "Fact: Gaza's Government Media Office said on Dec 2 that a winter storm with heavy rain and strong winds flooded and damaged about 20,000 tents sheltering displaced people. Palestinian Civil Defence says more than 2,000 buildings across Gaza are at risk of collapse. Al Jazeera reported that three people were taken to hospital after a building collapsed in Gaza City's Tal al-Hawa neighborhood. The Ministry of Health said rainwater flooded multiple hospital facilities, and Nasser Medical Complex suspended its emergency and radiology departments. The UN and aid groups warned that roughly 1.7 million Palestinians living in tents or damaged buildings face flooding, building collapse and heightened disease risk. Speculation: further rain could worsen the damage, but no confirmed casualty count has been reported as of this collection. [Reliability: High] (Reported by multiple independent outlets including Al Jazeera, Anadolu Agency, Saudi Gazette and UN News as events of Dec 2; figures such as tent and building counts from Gaza's government media office, a party to the conflict, have limited independent verification)"
+    },
+    "category": "disaster",
+    "country": "パレスチナ",
+    "region": "ガザ",
+    "lat": 31.9522,
+    "lon": 35.2332,
+    "occurredAt": "2026-12-02T08:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation"
+    },
+    "reliability": "high",
+    "severity": 3
+  },
+  {
+    "id": "2026-12-02-03",
+    "headline": {
+      "ja": "イラン革命防衛隊、ホルムズ海峡でタンカー2隻が新たに機雷に接触し出火と発表",
+      "en": "Iran's IRGC says two more tankers hit mines and catch fire in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "事実:ロイター通信によれば、イラン革命防衛隊(IRGC)海軍は12月2日(水)、ホルムズ海峡東部の禁止区域に進入した(追跡・航行システムをオフにしていたとされる)タンカーが機雷に接触し出火したと発表したという。IRGCは、火曜日(12月1日)にも別の複数のタンカーが機雷に接触したと発表しており、直近の機雷接触の主張は累計5隻になったという。一方、海事保安機関の報告ではIRGCの主張より件数が少なく、両者の情報には相違があるという(Al Arabiya報道)。イランは2月の米・イスラエルによる攻撃以降、同海峡を事実上封鎖し、米側の海上封鎖解除など要求が満たされるまで通常航行を再開しない方針としているという。推測:タンカーの国籍・実際の被害範囲は本収集時点で確認できていない。[信頼性: 中](ロイター電をgCaptain、Yahoo News、Al Arabiya English、Free Malaysia Todayなど複数媒体が報じたが、根拠はIRGC側の発表であり独立検証ではない)",
+      "en": "Fact: Per Reuters, Iran's IRGC Navy said on Wednesday, Dec 2, that a tanker which had entered a prohibited area in the eastern Strait of Hormuz with its tracking and navigation systems off struck a mine and caught fire. The IRGC had also said on Tuesday (Dec 1) that other tankers struck mines, bringing the recent total of claimed mine strikes to five. Maritime security agencies have reported fewer incidents than the IRGC's claims, with discrepancies between the two accounts (per Al Arabiya). Iran has effectively closed the strait since US and Israeli strikes in February and says it will not resume normal shipping until US demands, including lifting its naval blockade of Iranian ports, are met. Speculation: the tankers' flag states and the actual scale of damage have not been independently confirmed as of this collection. [Reliability: Medium] (Reported by multiple outlets including gCaptain, Yahoo News, Al Arabiya English and Free Malaysia Today, citing Reuters; the underlying claim is the IRGC's own statement, not independently verified)"
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "region": "ホルムズ海峡",
+    "lat": 26.5,
+    "lon": 56.3,
+    "occurredAt": "2026-12-02T09:00:00+00:00",
+    "source": {
+      "name": "Al Arabiya English (Reuters)",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz"
+    },
+    "reliability": "medium"
   }
 ]
