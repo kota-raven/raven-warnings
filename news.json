@@ -263,6 +263,28 @@
     "reliability": "medium"
   },
   {
+    "id": "2026-12-02-01",
+    "headline": {
+      "ja": "アラスカ・ラット諸島沖でM7.4地震、津波警報は後に解除",
+      "en": "M7.4 earthquake strikes off Alaska's Rat Islands; tsunami warning later canceled"
+    },
+    "summary": {
+      "ja": "複数の米メディアによると、11月29日夜(米アラスカ時間)、アリューシャン列島のラット諸島沖(キスカ島南西)でマグニチュード7.4の地震が発生したという。米太平洋沿岸・アラスカ津波警報センターはアリューシャン・プリビロフ諸島沿岸に津波警報を発令したが、津波は観測されず後に解除されたという。USGSは一連の地震活動の本震である可能性があるとして注視しているという。これまでに人的被害・大きな損害の報告はない。[信頼性: 高](AOL、Deseret News等複数メディアが報道)",
+      "en": "Multiple U.S. outlets reported that a magnitude 7.4 earthquake struck off Alaska's Rat Islands, southwest of Kiska Island, on the evening of Nov 29 (Alaska time). The U.S. tsunami warning center issued a warning for the Aleutian and Pribilof Islands coast, later canceled after no tsunami was observed. USGS said it was treating the event as a possible mainshock in an ongoing sequence. No casualties or major damage have been reported so far. [Reliability: High] (multiple outlets incl. AOL, Deseret News)"
+    },
+    "category": "disaster",
+    "country": "米国",
+    "region": "アラスカ州(ラット諸島)",
+    "lat": 51.9,
+    "lon": 178.3,
+    "occurredAt": "2026-11-30T03:07:00+00:00",
+    "source": {
+      "name": "Deseret News / AOL",
+      "url": "https://www.deseret.com/environment/2026/11/30/earthquakes-rock-mexico-alaska-california/"
+    },
+    "reliability": "high"
+  },
+  {
     "id": "2026-12-01-04",
     "headline": {
       "ja": "ICC、ドゥテルテ前フィリピン大統領の裁判をハーグで開始",
@@ -326,6 +348,28 @@
     "reliability": "high"
   },
   {
+    "id": "2026-12-02-02",
+    "headline": {
+      "ja": "メキシコ・チアパス州でM6.8地震、メキシコ市で警報作動・避難",
+      "en": "M6.8 earthquake hits Chiapas, Mexico; seismic alarm prompts evacuations in Mexico City"
+    },
+    "summary": {
+      "ja": "複数メディアによると、11月30日にメキシコ南部チアパス州でマグニチュード6.8の地震が発生し、遠く離れたメキシコ市でも地震警報システムが作動して住民が建物から避難したという。シェインバウム大統領は報道時点で被害は確認されていないとしたが、チアパス州内で教会の鐘楼が損傷したとの報道があるという。震源の深さについては報道機関により約113km(70マイル)や145kmなど差異があり確定していない。[信頼性: 中](複数メディアが報道するが震源の深さ等の詳細は一次情報で未確証)",
+      "en": "Multiple outlets reported that a magnitude 6.8 earthquake struck Chiapas in southern Mexico on Nov 30, triggering Mexico City's seismic alarm system and prompting residents there to evacuate buildings. President Sheinbaum said no damage had been confirmed at the time of reporting, though a church bell tower in Chiapas was reportedly damaged. Reports differ on the quake's depth (about 70 miles/113km vs. 145km). [Reliability: Medium] (multiple outlets; depth and some details unconfirmed by primary source)"
+    },
+    "category": "disaster",
+    "country": "メキシコ",
+    "region": "チアパス州",
+    "lat": 16.7569,
+    "lon": -93.1292,
+    "occurredAt": "2026-11-30T12:00:00+00:00",
+    "source": {
+      "name": "AOL News",
+      "url": "https://www.aol.com/articles/powerful-6-8-earthquake-strikes-140643000.html"
+    },
+    "reliability": "medium"
+  },
+  {
     "id": "2026-12-01-11",
     "headline": {
       "ja": "米政府、中国の投資環境「著しく悪化」と警告",
@@ -364,71 +408,6 @@
     "source": {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-01-10",
-    "headline": {
-      "ja": "フーシ派、サウジ南部ハミース・ムシャイトの民間ガス施設への攻撃を主張 限定的な火災発生",
-      "en": "Houthis claim drone attack on private gas facility in Saudi Arabia's Khamis Mushait; limited fire reported"
-    },
-    "summary": {
-      "ja": "イエメンのフーシ派は12月1日、サウジアラビア南部ハミース・ムシャイトの民間ガス施設への無人機攻撃を実施したと主張したという。サウジ主導連合は限定的な火災が発生したが負傷者はなく、操業への影響もないとしているという。これは11月29日に同派が主張した5箇所(ジェッダ港・アルアハサ州ガス施設・リヤド国家警備隊部隊・東部州燃料施設・ハミース・ムシャイトのレーダー施設、id: 2026-11-30-03として既報)とは別の、標的種別(民間ガス施設)が異なる新たな攻撃主張とみられる。推測:攻撃の実際の規模・損害は本収集時点で独立した検証ができていない。[信頼性: 中](フーシ派の攻撃主張とサウジ連合側の火災発生確認はAl Jazeeraのライブブログのみで確認、他媒体による独立検証は未確認)",
-      "en": "Yemen's Houthis claimed on Dec 1 to have carried out a drone attack on a private gas facility in Khamis Mushait, in southern Saudi Arabia. The Saudi-led coalition said the attack sparked a limited fire with no injuries and no impact on operations. This appears to be a separate claim from the five-site attack Houthis claimed on Nov 29 (Jeddah port, a gas facility in Al-Ahsa, a National Guard unit in Riyadh, an Eastern Province fuel facility, and a radar site in Khamis Mushait — already reported as id 2026-11-30-03), targeting a different facility type (a private gas facility). Speculation: the actual scale and damage have not been independently verified as of this collection. [Reliability: Medium] (Both the Houthi claim and the coalition's fire confirmation are sourced only to Al Jazeera's live blog; no independent corroboration found)"
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "region": "ハミース・ムシャイト",
-    "lat": 18.3,
-    "lon": 42.7333,
-    "occurredAt": "2026-12-01T01:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-01-15",
-    "headline": {
-      "ja": "ロサンゼルス、冬季暴風雨でがけ崩れ・鉄砲水警戒の避難準備指示",
-      "en": "Los Angeles issues evacuation warnings ahead of winter storm, flash-flood risk"
-    },
-    "summary": {
-      "ja": "米国立気象局(NWS)は、南カリフォルニアに危険な鉄砲水をもたらす恐れがある暴風雨を予想し、ロサンゼルス市のラニョン・キャニオン、パシフィック・パリセーズ、ハースト火災の延焼跡地周辺の住民に避難準備指示(evacuation warning)を発令したという。避難準備は11月30日午後6時から12月2日午前8時(現地時間)まで。洪水注意報(flood watch)は12月1日午前1時から同日午後10時(現地時間)まで発令されているという。ロサンゼルス市のバス市長は11月30日、地方緊急事態を宣言し、12月1日の在宅勤務・運転控えを市民に呼びかけたという。推測:山火事跡地は土砂崩れのリスクが高いとされるが、実際の被害の有無は本収集時点では確認されていない。[信頼性: 高](NWS・ロサンゼルス市長の公式発表に基づく。Al Jazeeraが報じた)",
-      "en": "The US National Weather Service forecast a storm bringing dangerous flash-flood risk to Southern California, prompting evacuation warnings for Los Angeles residents near Runyon Canyon, Pacific Palisades and the Hurst fire burn scar, in effect from 6pm Nov 30 through 8am Dec 2 (local time); a flood watch is in effect from 1am to 10pm Dec 1 (local time). LA Mayor Karen Bass signed a local emergency declaration on Nov 30 and urged residents to work from home and avoid driving on Dec 1. Speculation: wildfire burn scars are considered highly prone to mudslides, but no actual damage has been confirmed as of this collection. [Reliability: High] (Official NWS forecast and mayoral declaration, reported by Al Jazeera)"
-    },
-    "category": "disaster",
-    "country": "米国",
-    "region": "カリフォルニア州",
-    "lat": 34.0522,
-    "lon": -118.2437,
-    "occurredAt": "2026-12-01T02:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-01-18",
-    "headline": {
-      "ja": "イエメン内戦の激化、戦闘で37万人が避難 WHOは死者2,260人・負傷者10,519人と発表",
-      "en": "Escalating Yemen conflict displaces 370,000; WHO says 2,260 killed and 10,519 wounded"
-    },
-    "summary": {
-      "ja": "事実:世界食糧計画(WFP)は、フーシ派とサウジ主導連合の攻撃応酬の激化により、イエメン国内で37万人が避難を強いられたと発表した。WHOは11月16日時点で、戦闘による死者が2,260人、負傷者が10,519人に達したとしている。同日(12月1日)、フーシ派はサウジ南部ハミース・ムシャイトの民間ガス施設を無人機で攻撃したと主張し、連合側は限定的な火災発生のみで死傷者なしとした。推測:今後の人道状況の悪化の程度は本収集時点では不明。[信頼性: 高](WFP・WHOの公式発表をAl Jazeeraが報じた)",
-      "en": "Fact: The World Food Programme said escalating attacks between the Houthis and the Saudi-led coalition have displaced 370,000 people inside Yemen. The WHO said as of Nov 16 the fighting had killed 2,260 people and wounded 10,519. The same day (Dec 1), the Houthis claimed a drone attack on a civilian gas facility in Khamis Mushait in southern Saudi Arabia; the coalition said it caused only a limited fire with no casualties. Speculation: the extent of further humanitarian deterioration is unknown at this time. [Reliability: high] (official WFP/WHO figures reported by Al Jazeera)"
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.5527,
-    "lon": 48.5164,
-    "occurredAt": "2026-12-01T06:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
     },
     "reliability": "high"
   },
@@ -496,5 +475,70 @@
       "url": "https://wyso.org/podcast/wysotoday/2026-12-01/wyso-today-december-1-2026"
     },
     "reliability": "low"
+  },
+  {
+    "id": "2026-12-01-10",
+    "headline": {
+      "ja": "フーシ派、サウジ南部ハミース・ムシャイトの民間ガス施設への攻撃を主張 限定的な火災発生",
+      "en": "Houthis claim drone attack on private gas facility in Saudi Arabia's Khamis Mushait; limited fire reported"
+    },
+    "summary": {
+      "ja": "イエメンのフーシ派は12月1日、サウジアラビア南部ハミース・ムシャイトの民間ガス施設への無人機攻撃を実施したと主張したという。サウジ主導連合は限定的な火災が発生したが負傷者はなく、操業への影響もないとしているという。これは11月29日に同派が主張した5箇所(ジェッダ港・アルアハサ州ガス施設・リヤド国家警備隊部隊・東部州燃料施設・ハミース・ムシャイトのレーダー施設、id: 2026-11-30-03として既報)とは別の、標的種別(民間ガス施設)が異なる新たな攻撃主張とみられる。推測:攻撃の実際の規模・損害は本収集時点で独立した検証ができていない。[信頼性: 中](フーシ派の攻撃主張とサウジ連合側の火災発生確認はAl Jazeeraのライブブログのみで確認、他媒体による独立検証は未確認)",
+      "en": "Yemen's Houthis claimed on Dec 1 to have carried out a drone attack on a private gas facility in Khamis Mushait, in southern Saudi Arabia. The Saudi-led coalition said the attack sparked a limited fire with no injuries and no impact on operations. This appears to be a separate claim from the five-site attack Houthis claimed on Nov 29 (Jeddah port, a gas facility in Al-Ahsa, a National Guard unit in Riyadh, an Eastern Province fuel facility, and a radar site in Khamis Mushait — already reported as id 2026-11-30-03), targeting a different facility type (a private gas facility). Speculation: the actual scale and damage have not been independently verified as of this collection. [Reliability: Medium] (Both the Houthi claim and the coalition's fire confirmation are sourced only to Al Jazeera's live blog; no independent corroboration found)"
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "region": "ハミース・ムシャイト",
+    "lat": 18.3,
+    "lon": 42.7333,
+    "occurredAt": "2026-12-01T01:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-01-15",
+    "headline": {
+      "ja": "ロサンゼルス、冬季暴風雨でがけ崩れ・鉄砲水警戒の避難準備指示",
+      "en": "Los Angeles issues evacuation warnings ahead of winter storm, flash-flood risk"
+    },
+    "summary": {
+      "ja": "米国立気象局(NWS)は、南カリフォルニアに危険な鉄砲水をもたらす恐れがある暴風雨を予想し、ロサンゼルス市のラニョン・キャニオン、パシフィック・パリセーズ、ハースト火災の延焼跡地周辺の住民に避難準備指示(evacuation warning)を発令したという。避難準備は11月30日午後6時から12月2日午前8時(現地時間)まで。洪水注意報(flood watch)は12月1日午前1時から同日午後10時(現地時間)まで発令されているという。ロサンゼルス市のバス市長は11月30日、地方緊急事態を宣言し、12月1日の在宅勤務・運転控えを市民に呼びかけたという。推測:山火事跡地は土砂崩れのリスクが高いとされるが、実際の被害の有無は本収集時点では確認されていない。[信頼性: 高](NWS・ロサンゼルス市長の公式発表に基づく。Al Jazeeraが報じた)",
+      "en": "The US National Weather Service forecast a storm bringing dangerous flash-flood risk to Southern California, prompting evacuation warnings for Los Angeles residents near Runyon Canyon, Pacific Palisades and the Hurst fire burn scar, in effect from 6pm Nov 30 through 8am Dec 2 (local time); a flood watch is in effect from 1am to 10pm Dec 1 (local time). LA Mayor Karen Bass signed a local emergency declaration on Nov 30 and urged residents to work from home and avoid driving on Dec 1. Speculation: wildfire burn scars are considered highly prone to mudslides, but no actual damage has been confirmed as of this collection. [Reliability: High] (Official NWS forecast and mayoral declaration, reported by Al Jazeera)"
+    },
+    "category": "disaster",
+    "country": "米国",
+    "region": "カリフォルニア州",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "occurredAt": "2026-12-01T02:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-01-18",
+    "headline": {
+      "ja": "イエメン内戦の激化、戦闘で37万人が避難 WHOは死者2,260人・負傷者10,519人と発表",
+      "en": "Escalating Yemen conflict displaces 370,000; WHO says 2,260 killed and 10,519 wounded"
+    },
+    "summary": {
+      "ja": "事実:世界食糧計画(WFP)は、フーシ派とサウジ主導連合の攻撃応酬の激化により、イエメン国内で37万人が避難を強いられたと発表した。WHOは11月16日時点で、戦闘による死者が2,260人、負傷者が10,519人に達したとしている。同日(12月1日)、フーシ派はサウジ南部ハミース・ムシャイトの民間ガス施設を無人機で攻撃したと主張し、連合側は限定的な火災発生のみで死傷者なしとした。推測:今後の人道状況の悪化の程度は本収集時点では不明。[信頼性: 高](WFP・WHOの公式発表をAl Jazeeraが報じた)",
+      "en": "Fact: The World Food Programme said escalating attacks between the Houthis and the Saudi-led coalition have displaced 370,000 people inside Yemen. The WHO said as of Nov 16 the fighting had killed 2,260 people and wounded 10,519. The same day (Dec 1), the Houthis claimed a drone attack on a civilian gas facility in Khamis Mushait in southern Saudi Arabia; the coalition said it caused only a limited fire with no casualties. Speculation: the extent of further humanitarian deterioration is unknown at this time. [Reliability: high] (official WFP/WHO figures reported by Al Jazeera)"
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.5527,
+    "lon": 48.5164,
+    "occurredAt": "2026-12-01T06:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+    },
+    "reliability": "high"
   }
 ]
