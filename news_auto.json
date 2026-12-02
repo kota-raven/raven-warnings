@@ -121,6 +121,33 @@
     ]
   },
   {
+    "id": "auto-85065",
+    "headline": {
+      "ja": "チェルカッスィの橋、ミサイル不足により防衛対象外に",
+      "en": "Bridge in Cherkassy left undefended due to missile shortage"
+    },
+    "summary": {
+      "ja": "ウクライナ国防省報道官は、チェルカッスィ地域の橋がミサイル不足のため防衛できなくなったと発表した。",
+      "en": "Ukrainian defense spokesman stated that a bridge in Cherkassy region cannot be defended due to shortage of missiles."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 49.4445,
+    "lon": 32.0574,
+    "occurredAt": "2026-12-01T16:32:04+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0U3lJUUt0d2ZnQm9ZWldYak4xZHJzdE9xN1p3ejNVcVBXcUI1ajVWRnBSLTJCWDhEaWszUEZGZ3FCWEtt0gFKQVVfeXFMTWJtLW9lZWliSy1UOUVIOVJyM0JKSnVpWmt1eHdPaEIwX3hTX3VyVFRQd2tXbElUeGRNQ1p1QXA0WmNBTUZlbE55a1E?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_cherkassy_bridge_undefended_2026-12-01",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル"
+    ]
+  },
+  {
     "id": "auto-83678",
     "headline": {
       "ja": "ロシア、ウクライナの主要な橋を昼間に攻撃",
@@ -2186,109 +2213,6 @@
     "severity": 4,
     "tags": [
       "攻撃・ミサイル"
-    ]
-  },
-  {
-    "id": "auto-74344",
-    "headline": {
-      "ja": "フーシ派、サウジの石油精製所とリヤド金融中心地を攻撃と主張",
-      "en": "Yemen's Houthis claim attacks on Saudi oil refinery and Riyadh financial center"
-    },
-    "summary": {
-      "ja": "イエメンの反政府勢力フーシ派が、サウジアラビアの石油精製所とリヤド金融地区への攻撃を実施したと主張。地域の経済・エネルギー施設への直接的な脅威となっている。",
-      "en": "Yemeni Houthis claim attacks on Saudi Arabia's oil refinery and Riyadh's financial center, posing direct threats to regional economic and energy infrastructure."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-11-25T08:43:37+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVW9PSlhYYlh1THFIakNGVGpuQllKdGdiYUwzbjlydlI2WWtKa2FXclZWX1ZIaTE3MGlqYVNOMEJOMjBwRWZRa05vaF9rcGRFNm5SeHE4d25FTkRWSW4tdG9HeGpjMElUdFVQWHVubmV1RVA5TUhKOXNjcWVMYnpSWW00eTlKeXRyd1pjR1ZMLV84N2hNbUVXRjhHNkxoMDlodWVJZnBFMWlLOGlmTFNRWnpmLVF2a3hDUkF2UA?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_houthi_infrastructure_attack_2026-11-25",
-    "severity": 4,
-    "tags": [
-      "インフラ被害",
-      "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-74154",
-    "headline": {
-      "ja": "サウジ連合軍、フーシ派の攻撃を撃退",
-      "en": "Saudi-led coalition intercepts Houthi attacks after Hodeidah strike"
-    },
-    "summary": {
-      "ja": "紅海の港湾地域への報復を脅迫されたフーシ派が、サウジアラビアの標的への攻撃を仕掛けたが、連合軍が迎撃。両者の軍事的緊張が高まっている。",
-      "en": "Houthi forces attacked Saudi targets in retaliation for a coalition strike on Hodeidah, but the coalition intercepted the attacks, escalating military tensions."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-11-25T08:23:35+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/25/saudi-led-coalition-intercepts-houthi-attacks-after-hodeidah-strike?traffic_source=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_houthi_conflict_2026-11"
-  },
-  {
-    "id": "auto-74563",
-    "headline": {
-      "ja": "イスラエル空襲、ガザのパレスチナ一家4人を殺害",
-      "en": "Israeli airstrike kills 4 members of Palestinian family in latest Gaza ceasefire violation"
-    },
-    "summary": {
-      "ja": "イスラエル軍がガザを空襲し、パレスチナの一家4人を殺害。停戦違反の新たな事例が続いている。",
-      "en": "Israeli airstrike in Gaza killed a Palestinian family of four, continuing a pattern of ceasefire violations."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-11-25T07:02:54+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3IwT1BleEh0YUxlQ2QzRlJhcUxMWnJFbjdqZEkxMUREMG1VczhCR1gxWTBQN1A4dFpGbXd4NS1NWDE1SXVpR3ljaER4bXRUWERhcE0tM2VtcTF4Nm9qWWg3dU1wNTdyQmpIMVNVYzRELXR6NXRWNDM4enpBMGNCX1lWcEFvUWpSbGxDb2lKaFBQdzZtelNxcFpmblMtYmQtTGhpWEdfNVFHXzUtRUFEOVpqc0dvblYweHdDT0NSR0lQTTBkdXVrM1lleWU5YnNq?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "gaza_palestinian_family_killed_2026-11-25",
-    "tags": [
-      "攻撃・ミサイル"
-    ]
-  },
-  {
-    "id": "auto-73866",
-    "headline": {
-      "ja": "ホルムズ海峡で違法タンカー 2 隻が爆発",
-      "en": "Two violating oil tankers explode on unauthorized route in Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン革命警備隊海軍はホルムズ海峡の非公式航路で違法なタンカー 2 隻が爆発したと発表した。",
-      "en": "The Islamic Revolution Guards Corps Navy announced that two violating oil tankers exploded on unauthorized routes in the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-25T06:05:46+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86331897/Two-violating-oil-tankers-explode-on-unauthorized-route-in-Strait"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_hormuz_strait_tanker_explosion_2026-11-25",
-    "tags": [
-      "エネルギー"
     ]
   }
 ]
