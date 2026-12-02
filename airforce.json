@@ -26,6 +26,32 @@
     "periodEnd": "2027-12-31T23:59:59Z"
   },
   {
+    "id": "2026-11-30-cn-000293",
+    "recordType": "aggregate",
+    "country": "CN",
+    "unitName": null,
+    "unitNumber": null,
+    "aircraftType": "fighter",
+    "position": {
+      "area": "Scarborough Shoal",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国戦闘機がスカボロー礁周辺で定期的に哨戒。高度な誘導ミサイル駆逐艦を含む海軍力が展開",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "count": null,
+    "periodStart": "2026-11-01T00:00:00Z",
+    "periodEnd": "2026-11-30T23:59:59Z"
+  },
+  {
     "id": "2026-11-29-jp-000120",
     "recordType": "aggregate",
     "country": "JP",

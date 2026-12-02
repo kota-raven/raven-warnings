@@ -76,6 +76,56 @@
     "periodEnd": "2026-12-04T00:00:00Z"
   },
   {
+    "id": "2026-12-01-us-000298",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Colorado",
+    "shipNumber": "SSN-788",
+    "shipType": "submarine",
+    "position": {
+      "area": "HMAS Stirling, Western Australia",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米攻撃型原子力潜水艦コロラドがオーストラリアHMAS スターリングでの37日間のメンテナンスおよび修理期間を完了し出港",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "2026-11-30-cn-000292",
+    "recordType": "aggregate",
+    "country": "CN",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "Scarborough Shoal",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国人民解放軍南部戦区がスカボロー礁での月間戦闘機迎撃・爆撃機任務のレビューを発表。フィリピン軍航空機・哨戒艇との交戦継続",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "count": null,
+    "periodStart": "2026-11-01T00:00:00Z",
+    "periodEnd": "2026-11-30T23:59:59Z"
+  },
+  {
     "id": "2026-11-30-in-000041",
     "recordType": "individual",
     "country": "IN",
@@ -146,6 +196,134 @@
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": null
+  },
+  {
+    "id": "2026-11-30-gr-000291",
+    "recordType": "individual",
+    "country": "GR",
+    "shipName": "Nearchos (ΝΕΑΡΧΟΣ)",
+    "shipNumber": "F-602",
+    "shipType": "frigate",
+    "position": {
+      "area": "Salamis Naval Base, Greece",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ギリシャ海軍の新造フリゲート「ネアルコス」がギリシャに到着し、サロニコス湾で洋上歓迎行事を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37829/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "2026-11-30-us-000294",
+    "recordType": "aggregate",
+    "country": "US",
+    "shipName": "Kearsarge Amphibious Ready Group",
+    "shipNumber": null,
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "East Coast deployment",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米海軍第26海兵遠征部隊と両生戦隊4がキアサージ両生戦闘群として展開準備中。両生攻撃艦キアサージ、両生輸送ドック艦アーリントン、両生揚陸ドック艦トルトゥーガで構成",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "count": 3,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
+    "id": "2026-11-30-us-000295",
+    "recordType": "aggregate",
+    "country": "US",
+    "shipName": "USS Tripoli",
+    "shipNumber": "LHA-7",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "Sasebo, Japan",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米両生強襲艦トリポリが佐世保に停泊中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "count": 1,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
+    "id": "2026-11-30-us-000297",
+    "recordType": "aggregate",
+    "country": "US",
+    "shipName": "George Washington Carrier Strike Group",
+    "shipNumber": null,
+    "shipType": "carrier",
+    "position": {
+      "area": "South China Sea",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米空母ジョージワシントン戦闘群が南シナ海に展開中。駆逐艦ジョン・フィン、ミリウス、ヒギンズとともに展開",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
+    "count": 4,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
+    "id": "2026-11-30-us-000296",
+    "recordType": "aggregate",
+    "country": "US",
+    "shipName": "USS Anchorage",
+    "shipNumber": "LPD-23",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "Yokosuka, Japan",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "マキンアイランド両生戦闘群所属の米両生輸送ドック艦アンカレッジが横須賀に停泊中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "count": 1,
+    "periodStart": null,
+    "periodEnd": null
   },
   {
     "id": "2026-11-29-jp-000283",
@@ -263,6 +441,30 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": "2026-11-27-ru-000290",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Perm (Пермь)",
+    "shipNumber": "K-572",
+    "shipType": "submarine",
+    "position": {
+      "area": "Russia Pacific Fleet",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ヤーセンM級原子力潜水艦「ペルミ」が就役。太平洋艦隊に配備",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37831/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-01T21:30:00+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
@@ -872,7 +1074,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-20T21:21:28.258292+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T00:00:00Z"
   },
   {
@@ -896,7 +1098,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-21T21:21:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T00:00:00Z"
   },
   {
@@ -1450,7 +1652,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-15T21:21:11.462258+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-13T00:00:00Z"
   },
   {
