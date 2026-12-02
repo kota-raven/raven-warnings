@@ -1,5 +1,54 @@
 [
   {
+    "id": "auto-84507",
+    "headline": {
+      "ja": "レバノン兵がヘズボラ抗議中に殺害",
+      "en": "Lebanese soldier killed during Hezbollah protests"
+    },
+    "summary": {
+      "ja": "ヘズボラ支持者の抗議活動中にレバノン兵が殺害された。",
+      "en": "A Lebanese soldier was killed during protests by Hezbollah supporters."
+    },
+    "category": "conflict",
+    "country": "レバノン",
+    "lat": 33.8933,
+    "lon": 35.5016,
+    "occurredAt": "2026-12-02T01:53:44+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "lebanon_hezbollah_protest_death_2026-12-01"
+  },
+  {
+    "id": "auto-84422",
+    "headline": {
+      "ja": "ウクライナ大統領がロシアのミサイル攻撃を警告",
+      "en": "Ukrainian President warns of Russian missile strikes"
+    },
+    "summary": {
+      "ja": "ウクライナ大統領は、ロシアがミサイルを準備しており、新たな攻撃が起きる可能性があると警告した。",
+      "en": "The Ukrainian President warned that Russia has prepared missiles and may launch new attacks."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-01T18:54:00+00:00",
+    "source": {
+      "name": "ウクライナ 大統領府(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0xKR1h3NVhCWlNyTm5UTEJhamVTcGZFZmh5ajI0by1OQS0xTWdOTmktOWNqa1NfSVB3MC14RU1tSWRZSEZlaFRXYWZoN0FFbjBRSGVBMkdOekYzMFdSSkhBQ0Y0VFJJMVEyb2t0SzA0NTB1ZVl0TzlTSXZuYVJYVDk2Zm5qWkE4enc1T3B1aUpKMF9zdTU4bHczN19Wc3BMNm1FLXhYMA?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_russian_missile_threat_2026-12-01",
+    "tags": [
+      "攻撃・ミサイル"
+    ]
+  },
+  {
     "id": "auto-83691",
     "headline": {
       "ja": "イスラエルの攻撃がガザで4人を殺害、英国が援助拡大を促す",
@@ -204,6 +253,29 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "un_israel_lebanon_crimes_against_humanity_2026-12-01"
+  },
+  {
+    "id": "auto-84241",
+    "headline": {
+      "ja": "イスラエル入植者が西岸の教会を襲撃",
+      "en": "Israeli settlers attack 2 churches in West Bank"
+    },
+    "summary": {
+      "ja": "イスラエル入植者が西岸の2つの教会を襲撃した。",
+      "en": "Israeli settlers attacked two churches in the West Bank."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.8724,
+    "lon": 35.181,
+    "occurredAt": "2026-12-01T11:21:31+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CMlY2TGZDVWN3THdmQnVzNDcxSVVzcGdPZTRHUnZtQUE3X0NNSml3T2pTd29yY1NUOWRTN2RsMTY2LXd3NjFvUnlhRV9oZHhQMkYydldqcGdhLWJaSVFRVFZtbXNCa1FkNFFKSzl6T21SaXRzYlNVdTV3cUw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "westbank_church_attack_2026-12-01"
   },
   {
     "id": "auto-83019",
@@ -2218,219 +2290,5 @@
     "tags": [
       "エネルギー"
     ]
-  },
-  {
-    "id": "auto-73612",
-    "headline": {
-      "ja": "インドネシアの鉱山で29人がトラップ",
-      "en": "29 miners trapped in Indonesia's mining pit"
-    },
-    "summary": {
-      "ja": "インドネシアの鉱山坑内で29人の鉱夫がトラップしていると報道されている。",
-      "en": "Xinhua reports that 29 miners are trapped in an Indonesian mining pit."
-    },
-    "category": "disaster",
-    "country": "インドネシア",
-    "lat": -6.2146,
-    "lon": 106.8451,
-    "occurredAt": "2026-11-25T02:06:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5SSkVWdjdmMVItb3BUdUxXbzBfbHdGVXo5MVVweE9odVJsdVEwZ2c4MVBTa1EyZTVpRGdvNHh3bjJDdm5MUU9MVnUzaTdad3dhczE2TVlCbFV2LU5NOHBLNWFSWnNxYmZMa2xzRGVoTnlHT2UwVzVkMkRUV0J1V3FaajlGZVl0aGdXUQ?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "indonesia_mining_pit_collapse_2026-11-25",
-    "tags": [
-      "事故"
-    ]
-  },
-  {
-    "id": "auto-73505",
-    "headline": {
-      "ja": "華為技術(Huawei)、米国の刑事裁判で有罪判決",
-      "en": "Huawei Convicted in US Criminal Trial Over Iran Business"
-    },
-    "summary": {
-      "ja": "中国の華為技術(Huawei)は、米国の刑事裁判で銀行詐欺、ワイヤフロード詐欺、制裁違反、営業秘密窃取の陰謀などを含む罪で有罪判決を受けた。",
-      "en": "Chinese technology company Huawei was found guilty in a U.S. criminal trial on charges including bank fraud, wire fraud, sanctions violations, and conspiracy to steal trade secrets."
-    },
-    "category": "economy",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-11-25T01:33:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/11/25/tech/china-huawei-us-iran-business/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "huawei_us_conviction_iran_business_2026-11-25"
-  },
-  {
-    "id": "auto-73510",
-    "headline": {
-      "ja": "ウクライナ、リビア沖でロシア艦船への攻撃は正当防衛と主張",
-      "en": "Ukraine Says Attack on Russian Ships in Libya Was Self-Defense"
-    },
-    "summary": {
-      "ja": "ウクライナ外相は、リビアのロシア海軍艦艇および軍事装備を輸送する貨物船への攻撃は正当な防衛対象であると述べた。",
-      "en": "Ukrainian Foreign Minister stated that attacks on Russian naval vessels and cargo ships carrying military equipment in Libya are valid targets of self-defense."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-25T01:08:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/25/world/politics/ukraine-russia-ships-libya/"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_attack_russian_ships_libya_2026-11-25"
-  },
-  {
-    "id": "auto-73751",
-    "headline": {
-      "ja": "カメルーン分離主義紛争 50万人以上が避難 人道危機",
-      "en": "Shot in the face at 15: The lives shattered by Cameroon's decade of conflict"
-    },
-    "summary": {
-      "ja": "カメルーンの英語圏地域の分離主義紛争が 10 年間続いており、50 万人以上が家を逃れている。15 歳の少女が銃で顔を撃たれるなど、多くの民間人が被害を受けている。",
-      "en": "Cameroon's decade-long separatist conflict in English-speaking regions has displaced over half a million people, with numerous civilian casualties including children shot in the face."
-    },
-    "category": "conflict",
-    "country": "カメルーン",
-    "lat": 3.8667,
-    "lon": 11.5167,
-    "occurredAt": "2026-11-25T01:00:36+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crd6128y1qn1o?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "cameroon_separatist_conflict_humanitarian_crisis_2026"
-  },
-  {
-    "id": "auto-73740",
-    "headline": {
-      "ja": "ロシア当局の統計でウクライナ戦争での死者50万人近くが判明",
-      "en": "Russia's own figures reveal nearly 500,000 deaths in Ukraine war"
-    },
-    "summary": {
-      "ja": "ロシア当局の漏洩データによると、ウクライナへの全面侵攻により、ロシアにおける死亡パターンが根本的に変化したことが示されている。",
-      "en": "Leaked data from Russian authorities shows that the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia, revealing nearly 500,000 deaths."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-11-25T00:56:51+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_ukraine_casualty_figures_2026-11-25"
-  },
-  {
-    "id": "auto-73511",
-    "headline": {
-      "ja": "ワシントン、工場過剰稼働調査に基づき新関税を発表予定",
-      "en": "Washington to Unveil New Tariffs After Probe on Excess Factory Capacity"
-    },
-    "summary": {
-      "ja": "米国は過度な工場稼働能力に関する調査後に新しい関税を発表する予定。これは2月に米最高裁で廃止された関税の一部に代わるものとなる。",
-      "en": "Washington is preparing to unveil new tariffs following a probe into excess factory capacity, which would partly replace tariffs struck down by the Supreme Court."
-    },
-    "category": "economy",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-11-25T00:56:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/11/25/trump-tariffs-probe-factory-capacity/"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_new_tariffs_factory_capacity_2026-11-25",
-    "tags": [
-      "貿易・関税"
-    ]
-  },
-  {
-    "id": "auto-73673",
-    "headline": {
-      "ja": "サウジ主導連合がイエメンのフデイダ港を攻撃 フーシ派が報復脅迫",
-      "en": "Iran war live: Saudi-led coalition strikes Yemen's Hodeidah port"
-    },
-    "summary": {
-      "ja": "サウジ主導連合はイエメンのフデイダ港を攻撃した。イエメンの反政府勢力フーシ派はジッダなどサウジ港を標的にすると脅迫している。",
-      "en": "The Saudi-led coalition strikes Yemen's Hodeidah port. Houthis vow to target Jeddah and other Saudi ports in response."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-11-25T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "yemen_hodeidah_port_coalition_attack_2026-11-25",
-    "severity": 4
-  },
-  {
-    "id": "auto-73515",
-    "headline": {
-      "ja": "英国、ウクライナ支援企業へのロシア破壊工作脅威を警告",
-      "en": "U.K. Warns of Russian Sabotage Threat to Companies that Supply Ukraine"
-    },
-    "summary": {
-      "ja": "英国MI5は、ウクライナを支援する企業に対するロシア工作員による破壊工作のリスクについて警告し、企業のセキュリティ強化を促促している。",
-      "en": "The UK's MI5 warned companies supplying Ukraine of potential Russian sabotage threats, urging them to improve security measures against operatives acting for Russia."
-    },
-    "category": "conflict",
-    "country": "イギリス",
-    "lat": 51.5085,
-    "lon": -0.1257,
-    "occurredAt": "2026-11-24T23:31:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/11/25/companies/uk-russia-sabotage-companies-ukraine/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "uk_russia_sabotage_warning_ukraine_2026-11-25"
-  },
-  {
-    "id": "auto-73517",
-    "headline": {
-      "ja": "イラク首相、クルド人支配油田の掌握に動く-地域緊張さらに悪化",
-      "en": "Iraqi PM Moves to Seize Kurdish-Controlled Oilfields, Further Straining Ties"
-    },
-    "summary": {
-      "ja": "イラク首相がクルド人支配下の油田掌握を進めており、イランの支配的代理勢力への取り締まりが強化される中で地域紛争が一層複雑化している。",
-      "en": "Iraqi Prime Minister is moving to seize Kurdish-controlled oilfields, further straining ties as he cracks down on Iran's most powerful proxy militia in the country."
-    },
-    "category": "conflict",
-    "country": "イラク",
-    "lat": 33.3406,
-    "lon": 44.4009,
-    "occurredAt": "2026-11-24T22:25:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/25/world/iraqi-pm-kurds-oilfields/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "iraq_kurdish_oilfields_control_2026-11-25"
   }
 ]
