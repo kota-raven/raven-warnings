@@ -1,48 +1,5 @@
 [
   {
-    "id": "2026-12-02-01",
-    "headline": {
-      "ja": "アラスカ・ラット諸島沖でM7.4地震、津波警報は後に解除",
-      "en": "M7.4 earthquake strikes off Alaska's Rat Islands; tsunami warning later canceled"
-    },
-    "summary": {
-      "ja": "複数の米メディアによると、11月29日夜(米アラスカ時間)、アリューシャン列島のラット諸島沖(キスカ島南西)でマグニチュード7.4の地震が発生したという。米太平洋沿岸・アラスカ津波警報センターはアリューシャン・プリビロフ諸島沿岸に津波警報を発令したが、津波は観測されず後に解除されたという。USGSは一連の地震活動の本震である可能性があるとして注視しているという。これまでに人的被害・大きな損害の報告はない。[信頼性: 高](AOL、Deseret News等複数メディアが報道)",
-      "en": "Multiple U.S. outlets reported that a magnitude 7.4 earthquake struck off Alaska's Rat Islands, southwest of Kiska Island, on the evening of Nov 29 (Alaska time). The U.S. tsunami warning center issued a warning for the Aleutian and Pribilof Islands coast, later canceled after no tsunami was observed. USGS said it was treating the event as a possible mainshock in an ongoing sequence. No casualties or major damage have been reported so far. [Reliability: High] (multiple outlets incl. AOL, Deseret News)"
-    },
-    "category": "disaster",
-    "country": "米国",
-    "region": "アラスカ州(ラット諸島)",
-    "lat": 51.9,
-    "lon": 178.3,
-    "occurredAt": "2026-11-30T03:07:00+00:00",
-    "source": {
-      "name": "Deseret News / AOL",
-      "url": "https://www.deseret.com/environment/2026/11/30/earthquakes-rock-mexico-alaska-california/"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-01-04",
-    "headline": {
-      "ja": "ICC、ドゥテルテ前フィリピン大統領の裁判をハーグで開始",
-      "en": "ICC opens trial of former Philippine president Duterte in The Hague"
-    },
-    "summary": {
-      "ja": "国際刑事裁判所(ICC)第3裁判部は、予定通り11月30日(月)、「対薬物戦争」下での超法規的殺害などを巡り人道に対する罪で起訴されているロドリゴ・ドゥテルテ前フィリピン大統領の裁判をハーグで開始したという。ICCは10月8日付で、同被告が裁判に出席できる健康状態にあると判断していたとされる。ドゥテルテ氏は2025年3月の身柄引き渡し以来、ハーグのICC拘置所に拘禁されているという。推測:初日の法廷でのやり取りの詳細は、本収集時点では報道を確認できていない。[信頼性: 高](ICC公式資料・Al Jazeera等の報道による裁判日程の確認に基づく)",
-      "en": "The ICC's Trial Chamber III opened the trial of former Philippine president Rodrigo Duterte in The Hague as scheduled on Monday, Nov 30, on charges of crimes against humanity tied to extrajudicial killings during his \"war on drugs.\" The ICC had ruled on October 8 that Duterte was fit to stand trial. He has been held at the ICC's detention centre in The Hague since his transfer in March 2025. Speculation: details of the first day's courtroom proceedings could not be confirmed in reporting as of this collection. [Reliability: High] (Based on ICC official documents and reporting including Al Jazeera confirming the trial schedule)"
-    },
-    "category": "conflict",
-    "country": "フィリピン",
-    "lat": 12.8797,
-    "lon": 121.774,
-    "occurredAt": "2026-11-30T08:00:00+00:00",
-    "source": {
-      "name": "ICC",
-      "url": "https://www.icc-cpi.int/sites/default/files/2026-11/2026-11-duterte-qa-eng.pdf"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-01-07",
     "headline": {
       "ja": "ドゥテルテ前比大統領、ICC裁判で「無罪」を主張",
@@ -345,5 +302,157 @@
     },
     "reliability": "high",
     "severity": 3
+  },
+  {
+    "id": "2026-12-03-02",
+    "headline": {
+      "ja": "ロシア軍、ウクライナ各地に大規模攻撃 キーウ等で24人超死亡",
+      "en": "Russia's massive strikes across Ukraine kill at least 24, including in Kyiv"
+    },
+    "summary": {
+      "ja": "事実:12月2日、ロシア軍のドローン・ミサイル攻撃がウクライナ各地を襲い、少なくとも24人が死亡(キーウ市内で10人)、キーウでは59人が負傷したとクリチコ市長が発表したという。攻撃でドイツ大使館や国立オペラ劇場も損壊したという。前日(12月1日、既報id: 2026-12-01-22)の攻撃でも首都で死者が出ていたが、ロシア国防省は12月2日未明にウクライナ側のドローン852機を撃墜したと発表し、ウクライナ側による「戦争最大規模の攻撃」の一つと主張しているという。[信頼性: 高]",
+      "en": "Fact: Russian drone and missile strikes hit locations across Ukraine on Dec 2, killing at least 24 people, including 10 in Kyiv, where Mayor Vitali Klitschko said 59 were wounded. The German embassy and the national opera house in Kyiv were also damaged. A day earlier (Dec 1, previously reported as id 2026-12-01-22) there were also deaths in the capital. Russia's Defence Ministry said it shot down 852 Ukrainian drones overnight, calling it one of the largest Ukrainian attacks of the war. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "キーウ",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "occurredAt": "2026-12-02T03:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+    },
+    "reliability": "high",
+    "severity": 3
+  },
+  {
+    "id": "2026-12-03-03",
+    "headline": {
+      "ja": "イラン軍高官、施設攻撃されれば地域のエネルギー拠点を破壊すると警告",
+      "en": "Senior Iranian military official warns Tehran will destroy regional energy hubs if Iran is struck"
+    },
+    "summary": {
+      "ja": "事実:12月3日、イランの軍高官が、イランの施設が空爆された場合は地域のエネルギー拠点とその周辺インフラを破壊すると警告したという(Al Jazeeraのライブブログ)。同種の威嚇発言は3月以降複数回繰り返されており、今回が新たな軍事行動の実施を意味するものではない。[信頼性: 高](発言者の個人名は報道で特定されていない)",
+      "en": "Fact: A senior Iranian military official said on Dec 3 that Tehran would destroy regional energy hubs and surrounding infrastructure if Iranian facilities are struck, according to Al Jazeera's live blog. Similar threats have been repeated multiple times since March; this does not indicate a new military action has occurred. [Reliability: High] (the official was not named in reporting)"
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 32.4279,
+    "lon": 53.688,
+    "occurredAt": "2026-12-03T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera (live blog)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+    },
+    "reliability": "high",
+    "severity": 3
+  },
+  {
+    "id": "2026-12-03-04",
+    "headline": {
+      "ja": "トランプ政権、シリアへの米軍事支援を可能にする大統領決定に署名",
+      "en": "Trump administration clears Syria to be eligible for US military assistance"
+    },
+    "summary": {
+      "ja": "事実:トランプ米大統領は、シリアへの軍事支援・防衛装備・サービスの提供が「米国の安全保障と世界平和を促進する」とする大統領決定に署名し、水曜日(12月2日)に公表されたという。実際の軍事装備売却には議会の承認が必要で、前米特使は対テロ分野が中心となり、実際の安全保障支援の実施までには数ヶ月〜1年以上かかるとの見通しを示したという。シリアは9月に米武器禁輸対象国リストから除外されている。[信頼性: 高]",
+      "en": "Fact: President Trump signed a presidential determination stating that providing Syria with military assistance, defence equipment and services 'will strengthen the security of the United States and promote world peace,' published on Wednesday (Dec 2). Any actual arms sales still require Congressional approval; a former US envoy said aid would likely focus on counterterrorism and could take months to over a year to materialize. Syria was removed from the US arms export ban list in September. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "シリア",
+    "lat": 34.8021,
+    "lon": 38.9968,
+    "occurredAt": "2026-12-02T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-03-05",
+    "headline": {
+      "ja": "エストニア、ロシアとの陸路国境を6ヶ月間閉鎖 破壊工作未遂への対応",
+      "en": "Estonia closes land border crossings with Russia for 6 months over foiled sabotage plot"
+    },
+    "summary": {
+      "ja": "事実:エストニア政府は、ロシア対外軍事情報機関(GRU)が関与したとされるドローンメーカーへの放火未遂事件を理由に、12月1日からロシアとの道路国境検問所を少なくとも6ヶ月間閉鎖したという。延長の是非は来年判断するという。鉄道貨物は対象外だが税関検査が厳格化されるという。ロシア側はこれを「新たな鉄のカーテン」と非難しているという。[信頼性: 高]",
+      "en": "Fact: Estonia's government closed its road border crossings with Russia for at least six months starting Dec 1, citing a foiled arson attack on a drone maker that it says was ordered by Russia's GRU military intelligence agency. A decision on extending the closure will be made next year. Rail freight is unaffected but subject to stricter customs checks. Russia has denounced the move as a 'new Iron Curtain.' [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "エストニア",
+    "lat": 58.5953,
+    "lon": 25.0136,
+    "occurredAt": "2026-12-01T00:00:00+00:00",
+    "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/news/world/europe/article/3375264/estonia-close-border-russia-least-6-months-over-foiled-sabotage"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-03-06",
+    "headline": {
+      "ja": "ヨルダン川西岸で教会放火が相次ぎ、イスラエル軍が入植地取締り作戦を開始",
+      "en": "Israeli forces launch crackdown on West Bank settler outposts after church arson attacks"
+    },
+    "summary": {
+      "ja": "事実:ヨルダン川西岸のタイベ村とアブード村で、イスラエル人入植者が教会(メルキト・ギリシャカトリック教会とラテン教会)に放火する事件が相次いだという。教会の壁には「宗教戦争」との落書きとダビデの星が描かれていたという。イスラエル軍はこれを受け、シロ峡谷地域の違法前哨地6ヶ所を対象とする「マイルストーン作戦」を国境警察・軍・警察・民政局・シンベトの合同で開始し、違法施設の撤去・機材没収・逮捕などを行っているという。ネタニヤフ首相は事件を「恥ずべき行為」と非難し、サアル外相は教会修復に100万シェケル(約30万ドル)を割り当てる方針を示したという。国連は2025年1月から2026年10月の間に入植者による暴力事案を4157件確認しているという。[信頼性: 高]",
+      "en": "Fact: Israeli settlers set fire to churches (a Melkite Greek Catholic church and a Latin church) in the West Bank villages of Taybeh and Aboud, with graffiti reading 'religious war' and a Star of David painted on the walls, according to Al Jazeera. In response, Israeli forces launched 'Operation Milestone,' a joint Border Police-army-police-Civil Administration-Shin Bet effort targeting six illegal outposts in the Shilo Valley area, involving removal of illegal structures, equipment confiscation and arrests. PM Netanyahu called the attacks 'shameful,' and Foreign Minister Saar pledged 1 million shekels (~$307,000) toward restoring one church. The UN has documented 4,157 settler-violence incidents between January 2025 and October 2026. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "region": "タイベ村(ラマッラー近郊、ヨルダン川西岸)",
+    "lat": 31.9986,
+    "lon": 35.2947,
+    "occurredAt": "2026-12-02T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-03-07",
+    "headline": {
+      "ja": "イラン、米の港湾封鎖続くなら湾岸産油国の原油輸出阻止を警告 トランプ氏「合意不要」と発言",
+      "en": "Iran threatens to block Gulf oil exports if US port blockade continues; Trump says no deal needed"
+    },
+    "summary": {
+      "ja": "事実:イラン国会議長ガリバフ氏は、米国によるイラン港湾への海上封鎖が続く場合、湾岸産油国の原油輸出も阻止すると警告したという(「イランが輸出できないなら他国にもさせない」との理由)。同日(12月2日)、トランプ米大統領は「もはや合意は必要ないと考えている」「いかなる形でも合意を求めていない」と発言したという。仲介国カタールは、トランプ氏の発言にかかわらず対話再開への努力は続いていると説明しているという。革命防衛隊は同時期、ホルムズ海峡でタンカーが機雷に接触したと主張している(既報id: 2026-12-02-03等)。[信頼性: 高]",
+      "en": "Fact: Iran's parliament speaker Mohammad Bagher Ghalibaf warned that if the US naval blockade of Iranian ports continues, Iran will block oil exports from Gulf countries too, saying 'if Iran cannot export oil, no one else should be able to either.' The same day (Dec 2), Trump said 'we don't think we need an agreement any longer' and 'we're not looking for an agreement in any way, shape or form.' Qatar, acting as mediator, said efforts to revive talks continue despite Trump's remarks. Separately, the IRGC has claimed tankers struck mines in the Strait of Hormuz around the same time (previously reported, e.g. id 2026-12-02-03). [Reliability: High]"
+    },
+    "category": "economy",
+    "country": "イラン",
+    "lat": 32.4279,
+    "lon": 53.688,
+    "occurredAt": "2026-12-02T12:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-03-08",
+    "headline": {
+      "ja": "南カリフォルニアとメキシコ北部で豪雨による洪水、死者も",
+      "en": "Deadly floods hit Southern California and northern Mexico after heavy storms"
+    },
+    "summary": {
+      "ja": "事実:豪雨によりメキシコ・ティフアナと米カリフォルニア州南部で洪水・土砂災害が発生し、死者が出たという(Al Jazeera、12月2日)。車両が洪水に流される様子が確認され、救助隊が取り残された住民の救助に当たっているという。推測:具体的な死者数・被害規模は現時点の報道では明らかにされていない。[信頼性: 中](短報のみで詳細な死傷者数は未確認)",
+      "en": "Fact: Heavy storms triggered floods and landslides in Tijuana, Mexico and parts of Southern California, with deaths reported, according to Al Jazeera (Dec 2). Cars were seen swept away by floodwaters, and rescue teams were working to assist stranded residents. Speculation: the exact death toll and damage extent have not been detailed in available reporting. [Reliability: Medium] (brief report only; precise casualty figures unconfirmed)"
+    },
+    "category": "disaster",
+    "country": "米国",
+    "region": "カリフォルニア州南部・ティフアナ(メキシコ)",
+    "lat": 36.1162,
+    "lon": -119.6816,
+    "occurredAt": "2026-12-02T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico"
+    },
+    "reliability": "medium"
   }
 ]
