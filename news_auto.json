@@ -2052,6 +2052,34 @@
     ]
   },
   {
+    "id": "auto-77713",
+    "headline": {
+      "ja": "イラン大使館、クウェート攻撃を巡りヨーロッパを地域紛争に巻き込もうとする試みに警告",
+      "en": "Iran's embassy warns against efforts to draw Europe into regional crisis over Kuwait attack"
+    },
+    "summary": {
+      "ja": "イラン政府はクウェートの無人機攻撃への関与を重ねて否定し、イタリアを含むヨーロッパが地域紛争に引き込まれることへの警告を発表した。",
+      "en": "Iran's embassy in Rome rejected allegations of Iranian involvement in the Kuwait attack and warned against drawing Europe into the regional conflict."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-11-27T06:39:04+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86333718/Iran-s-Italy-embassy-warns-against-efforts-to-draw-Europe-into"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "kuwait_drone_strike_2026-11-26",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
     "id": "auto-77916",
     "headline": {
       "ja": "フーシ派攻撃、サウジアラビアの安全保障体制を試す",
@@ -2154,8 +2182,7 @@
     "eventKey": "north_korea_russia_military_support_halt_2026_11_26",
     "tags": [
       "攻撃・ミサイル",
-      "攻撃・その他",
-      "軍事支援"
+      "攻撃・その他"
     ]
   },
   {
@@ -2182,220 +2209,30 @@
     "eventKey": "bangladesh_sheikh_hasina_return_2026-12"
   },
   {
-    "id": "auto-77143",
+    "id": "auto-77063",
     "headline": {
-      "ja": "クウェートの施設でイタリア人技術者2人が無人機攻撃で死亡",
-      "en": "Two Italians killed in drone strike in Kuwait"
+      "ja": "バンコク石油精製所で大規模爆発、9人が負傷",
+      "en": "Bangkok oil refinery explosion injures nine"
     },
     "summary": {
-      "ja": "ドイツの防衛企業ラインメタル社の技術者2人がクウェートで無人機による攻撃を受けて死亡。イラン政府は関与を否定している。",
-      "en": "Two Italian technicians working for German defense contractor Rheinmetall were killed in a drone strike in Kuwait. Iran denies involvement."
-    },
-    "category": "conflict",
-    "country": "クウェート",
-    "lat": 29.367,
-    "lon": 47.9743,
-    "occurredAt": "2026-11-26T21:17:53+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "kuwait_drone_strike_2026-11-26",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-77248",
-    "headline": {
-      "ja": "イラン政治分析家、ウクライナがクウェート攻撃を虚偽旗作戦で実行したと主張",
-      "en": "Iranian political analyst claims Ukraine conducted false flag attack on Kuwait"
-    },
-    "summary": {
-      "ja": "タス通信によると、イラン政治分析家がウクライナがクウェート攻撃を虚偽旗作戦として実行したという見方を述べた。",
-      "en": "An Iranian political analyst suggests Ukraine orchestrated the Kuwait attack as a false flag operation."
-    },
-    "category": "conflict",
-    "country": "クウェート",
-    "lat": 29.367,
-    "lon": 47.9743,
-    "occurredAt": "2026-11-26T19:53:36+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HWWl0UHRrZmRkZUhMV2duTG8zODFFWjNKdXNnSXJrQU1sdlpsUW9zMmNxYV9DOTFLdm4wQUFmX01iVkxk0gFKQVVfeXFMTUZNSFVUOUJDN1lSeFktZURibXJZeTZDMjFTQjRSeWlVcmJaUUNtZUlDN3BrRWp3ZnJ1SG5XeEdTcGhEcXZCTjU3WGc?oc=5"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_analyst_ukraine_false_flag_claim_2026-11-26",
-    "pushScore": 5,
-    "tags": [
-      "開戦口実",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-77619",
-    "headline": {
-      "ja": "イエメン：サナア、ホデイダへの空爆相次ぐ、敵対行為が激化",
-      "en": "Yemen: Airstrikes hit Sanaa and Hodeidah amid escalating hostilities"
-    },
-    "summary": {
-      "ja": "イエメンの主要都市サナアとホデイダに対する空爆が相次ぎ、地域内の軍事紛争が急速に激化している状況。",
-      "en": "Multiple airstrikes have struck Sanaa and Hodeidah in Yemen amid escalating military hostilities in the region."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-11-26T16:27:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKYkxZWk1KXzhpcVpRNFN0VC0wbmNuYWVRWlpfY2JiaEs4Q1cxb0ZGZmoxMmc2aGVpNmZKZ2Y3UC1RT3dKU290eWVzaVJFRGhfRWFITWJHZkFTSnhDaHdsb2NqNlBvV3phX2tjRHcyRGxWZHRBQ0tjSUFxZUQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "yemen_airstrikes_sanaa_hodeidah_2026-11-26",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
-  },
-  {
-    "id": "auto-77148",
-    "headline": {
-      "ja": "バンコク石油精製所爆発で9人が負傷、うち3人は重傷",
-      "en": "Nine injured, three critically, after Bangkok oil refinery explosion"
-    },
-    "summary": {
-      "ja": "タイのバンコク市内の石油精製所で大規模な爆発が発生し、9人が負傷、うち3人は重傷である。爆発による黒煙がバンコク全体に見える状態となり、当局は住民の退避を呼びかけた。",
-      "en": "A major explosion at Bangkok's oil refinery injured nine, with three critically hurt. Black smoke was visible across the city and officials urged residents to leave the area."
+      "ja": "タイのバンコク市内の石油精製所で大規模な爆発が発生し、9人が負傷した。",
+      "en": "A major explosion occurred at an oil refinery in Bangkok, injuring nine people."
     },
     "category": "disaster",
     "country": "タイ",
     "lat": 13.754,
     "lon": 100.5014,
-    "occurredAt": "2026-11-26T16:21:19+00:00",
+    "occurredAt": "2026-11-26T22:49:45+00:00",
     "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss"
+      "name": "Yahoo!ニュース トピックス(国際)",
+      "url": "https://news.yahoo.co.jp/pickup/6604135?source=rss"
     },
-    "reliability": "high",
+    "reliability": "medium",
     "auto": true,
     "eventKey": "bangkok_refinery_explosion_2026_11_26",
     "tags": [
       "インフラ被害",
       "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-77173",
-    "headline": {
-      "ja": "クラスノダル州の製油所、ドローン攻撃で火災・石油流出",
-      "en": "Fire breaks out at Krasnodar refinery following drone attack"
-    },
-    "summary": {
-      "ja": "ロシア国営のタス通信は、南部クラスノダル州の製油所がドローン攻撃を受けて火災が発生し、石油の流出が報告されたと伝えた。",
-      "en": "TASS reports a refinery in Krasnodar Region was attacked by drone, causing fire and oil spill."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 45.0453,
-    "lon": 38.9818,
-    "occurredAt": "2026-11-26T15:20:15+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01YVZhUVlsM3pGc3BqRldvY2hZMzVSdnZLMU0xZ0VrRk1FWDZJUUpDeXhleXMtdllMR1dFQU1ybG9ueERSS1dXYtIBTkFVX3lxTFBnaXdManI2V2NGZmxYU1NrcGVDd0tUb1BRbVdWN0FKcTMySWZlRDlVMUlFMVJlT2tRMUhNMFlZUDRubUxJWjR1emhLRjQ4Zw?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_krasnodar_refinery_drone_2026-11-26",
-    "pushScore": 7,
-    "tags": [
-      "攻撃・ミサイル",
-      "インフラ被害",
-      "ドローン攻撃",
-      "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-76850",
-    "headline": {
-      "ja": "クウェートのドローン攻撃でイタリア国民2人が殺害",
-      "en": "Drone attack in Kuwait: two Italian citizens killed"
-    },
-    "summary": {
-      "ja": "クウェートで発生したドローン攻撃により、イタリア国民2人を含む複数の人員が殺害された。",
-      "en": "Two Italian citizens were among those killed in a drone attack in Kuwait."
-    },
-    "category": "conflict",
-    "country": "クウェート",
-    "lat": 29.367,
-    "lon": 47.9743,
-    "occurredAt": "2026-11-26T15:03:12+00:00",
-    "source": {
-      "name": "イタリア 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1R2UWpNLXZUNm5pakpBdjVlVFRQNklQb0daanhiSkJqSXNONy1PM1E4NzVtcjBXS2RJRFR2UktOOUFFbE9fSTYtaU1Fd25NcG8zanItdlpNZWw3RnlOR0NtVnBHZEdVLUZJOUN6QjNBT0FpNlp6WVMtTDVNaF9fQWdTWlpjckdBTGpfVjZWelFVa3dDdW1fSWVXZlBGOGFQQkhSVXBydmJqcWE3WGtqQnYtQ0lWblJEcnRqUVhQT0lzYngtYWI1MThrMno?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "kuwait_drone_attack_2026_11_26",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-77613",
-    "headline": {
-      "ja": "コンゴ民主共和国：民族勢力の衝突で市民避難、エボラ対応チーム撤退",
-      "en": "DR Congo: Renewed clashes force civilian flight and Ebola team evacuation"
-    },
-    "summary": {
-      "ja": "コンゴ民主共和国で民族勢力の衝突が激化し、民間人の避難と国際的なエボラ対応チームの撤退が余儀なくされた。",
-      "en": "Renewed clashes in the DR Congo have forced civilian evacuations and the withdrawal of international Ebola response teams."
-    },
-    "category": "conflict",
-    "country": "コンゴ民主共和国",
-    "lat": -4.3276,
-    "lon": 15.3136,
-    "occurredAt": "2026-11-26T14:30:46+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGxTQXRBZUNmQU9jYTFsay1wdGpRUE5panJBRzNMY19CSVZGNEdwV3dKZk1YbzJaeFNEWmhheWJoLThtSnpXc0pmQ3dIYzUzbDdXM1NRRVpzcThfbFM0N2RJVGpVTndrNTNNOFNYbzIwQlE0d1AzMHBwVEU3aFRxM1psS0RLUQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "drc_ethnic_clashes_2026-11-26"
-  },
-  {
-    "id": "auto-77150",
-    "headline": {
-      "ja": "イスラエル空爆でハマス政治幹部と妻を含む8人が殺害",
-      "en": "Hamas political official and wife among eight Palestinians killed in Israeli strikes"
-    },
-    "summary": {
-      "ja": "イスラエル軍の空爆によりハマスの政治幹部と妻を含むパレスチナ人8人が殺害された。イスラエルはハマス関連施設への日常的な攻撃を継続している。",
-      "en": "Israeli airstrikes killed eight Palestinians including a Hamas political official and his wife. Israel continues near-daily attacks on what it says are Hamas targets."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-11-26T10:14:08+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_gaza_hamas_official_killed_2026_11_26",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
     ]
   }
 ]
