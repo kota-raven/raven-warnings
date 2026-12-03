@@ -52,6 +52,54 @@
     "periodEnd": "2026-11-30T23:59:59Z"
   },
   {
+    "id": "2026-11-29-jp-000303",
+    "recordType": "individual",
+    "country": "JP",
+    "unitName": "P-1",
+    "unitNumber": null,
+    "aircraftType": "reconnaissance",
+    "position": {
+      "area": "Atsugi Air Base, Japan",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "JSDF P-1 patrol aircraft returned from approximately 3-month piracy counter-action deployment to Gulf of Aden/Somalia region, homecoming ceremony held at Atsugi Air Base",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37835/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-29T00:00:00Z"
+  },
+  {
+    "id": "2026-11-29-jp-000300",
+    "recordType": "individual",
+    "country": "JP",
+    "unitName": "P-1",
+    "unitNumber": null,
+    "aircraftType": "reconnaissance",
+    "position": {
+      "area": "Gulf of Aden/off Somalia",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "Returned from approximately 3-month piracy counter-action deployment to Gulf of Aden/Somalia region",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37835/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
     "id": "2026-11-29-jp-000120",
     "recordType": "aggregate",
     "country": "JP",

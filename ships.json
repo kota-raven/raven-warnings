@@ -76,6 +76,30 @@
     "periodEnd": "2026-12-04T00:00:00Z"
   },
   {
+    "id": "2026-12-01-fr-000304",
+    "recordType": "individual",
+    "country": "FR",
+    "shipName": "Vendémiaire",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "Sulu Sea, Philippines region",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "Conducting maritime cooperation exercises with Philippine Navy and Coast Guard in Sulu Sea, calling at Davao",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37816/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-01T00:00:00Z"
+  },
+  {
     "id": "2026-12-01-us-000298",
     "recordType": "individual",
     "country": "US",
@@ -95,6 +119,54 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "2026-12-01-us-000305",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS John F. Kennedy",
+    "shipNumber": "CVN-79",
+    "shipType": "carrier",
+    "position": {
+      "area": "Naval Station Norfolk, Virginia, USA",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "Nuclear reactors on newly commissioned carrier providing power to Naval Station Norfolk base",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "2026-12-01-us-000302",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Colorado",
+    "shipNumber": "SSN-788",
+    "shipType": "submarine",
+    "position": {
+      "area": "Stirling Naval Base, Australia",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "Completed scheduled maintenance at Stirling Naval Base, departing",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37840/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-01T00:00:00Z"
@@ -465,6 +537,54 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": "2026-11-27-ru-000301",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Perm",
+    "shipNumber": "K-572",
+    "shipType": "submarine",
+    "position": {
+      "area": "Severomorsk region, Russia",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "Yasen-M class submarine commissioned into Russian Navy Pacific Fleet",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37831/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": "2026-11-27-us-000299",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Delbert D. Black",
+    "shipNumber": "DDG-119",
+    "shipType": "destroyer",
+    "position": {
+      "area": "Cape Town, South Africa",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "Port call at Cape Town for logistics and fuel replenishment",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37826/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
@@ -1001,8 +1121,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-18T00:00:00Z"
   },
   {
@@ -1025,8 +1145,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-23T21:21:41.535796+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-18T00:00:00Z"
   },
   {
@@ -1049,8 +1169,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T10:34:00+09:00"
   },
   {
