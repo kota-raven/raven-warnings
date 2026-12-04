@@ -1,5 +1,32 @@
 [
   {
+    "id": "auto-88854",
+    "headline": {
+      "ja": "ロシア・サロフの核施設で事故の報告",
+      "en": "Report of Nuclear Facility Incident at Sarov, Russia"
+    },
+    "summary": {
+      "ja": "@rybarのアカウントでロシア・サロフの核施設で事故が発生したという投稿があった。",
+      "en": "An account reported an incident at the Sarov nuclear facility in Russia."
+    },
+    "category": "disaster",
+    "country": "ロシア",
+    "lat": 54.948,
+    "lon": 43.3152,
+    "occurredAt": "2026-12-04T07:43:13+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85136"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "russia_sarov_nuclear_incident_2026-12-04",
+    "severity": 4,
+    "tags": [
+      "事故"
+    ]
+  },
+  {
     "id": "auto-88710",
     "headline": {
       "ja": "ウクライナの橋が破壊されたとの報告",
@@ -24,6 +51,33 @@
     "pushScore": 7,
     "tags": [
       "インフラ被害"
+    ]
+  },
+  {
+    "id": "auto-88641",
+    "headline": {
+      "ja": "サウジ主導連合、リヤド上空でフーシ派巡航ミサイルを迎撃",
+      "en": "Saudi-Led Coalition Intercepts Houthi Cruise Missile Over Riyadh"
+    },
+    "summary": {
+      "ja": "サウジアラビア主導の連合がリヤド上空でフーシ派の巡航ミサイルを迎撃し、断固たる対抗を誓った。",
+      "en": "The Saudi-led coalition intercepted a Houthi cruise missile over Riyadh and vowed a firm response."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-04T05:38:29+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGdVakN1MEdjekRmRlpSQTlrMjZzZzRnZF9HNGZ2enltaDhXQjF1aFFrX3FEM1NFbURXeFpnQ2VnMHQ0MEtNbkN6WFpfYVFod2lmUnRCaEZUOHloRkl4cG9RdV8wQ3ZRX0xOdVJiY01JdFdPNF95NjdxaFJtRndGY2t2c3BsaGFQU28zc2ZjcmtQOEpLdExKOG1Ka2xkbkJ1YjNHeDVXUDByb0RWblExcnJQWFBkMi0xbEpGMDBaTGdtUQ?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "saudi_houthi_riyadh_missile_interception_2026-12-04",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -74,6 +128,33 @@
     "tags": [
       "攻撃・ミサイル",
       "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-88822",
+    "headline": {
+      "ja": "ロシア軍、ヘルソン地域でウクライナドローン大規模攻撃を撃退",
+      "en": "Russian Forces Repel Massive Ukrainian Drone Attack on Kherson Region"
+    },
+    "summary": {
+      "ja": "ロシア軍がヘルソン地域でウクライナ軍によるドローンの大規模攻撃を撃退したと発表した。",
+      "en": "Russian military announced repelling a massive Ukrainian drone attack in the Kherson region."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 46.6369,
+    "lon": 32.6146,
+    "occurredAt": "2026-12-03T22:45:59+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CejdOTk5iTURmS19FaDVVbEpEdnVhb3d1aHhibGhTUDB2eHVJVURLTlVUaU5iUTI0SW1WcFkyZ3FGVmFYZTducVV4Y1prd9IBTkFVX3lxTE9CejdOTk5iTURmS19FaDVVbEpEdnVhb3d1aHhibGhTUDB2eHVJVURLTlVUaU5iUTI0SW1WcFkyZ3FGVmFYZTducVV4Y1prdw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_kherson_drone_attacks_2026-12-03",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -181,6 +262,33 @@
     "pushScore": 5,
     "tags": [
       "地震"
+    ]
+  },
+  {
+    "id": "auto-88318",
+    "headline": {
+      "ja": "フーシ派、サウジアラビアのリヤド空港および軍事施設への攻撃を主張",
+      "en": "Houthis Claim Attacks on Riyadh Airport and Military Sites in Saudi Arabia"
+    },
+    "summary": {
+      "ja": "フーシ派がサウジアラビアのリヤド空港および軍事施設への攻撃を主張した。",
+      "en": "Houthis claimed responsibility for attacks on Riyadh airport and military sites in Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-03T17:02:27+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hYld3MmQ5QURmajlDSy14N1BYaVJKQ2lkb050VlZMVmhWdVVKeDJHekd4VFR1QVlwMGpaY19xeHBuYjVF0gFKQVVfeXFMTUFmcFdTVXJvbmJHTTM5NHU2RzJ1WlQwc1hIb2tubHp4VU15TkNjakFrcE5OQXVudElzenc4c2Y2dzNCYjJTSTdKbFE?oc=5"
+    },
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "saudi_houthi_riyadh_attacks_2026-12-03",
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
     ]
   },
   {
@@ -308,6 +416,32 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "syrian_soldiers_saudi_training_accident_2026-12-03"
+  },
+  {
+    "id": "auto-88267",
+    "headline": {
+      "ja": "パキスタン国防相、フーシ派のサウジ攻撃に軍事的対抗を表明",
+      "en": "Pakistan Defense Minister Vows Military Response to Houthi Attacks on Saudi Arabia"
+    },
+    "summary": {
+      "ja": "パキスタン国防相がサウジアラビアへのフーシ派による攻撃に対して軍事的対抗措置を取ると表明した。",
+      "en": "Pakistan's defense minister stated Pakistan would provide military response to Houthi attacks on Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-03T10:08:34+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBvamVvWG5aTVo1RHg3ak5wbklILVgtbmxMQi0tLXlGVGoxYUFEUnJiT0h5aVhYbjVqcWt3YTI1NUt1Tk9F0gFKQVVfeXFMUFRfLUQzNmt5TVdNdmZiUURXdEFlTDlUZlppN0JhYVVVajZNZVhpQzZjM3YzUWZaWTdEd0t4dnd5NDRpTlRVRXBlR3c?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_houthi_pakistan_response_2026-12-03",
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-87342",
