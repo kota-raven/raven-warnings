@@ -1,26 +1,5 @@
 [
   {
-    "id": "2026-12-01-18",
-    "headline": {
-      "ja": "イエメン内戦の激化、戦闘で37万人が避難 WHOは死者2,260人・負傷者10,519人と発表",
-      "en": "Escalating Yemen conflict displaces 370,000; WHO says 2,260 killed and 10,519 wounded"
-    },
-    "summary": {
-      "ja": "事実:世界食糧計画(WFP)は、フーシ派とサウジ主導連合の攻撃応酬の激化により、イエメン国内で37万人が避難を強いられたと発表した。WHOは11月16日時点で、戦闘による死者が2,260人、負傷者が10,519人に達したとしている。同日(12月1日)、フーシ派はサウジ南部ハミース・ムシャイトの民間ガス施設を無人機で攻撃したと主張し、連合側は限定的な火災発生のみで死傷者なしとした。推測:今後の人道状況の悪化の程度は本収集時点では不明。[信頼性: 高](WFP・WHOの公式発表をAl Jazeeraが報じた)",
-      "en": "Fact: The World Food Programme said escalating attacks between the Houthis and the Saudi-led coalition have displaced 370,000 people inside Yemen. The WHO said as of Nov 16 the fighting had killed 2,260 people and wounded 10,519. The same day (Dec 1), the Houthis claimed a drone attack on a civilian gas facility in Khamis Mushait in southern Saudi Arabia; the coalition said it caused only a limited fire with no casualties. Speculation: the extent of further humanitarian deterioration is unknown at this time. [Reliability: high] (official WFP/WHO figures reported by Al Jazeera)"
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.5527,
-    "lon": 48.5164,
-    "occurredAt": "2026-12-01T06:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-02-04",
     "headline": {
       "ja": "ガザで冬季暴風雨、テント2万張りが浸水 建物2000棟超に倒壊の恐れ",
@@ -324,6 +303,49 @@
     "source": {
       "name": "Al Jazeera (live blog)",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-04-04",
+    "headline": {
+      "ja": "サウジ主導連合、リヤド方面へのフーシ派巡航ミサイルを撃墜(前日の負傷事案に続く攻撃)",
+      "en": "Saudi-led coalition intercepts Houthi cruise missile toward Riyadh, a day after debris injuries"
+    },
+    "summary": {
+      "ja": "事実:12月4日、サウジ主導連合はフーシ派が発射した巡航ミサイル1発をリヤド方面上空で迎撃したと発表した。前日(12月3日)の迎撃では残骸落下で4人が負傷したが、今回は人的被害の報告はないという。[信頼性: 高]",
+      "en": "Fact: On Dec 4, the Saudi-led coalition said it intercepted a Houthi-launched cruise missile over the Riyadh region. This follows a Dec 3 interception whose debris injured four people; no casualties have been reported from today's interception. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "region": "リヤド",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "occurredAt": "2026-12-04T04:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-04-05",
+    "headline": {
+      "ja": "ネパール、8月の大規模洪水の行方不明者数千人を死亡認定",
+      "en": "Nepal declares thousands missing in August floods as dead"
+    },
+    "summary": {
+      "ja": "事実:ネパールでは8月26日に発生したボーテコシ川流域等の大規模洪水・土砂災害で多数が行方不明となっていたが、政府は行方不明から45日で死亡認定を可能にする法改正に基づき手続きを進め、災害管理当局はネパール人3,292人・外国人623人の計3,915人を死亡認定するよう勧告したという。Al Jazeeraは12月3日、数千人規模の行方不明者が死亡認定されたと報じた。認定により遺族は1人当たり20万ネパールルピーの災害救済金を受け取れるという。[信頼性: 中](最終的な認定人数・内閣決定の詳細は複数媒体で完全には確認できていない)",
+      "en": "Fact: After the massive Aug 26 floods and landslides in the Bhotekoshi river area, Nepal has been processing death declarations for missing persons under a legal amendment allowing this after 45 days. Nepal's disaster management authorities recommended declaring 3,915 people (3,292 Nepali nationals, 623 foreign nationals) dead. Al Jazeera reported on Dec 3 that thousands of the missing had been declared dead, enabling families to receive relief payments of NPR 200,000 each. [Reliability: Medium] (the final confirmed count and cabinet decision details are not fully corroborated across multiple outlets)"
+    },
+    "category": "disaster",
+    "country": "ネパール",
+    "lat": 28.3949,
+    "lon": 84.124,
+    "occurredAt": "2026-12-03T12:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
     },
     "reliability": "medium"
   }
