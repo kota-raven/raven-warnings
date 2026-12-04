@@ -1,5 +1,397 @@
 [
   {
+    "id": "auto-88710",
+    "headline": {
+      "ja": "ウクライナの橋が破壊されたとの報告",
+      "en": "Report of bridge destruction in Ukraine"
+    },
+    "summary": {
+      "ja": "親ロシア系のTelegramアカウント(@rybar)で、橋の一部が破壊されたという投稿がありました。同じ投稿は重要な軍事施設への攻撃も指摘しています。",
+      "en": "A pro-Russian Telegram account (@rybar) posted about partial destruction of a bridge. The post also mentions attacks on important military facilities."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-04T06:54:38+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85135"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_bridge_strike_2026-12-04",
+    "pushScore": 7,
+    "tags": [
+      "インフラ被害"
+    ]
+  },
+  {
+    "id": "auto-87712",
+    "headline": {
+      "ja": "ポーランド国防相がNATOの防空能力不足を指摘",
+      "en": "Polish defence chief says NATO lacks air defence to handle Russian threats"
+    },
+    "summary": {
+      "ja": "ポーランドの国防総長が11月30日付の書簡で、ロシアの脅威に対応するNATOの防空能力不足を指摘しました。先週、3機のKh-101巡航ミサイルがポーランド領空に侵入した事例が背景にあります。",
+      "en": "Poland's defence chief's letter dated Nov. 30 indicates NATO lacks sufficient air defence systems to counter Russian threats. This follows three Kh-101 cruise missiles that flew into Polish airspace."
+    },
+    "category": "conflict",
+    "country": "ポーランド",
+    "lat": 52.2298,
+    "lon": 21.0118,
+    "occurredAt": "2026-12-04T01:08:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/04/world/nato-air-defense-lacking/"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "poland_nato_air_defense_concern_2026-11-30"
+  },
+  {
+    "id": "auto-87318",
+    "headline": {
+      "ja": "フーシ派のミサイルがリヤド上空で迎撃される",
+      "en": "Houthi missile intercepted over Riyadh"
+    },
+    "summary": {
+      "ja": "サウジアラビアの防空システムがイエメンのフーシ派のミサイルをリヤド上空で迎撃しました。フーシ派による対サウジ攻撃は2日連続です。",
+      "en": "Saudi air defences intercepted another Houthi missile targeting Riyadh. This marks the second consecutive day of Houthi attacks on Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-04T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_houthi_missile_riyadh_2026-12-03",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-87281",
+    "headline": {
+      "ja": "ロシアがキーウのショッピングセンターを攻撃、多数の犠牲者",
+      "en": "Russia strikes Kyiv shopping centre with deadly casualties"
+    },
+    "summary": {
+      "ja": "ロシアの大規模なドローン・ミサイル攻撃の波によってキーウのショッピングセンターが襲撃されました。空気防御システムが攻撃の量に対応できず、死傷者が出ています。",
+      "en": "A wave of Russian drone and missile strikes hit a shopping centre in Kyiv. Air defence systems were overwhelmed by the volume of attacks, causing casualties."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-03T22:21:29+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_kyiv_shopping_center_strike_2026-12-03",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-87280",
+    "headline": {
+      "ja": "サウジアラビア海軍の高官がフーシ派の攻撃で殺害されたと報告",
+      "en": "Saudi naval chief reported killed in Houthi attack"
+    },
+    "summary": {
+      "ja": "シリア当局がBBCに対し、イエメンの反政府勢力フーシ派によるサウジアラビアの基地攻撃で、海軍高官が殺害されたと述べました。フーシ派は攻撃を主張しています。",
+      "en": "Syrian officials told BBC that Yemen's Houthi rebels killed a Saudi naval chief in an attack on a Saudi base. The Houthis claim responsibility for the attack."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-03T19:10:57+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_naval_chief_houthi_attack_2026-12-03",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-87829",
+    "headline": {
+      "ja": "西スーダンでドローン攻撃により民間人8名が死亡",
+      "en": "8 civilians killed in drone strikes in W. Sudan, humanitarian guesthouse hit"
+    },
+    "summary": {
+      "ja": "西スーダンでドローン攻撃により民間人8名が死亡し、人道支援団体のゲストハウスも被撃を受けたと人権団体が報告しています。",
+      "en": "Eight civilians were killed in drone strikes in western Sudan, with a humanitarian guesthouse also hit, according to rights groups."
+    },
+    "category": "disaster",
+    "country": "スーダン",
+    "lat": 15.5518,
+    "lon": 32.5324,
+    "occurredAt": "2026-12-03T18:30:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWtlNmZmNlA0RUh3TzNEOE1yU0VxaGxtalVqVEhDZENGYWtCVGJhRF9Eczlod2t2WDB1em5uN1JiWDhEWEp1YnlFX3k0YmtxTXhGYjZpZlphV09KbUR4eW83aTNiR3IycTY2OGM5NmRWb1N6N3BhOE5Wd0p1UHFLeEp3TXZxZw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "sudan_drone_strike_civilians_2026-12-03",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-87820",
+    "headline": {
+      "ja": "パナマで5.3の地震が発生",
+      "en": "5.3-magnitude earthquake hits Panama"
+    },
+    "summary": {
+      "ja": "パナマ地域で5.3の地震が観測されました。被害規模は報告されていません。",
+      "en": "A 5.3-magnitude earthquake was recorded in Panama. Damage extent has not been reported."
+    },
+    "category": "disaster",
+    "country": "パナマ",
+    "lat": 8.9936,
+    "lon": -79.5197,
+    "occurredAt": "2026-12-03T17:52:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJOallja1kzTjBoZ0NsUU5EaGNxT0FiLVRDaGlyTm1IOUJmem5YUXM2eHVacklRQkdzY2VBdjJZVkFPS3VGYlk5b2NxUGJGWVlMRlpRNDBvRWpuay1XUDJ6OHBRNmxzblNPWk5YeV81Y2tYbW1NenZPYXlSQUFKRmlUX1dxVzktMnBXaVVn?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "panama_earthquake_2026-12-03",
+    "pushScore": 5,
+    "tags": [
+      "地震"
+    ]
+  },
+  {
+    "id": "auto-87887",
+    "headline": {
+      "ja": "トンガ周辺で5.2の地震が発生",
+      "en": "5.2-magnitude earthquake hits Tonga Islands Region"
+    },
+    "summary": {
+      "ja": "トンガ島周辺で5.2の地震が観測されました。津波や被害の報告は確認されていません。",
+      "en": "A 5.2-magnitude earthquake was recorded near the Tonga Islands. No tsunami or damage reports have been confirmed."
+    },
+    "category": "disaster",
+    "country": "トンガ",
+    "lat": -21.1368,
+    "lon": -175.2011,
+    "occurredAt": "2026-12-03T17:00:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVB4VnNzVVpuWHZVcEZ0ZkxvcWs3ak52S2hiXzJicnQzdWZIQk5abGdKd29BTUN5X0tESUNCcEplTG5DTDdRYkw0RTRhR21rRXppQlM2UExja0dQOHRrdjVhM3FoMnVWUzF1cVVkRnhfQzJNaG5ueGlyU19RYW1FTUVDOV9Tbm9wSmtLNw?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "tonga_earthquake_2026-12-03",
+    "pushScore": 5,
+    "tags": [
+      "地震"
+    ]
+  },
+  {
+    "id": "auto-88050",
+    "headline": {
+      "ja": "フーシ派がサウジアラビアへの4度の攻撃を表明",
+      "en": "Yemen's Houthis claim 4 attacks against Saudi Arabia"
+    },
+    "summary": {
+      "ja": "イエメンの反政府勢力フーシ派は、サウジアラビアに対する4度の攻撃を実行したと主張しています。",
+      "en": "Yemen's Houthi rebels claimed responsibility for 4 separate attacks against Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.3545,
+    "lon": 44.2065,
+    "occurredAt": "2026-12-03T16:48:33+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXNLMUZlUXR0TGZtVUxOT1pGQ0ducmJVb2dKWlpLV2JoMk9KUHVoZXJ0Y3M1MWtiVWM1WDVoLTl5QnRJUEZpSU5iRnB1VXFpNVF5Q3Azbl9qSTU0R1FxZ21MSG5xQjBMZ3JadHAyb2RtdW9LTXFTZ0ZDZGMtekptV3hSRzBhS0pxX1dLMS1uQ3h0TVBQY3RyamhXSQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "houthi_saudi_attacks_claim_2026-12-03",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-88056",
+    "headline": {
+      "ja": "シリアの高級将校4名がサウジアラビアでの合同演習中に事故で死亡",
+      "en": "4 senior Syrian military officials killed in accident during joint exercise with Saudi Arabia"
+    },
+    "summary": {
+      "ja": "シリアの4名の高級軍事指導者がサウジアラビアとの合同演習中に事故で殺害されました。",
+      "en": "Four senior Syrian military officials were killed in an accident during a joint military exercise with Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "シリア",
+    "lat": 33.5102,
+    "lon": 36.2913,
+    "occurredAt": "2026-12-03T15:22:34+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWE1adURLeFRfVnZBVXlQYkZneXVTS2tVOXpsdThKOHlXNzd6bUU3dEZrVmh4RzZBa0VldWF5VUV2M1pDczdzUUI0QWtSRzcxQ1Ywak82djdnTEJwcW0xclVvMFRIaGpnVWdaSjIzNXZWU1JXcms4X2xHM3Y1SUFjZk9zWUkzUFdIQ3hrOHJhZFZZSGRJUE4yRVlDbERNdWhwOFJQWjVIQ2pyYk9HZTZVLUh1eWJobG5sU3piUEdORTMyc3I4Y21KQnN6SUNNbnc?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "syrian_military_officers_saudi_exercise_deaths_2026-12-03"
+  },
+  {
+    "id": "auto-87802",
+    "headline": {
+      "ja": "タンカーがホルムズ海峡東側で機雷により爆発",
+      "en": "Iran's IRGC says violating oil tanker exploded after hitting mines east of Hormuz Strait"
+    },
+    "summary": {
+      "ja": "イラン革命警衛隊によると、ホルムズ海峡東側で機雷に触れたタンカーが爆発したと発表しました。イランはタンカーを「国際ルール違反」と主張しています。",
+      "en": "Iran's IRGC says an oil tanker exploded after hitting mines east of the Hormuz Strait. Iran characterizes the tanker as 'violating' international norms."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-03T11:56:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByelZxSFA1WUZNa3J3SUpJTFkwYWdvdmZudHZMZWNHQzFFOW9FWFNVV3hPN0FQYklvSmFUeXVYNXNSM2pqaGN0YUdTTWxIZkxKZF9FenNFSHV2RVliLWxZbDd4c3JRMy1RemNPUE85a3hkUV9TdTc3UDBFbHg?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "hormuz_tanker_mine_explosion_2026-12-03",
+    "tags": [
+      "エネルギー",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-87812",
+    "headline": {
+      "ja": "シリア兵士がサウジアラビアでの訓練中に事故で死亡",
+      "en": "Syrian officers killed in training accident in Saudi Arabia"
+    },
+    "summary": {
+      "ja": "シリアの兵士4名がサウジアラビアでの合同訓練中に事故で殺害されたと報告されています。",
+      "en": "Four Syrian military officers were killed in a training accident during joint exercises with Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-03T11:53:15+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RSHZLaXdWRUtiN0RZMkNTb3hEVGJYYlRvLWpLQWhQOGstMkV5eVZFcVhBWUFRRUEzUWhva0k3a2c3R01xeTBtNldmaENFOHk1d1hvbEY4OVB5d0t1RkZYM3JXOUxzZURrM3hlRlhYbDRXU1V3eE9JUXh1NUk?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "syrian_soldiers_saudi_training_accident_2026-12-03"
+  },
+  {
+    "id": "auto-87342",
+    "headline": {
+      "ja": "リヤドで迎撃ミサイルの破片がオフィスビルを破損",
+      "en": "Intercepted missile shrapnel damages office tower in Riyadh"
+    },
+    "summary": {
+      "ja": "迎撃されたフーシ派のミサイルの破片が12月3日早朝、リヤドのオフィスビルを破損させたと報じられています。",
+      "en": "Shrapnel from an intercepted Houthi cruise missile struck and damaged an office tower in Riyadh on the early morning of December 3, 2026."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-03T07:36:41+00:00",
+    "source": {
+      "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+      "url": "https://t.me/OSINTdefender/20890"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "riyadh_missile_shrapnel_damage_2026-12-03",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-87804",
+    "headline": {
+      "ja": "日本が北海道に長距離ミサイルを配備へ",
+      "en": "Japan to deploy long-range missiles in Hokkaido on Dec. 11"
+    },
+    "summary": {
+      "ja": "日本は12月11日、北海道に長距離ミサイルを配備する予定です。これは日本の防衛態勢の強化を示しています。",
+      "en": "Japan is set to deploy long-range missiles in Hokkaido on December 11, marking a strengthening of Japan's defence posture."
+    },
+    "category": "conflict",
+    "country": "日本",
+    "lat": 43.0687,
+    "lon": 141.8578,
+    "occurredAt": "2026-12-03T07:34:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVZTSnZyTENjWnc4aEpWU2o2bjZXYmI1RW1SQUtGTDZjY29KeXFOeXkwY09GRGVJUFVPMzBHVENmZl9FbWtqbTE0Mk9xa3FmeENxMlM2aFRvdTJSVHYwMnZSUWEzcWNHWXEyLUgwTGlrajJwQVAzZmwzaWtSdUJORTlBQTZ1R3RTYjJtcg?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "japan_hokkaido_missile_deployment_2026-12-11",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-87340",
+    "headline": {
+      "ja": "イラン関連のドローン・ミサイルが商船を攻撃",
+      "en": "Iranian drones and missiles strike merchant ships"
+    },
+    "summary": {
+      "ja": "11月中旬から月末にかけて、イラン関連のドローン・ミサイルが少なくとも15隻の商船を攻撃したと報じられています。ホルムズ海峡周辺の航行に影響が出ています。",
+      "en": "From mid-November to end of November, Iranian drones and missiles struck at least 15 merchant ships. Shipping through the Hormuz Strait area has been affected."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-03T07:21:06+00:00",
+    "source": {
+      "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+      "url": "https://t.me/OSINTdefender/20888"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "iran_merchant_ship_attacks_2026-11-15",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃",
+      "ミサイル攻撃"
+    ]
+  },
+  {
     "id": "auto-86736",
     "headline": {
       "ja": "キーウ中心部へのロシアのミサイル攻撃を映像で記録",
@@ -2021,218 +2413,5 @@
     "auto": true,
     "eventKey": "ukraine_azov_prisoner_release_2026-11",
     "pushScore": 6
-  },
-  {
-    "id": "auto-77857",
-    "headline": {
-      "ja": "フーシ派、サウジアラビアのジャザン製油所を攻撃",
-      "en": "Houthi militia attacks Saudi Arabia's Jazan oil refinery"
-    },
-    "summary": {
-      "ja": "イスラム協力機構はサウジアラビアのジャザン製油所へのフーシ派による攻撃を非難。イエメン紛争が油田施設にも拡大。",
-      "en": "The Muslim World League condemned a Houthi militia attack on Saudi Arabia's Jazan oil refinery."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 16.8892,
-    "lon": 42.5511,
-    "occurredAt": "2026-11-27T07:40:04+00:00",
-    "source": {
-      "name": "サウジアラビア 国営SPA通信(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15X1lJU2c0N2VpSUk2emVGSmJrR0g5T3pLVldIYXlqcHdtd3pEajJQYUN2U3NBQ3Zib1lWYmRwaWg0SV9XLThhalJB?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "saudi_jazan_refinery_houthi_attack_2026-11-27",
-    "tags": [
-      "インフラ被害",
-      "代理勢力",
-      "エネルギー",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-77713",
-    "headline": {
-      "ja": "イラン大使館、クウェート攻撃を巡りヨーロッパを地域紛争に巻き込もうとする試みに警告",
-      "en": "Iran's embassy warns against efforts to draw Europe into regional crisis over Kuwait attack"
-    },
-    "summary": {
-      "ja": "イラン政府はクウェートの無人機攻撃への関与を重ねて否定し、イタリアを含むヨーロッパが地域紛争に引き込まれることへの警告を発表した。",
-      "en": "Iran's embassy in Rome rejected allegations of Iranian involvement in the Kuwait attack and warned against drawing Europe into the regional conflict."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-27T06:39:04+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86333718/Iran-s-Italy-embassy-warns-against-efforts-to-draw-Europe-into"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "kuwait_drone_strike_2026-11-26",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-77916",
-    "headline": {
-      "ja": "フーシ派攻撃、サウジアラビアの安全保障体制を試す",
-      "en": "Houthi attacks test Saudi Arabia's image of security"
-    },
-    "summary": {
-      "ja": "サウジアラビアでは継続するフーシ派からの攻撃にもかかわらず、市場やレストランが営業を続け、市民が政府の防御能力に信頼を示している。",
-      "en": "Despite ongoing Houthi attacks, markets and restaurants in Riyadh remain open and residents maintain trust in government security measures."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-11-27T06:04:51+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "saudi_houthi_conflict_2026-11-27",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-77665",
-    "headline": {
-      "ja": "ガザ：イスラエルのドローン攻撃でパレスチナ人6人死亡",
-      "en": "Gaza: 6 Palestinians killed in Israeli drone strikes"
-    },
-    "summary": {
-      "ja": "ガザ地区でイスラエル軍のドローン攻撃により、パレスチナ人6人が死亡し、市内で葬式が行われた。",
-      "en": "Six Palestinians were killed in Israeli drone strikes in Gaza City, with funerals held for the victims."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-11-27T04:52:30+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFpfR1RMcklYVk1jOU5NTXVhS25fbjlfRHhlZHRDcDFudzg5N1ljTFlWb0VjN05Xa21id1RZTFN5MGRlVUFKM1JvdWt4M2owM2I3UDlTbXlRV2huRG9Nd0lCcjVwV3V5b2hyVDBjdkowYlhOVS1CNF9xSXdIM2UxVUV6bkJJOUpnQjVicjV3TUEwZ3NLbUszSzBvQ0tDZG5NZHI2N1pZVWRzT04wUHZRQlFoUXhhOG8xMnc?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "gaza_israeli_drone_strike_2026-11-27",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-77261",
-    "headline": {
-      "ja": "ゼレンスキー大統領が大規模ロシア攻撃を警告、トランプ前大統領がプーチンに軍事行動中止を促す",
-      "en": "Zelenskyy warns of major Russian attack as Trump urges Putin to pull back"
-    },
-    "summary": {
-      "ja": "トランプ前大統領はプーチン大統領に対しヨーロッパでの軍事的攻撃を中止するよう促したと述べた。ゼレンスキー大統領は大規模なロシア攻撃の可能性を警告している。",
-      "en": "Trump urged Putin to pull back military aggression in Europe. Zelenskyy warned of a major Russian attack."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-27T02:14:25+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_russia_trump_diplomatic_engagement_2026_11_27",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-77088",
-    "headline": {
-      "ja": "ウクライナ、北朝鮮のロシアへのミサイル供給一時停止と発表",
-      "en": "Ukraine says North Korea temporarily halted missile shipments to Russia"
-    },
-    "summary": {
-      "ja": "ウクライナ軍情報機関は、北朝鮮がロシアへのミサイル供給を一時停止し、ロシア駐留拡大要求にも応じていないと発表した。",
-      "en": "Ukraine's military intelligence announced that North Korea temporarily halted missile shipments to Russia and is not responding to requests to expand military presence in Russia."
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 39.0339,
-    "lon": 125.7543,
-    "occurredAt": "2026-11-27T00:54:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/ukraine-north-korea-missiles/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "north_korea_russia_military_support_halt_2026_11_26",
-    "tags": [
-      "攻撃・ミサイル",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-77376",
-    "headline": {
-      "ja": "バングラデシュ前首相ハシナ氏の帰国計画、地域情勢を不安定化",
-      "en": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind"
-    },
-    "summary": {
-      "ja": "追放されたバングラデシュの前首相シェイク・ハシナ氏が12月の帰国を計画。ダッカ・デリ間の緊張を深め、地域の不安定化とインドを難しい立場に置く。",
-      "en": "Ousted Bangladesh Prime Minister Sheikh Hasina plans to return in December, deepening Dhaka-Delhi tensions and risking fresh regional unrest."
-    },
-    "category": "conflict",
-    "country": "バングラデシュ",
-    "lat": 23.7104,
-    "lon": 90.4074,
-    "occurredAt": "2026-11-27T00:47:43+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "bangladesh_sheikh_hasina_return_2026-12"
-  },
-  {
-    "id": "auto-77063",
-    "headline": {
-      "ja": "バンコク石油精製所で大規模爆発、9人が負傷",
-      "en": "Bangkok oil refinery explosion injures nine"
-    },
-    "summary": {
-      "ja": "タイのバンコク市内の石油精製所で大規模な爆発が発生し、9人が負傷した。",
-      "en": "A major explosion occurred at an oil refinery in Bangkok, injuring nine people."
-    },
-    "category": "disaster",
-    "country": "タイ",
-    "lat": 13.754,
-    "lon": 100.5014,
-    "occurredAt": "2026-11-26T22:49:45+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国際)",
-      "url": "https://news.yahoo.co.jp/pickup/6604135?source=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "bangkok_refinery_explosion_2026_11_26",
-    "tags": [
-      "インフラ被害",
-      "エネルギー"
-    ]
   }
 ]
