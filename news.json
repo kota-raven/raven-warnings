@@ -371,5 +371,47 @@
     },
     "reliability": "high",
     "severity": 4
+  },
+  {
+    "id": "2026-12-04-07",
+    "headline": {
+      "ja": "米11月雇用統計、雇用者数ほぼ横ばい(6000人減) 失業率は4.0%に改善",
+      "en": "US November jobs report: payrolls roughly flat (down 6,000), unemployment rate improves to 4.0%"
+    },
+    "summary": {
+      "ja": "事実:米労働省(BLS)は12月4日、11月分の雇用統計を発表した。非農業部門雇用者数は前月比約6000人減少とほぼ横ばいで、直近12か月平均の月間6万7000人増から大きく減速した。失業率は4.0%で、1年前(4.5%)から改善した。平均時給は前月比8セント増の38.10ドル(前年比+3.0%)。9月・10月分は合計7万8000人下方修正された。[信頼性: 高]",
+      "en": "Fact: The US Bureau of Labor Statistics released its November 2026 jobs report on Dec 4. Nonfarm payrolls fell by about 6,000, essentially flat, a sharp slowdown from the prior 12-month average gain of 67,000. The unemployment rate improved to 4.0% from 4.5% a year earlier. Average hourly earnings rose 8 cents to $38.10 (+3.0% y/y). September and October figures were revised down by a combined 78,000. [Reliability: High]"
+    },
+    "category": "economy",
+    "country": "米国",
+    "lat": 37.0902,
+    "lon": -95.7129,
+    "occurredAt": "2026-12-04T13:30:00+00:00",
+    "source": {
+      "name": "米労働省(BLS)",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-04-08",
+    "headline": {
+      "ja": "ベネズエラ野党指導者エドムンド・ゴンサレス氏、2年の国外退避から帰国",
+      "en": "Venezuelan opposition figure Edmundo González returns after two years in exile"
+    },
+    "summary": {
+      "ja": "事実:スペインに2年間退避していたベネズエラ野党指導者エドムンド・ゴンサレス氏が12月3日に帰国し、支持者から歓迎を受けた。暫定大統領デルシー・ロドリゲス氏は12月4日、「結束」を呼びかける声明を出し、年内に政治犯全員を解放するとの方針を改めて示した。マドゥロ前大統領は1月の米軍事作戦で拘束され、ニューヨークで薬物密売等の罪で裁判を待つ身となっている。推測:ただし人権団体は、恩赦の実施は不完全で政府の取締り体制の多くが残っているとも指摘している。[信頼性: 高]",
+      "en": "Fact: Venezuelan opposition figure Edmundo González, who had been in exile in Spain for two years, returned to Venezuela on Dec 3 to a welcome from supporters. Interim President Delcy Rodríguez called for unity on Dec 4 and reiterated that all political prisoners would be freed by year's end. Former President Nicolás Maduro has been jailed in New York since a US military operation captured him in January, awaiting trial on drug trafficking and narco-terrorism charges. Speculation: Rights groups say the pardons have been incomplete and much of the government's repressive apparatus remains in place. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "ベネズエラ",
+    "lat": 6.4238,
+    "lon": -66.5897,
+    "occurredAt": "2026-12-03T15:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+    },
+    "reliability": "high"
   }
 ]
