@@ -76,6 +76,102 @@
     "periodEnd": "2026-12-04T00:00:00Z"
   },
   {
+    "id": "2026-12-03-cn-000306",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "拉薩",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "対馬海峡を南西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37856/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-04T05:09:56+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-03T00:00:00Z"
+  },
+  {
+    "id": "2026-12-03-cn-000307",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "西寧",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "対馬海峡を南西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37856/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-04T05:09:56+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-03T00:00:00Z"
+  },
+  {
+    "id": "2026-12-03-cn-000308",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "塩城",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "対馬海峡を南西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37856/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-04T05:09:56+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-03T00:00:00Z"
+  },
+  {
+    "id": "2026-12-02-ru-000309",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "アルダー・ツィデンジャポフ",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "対馬海峡を通航し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37849/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-04T05:09:56+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-02T00:00:00Z"
+  },
+  {
     "id": "2026-12-01-fr-000304",
     "recordType": "individual",
     "country": "FR",
@@ -441,8 +537,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T13:13:00Z"
   },
   {
@@ -465,8 +561,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
   },
   {
@@ -489,8 +585,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
   },
   {
@@ -609,8 +705,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-30T02:00:00Z",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
   },
   {
@@ -1097,8 +1193,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-19T00:00:00Z"
   },
   {
@@ -1194,7 +1290,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-20T21:21:28.258292+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T00:00:00Z"
   },
   {
@@ -1218,7 +1314,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-21T21:21:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T00:00:00Z"
   },
   {
@@ -4182,7 +4278,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T09:00:00Z"
   },
   {
@@ -4206,7 +4302,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-21T21:21:50.593702+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T09:00:00Z"
   },
   {
@@ -4616,7 +4712,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比3.2倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-16T09:00:00Z"
   },
   {
@@ -5272,54 +5368,6 @@
     "anomalyLevel": "alert",
     "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-08T12:00:00Z"
-  },
-  {
-    "id": "2026-10-05-us-000004",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS George H.W. Bush",
-    "shipNumber": "CVN-77",
-    "shipType": "carrier",
-    "position": {
-      "area": "Phuket, Thailand",
-      "lat": 8.0,
-      "lon": 98.0,
-      "approximate": false
-    },
-    "activity": "ニミッツ級原子力空母、5ヶ月のCENTCOM展開後、タイ・プーケットで寄港。Operation Epic Fury作戦に参加",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/09/usni-news-western-pacific-pulse-oct-9-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-05T12:00:00Z"
-  },
-  {
-    "id": "2026-10-05-us-000005",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Delbert D. Black",
-    "shipNumber": "DDG-119",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Phuket, Thailand",
-      "lat": 8.0,
-      "lon": 98.0,
-      "approximate": false
-    },
-    "activity": "アーレイ・バーク級ディストロイヤー、George H.W. Bush打撃群に所属、タイ・プーケットで寄港",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/09/usni-news-western-pacific-pulse-oct-9-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-05T12:00:00Z"
   },
   {
     "id": "-au-000062",
