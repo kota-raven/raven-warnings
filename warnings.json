@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:03:28.866Z",
+  "generatedAt": "2026-12-05T23:08:00.187Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 206,
+  "count": 204,
   "warnings": [
     {
       "id": "NAVAREA11-260536",
@@ -234,6 +234,30 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
     },
     {
+      "id": "JAPANNW-264871",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "4871",
+      "title": "北太平洋東部、海底線作業",
+      "publishedAt": "2026-12-06T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-4871   発表日時:2026年12月06日 08時\r\n\n\r\n★ 北太平洋東部、\r\r\nM/V GRACEによる海底線作業、12月20日0001Zまで、\r\r\n36-25.65N 130-29.00W 34-42.70N 133-46.70W\r\r\nを結ぶ線上付近。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264871&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-264870",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "その他",
+      "number": "4870",
+      "title": "北太平洋東部、ロケット打上げ終了",
+      "publishedAt": "2026-12-06T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-4870   発表日時:2026年12月06日 08時\r\n\n\r\n★ 北太平洋東部、\r\r\nロケット打上げ終了。\r\r\n(4768削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264870&LANG=JP"
+    },
+    {
       "id": "JAPANNW-264869",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -364,30 +388,6 @@
       "geometry": null,
       "rawText": "番号:26-4867   発表日時:2026年12月05日 20時\r\n\n\r\n★ 北太平洋及び南太平洋、\r\r\n宇宙ゴミ落下終了。\r\r\n(4790削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264867&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264866",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "4866",
-      "title": "オーストラリア北西岸、水中作業終了",
-      "publishedAt": "2026-12-05T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-4866   発表日時:2026年12月05日 20時\r\n\n\r\n★ オーストラリア北西岸、\r\r\nVESSEL VE CONSTRUCTORによる水中作業終了。\r\r\n(3145削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264866&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264865",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "航路標識",
-      "number": "4865",
-      "title": "オーストラリア東岸、灯台復旧",
-      "publishedAt": "2026-12-05T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-4865   発表日時:2026年12月05日 20時\r\n\n\r\n★ オーストラリア東岸、 \r\r\nSANDY CAPE灯台復旧。\r\r\n(4754削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264865&LANG=JP"
     },
     {
       "id": "JAPANNW-264864",
@@ -578,18 +578,6 @@
       "geometry": null,
       "rawText": "番号:26-4855   発表日時:2026年12月05日 08時\r\n\n\r\n★ オーストラリア北西岸、\r\r\nM/V SKANDI SINGAPOREによる水中作業、当分の間、\r\r\n19-48.50S 114-36.30E。\r\r\n(4638削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264855&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264854",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "4854",
-      "title": "オーストラリア南岸、宇宙ゴミ落下終了",
-      "publishedAt": "2026-12-05T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-4854   発表日時:2026年12月05日 08時\r\n\n\r\n★ オーストラリア南岸、\r\r\n宇宙ゴミ落下終了。\r\r\n(4780削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264854&LANG=JP"
     },
     {
       "id": "JAPANNW-264853",
@@ -1862,130 +1850,6 @@
       },
       "rawText": "番号:26-4774   発表日時:2026年11月29日 20時\r\n\n\r\n八丈島南東、\r\r\nロケット射撃、12月6日(予備4日、5日)0600-1700、\r\r\n31-14-14N 144-26-48Eを中心とする半径25海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264774&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264768",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "4768",
-      "title": "北太平洋東部、ロケット打上げ",
-      "publishedAt": "2026-11-28T20:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            -120.63333333333334,
-            34.666666666666664
-          ],
-          [
-            -120.3,
-            34.516666666666666
-          ],
-          [
-            -120.1,
-            34.2
-          ],
-          [
-            -119.63333333333334,
-            33.25
-          ],
-          [
-            -119.3,
-            32.5
-          ],
-          [
-            -119.13333333333334,
-            32.083333333333336
-          ],
-          [
-            -119.15,
-            32.083333333333336
-          ],
-          [
-            -120.56666666666666,
-            34.31666666666667
-          ],
-          [
-            -120.61666666666666,
-            34.45
-          ],
-          [
-            -120.65,
-            34.6
-          ],
-          [
-            -118.78333333333333,
-            31.383333333333333
-          ],
-          [
-            -118.25,
-            30.766666666666666
-          ],
-          [
-            -117.65,
-            29.8
-          ],
-          [
-            -117.9,
-            29.866666666666667
-          ],
-          [
-            -118.2,
-            29.583333333333332
-          ],
-          [
-            -118.51666666666667,
-            30.433333333333334
-          ],
-          [
-            -117.9,
-            29.866666666666667
-          ],
-          [
-            -117.65,
-            29.8
-          ],
-          [
-            -117.26666666666667,
-            29.6
-          ],
-          [
-            -117.31666666666666,
-            28.833333333333332
-          ],
-          [
-            -117.31666666666666,
-            28.25
-          ],
-          [
-            -117.35,
-            28.266666666666666
-          ],
-          [
-            -117.81666666666666,
-            28.833333333333332
-          ],
-          [
-            -117.98333333333333,
-            29.033333333333335
-          ],
-          [
-            -118.03333333333333,
-            29.25
-          ],
-          [
-            -118.13333333333334,
-            29.4
-          ],
-          [
-            -118.2,
-            29.583333333333332
-          ]
-        ]
-      },
-      "rawText": "番号:26-4768   発表日時:2026年11月28日 20時\r\n\n\r\n★ 北太平洋東部、\r\r\nロケット打上げ、\r\r\n(1)12月2日2030Z-2353Z(予備3日2016Z-2339Z、\r\r\n   4日2002Z-2325Z、5日1948Z-2311Z、\r\r\n   6日1934Z-2257Z、7日1920Z-2243Z、\r\r\n   8日1906Z-2229Z)、\r\r\n   34-40N 120-38W 34-31N 120-18W\r\r\n   34-12N 120-06W 33-15N 119-38W\r\r\n   32-30N 119-18W 32-05N 119-08W\r\r\n   32-05N 119-09W 34-19N 120-34W\r\r\n   34-27N 120-37W 34-36N 120-39W、\r\r\n(2)12月2日2030Z-2354Z(予備3日2016Z-2340Z、\r\r\n   4日2002Z-2326Z、5日1948Z-2312Z、\r\r\n   6日1934Z-2258Z、7日1920Z-2244Z、\r\r\n   8日1906Z-2230Z)、  \r\r\n   31-23N 118-47W 30-46N 118-15W\r\r\n   29-48N 117-39W 29-52N 117-54W\r\r\n   29-35N 118-12W 30-26N 118-31W、\r\r\n(3)12月2日2030Z-翌日0013Z(予備3日2016Z-2359Z、\r\r\n   4日2002Z-2345Z、5日1948Z-2331Z、\r\r\n   6日1934Z-2317Z、7日1920Z-2303Z、\r\r\n   8日1906Z-2249Z)、\r\r\n   29-52N 117-54W 29-48N 117-39W\r\r\n   29-36N 117-16W 28-50N 117-19W\r\r\n   28-15N 117-19W 28-16N 117-21W\r\r\n   28-50N 117-49W 29-02N 117-59W\r\r\n   29-15N 118-02W 29-24N 118-08W\r\r\n   29-35N 118-12W、\r\r\nで囲まれる各海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264768&LANG=JP"
     },
     {
       "id": "JAPANNW-264762",
