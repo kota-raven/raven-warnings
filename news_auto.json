@@ -1,5 +1,84 @@
 [
   {
+    "id": "auto-90657",
+    "headline": {
+      "ja": "ロシア政府、モスクワへのドローン攻撃を撃退と発表",
+      "en": "Russia reports air defense thwarts drone attack on Moscow"
+    },
+    "summary": {
+      "ja": "ロシア政府はモスクワに対するドローン攻撃を防空システムで撃退したと発表した。",
+      "en": "Russian authorities announced that air defense systems thwarted a drone attack on Moscow."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-05T16:19:50+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6U3hVcGpheXpYa2I0TVYyMWhYRm1yWEtlZVNneFdtcVVJX3I0N1N3WlJEek5jVFR6Q3Y4a2lCWFMxcnowZWxv0gFMQVVfeXFMT2ZrQjdSY0dPWkwtRDl6TlFLVnpBLXQ1ODVsYmtsZE81NE10dk5NNG85WkJwUGRXNVctMkhhVEItTkVxTGc0MDhLV0NjZg?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_moscow_drone_attack_2026-12-05",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-90323",
+    "headline": {
+      "ja": "サウジ連合、フーシ派のドローン・ミサイル攻撃に対応",
+      "en": "Saudi-led coalition reports Houthi attacks"
+    },
+    "summary": {
+      "ja": "イエメンのフーシ派がサウジ主導の連合軍に対してドローンとミサイルで攻撃を実施。サナアの燃料施設を標的にした。",
+      "en": "Yemen's Houthis launched drone and missile attacks against Saudi-led coalition forces, targeting fuel facilities in Sanaa."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.3545,
+    "lon": 44.2065,
+    "occurredAt": "2026-12-05T15:54:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcFhGYkVnZkxSd3plYWJucW5HT0xKRjVILWVlTzNuZHA2SVRHRWhaamt5ZURvbWhMUkVkRGlJck9RLUtIYlVFbkFUbWRpY0F3OXNCWFowZkRlN29Bcnc3Z3hhNkZ5eW5VOEhiMENCc283cFJvZWgtZmZZbGQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_houthi_saudi_coalition_attack_2026-12-05",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-90699",
+    "headline": {
+      "ja": "英国推計、ロシア兵60万人超が死亡か",
+      "en": "UK estimates Russian casualties exceed 600,000"
+    },
+    "summary": {
+      "ja": "英国はウクライナ侵攻でのロシア軍の死傷者が60万人を超えたと推計。東側への大規模な人的損失を示唆している。",
+      "en": "UK estimates Russian military casualties in Ukraine invasion exceed 600,000, indicating massive human losses."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-05T14:09:34+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(主要)",
+      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_russia_war_casualties_2026-12",
+    "severity": 4
+  },
+  {
     "id": "auto-90153",
     "headline": {
       "ja": "サウジ有志連合、ファラサン島の発電所へのフーシ派攻撃を撃退",
@@ -49,6 +128,32 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "pakistan_balochistan_mining_facility_attack_2026-12-05",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-90544",
+    "headline": {
+      "ja": "フーシ派、サウジ南部への攻撃を実施",
+      "en": "Houthis launch attacks on Saudi southern region"
+    },
+    "summary": {
+      "ja": "イエメンのフーシ派がサウジアラビア南部のファラサン地方とその周辺地域に対してミサイルとドローンによる攻撃を実施した。",
+      "en": "Houthis conducted missile and drone attacks against Saudi Arabia's southern Farasan region."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 16.7022,
+    "lon": 42.1183,
+    "occurredAt": "2026-12-05T11:38:31+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdXVFBhbmFOZU40LWVheFVpZWRvUmc0dDZrazhfS2hQUHlkY0l4UXdXNkttVk9JX3NTWmRmWGVqSHBFQzZNcEF1R0Q4UjdwNktyVFVVSl9aaFJDVFhHN3BuUWZGcXR6NGNvaGJuV041NHpKczFLRjZhdktLYUhuYmVLdjR4aEh5OFF4cEM3bDlkcVZfSkdBVEhTT0RrS0VVT0gtOWJTNjZlc2FwbjJYREUzaTFadzA1VXVOblhiTQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_houthi_saudi_farasan_attack_2026-12-05",
     "tags": [
       "攻撃・その他"
     ]
@@ -105,6 +210,32 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "iran_hormuz_us_unmanned_vessel_capture_2026-12-05",
+    "tags": [
+      "要衝海域"
+    ]
+  },
+  {
+    "id": "auto-90537",
+    "headline": {
+      "ja": "イラン政府、ホルムズ海峡で米国のドローン船を拿捕と主張",
+      "en": "Iran claims seizure of US unmanned vessel in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イラン政府は、ホルムズ海峡で米国の無人艦艇を捕獲したと発表した。",
+      "en": "Iran announced the seizure of a US unmanned vessel in the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-05T08:35:11+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQThiWEdYZGNSaUVhcXl0WV9GT003Z0I3MFVUN3NmQ0htQVFKUndSTlV6d0FWLTNzaEgxTU9SZnZFUENxcHFyR05LMFlWR3JQZ3lwaHZ3RjVud1BFLWdlaU9qOGJHQm9nWTVoaXduQktzTEp1cUtOQ3VURVYtcFFrakd5cEV1OEIxR2VpVmoyZmIwdUJsT2o4MGFKc21iSWRrZUNv?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_us_strait_hormuz_incident_2026-12-05",
     "tags": [
       "要衝海域"
     ]
@@ -2636,84 +2767,5 @@
     "tags": [
       "攻撃・その他"
     ]
-  },
-  {
-    "id": "auto-79873",
-    "headline": {
-      "ja": "イラン軍がホルムズ海峡上空で無人機を撃墜と発表",
-      "en": "Iranian army says it shot down enemy reconnaissance drone over Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン軍は、ホルムズ海峡上空で敵国の偵察無人機を撃墜したと発表した。",
-      "en": "Iran's military announced it shot down an enemy reconnaissance drone over the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-28T19:19:35+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWQwYnBpMFRkWHdxWERTb2kySEhwaXQtMU9BYVIyQzlnMjd3MVI3X3JJclVyMlZ5MUE5REpzR2RRdUszTVRKZmIwWWo0MVNQMHVSQ3pZVG1PcGE3d2gyZWdlNi1BR19NUjRMMDdmWDdvbXU1SENrcm9CN2F1SmdzdDdNRy01eDBSbGNVa2JNeE14UmxBVnpxN2IzV0NGWEN0YzRZT1VRdng3WXpockp6ckNwem9pM0x6dGRWS2x3Uk1xQQ?oc=5"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_hormuz_drone_shootdown_2026-11-28",
-    "pushScore": 7,
-    "tags": [
-      "攻撃・ミサイル",
-      "要衝海域",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-79760",
-    "headline": {
-      "ja": "ロシア・ウクライナがエネルギーインフラを攻撃、10人が被害",
-      "en": "Russia and Ukraine strike energy infrastructure, as attacks kill 10"
-    },
-    "summary": {
-      "ja": "ロシア・ウクライナ両国は、継続的かつ多様な形態の攻撃を展開しており、エネルギーインフラ攻撃により10人が殺害された。",
-      "en": "Russia and Ukraine have escalated attacks, including strikes on energy infrastructure resulting in 10 deaths."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-11-28T18:06:10+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_ukraine_energy_infrastructure_2026-11-28",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-79565",
-    "headline": {
-      "ja": "中国軍がイエメンで軍事活動を展開",
-      "en": "Chinese military activity reported in Yemen"
-    },
-    "summary": {
-      "ja": "親ロシア系テレグラムチャネル「rybar」のアカウントで、中国軍がイエメン砂漠で軍事活動を開始したという報道があった。",
-      "en": "Telegram channel 'rybar' reported Chinese military activity in Yemen's desert region."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-11-28T17:36:20+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85003"
-    },
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "yemen_chinese_military_activity_2026-11-28",
-    "pushScore": 6
   }
 ]
