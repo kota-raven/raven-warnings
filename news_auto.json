@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-90153",
+    "headline": {
+      "ja": "サウジ有志連合、ファラサン島の発電所へのフーシ派攻撃を撃退",
+      "en": "Saudi Coalition Thwarts Houthi Attack on Farasan Island Power Plant"
+    },
+    "summary": {
+      "ja": "サウジアラビア主導の有志連合が、イエメンのフーシ派によるファラサン島の発電所への攻撃を撃退したと発表した。",
+      "en": "Saudi-led coalition announced it thwarted an attack on a power plant on Farasan Island by Houthi militia from Yemen."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-05T12:31:41+00:00",
+    "source": {
+      "name": "サウジアラビア 国営SPA通信(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yVHROd3RJYTg0VlNTVlU1QnlSdWxWZnR2eEJpYTBIVUV3VTlHMmhJM2NRR0RMbDlIZHBqTWdMbE1VMnNzbXZtV0J3?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "saudi_farasan_island_houthi_attack_2026-12-05",
+    "pushScore": 7,
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-89043",
     "headline": {
       "ja": "パキスタンの鉱山施設が襲撃される：5人死亡、外国人が人質に",
@@ -195,6 +223,29 @@
     ]
   },
   {
+    "id": "auto-89722",
+    "headline": {
+      "ja": "EUがロシアに対する新規制裁を発表",
+      "en": "EU Announces New Sanctions Against Russia"
+    },
+    "summary": {
+      "ja": "欧州連合（EU）がロシアのウクライナへの継続的な攻撃に対応するため、新たな制裁を発表した。",
+      "en": "The European Union announced new sanctions against Russia in response to its continued attacks on Ukraine."
+    },
+    "category": "economy",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-04T23:09:34+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVy1YekpDemc1clVPTk1pZVl0ODQ4bmVRaWlvWWxQUnN4UkUxUlhhTzNoS1VOX2Vad0hSUGxkejRnTTh0LWs2bXAwc0p0bHVZMjJMck9xLWdrUVY1ajRZcVlRM3JDV3NiVDVLbkRqaUpYd2tlWUExXzUtRXNzb0tQVi00QzNZR2ZEY1VLQjZvS3FmSk9BVDY3dkhlMjhZdHI3QWQ2ZktwbHhNajBKeFFkRmtzVFYwWk1mLWlfMTdCYUFsNUg5?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "eu_russia_sanctions_ukraine_2026-12-04"
+  },
+  {
     "id": "auto-89270",
     "headline": {
       "ja": "ウクライナ首都キーウへの弾道ミサイル攻撃：少なくとも1人死亡",
@@ -248,6 +299,33 @@
     "severity": 4,
     "tags": [
       "核"
+    ]
+  },
+  {
+    "id": "auto-89974",
+    "headline": {
+      "ja": "リトアニア、ロシア国境強化の軍事活動を停止",
+      "en": "Lithuania Suspends Army Mission to Reinforce Russian Border"
+    },
+    "summary": {
+      "ja": "リトアニアの大統領が、ロシア国境強化のための軍事活動の一時停止を発表した。",
+      "en": "Lithuanian president announced suspension of military mission to reinforce the border with Russia."
+    },
+    "category": "conflict",
+    "country": "リトアニア",
+    "lat": 54.6892,
+    "lon": 25.2798,
+    "occurredAt": "2026-12-04T16:15:30+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UUlk0a1pwRS1fQzBrVzNzZkhpS0taU1VmWGFkRVQ5dnJCME1md2VoeTl2aVZzZzZQVEVmcmNJbnN3a0Zu0gFKQVVfeXFMTVBqbllOVmZ4VUpTajRwOXR4LXNWYzdEUmRib1c5cXgxTXRvNS16aDlsQnFESHdHaUdNV1RDdUVsTjh5QS0xbEwydWc?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "lithuania_border_military_suspension_2026-12-04",
+    "pushScore": 5,
+    "tags": [
+      "部隊集結"
     ]
   },
   {
@@ -2637,59 +2715,5 @@
     "auto": true,
     "eventKey": "yemen_chinese_military_activity_2026-11-28",
     "pushScore": 6
-  },
-  {
-    "id": "auto-79748",
-    "headline": {
-      "ja": "ミャンマー軍が結婚式会場と学校を空爆、多数の民間人が被害",
-      "en": "Dozens killed in Myanmar military strikes on wedding venue and school"
-    },
-    "summary": {
-      "ja": "ミャンマー軍政による空爆で、結婚式会場と学校が攻撃され、多数の民間人が殺害された。",
-      "en": "Myanmar's military government conducted air strikes on a wedding venue and school, killing dozens of civilians."
-    },
-    "category": "conflict",
-    "country": "ミャンマー",
-    "lat": 19.745,
-    "lon": 96.1297,
-    "occurredAt": "2026-11-28T16:53:20+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "myanmar_military_airstrike_2026-11-28",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
-  },
-  {
-    "id": "auto-79794",
-    "headline": {
-      "ja": "ロシア・カムチャツカで6.7地震が発生",
-      "en": "6.7-magnitude quake hits Russia's Kamchatka region"
-    },
-    "summary": {
-      "ja": "ロシア・カムチャツカ半島でUSGS報告による6.7の地震が発生した。",
-      "en": "A 6.7-magnitude earthquake struck Russia's Kamchatka region according to USGS report."
-    },
-    "category": "disaster",
-    "country": "ロシア",
-    "lat": 53.2441,
-    "lon": 158.6522,
-    "occurredAt": "2026-11-28T13:44:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDJvV1VZMUsxbTJFMEk0eU51WXlMLWNYT3FsQzI3MzdGWUdWMHZlUjJGYk1WNE85Q2Q0MkxCMWFXYzVibS1iRFVJYmZ3ZE1PNDFGUHJBRlpWR21HN0dJY1VWZld3QnZuSVVfMFgzZkdlRUZfTUpmSS1tU1I5cUpOZHZkT2g2dw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_kamchatka_earthquake_2026-11-28",
-    "pushScore": 5,
-    "tags": [
-      "地震"
-    ]
   }
 ]
