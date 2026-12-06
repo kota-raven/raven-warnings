@@ -1,5 +1,58 @@
 [
   {
+    "id": "auto-91506",
+    "headline": {
+      "ja": "ガザの民間建物へのイスラエル空爆で7人が殺害",
+      "en": "7 killed in Israeli airstrike on residential building in Gaza"
+    },
+    "summary": {
+      "ja": "イスラエルによるガザの民間建物への空爆で、7人が殺害された。",
+      "en": "Seven people were killed in an Israeli airstrike on a residential building in Gaza."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-06T11:04:19+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2FzMHM3QTA1ay02NzlUUUNoY2VYZkZSelU2a0F4VjYtY3BsVmd5LU5BcmZtSkFwaWg3dVJNNF9ja19yQXo5YWs4cnJBLS0xcHNORnpOV3JiaWVQTHNqT05yOUVTOEdTUjlNd1Nlc2RFU1JIaks1blJ5MzVjUEwta2lITHRCT0x3cEZZaFRBYzhpUzU3MHRNbjFOSmZfN0pmOXc?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "gaza_israel_airstrike_2026-12-06",
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-91505",
+    "headline": {
+      "ja": "ホルムズ海峡でタンカーが機雷に接触し火災、イランが報告",
+      "en": "Tanker catches fire after hitting sea mine in Hormuz, Iran says"
+    },
+    "summary": {
+      "ja": "イランによると、ホルムズ海峡でタンカーが機雷に接触して火災が発生した。",
+      "en": "Iran reported that a tanker caught fire after hitting a sea mine in the Hormuz Strait."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-06T10:39:18+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZk9PcUIyb3BENFptdFhoN1EtYnAzUFpKcC1rQkpHSlg2cU5pOWhnbzNfbmhBQjhyZHQ1enRGNWFyREhERXJ0eWlHOUM4TzVpM2pzTVN1ZFB6NDYxTWljYmlvaFp6V3l4eU1BVkNDR3dvTUFyemJMMU80TkVXRnRrcUxwdkNCRk5maHE2VE5TOU9uemhQMTFlamJKNV9oMDdlc2lScnZuS01jR2M?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "hormuz_strait_tanker_mine_incident_2026-12-06",
+    "tags": [
+      "要衝海域"
+    ]
+  },
+  {
     "id": "auto-91233",
     "headline": {
       "ja": "ハマス軍事部門指導者ナフィズ・サビフがガザで殺害される",
@@ -21,6 +74,33 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_gaza_hamas_sabih_killed_2026-12-06",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-91166",
+    "headline": {
+      "ja": "ナイジェリアでテロ攻撃、60人が殺害",
+      "en": "Terrorist attacks kill 60 in Nigeria"
+    },
+    "summary": {
+      "ja": "ナイジェリアでテロ攻撃が発生し、60人が殺害された。",
+      "en": "Terrorist attacks in Nigeria killed 60 people."
+    },
+    "category": "conflict",
+    "country": "ナイジェリア",
+    "lat": 9.0579,
+    "lon": 7.4951,
+    "occurredAt": "2026-12-05T21:55:52+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKYW1CNU01T0FJYkpwRzlYVkNuRU9HaTJKSHYxNl9nNThJY2czdWY5Q1BRS0Z0Njh4c19qbkN1OTJpclV30gFKQVVfeXFMT2pDeGlVT0lINlVFaDRuanNsTDdLQUI1cmJ4c3FyU3dLa18yNHgxTDFxbU13cEZmb3p0M3FUSDgzT1VZNHNuSVg5S1E?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "nigeria_terrorist_attack_2026-12-05",
+    "severity": 4,
     "tags": [
       "攻撃・その他"
     ]
@@ -185,6 +265,29 @@
     "tags": [
       "攻撃・その他"
     ]
+  },
+  {
+    "id": "auto-91427",
+    "headline": {
+      "ja": "インド東部での違法酒類中毒事件、死者37人に",
+      "en": "Death toll from suspected illicit liquor poisoning in E. India rises to 37"
+    },
+    "summary": {
+      "ja": "インド東部で違法な酒類による中毒事件が発生し、死者は37人となった。",
+      "en": "A poisoning incident from illicit liquor in eastern India resulted in 37 deaths."
+    },
+    "category": "disaster",
+    "country": "インド",
+    "lat": 28.6214,
+    "lon": 77.2148,
+    "occurredAt": "2026-12-05T11:43:15+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbC0wSl83OERnam5BcVFTZWo1ejJfNUtDMkJoRmNoMVFBNmNzQ2xFZ3dBbUYzbzBxa3RrakJHdWxGSWthTzlGU09GUTZoZkJXUVJiRV9ZbXc0X0pNOUMtM0xDSlREYmN5SDZ1SHlvaDQwMFBNeERTdGNqcDgxTGZTRHlMdEV6V0xoZVFVeA?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "india_illicit_liquor_poisoning_2026-12-05"
   },
   {
     "id": "auto-90544",
@@ -2737,58 +2840,6 @@
     "eventKey": "iran_naval_blockade_military_response_2026-11-29",
     "tags": [
       "空海封鎖"
-    ]
-  },
-  {
-    "id": "auto-80626",
-    "headline": {
-      "ja": "サウジ連合軍、フーシ派テロ攻撃への軍事対応を実施",
-      "en": "Saudi-led coalition launches military response to Houthi attacks"
-    },
-    "summary": {
-      "ja": "サウジアラビアが主導する連合軍がフーシ派のテロ攻撃に対する軍事対応を実施したと発表した。",
-      "en": "Saudi-led coalition announced it has launched military response against Houthi terrorist attacks on civilians."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-11-29T10:31:40+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHpjLTBUeXI1Z1VoTnVObEZwVElHbVY0aElrTDBESjNDbUtoRU1IY1ItRFctQWh4UDVTU0hERldEZkZVMFlrY0lyb2tMeUZqMF9DX1ZHcTJMdTJIRzY1VHgwMnJubERqTzBWLU5DV2psMUNJcWZXV09zTU53cE5KcndHT0dSWnFDdVN6TU43R3pBSWFIa3NDREtpWnp2YUpKUEpLaEtMbmFNeXgtWXlDalMweTJzbHB0Um5EWGhobGVnSXRPWEh3em9n?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "saudi_houthi_military_response_2026-11-29",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-80564",
-    "headline": {
-      "ja": "パキスタン軍、フーシ派対策でサウジアラビアに派遣",
-      "en": "Pakistan sends troops to Saudi Arabia to boost defenses against Houthis"
-    },
-    "summary": {
-      "ja": "パキスタンがフーシ派からの脅威に対するサウジアラビアの防御強化のため軍隊を派遣した。パキスタン国防相がサウジアラビア大使立ち会いの下、送別式が行われた。",
-      "en": "Pakistan deployed troops to Saudi Arabia to strengthen defense against Houthis. Send-off ceremony held with Pakistan defense minister and Saudi ambassador in attendance."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-11-29T10:19:27+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "pakistan_saudi_military_deployment_2026-11-29",
-    "tags": [
-      "軍事支援"
     ]
   }
 ]
