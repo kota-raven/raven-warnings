@@ -50,6 +50,30 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-06-us-000318",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Wally Shiller",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "インド・チェンナイ近郊",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米海軍の貨物弾薬補給艦ウォリー・シラーがインドのカトゥパリ造船所での整備を完了し出港",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37855/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-06T21:21:33.999228+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-06T00:00:00Z"
+  },
+  {
     "id": "2026-12-05-cn-000310",
     "recordType": "individual",
     "country": "CN",
@@ -172,6 +196,30 @@
     "count": 1,
     "periodStart": "2026-11-26T00:00:00Z",
     "periodEnd": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "2026-12-04-ru-000319",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Aldar Tsidzhiyev",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "尖閣諸島の接続水域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ロシア海軍フリゲート『アルダー・ツィデンジャポフ』が尖閣諸島の接続水域で艦載ヘリコプターを発艦。日本空自戦闘機が緊急発進した",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37930/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-06T21:21:33.999228+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-04T00:00:00Z"
   },
   {
     "id": "2026-12-04-us-000313",
