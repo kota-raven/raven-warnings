@@ -22,24 +22,24 @@
     "reliability": "medium"
   },
   {
-    "id": "2026-12-04-04",
+    "id": "2026-12-06-04",
     "headline": {
-      "ja": "サウジ主導連合、リヤド方面へのフーシ派巡航ミサイルを撃墜(前日の負傷事案に続く攻撃)",
-      "en": "Saudi-led coalition intercepts Houthi cruise missile toward Riyadh, a day after debris injuries"
+      "ja": "ウクライナ軍、ロシア最大級の爆薬工場とGRAU弾薬庫を攻撃(ニジニ・ノヴゴロド州ドゼルジンスク)",
+      "en": "Ukraine strikes one of Russia's largest explosives plants and a GRAU arsenal in Dzerzhinsk, Nizhny Novgorod region"
     },
     "summary": {
-      "ja": "事実:12月4日、サウジ主導連合はフーシ派が発射した巡航ミサイル1発をリヤド方面上空で迎撃したと発表した。前日(12月3日)の迎撃では残骸落下で4人が負傷したが、今回は人的被害の報告はないという。[信頼性: 高]",
-      "en": "Fact: On Dec 4, the Saudi-led coalition said it intercepted a Houthi-launched cruise missile over the Riyadh region. This follows a Dec 3 interception whose debris injured four people; no casualties have been reported from today's interception. [Reliability: High]"
+      "ja": "事実:ウクライナ軍参謀本部は、ロシア・ニジニ・ノヴゴロド州ドゼルジンスクにあるスヴェルドロフ爆薬工場(イスカンデル・キンジャル・ジルコン等のミサイルや砲弾・航空爆弾向け爆薬を生産するロシア最大級の爆薬メーカーとされる)と、近郊ユガネツの第53GRAU弾薬庫を12月4日未明に攻撃したと発表したという。OSINT筋(ASTRA)も両地点での爆発・火災を報じたという。推測:工場への被害の具体的規模は本収集時点で独立した検証に至っておらず、ロシア側の公式な損害発表はないという。[信頼性: 高](攻撃の実行自体はウクライナ軍参謀本部が公式発表し、複数の独立OSINT筋・国際メディアが整合的に報じている。被害規模は未検証)",
+      "en": "Fact: Ukraine's General Staff said its forces struck the Sverdlov explosives plant in Dzerzhinsk, Nizhny Novgorod region — described as one of Russia's largest explosives producers, supplying material for Iskander, Kinzhal and Zircon missiles as well as shells and aerial bombs — along with the 53rd GRAU arsenal in nearby Yuganets, in an overnight attack on Dec 4. OSINT monitor ASTRA also reported explosions and fires at both sites. Speculation: the extent of damage has not been independently verified as of this collection, and Russian authorities have issued no official damage assessment. [Reliability: High] (the strike itself is officially confirmed by Ukraine's General Staff and consistently reported by multiple independent OSINT sources and international media; damage extent remains unverified)"
     },
     "category": "conflict",
-    "country": "サウジアラビア",
-    "region": "リヤド",
-    "lat": 24.7136,
-    "lon": 46.6753,
-    "occurredAt": "2026-12-04T04:00:00+00:00",
+    "country": "ロシア",
+    "region": "ドゼルジンスク(ニジニ・ノヴゴロド州)",
+    "lat": 56.2425,
+    "lon": 43.4573,
+    "occurredAt": "2026-12-04T00:00:00+00:00",
     "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+      "name": "Kyiv Independent / Newsweek",
+      "url": "https://kyivindependent.com/ukraine-strikes-russian-plant-producing-iskander-missile-parts-military-says/"
     },
     "reliability": "high"
   },
@@ -67,6 +67,28 @@
     "severity": 4
   },
   {
+    "id": "2026-12-04-04",
+    "headline": {
+      "ja": "サウジ主導連合、リヤド方面へのフーシ派巡航ミサイルを撃墜(前日の負傷事案に続く攻撃)",
+      "en": "Saudi-led coalition intercepts Houthi cruise missile toward Riyadh, a day after debris injuries"
+    },
+    "summary": {
+      "ja": "事実:12月4日、サウジ主導連合はフーシ派が発射した巡航ミサイル1発をリヤド方面上空で迎撃したと発表した。前日(12月3日)の迎撃では残骸落下で4人が負傷したが、今回は人的被害の報告はないという。[信頼性: 高]",
+      "en": "Fact: On Dec 4, the Saudi-led coalition said it intercepted a Houthi-launched cruise missile over the Riyadh region. This follows a Dec 3 interception whose debris injured four people; no casualties have been reported from today's interception. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "region": "リヤド",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "occurredAt": "2026-12-04T04:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+    },
+    "reliability": "high"
+  },
+  {
     "id": "2026-12-04-07",
     "headline": {
       "ja": "米11月雇用統計、雇用者数ほぼ横ばい(6000人減) 失業率は4.0%に改善",
@@ -84,27 +106,6 @@
     "source": {
       "name": "米労働省(BLS)",
       "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-04-08",
-    "headline": {
-      "ja": "ベネズエラ野党指導者エドムンド・ゴンサレス氏、2年の国外退避から帰国",
-      "en": "Venezuelan opposition figure Edmundo González returns after two years in exile"
-    },
-    "summary": {
-      "ja": "事実:スペインに2年間退避していたベネズエラ野党指導者エドムンド・ゴンサレス氏が12月3日に帰国し、支持者から歓迎を受けた。暫定大統領デルシー・ロドリゲス氏は12月4日、「結束」を呼びかける声明を出し、年内に政治犯全員を解放するとの方針を改めて示した。マドゥロ前大統領は1月の米軍事作戦で拘束され、ニューヨークで薬物密売等の罪で裁判を待つ身となっている。推測:ただし人権団体は、恩赦の実施は不完全で政府の取締り体制の多くが残っているとも指摘している。[信頼性: 高]",
-      "en": "Fact: Venezuelan opposition figure Edmundo González, who had been in exile in Spain for two years, returned to Venezuela on Dec 3 to a welcome from supporters. Interim President Delcy Rodríguez called for unity on Dec 4 and reiterated that all political prisoners would be freed by year's end. Former President Nicolás Maduro has been jailed in New York since a US military operation captured him in January, awaiting trial on drug trafficking and narco-terrorism charges. Speculation: Rights groups say the pardons have been incomplete and much of the government's repressive apparatus remains in place. [Reliability: High]"
-    },
-    "category": "conflict",
-    "country": "ベネズエラ",
-    "lat": 6.4238,
-    "lon": -66.5897,
-    "occurredAt": "2026-12-03T15:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
     },
     "reliability": "high"
   },
@@ -154,50 +155,6 @@
     "severity": 3
   },
   {
-    "id": "2026-12-06-03",
-    "headline": {
-      "ja": "ロシア・サロフの核兵器研究センターで爆発、作業員5人死亡 当局は放射能漏れなしと発表",
-      "en": "Blast at Russia's Sarov nuclear weapons research centre kills 5 workers; officials say no radiation leak"
-    },
-    "summary": {
-      "ja": "事実:ロシア核兵器研究の中心地であるサロフ(ニジニ・ノヴゴロド州)の全ロシア実験物理学研究所で、通常弾薬を製造する施設内で火薬が自然発火・爆発し、従業員5人が死亡したと同センター及び非常事態当局が発表したという。同センターは放射能漏れはなく、周辺住民への脅威はないとし、ロスアトムも研究所は通常通り稼働しているとしているという。推測:ウクライナ軍は事故発生の翌日、同じニジニ・ノヴゴロド州内のドゼルジンスクにある爆発物工場を攻撃したと発表したが、サロフの事故を標的にしたとは主張していない。ロシア側もサロフの事故とウクライナによる攻撃との関連は示していない。[信頼性: 高](複数の国際通信社・主要メディアがロシア当局・同センターの公式発表を基に報じており、事実関係は一致している)",
-      "en": "Fact: Russia's All-Russian Scientific Research Institute of Experimental Physics in Sarov, Nizhny Novgorod region — the country's main nuclear weapons research hub — said a powder charge spontaneously detonated at a facility producing conventional munitions, killing 5 employees. The centre said no radiation was released and there was no threat to nearby residents; Rosatom said the institute continues to operate normally. Speculation: Ukraine's military said it struck an explosives plant in nearby Dzerzhinsk, in the same region, the following day, but did not claim to have targeted the Sarov facility, and Russian officials have not linked the two events. [Reliability: High] (multiple international wire services and major outlets report consistent facts based on official statements from Russian authorities and the research centre)"
-    },
-    "category": "disaster",
-    "country": "ロシア",
-    "region": "サロフ(ニジニ・ノヴゴロド州、核兵器研究センター)",
-    "lat": 54.9325,
-    "lon": 43.3269,
-    "occurredAt": "2026-12-03T15:00:00+00:00",
-    "source": {
-      "name": "ITV News / Irish News / Rosatom",
-      "url": "https://www.itv.com/news/2026-12-04/emergency-at-nuclear-research-center-in-russia-kills-5"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-06-04",
-    "headline": {
-      "ja": "ウクライナ軍、ロシア最大級の爆薬工場とGRAU弾薬庫を攻撃(ニジニ・ノヴゴロド州ドゼルジンスク)",
-      "en": "Ukraine strikes one of Russia's largest explosives plants and a GRAU arsenal in Dzerzhinsk, Nizhny Novgorod region"
-    },
-    "summary": {
-      "ja": "事実:ウクライナ軍参謀本部は、ロシア・ニジニ・ノヴゴロド州ドゼルジンスクにあるスヴェルドロフ爆薬工場(イスカンデル・キンジャル・ジルコン等のミサイルや砲弾・航空爆弾向け爆薬を生産するロシア最大級の爆薬メーカーとされる)と、近郊ユガネツの第53GRAU弾薬庫を12月4日未明に攻撃したと発表したという。OSINT筋(ASTRA)も両地点での爆発・火災を報じたという。推測:工場への被害の具体的規模は本収集時点で独立した検証に至っておらず、ロシア側の公式な損害発表はないという。[信頼性: 高](攻撃の実行自体はウクライナ軍参謀本部が公式発表し、複数の独立OSINT筋・国際メディアが整合的に報じている。被害規模は未検証)",
-      "en": "Fact: Ukraine's General Staff said its forces struck the Sverdlov explosives plant in Dzerzhinsk, Nizhny Novgorod region — described as one of Russia's largest explosives producers, supplying material for Iskander, Kinzhal and Zircon missiles as well as shells and aerial bombs — along with the 53rd GRAU arsenal in nearby Yuganets, in an overnight attack on Dec 4. OSINT monitor ASTRA also reported explosions and fires at both sites. Speculation: the extent of damage has not been independently verified as of this collection, and Russian authorities have issued no official damage assessment. [Reliability: High] (the strike itself is officially confirmed by Ukraine's General Staff and consistently reported by multiple independent OSINT sources and international media; damage extent remains unverified)"
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "region": "ドゼルジンスク(ニジニ・ノヴゴロド州)",
-    "lat": 56.2425,
-    "lon": 43.4573,
-    "occurredAt": "2026-12-04T00:00:00+00:00",
-    "source": {
-      "name": "Kyiv Independent / Newsweek",
-      "url": "https://kyivindependent.com/ukraine-strikes-russian-plant-producing-iskander-missile-parts-military-says/"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-06-05",
     "headline": {
       "ja": "サウジ・フーシ派間で攻撃の応酬激化、フーシ派がアラムコ本社等を名指しで威嚇",
@@ -219,6 +176,50 @@
     },
     "reliability": "medium",
     "severity": 4
+  },
+  {
+    "id": "2026-12-07-01",
+    "headline": {
+      "ja": "イスラエル軍、ガザ市でハマス軍事部門の司令官ナフィズ・スバイハ氏を空爆で殺害と発表",
+      "en": "Israeli strike kills Hamas military wing chief Nafiz Subaih in Gaza City, Israel says"
+    },
+    "summary": {
+      "ja": "事実: イスラエル軍は12月6日未明、ガザ市内のアパートを空爆し、ハマス軍事部門(カッサム旅団)の司令官ナフィズ・スバイハ氏(表記ゆれ:スバイフ/サビハ)を殺害したと発表した。ネタニヤフ首相とカツ国防相が共同声明で発表し、同氏の下でハマスが軍事能力の再建を進め武装解除を妨げていたと説明した。シファ病院関係者によると、この空爆で計6人が死亡、8人が負傷した。ハマス側は他の死者の身元を明らかにしていない。2024年10月以降、イスラエルに殺害されたハマス軍事部門司令官としては3人目(前任のイズアルディン・ハダド氏、モハメド・オデ氏は2026年5月に相次ぎ殺害)。[信頼性: 高]",
+      "en": "Fact: The Israeli military struck an apartment in a Gaza City residential building before dawn on Dec 6, killing Nafiz Subaih (spelled variously Sobaih/Sabih), whom it identified as the head of Hamas's military wing. Prime Minister Netanyahu and Defense Minister Katz announced the strike jointly, saying Hamas was rebuilding military capability under his command and obstructing disarmament. Shifa Hospital officials said six people were killed and eight wounded in total; Hamas has not identified the other dead. He is the third Hamas military-wing chief Israel has killed since October 2024, after Izz al-Din al-Haddad and Mohammed Odeh were killed in quick succession in May 2026. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "region": "ガザ市",
+    "lat": 31.5017,
+    "lon": 34.4668,
+    "occurredAt": "2026-12-06T03:00:00+00:00",
+    "source": {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-06-08",
+    "headline": {
+      "ja": "ロシア軍、ウクライナ南東部ザポリッジャ州を攻撃 5人死亡・40人負傷",
+      "en": "Russian strikes on southeastern Ukraine's Zaporizhzhia region kill 5, injure 40"
+    },
+    "summary": {
+      "ja": "事実:ウクライナ南東部ザポリッジャ州周辺へのロシア軍による攻撃で、5人が死亡、40人が負傷したとEuronewsが12月6日付で報じたという。前日(12月5日)夜には、ドローン123機・巡航ミサイル25発等を用いたウクライナ全土への「大規模攻撃」が発生していたという。推測:攻撃の具体的手段や死傷者の内訳は本収集時点でEuronews以外の媒体による確認ができていない。[信頼性: 中](Euronews単独の報道に基づく)",
+      "en": "Fact: Russian strikes on Ukraine's southeastern Zaporizhzhia region killed 5 people and injured 40, Euronews reported on Dec 6. The previous night (Dec 5) had seen a 'massive attack' across Ukraine using 123 drones and 25 cruise missiles among other munitions. Speculation: the specific means of attack and breakdown of casualties have not been independently confirmed beyond this single Euronews report as of this collection. [Reliability: Medium] (based on a single Euronews report)"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "ザポリッジャ州",
+    "lat": 47.8388,
+    "lon": 35.1396,
+    "occurredAt": "2026-12-06T04:00:00+00:00",
+    "source": {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+    },
+    "reliability": "medium"
   },
   {
     "id": "2026-12-06-06",
@@ -261,28 +262,6 @@
     "source": {
       "name": "Al Jazeera (live blog)",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-06-08",
-    "headline": {
-      "ja": "ロシア軍、ウクライナ南東部ザポリッジャ州を攻撃 5人死亡・40人負傷",
-      "en": "Russian strikes on southeastern Ukraine's Zaporizhzhia region kill 5, injure 40"
-    },
-    "summary": {
-      "ja": "事実:ウクライナ南東部ザポリッジャ州周辺へのロシア軍による攻撃で、5人が死亡、40人が負傷したとEuronewsが12月6日付で報じたという。前日(12月5日)夜には、ドローン123機・巡航ミサイル25発等を用いたウクライナ全土への「大規模攻撃」が発生していたという。推測:攻撃の具体的手段や死傷者の内訳は本収集時点でEuronews以外の媒体による確認ができていない。[信頼性: 中](Euronews単独の報道に基づく)",
-      "en": "Fact: Russian strikes on Ukraine's southeastern Zaporizhzhia region killed 5 people and injured 40, Euronews reported on Dec 6. The previous night (Dec 5) had seen a 'massive attack' across Ukraine using 123 drones and 25 cruise missiles among other munitions. Speculation: the specific means of attack and breakdown of casualties have not been independently confirmed beyond this single Euronews report as of this collection. [Reliability: Medium] (based on a single Euronews report)"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "ザポリッジャ州",
-    "lat": 47.8388,
-    "lon": 35.1396,
-    "occurredAt": "2026-12-06T04:00:00+00:00",
-    "source": {
-      "name": "Euronews",
-      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
     },
     "reliability": "medium"
   }
