@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T16:59:35.869Z",
+  "generatedAt": "2026-12-06T23:14:21.065Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 185,
+  "count": 186,
   "warnings": [
     {
       "id": "NAVAREA11-260536",
@@ -214,6 +214,18 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-264874",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "航路標識",
+      "number": "4874",
+      "title": "ホルムズ海峡、灯台消灯及びレーコン欠射",
+      "publishedAt": "2026-12-07T02:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-4874   発表日時:2026年12月07日 02時\r\n\n\r\n★ ホルムズ海峡、\r\r\nDIDAMAR灯台(26-28.6N 056-32.3E)消灯及び\r\r\nレーコン欠射。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264874&LANG=JP"
     },
     {
       "id": "JAPANNW-264873",
