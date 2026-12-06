@@ -50,6 +50,104 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-05-cn-000310",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "拉薩",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍ミサイル駆逐艦「拉薩」が対馬海峡を南西進し東シナ海へ向かう",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37856/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "id": "2026-12-05-cn-000311",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "西寧",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍ミサイル駆逐艦「西寧」が対馬海峡を南西進し東シナ海へ向かう",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37856/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "id": "2026-12-05-cn-000312",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "塩城",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "対馬海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍フリゲート「塩城」が対馬海峡を南西進し東シナ海へ向かう",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37856/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-05T00:00:00Z"
+  },
+  {
+    "id": "2026-12-04-cn-000317",
+    "recordType": "aggregate",
+    "country": "CN",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": null,
+    "position": {
+      "area": "スカボロー礁周辺",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国人民解放軍南部戦区の海軍・航空ユニットがスカボロー礁周辺で活動中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 0,
+    "periodStart": "2026-12-04T00:00:00Z",
+    "periodEnd": "2026-12-04T23:59:59Z"
+  },
+  {
     "id": "2026-12-04-fi-000249",
     "recordType": "aggregate",
     "country": "FI",
@@ -76,6 +174,102 @@
     "periodEnd": "2026-12-04T00:00:00Z"
   },
   {
+    "id": "2026-12-04-us-000313",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "南シナ海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国海軍空母George Washingtonがマラッカ海峡を経由して南シナ海で作戦中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "2026-12-04-us-000314",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "John Finn",
+    "shipNumber": "DDG-113",
+    "shipType": "destroyer",
+    "position": {
+      "area": "南シナ海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国海軍駆逐艦John FinnがGeorge Washington航空母艦群の護衛として南シナ海で作戦中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "2026-12-04-us-000315",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Milius",
+    "shipNumber": "DDG-69",
+    "shipType": "destroyer",
+    "position": {
+      "area": "南シナ海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国海軍駆逐艦Miliusがシンガポール海峡を通過して南シナ海へ進入",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "2026-12-04-us-000316",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Higgins",
+    "shipNumber": "DDG-76",
+    "shipType": "destroyer",
+    "position": {
+      "area": "南シナ海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国海軍駆逐艦Higginsがシンガポール海峡を通過して南シナ海へ進入",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-04T00:00:00Z"
+  },
+  {
     "id": "2026-12-03-cn-000306",
     "recordType": "individual",
     "country": "CN",
@@ -96,7 +290,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-04T05:09:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-03T00:00:00Z"
   },
   {
@@ -120,7 +314,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-04T05:09:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-03T00:00:00Z"
   },
   {
@@ -144,7 +338,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-04T05:09:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-03T00:00:00Z"
   },
   {
@@ -562,7 +756,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
   },
   {
@@ -586,7 +780,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比12.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-11-27T00:00:00Z"
   },
   {
@@ -1121,8 +1315,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-25T21:20:53.877470+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-21T00:00:00Z"
   },
   {
@@ -1145,8 +1339,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-21T00:00:00Z"
   },
   {
@@ -1169,8 +1363,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-21T00:00:00Z"
   },
   {
