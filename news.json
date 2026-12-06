@@ -1,26 +1,5 @@
 [
   {
-    "id": "2026-12-04-01",
-    "headline": {
-      "ja": "イラン軍、ホルムズ海峡付近で偵察無人機を撃墜と発表",
-      "en": "Iran's military says it shot down reconnaissance drone near Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン軍は、ホルムズ海峡付近のペルシャ湾上空を飛行していた偵察無人機を探知し撃墜したと発表した。同軍は領空侵犯への対応と説明しているが、米側からの公式なコメントは確認できていない。イラン革命防衛隊は11月下旬までに同種の無人機撃墜(米軍のMQ-9等)を50機以上と主張しており、本件は継続する一連の主張の一部とみられる。",
-      "en": "Iran's army said it detected and shot down a reconnaissance drone flying over the Gulf near the Strait of Hormuz, describing it as a response to airspace violations. There has been no official US comment confirming the claim, which follows a series of similar claims by Iranian forces (over 50 drones by late November) throughout the ongoing conflict."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 26.5,
-    "lon": 56.3,
-    "occurredAt": "2026-12-03T10:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-04-03",
     "headline": {
       "ja": "イラン革命防衛隊、ホルムズ海峡でタンカーが機雷に接触し炎上・爆発と発表 国連事務総長は中東で年内150隻超が攻撃されたと言及",
@@ -63,27 +42,6 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
     },
     "reliability": "high"
-  },
-  {
-    "id": "2026-12-04-05",
-    "headline": {
-      "ja": "ネパール、8月の大規模洪水の行方不明者数千人を死亡認定",
-      "en": "Nepal declares thousands missing in August floods as dead"
-    },
-    "summary": {
-      "ja": "事実:ネパールでは8月26日に発生したボーテコシ川流域等の大規模洪水・土砂災害で多数が行方不明となっていたが、政府は行方不明から45日で死亡認定を可能にする法改正に基づき手続きを進め、災害管理当局はネパール人3,292人・外国人623人の計3,915人を死亡認定するよう勧告したという。Al Jazeeraは12月3日、数千人規模の行方不明者が死亡認定されたと報じた。認定により遺族は1人当たり20万ネパールルピーの災害救済金を受け取れるという。[信頼性: 中](最終的な認定人数・内閣決定の詳細は複数媒体で完全には確認できていない)",
-      "en": "Fact: After the massive Aug 26 floods and landslides in the Bhotekoshi river area, Nepal has been processing death declarations for missing persons under a legal amendment allowing this after 45 days. Nepal's disaster management authorities recommended declaring 3,915 people (3,292 Nepali nationals, 623 foreign nationals) dead. Al Jazeera reported on Dec 3 that thousands of the missing had been declared dead, enabling families to receive relief payments of NPR 200,000 each. [Reliability: Medium] (the final confirmed count and cabinet decision details are not fully corroborated across multiple outlets)"
-    },
-    "category": "disaster",
-    "country": "ネパール",
-    "lat": 28.3949,
-    "lon": 84.124,
-    "occurredAt": "2026-12-03T12:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
-    },
-    "reliability": "medium"
   },
   {
     "id": "2026-12-04-06",
@@ -261,5 +219,71 @@
     },
     "reliability": "medium",
     "severity": 4
+  },
+  {
+    "id": "2026-12-06-06",
+    "headline": {
+      "ja": "イラン革命防衛隊、ホルムズ海峡でタンカー5隻に火災発生と発表",
+      "en": "Iran's IRGC says five tankers catch fire in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "事実:イラン革命防衛隊(IRGC)とイラン陸軍は12月6日、ホルムズ海峡を航行中のタンカー5隻(タグボートを含むとの情報もある)で火災が発生したとそれぞれ発表したという(Al Jazeeraのライブブログ)。推測:原因や独立した被害確認は本収集時点でイラン側発表以外に確認できていない。同海峡では機雷接触等によるタンカー炎上の発表が繰り返されており(12月4日分は既報:2026-12-04-03)、本件もその一連の事案の延長とみられる。[信頼性: 中](イラン側発表のみに基づき、独立検証なし)",
+      "en": "Fact: Iran's IRGC and army separately said on Dec 6 that five tankers (some reports include a tugboat) transiting the Strait of Hormuz caught fire, according to Al Jazeera's live blog. Speculation: the cause and independent damage assessment have not been confirmed beyond Iran's own statements as of this collection. This follows a recurring pattern of IRGC claims of tankers catching fire in the strait, including one on Dec 4 (already recorded: 2026-12-04-03). [Reliability: Medium] (based solely on Iranian statements, no independent verification)"
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "region": "ホルムズ海峡",
+    "lat": 26.5,
+    "lon": 56.3,
+    "occurredAt": "2026-12-06T06:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera (live blog)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-06-07",
+    "headline": {
+      "ja": "6カ国外交トップがドーハで会合、イラン情勢の緊張緩和へ外交強化を呼びかけ",
+      "en": "Top diplomats from six countries meet in Doha, call for intensified diplomacy to de-escalate Iran war tensions"
+    },
+    "summary": {
+      "ja": "事実:カタール・ドーハで12月6日、6カ国の外交トップが会合し、イラン・米国間の戦争に関する緊張緩和に向けた外交努力の強化を呼びかけたという(Al Jazeeraのライブブログ)。イラン外相アラグチ氏は同日、米国との対立終結にあたり「信頼の欠如」が真の障害だと述べたという。推測:会合の参加国名・具体的な成果は本収集時点で確認できていない。[信頼性: 中](Al Jazeeraのライブブログに基づくが詳細は限定的)",
+      "en": "Fact: Top diplomats from six countries met in Doha, Qatar, on Dec 6 and called for intensified diplomacy to de-escalate tensions around the Iran-US war, according to Al Jazeera's live blog. Iran's Foreign Minister Araghchi said the same day that a lack of trust is the real obstacle to ending the conflict with the US. Speculation: the identities of the six countries and concrete outcomes of the meeting have not been confirmed as of this collection. [Reliability: Medium] (based on Al Jazeera's live blog, with limited detail)"
+    },
+    "category": "conflict",
+    "country": "カタール",
+    "region": "ドーハ",
+    "lat": 25.3548,
+    "lon": 51.1839,
+    "occurredAt": "2026-12-06T09:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera (live blog)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-06-08",
+    "headline": {
+      "ja": "ロシア軍、ウクライナ南東部ザポリッジャ州を攻撃 5人死亡・40人負傷",
+      "en": "Russian strikes on southeastern Ukraine's Zaporizhzhia region kill 5, injure 40"
+    },
+    "summary": {
+      "ja": "事実:ウクライナ南東部ザポリッジャ州周辺へのロシア軍による攻撃で、5人が死亡、40人が負傷したとEuronewsが12月6日付で報じたという。前日(12月5日)夜には、ドローン123機・巡航ミサイル25発等を用いたウクライナ全土への「大規模攻撃」が発生していたという。推測:攻撃の具体的手段や死傷者の内訳は本収集時点でEuronews以外の媒体による確認ができていない。[信頼性: 中](Euronews単独の報道に基づく)",
+      "en": "Fact: Russian strikes on Ukraine's southeastern Zaporizhzhia region killed 5 people and injured 40, Euronews reported on Dec 6. The previous night (Dec 5) had seen a 'massive attack' across Ukraine using 123 drones and 25 cruise missiles among other munitions. Speculation: the specific means of attack and breakdown of casualties have not been independently confirmed beyond this single Euronews report as of this collection. [Reliability: Medium] (based on a single Euronews report)"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "ザポリッジャ州",
+    "lat": 47.8388,
+    "lon": 35.1396,
+    "occurredAt": "2026-12-06T04:00:00+00:00",
+    "source": {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+    },
+    "reliability": "medium"
   }
 ]
