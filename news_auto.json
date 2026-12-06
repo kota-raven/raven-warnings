@@ -1,5 +1,59 @@
 [
   {
+    "id": "auto-91233",
+    "headline": {
+      "ja": "ハマス軍事部門指導者ナフィズ・サビフがガザで殺害される",
+      "en": "Hamas Military Chief Nafiz Sabih Killed in Overnight Gaza Strike, Says IDF"
+    },
+    "summary": {
+      "ja": "イスラエル国防軍(IDF)は、ハマスの軍事部門指導者ナフィズ・サビフをガザでの深夜の軍事作戦で殺害したと発表した。同氏はハマスの主要な軍事指導者であった。",
+      "en": "The IDF announced the killing of Nafiz Sabih, the head of Hamas's military wing, in an overnight strike in Gaza."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-06T08:13:55+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "israel_gaza_hamas_sabih_killed_2026-12-06",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-91055",
+    "headline": {
+      "ja": "ホルムズ海峡で5隻の油タンカーが火災",
+      "en": "Explosions and Fires Reported on 5 Oil Tankers in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イラン関係筋によれば、ホルムズ海峡で5隻の油タンカーで爆発と火災が報告された。グローバルなエネルギー供給に対する潜在的リスクとなる。",
+      "en": "Iran reported explosions and fires aboard five oil tankers in the Strait of Hormuz, raising concerns about global energy supplies."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-05T19:19:22+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWFxR1RFNHRtY1hDd1VLRVA1UldaVW9zbXA2emZIS1pHc3pvWWNDcDNJd3pod3JtSjFDXzdOQ2JqbU5rdVE3U2IxcUFqemhnbXRBZExjYWg0LTJQSVhEZ0Q1cnpwbUVQQzNER3NVdkVmX3d3V1hGYXdjQXNaVUluczhZZ0hNZ1Z4dTExT1Z4bTk0OHV2cjFqd2s0Ykl6NEc1SERvS1I3QXFMNXZWQ2hQWDFNWVdnY0E?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "hormuz_strait_tanker_incident_2026-12-05",
+    "tags": [
+      "要衝海域",
+      "エネルギー",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-90657",
     "headline": {
       "ja": "ロシア政府、モスクワへのドローン攻撃を撃退と発表",
@@ -2735,60 +2789,6 @@
     "eventKey": "pakistan_saudi_military_deployment_2026-11-29",
     "tags": [
       "軍事支援"
-    ]
-  },
-  {
-    "id": "auto-80511",
-    "headline": {
-      "ja": "ミャンマー軍、相次ぎ空爆を実施",
-      "en": "Myanmar military conducts consecutive airstrikes"
-    },
-    "summary": {
-      "ja": "ミャンマー軍がミャンマー国内で相次いで空爆を実施し、内戦が激化している。",
-      "en": "Myanmar military conducts consecutive airstrikes, escalating internal civil war."
-    },
-    "category": "conflict",
-    "country": "ミャンマー",
-    "lat": 19.745,
-    "lon": 96.1297,
-    "occurredAt": "2026-11-29T00:06:57+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国際)",
-      "url": "https://news.yahoo.co.jp/pickup/6604369?source=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "myanmar_civil_war_airstrikes_2026-11-29",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
-  },
-  {
-    "id": "auto-80553",
-    "headline": {
-      "ja": "イランが米軍攻撃でスターリンク衛星を無断使用",
-      "en": "Iran used Starlink in attacks on U.S. forces"
-    },
-    "summary": {
-      "ja": "イランが米軍に対する攻撃でSpaceXのスターリンク衛星ネットワークを無断使用したと報告された。イーロン・マスクCEOが激怒。",
-      "en": "Iran allegedly used SpaceX Starlink satellite network without authorization in attacks on U.S. forces, drawing angry response from Elon Musk."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-28T23:18:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "iran_us_attack_starlink_2026-11-29",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
     ]
   }
 ]
