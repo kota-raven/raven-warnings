@@ -1,5 +1,83 @@
 [
   {
+    "id": "auto-91767",
+    "headline": {
+      "ja": "サウジ首都リヤドで大爆発、アルファイサリア・タワーが被弾の報告",
+      "en": "Loud explosions reported in Riyadh, Al Faisaliah Tower reportedly hit"
+    },
+    "summary": {
+      "ja": "サウジアラビアの首都リヤドで大きな爆発音があり、アルファイサリア・タワーが被弾したと報告された。",
+      "en": "Loud explosions were reported in Riyadh with reports that the Al Faisaliah Tower was hit."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-06T15:19:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTmlfQkNsMVVXTnBWQVU3d09mR2ZsSU9ycnk5U3hUUUxSZU9nOGZaUG5uRjd2cEVmSjBiMFo5SzN0c3pYODh0Sk1jQUZYMm05aVdqR1lOSms4eDlCNDcxdVltNHFoMVZsVUE4TFhYNmZ4bVZFa2h6N3BxWHQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_riyadh_bombing_2026-12-06",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-91891",
+    "headline": {
+      "ja": "ハマス確認：軍事部門指導者と司令官3人がガザシティで殺害",
+      "en": "Hamas confirms military wing chief and 3 commanders killed in Gaza City"
+    },
+    "summary": {
+      "ja": "ハマスは、軍事部門の指導者を含む4名の司令官がガザシティでイスラエルの攻撃により殺害されたことを確認した。",
+      "en": "Hamas confirmed the death of its military wing chief and 3 commanders killed in an Israeli strike in Gaza City."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-06T14:15:52+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2hqa3Jxdy04TnI0MWp6VUFORWV5MU5ZMlMtb2l2UGxOc2pRSzR5LVRrVGlDZlhKT1F0SUV4bDl5N0NoMG14LV81enloX2pXaGVVbUV4VEprdFdZVXBjUHhHbHRPYTRVaFBibWNMdktfclgtQWs0bjIyY0w1RkE5U2lpT1k5aEkzSElSMG8yc2dydW1LUmhYZmI4d1Vta3lKZFdDdjNiMnFwOVlaWkZUMFF2V20ydERMSW0xb1NsV01KZVBwU0xIUElrbnNwUXlQQnc?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_hamas_commander_assassination_2026-12-06",
+    "severity": 4
+  },
+  {
+    "id": "auto-91535",
+    "headline": {
+      "ja": "ウクライナが12月15日から動員猶予を一括解除へ",
+      "en": "Ukraine to lift mobilization deferrals starting December 15"
+    },
+    "summary": {
+      "ja": "@rybarのアカウントでは、ウクライナ政府が12月15日から動員猶予を大量に一括解除すると投稿された。",
+      "en": "According to Rybar's Telegram account, Ukraine will begin lifting mobilization deferrals starting December 15."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-06T13:34:28+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85174"
+    },
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_mobilization_deferral_lift_2026-12-15",
+    "pushScore": 6,
+    "tags": [
+      "戦争拡大・戒厳"
+    ]
+  },
+  {
     "id": "auto-91506",
     "headline": {
       "ja": "ガザの民間建物へのイスラエル空爆で7人が殺害",
@@ -2792,54 +2870,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_international_force_hamas_disarm_2026-11-29"
-  },
-  {
-    "id": "auto-81169",
-    "headline": {
-      "ja": "コンゴのエボラ爆発、死者6000人超に",
-      "en": "Ebola outbreak death toll in DR Congo surpasses 6,000"
-    },
-    "summary": {
-      "ja": "コンゴ民主共和国でのエボラウイルス爆発の死者数が6000人を超えた。",
-      "en": "The Ebola outbreak death toll in the Democratic Republic of Congo has surpassed 6,000."
-    },
-    "category": "disaster",
-    "country": "コンゴ民主共和国",
-    "lat": -4.3276,
-    "lon": 15.3136,
-    "occurredAt": "2026-11-29T16:08:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMmczT3JzaWlhU0Y5LXBnakxGXzJwMWhmZXJtU1ZNTTNoWW5VeS00Z3R6V3JfMnNFSHhOazJsRTJLdVRyVHNINzZwLVczUldEMTFxWkRQc3Y5cVd5aGdkU21BbmRVLUJxdFdUYnFvUE9VcmJHMGhtMjk1SktVelJUdmJmTW5CUQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "drc_ebola_outbreak_2026-11-29"
-  },
-  {
-    "id": "auto-80980",
-    "headline": {
-      "ja": "イラン軍司令官が米国の海上封鎖を破る軍事計画を検討していると発表",
-      "en": "Iranian Military Commander Says Military Plans Under Consideration to Break US Naval Blockade"
-    },
-    "summary": {
-      "ja": "イラン軍司令官は、米国による海上封鎖を破るための軍事計画を現在検討中であると述べた。",
-      "en": "An Iranian military commander stated that military plans are under consideration to break the U.S. naval blockade."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-11-29T14:32:13+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFJKUjN6M2xXMGx5cWFSa1pHeEdGZ1I4UWhxenRUQlNKVC1vdEtGcG8zbHdTdFA3M2ZubG9lbVdnUE1hWno2azJqd05IRU1NMks5elpCY05vZFBnV0Q0ejFFczV4ZlVhb2dCSTd1YjBOdHkwRXl2eHVvb3hMLXlkQl9MRmRRd2pfNnVVSkM0YXhrVEtsWE5YSDBiQkUzaUtHa3BIQXJLakl2ajR0bXhsQThKLURUSzB4OTVQM2xwMkJTQm9WWm9nVQ?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_naval_blockade_military_response_2026-11-29",
-    "tags": [
-      "空海封鎖"
-    ]
   }
 ]
