@@ -1,5 +1,86 @@
 [
   {
+    "id": "auto-93220",
+    "headline": {
+      "ja": "イギリス、ウクライナへの大型ミサイル供給を発表",
+      "en": "Britain announces significant missile supply package for Ukraine"
+    },
+    "summary": {
+      "ja": "イギリス政府がウクライナへのストームシャドウミサイルの大型供給パッケージを発表した。",
+      "en": "Britain announced a significant package of Storm Shadow missiles for Ukraine."
+    },
+    "category": "conflict",
+    "country": "イギリス",
+    "lat": 51.5085,
+    "lon": -0.1257,
+    "occurredAt": "2026-12-07T13:20:03+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NSllIbHc2dUd0NHpVV2lHRk8wRmFfU1VwWUUxd21Mc243cERVOXJYNUt3UG9PUFdPRGhmZ1VBYmdwRVZ00gFKQVVfeXFMTU9PYkVMQ0RBSXlQZElCb0VZbVZmQTNsQXAtUm02VWVUX2xNc3FFOHYwSlF2T2gzVklXdU1Ua0MzTG1Hc0FXWmZqVVE?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "uk_storm_shadow_missiles_ukraine_2026-12-07",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-92701",
+    "headline": {
+      "ja": "イスラエルがガザで空爆、停戦合意中に民間人2人殺害",
+      "en": "Israeli airstrike kills Palestinians in Gaza during ceasefire"
+    },
+    "summary": {
+      "ja": "ガザ民間防衛がイスラエル空爆で2人の遺体を収容。停戦合意中の事件。",
+      "en": "Gaza Civil Defence recovered two bodies after Israeli airstrike during ceasefire agreement."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-07T10:02:39+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_airstrike_gaza_2026-12-07",
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-92782",
+    "headline": {
+      "ja": "ハマス、イスラエル空爆で軍事指導者の殺害を確認",
+      "en": "Hamas confirms military commanders killed in Israeli airstrike"
+    },
+    "summary": {
+      "ja": "ハマスがイスラエルの空爆で複数の軍事指導者が殺害されたことを確認した。",
+      "en": "Hamas confirmed that Israeli airstrike killed multiple military commanders."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-07T06:59:16+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbGVJWjAyUlpoZzQ4Ym5ON2FZc1dXRUFNdTh1V1R2MDg0T0pRNzJtYjh2RE81NEY2Sld2aHZOWVA1VUFpWjFlODNYeUJMVU5ZSG9WYU1wZEdhWjd5OEwxVm5WU0I1aV9KNnJxb3lyZ0ZHRlpMZW9qNkZBYXI?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_hamas_commander_killed_2026-12-07",
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
     "id": "auto-92463",
     "headline": {
       "ja": "ナイジェリア中部の村落襲撃で死者 98 人に",
@@ -3128,7 +3209,6 @@
     "eventKey": "mexico_chiapas_earthquake_2026-11-30",
     "tags": [
       "地震"
-    ],
-    "pushScore": 5
+    ]
   }
 ]
