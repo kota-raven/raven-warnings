@@ -5516,54 +5516,6 @@
     "observedAt": "2026-10-10T12:00:00Z"
   },
   {
-    "id": "2026-10-08-us-000001",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Abraham Lincoln",
-    "shipNumber": "CVN-72",
-    "shipType": "carrier",
-    "position": {
-      "area": "San Diego, USA",
-      "lat": 32.7167,
-      "lon": -117.2167,
-      "approximate": false
-    },
-    "activity": "ニミッツ級原子力空母、約10カ月半にわたる展開終了、Operation Epic Fury作戦に参加後、サンディエゴに帰港",
-    "source": {
-      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
-      "url": "https://funeco.jp/news/news-34442/"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-08T15:15:00Z"
-  },
-  {
-    "id": "2026-10-08-us-000011",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Abraham Lincoln",
-    "shipNumber": "CVN-72",
-    "shipType": "carrier",
-    "position": {
-      "area": "サンディエゴ(カリフォルニア州)",
-      "lat": null,
-      "lon": null,
-      "approximate": false
-    },
-    "activity": "ニミッツ級原子力空母「エイブラハム・リンカーン(CVN-72)」が約321日間、265日間連続海上での展開を終え、母港のサンディエゴのノース・アイランド海軍航空基地に帰港。エピック・フューリー作戦に参加していた",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/08/abraham-lincoln-carrier-strike-group-returns-to-san-diego-after-nearly-11-months"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-14T21:21:55.191694+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-08T15:15:00Z"
-  },
-  {
     "id": "-au-000062",
     "recordType": "individual",
     "country": "AU",
