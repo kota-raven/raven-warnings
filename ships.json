@@ -5564,54 +5564,6 @@
     "observedAt": "2026-10-08T15:15:00Z"
   },
   {
-    "id": "2026-10-08-fr-000007",
-    "recordType": "individual",
-    "country": "FR",
-    "shipName": "SNLE Le Vigilant",
-    "shipNumber": "S618",
-    "shipType": "submarine",
-    "position": {
-      "area": "Finistère沖, フランス",
-      "lat": 48.5,
-      "lon": -4.5,
-      "approximate": true
-    },
-    "activity": "トリオンファン級弾道ミサイル原潜、M51.3 SLBMの初の水中発射テスト実施（核弾頭なし）",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/08/france-fires-new-submarine-launched-ballistic-missile-in-first-at-sea-test"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-08T12:00:00Z"
-  },
-  {
-    "id": "2026-10-08-us-000006",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Arleigh Burke",
-    "shipNumber": "DDG-51",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Cadiz, Spain",
-      "lat": 36.5,
-      "lon": -6.3,
-      "approximate": false
-    },
-    "activity": "アーレイ・バーク級ディストロイヤー、スペイン・カディスのナバンティア造船所で定期メンテナンス中",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/08/u-s-destroyer-goes-into-spanish-dry-dock-for-maintenance-overhaul"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-08T12:00:00Z"
-  },
-  {
     "id": "-au-000062",
     "recordType": "individual",
     "country": "AU",
