@@ -1,50 +1,5 @@
 [
   {
-    "id": "2026-12-06-01",
-    "headline": {
-      "ja": "米軍F-16戦闘機がホルムズ海峡付近で墜落、パイロット救助 原因は「友軍誤射」説とイラン撃墜説が対立",
-      "en": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued; cause disputed between friendly fire and Iranian missile"
-    },
-    "summary": {
-      "ja": "事実:米中央軍(CENTCOM)は、米空軍のF-16戦闘機1機がオマーン沿岸付近で墜落し、パイロットが脱出して無人水上艇や捜索救難ヘリコプターにより救助されたと発表したという。トランプ大統領はパイロットが「良好な状態」にあると述べたという。推測:墜落原因については、米メディア(Air & Space Forces Magazine)が米軍関係者の話として別の米軍機による「友軍誤射」の可能性が高いと報じた一方、ワシントン・ポストは国防当局がイラン側の地対空ミサイルによる撃墜を当初疑っていたと報じ、イラン軍司令部も別の米軍F-16機による誤射だと主張しているという。原因は本収集時点で未確定。[信頼性: 高](墜落・救助の事実はCENTCOMが公式確認。原因は各メディアの報道が分かれ未確定)",
-      "en": "Fact: US Central Command said a US Air Force F-16 crashed near the coast of Oman, with the pilot ejecting safely and being rescued by an uncrewed surface vessel and then by search-and-rescue helicopters. President Trump said the pilot was in good condition. Speculation: the cause remains disputed — Air & Space Forces Magazine, citing US officials, reported friendly fire from another US aircraft is believed responsible, while the Washington Post reported the Pentagon initially suspected an Iranian surface-to-air missile; Iran's military command claimed it was hit by another US F-16. The cause is unconfirmed as of this collection. [Reliability: High] (the crash and rescue are officially confirmed by CENTCOM; the cause remains contested and unconfirmed across outlets)"
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "region": "ホルムズ海峡",
-    "lat": 26.5,
-    "lon": 56.3,
-    "occurredAt": "2026-12-04T18:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera / CBS News / Air & Space Forces Magazine",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-06-02",
-    "headline": {
-      "ja": "パキスタン・バロチスタン州のレコディック鉱山を分離主義武装組織が襲撃、人質8人死亡 外国人3人含む",
-      "en": "Separatist militants attack Reko Diq mine in Pakistan's Balochistan, 8 hostages including 3 foreigners killed"
-    },
-    "summary": {
-      "ja": "事実:バロチスタン解放戦線(BLF)を名乗る分離主義武装組織が、カナダ系バリック・マイニング社が運営するレコディック銅・金鉱山(バロチスタン州)を12月4日夜に襲撃し、従業員ら数十人を人質に取ったという。パキスタン首相シェバーズ・シャリフは12月6日、救出作戦の終了を発表し、人質8人(外国人3人を含む)が死亡したとしたという。パキスタン政府は襲撃に関与した武装勢力を全員殺害したと発表したという。推測:パキスタン当局者の一部はインドの関与を主張しているが、インド側はこれを否定しており、裏付けのある事実としては確認できていない。[信頼性: 中](複数メディア(Reuters系、CBC、Al Jazeera、Tribune India等)が基本事実で一致するが、死者数は発表ごとに変動しており、インド関与の主張は未確認情報にとどまる)",
-      "en": "Fact: A separatist armed group calling itself the Balochistan Liberation Front (BLF) attacked the Reko Diq copper-gold mine in Balochistan, operated by Canada's Barrick Mining, on the night of Dec 4, taking dozens of workers hostage. Pakistani Prime Minister Shehbaz Sharif announced on Dec 6 that the rescue operation had ended, with 8 hostages, including 3 foreign nationals, confirmed dead. Pakistan's government said all militants involved in the attack had been killed. Speculation: some Pakistani officials have alleged Indian involvement, which India denies; this allegation remains unconfirmed. [Reliability: Medium] (core facts are consistent across multiple outlets, but the death toll has varied between reports, and the India-involvement claim is unconfirmed)"
-    },
-    "category": "conflict",
-    "country": "パキスタン",
-    "region": "バロチスタン州(レコディック鉱山)",
-    "lat": 30.3753,
-    "lon": 69.3451,
-    "occurredAt": "2026-12-04T19:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera / CBC News",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
-    },
-    "reliability": "medium",
-    "severity": 3
-  },
-  {
     "id": "2026-12-06-05",
     "headline": {
       "ja": "サウジ・フーシ派間で攻撃の応酬激化、フーシ派がアラムコ本社等を名指しで威嚇",
@@ -176,5 +131,26 @@
       "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
     },
     "reliability": "medium"
+  },
+  {
+    "id": "2026-12-08-01",
+    "headline": {
+      "ja": "エイゼンコット元参謀総長、イスラエル新政権の樹立を発表 ネタニヤフ氏追い落としへ",
+      "en": "Former IDF chief Eisenkot announces he has formed new Israeli government, paving way to oust Netanyahu"
+    },
+    "summary": {
+      "ja": "事実: イスラエルの野党連合を率いる元参謀総長ガディ・エイゼンコット氏は12月6日、組閣期限ぎりぎりで新政権樹立を発表した。連立にはナフタリ・ベネット氏、ヤイル・ラピド氏らの党が参加し、クネセト(定数120)で46議席の支持を得ているほか、アラブ系政党(ラアム、統一アラブリスト)も信任投票で支持する用意があるとされ、事実上過半数に達しているという。クネセト議長マタン・カハナ氏は信任投票を1週間以内(遅くとも12月14日まで)に実施すると表明した。ネタニヤフ首相率いる与党リクードはこの新政権を「危険」と非難し、議員に反対票を呼びかけているという。推測: 信任投票が否決された場合、ヘルツォーク大統領が3日以内に別の議員(ネタニヤフ氏が有力視される)に組閣を命じるか、90日以内の総選挙に進むとみられる。[信頼性: 高](タイムズ・オブ・イスラエル、アルジャジーラ、ハアレツ、JTA等複数の有力メディアが一致して報道)",
+      "en": "Fact: Gadi Eisenkot, the former IDF chief of staff leading an opposition bloc, announced on Dec 6 — with hours to spare before his deadline — that he had formed a new government. The coalition includes parties led by Naftali Bennett and Yair Lapid and has the backing of 46 of the Knesset's 120 members, with Arab-led parties (Ra'am, the Joint List) reportedly ready to support it in a confidence vote, giving it an effective working majority. Knesset Speaker Matan Kahana said the confidence vote would be held within a week, by Dec 14 at the latest. Prime Minister Netanyahu's Likud party has called the new government 'dangerous' and is urging lawmakers to vote against it. Speculation: if the confidence vote fails, President Herzog would have three days to task another lawmaker (Netanyahu is seen as the likely choice) with forming a government, or new elections would be held within 90 days. [Reliability: High] (consistently reported by multiple major outlets including the Times of Israel, Al Jazeera, Haaretz and JTA)"
+    },
+    "category": "conflict",
+    "country": "イスラエル",
+    "lat": 31.0461,
+    "lon": 34.8516,
+    "occurredAt": "2026-12-06T18:00:00+00:00",
+    "source": {
+      "name": "The Times of Israel / Al Jazeera",
+      "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
+    },
+    "reliability": "high"
   }
 ]
