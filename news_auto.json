@@ -1,5 +1,32 @@
 [
   {
+    "id": "auto-94361",
+    "headline": {
+      "ja": "ザポロジエ州病院副院長、ウクライナのドローン攻撃で死亡",
+      "en": "Hospital deputy chief killed in Zaporozhye drone attack"
+    },
+    "summary": {
+      "ja": "ロシア側はザポロジエ州の病院がウクライナのドローン攻撃を受け、副院長が殺害されたと報告した。",
+      "en": "Russian forces reported that a hospital in Zaporozhye Region was struck by a Ukrainian drone attack, killing the deputy chief physician."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 47.8517,
+    "lon": 35.1171,
+    "occurredAt": "2026-12-07T20:32:40+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HUXo0NTkwRXotTDZoOHpSSnItZzJUQzB2VVBCLU9NNUZnVGFfZ1Y1Y09WSmRQU09NTi1iUXI2OU1Ec2pGVG8yY9IBTkFVX3lxTE42ZzV3eE5MSF8wZFR5RTBWRS16S3d1RjBVMDVSOGs2V3p2dzhMYmhhT3BmZlR5ek1CS2ZBVEhlVFZzVFhhNXdFLUllN3JfZw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
     "id": "auto-93610",
     "headline": {
       "ja": "英国がウクライナへのストームシャドー追加供給を計画",
@@ -75,6 +102,29 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "myanmar_conflict_escalation_2026-12"
+  },
+  {
+    "id": "auto-93808",
+    "headline": {
+      "ja": "ミャンマー・ロヒンギャ虐殺、国際司法裁判所で判決",
+      "en": "Myanmar Rohingya genocide case: ICJ ruling issued"
+    },
+    "summary": {
+      "ja": "国際司法裁判所（ICJ）がロヒンギャ虐殺事件で歴史的判決を下し、安全保障理事会の対応が試される状況となった。",
+      "en": "The International Court of Justice issued a historic ruling in the Rohingya genocide case, with the UN Security Council's response now in question."
+    },
+    "category": "conflict",
+    "country": "ミャンマー",
+    "lat": 19.745,
+    "lon": 96.1297,
+    "occurredAt": "2026-12-07T12:00:00+00:00",
+    "source": {
+      "name": "国連(UN News)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": ""
   },
   {
     "id": "auto-92701",
@@ -639,6 +689,33 @@
     ]
   },
   {
+    "id": "auto-91519",
+    "headline": {
+      "ja": "ハマス軍事部門長、ガザで殺害",
+      "en": "Hamas military chief killed in Gaza strike"
+    },
+    "summary": {
+      "ja": "イスラエル軍がハマスの軍事部門指導者ナフェズ・サビフをガザで殺害したと発表した。同氏は同組織の軍事活動を主導していた。",
+      "en": "Israel's IDF announced killing Nafez Sabih, the head of Hamas's military wing, in Gaza. He had led the organization's military operations."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-06T12:17:02+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-91506",
     "headline": {
       "ja": "ガザの民間建物へのイスラエル空爆で7人が殺害",
@@ -887,6 +964,30 @@
     "tags": [
       "攻撃・その他"
     ]
+  },
+  {
+    "id": "auto-91783",
+    "headline": {
+      "ja": "ハマス軍事部門長、ガザで殺害",
+      "en": "Israel says it killed Hamas military chief in Gaza City"
+    },
+    "summary": {
+      "ja": "イスラエル軍がハマスの軍事部門指導者をガザシティで殺害したと発表した。",
+      "en": "Israel announced killing the head of Hamas's military wing in Gaza City."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-06T07:54:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZeXY0dTZvb1VXbHdlWVhyRVI4MFhkVjdMdEZqOHFONVFMUmdTUUdNYlpnQ0FUaUtkVjEwdUN4UjlTSkhicldzblhFeW1jSGhiU2wwNEZBSkxzNEZfTTRIcU1yYjZLZkFhOHN1RUVTU2ktc3Rsc25icTBhVnY?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "",
+    "severity": 4
   },
   {
     "id": "auto-91413",
@@ -2943,134 +3044,6 @@
     "tags": [
       "攻撃・ミサイル",
       "制裁",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-83226",
-    "headline": {
-      "ja": "ホルムズ海峡で3隻目のタンカーが機雷に触れて炎上",
-      "en": "Third oil tanker catches fire after hitting sea mine in Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン革命防衛隊海軍は、ホルムズ海峡南部で3隻目のタンカーが機雷に触れて火災が発生したと発表した。",
-      "en": "Iran's IRGC Navy announced that a third oil tanker caught fire after hitting a sea mine in the southern Strait of Hormuz."
-    },
-    "category": "disaster",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-01T12:46:10+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86337818/Third-oil-tanker-catches-fire-after-hitting-sea-mine-in-Strait"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "strait_of_hormuz_tanker_mine_2026-12-01",
-    "tags": [
-      "要衝海域",
-      "火災",
-      "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-84523",
-    "headline": {
-      "ja": "習近平が中国と北朝鮮の実践的協力を推し進めるよう述べる",
-      "en": "Xi Jinping says China, DPRK should deepen practical cooperation"
-    },
-    "summary": {
-      "ja": "中国の習近平指導部は、中国と北朝鮮が実践的協力の可能性を最大限に発揮すべきだと述べた。両国指導部の発言は、地域での協力強化を強調している。",
-      "en": "China's leadership says China and the Democratic People's Republic of Korea should unleash their potential for practical cooperation, emphasizing deepened bilateral ties in the region."
-    },
-    "category": "conflict",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-12-01T12:45:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5VzlLNWgzMGlxd0VHRDdlQklrdlNiWE5VVEVRUmFnQVdESEMxYUtFY2V5MnJfTlZORmU5OXZBNE5YUGZXZkhEZ1YwaFRGT19ZZEJqQ09mbnF2aWN2cldnRVdRZGxSQWY4cjhIZFpTSWhZeUJ1TEJYUWpyZmY?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_dprk_xi_cooperation_2026-12-02"
-  },
-  {
-    "id": "auto-83721",
-    "headline": {
-      "ja": "国連人権責任者がイスラエルのレバノンでの行為を「人道に対する罪」と指摘",
-      "en": "UN human rights chief urges accountability for Israel 'crimes against humanity' in Lebanon"
-    },
-    "summary": {
-      "ja": "国連人権責任者ボルカー・トゥルク氏は、イスラエルに対し、レバノン南部からの強制退去されたレバノン人の帰宅を認めるよう緊急に促し、強制退去と多くの重大な虐待が人道に対する罪に該当する可能性があると主張した。",
-      "en": "UN human rights chief Volker Türk urged Israel to allow displaced Lebanese to return to their homes in the country's shattered south, alleging that forced displacement and grave abuses likely amount to crimes against humanity."
-    },
-    "category": "conflict",
-    "country": "レバノン",
-    "lat": 33.8933,
-    "lon": 35.5016,
-    "occurredAt": "2026-12-01T12:00:00+00:00",
-    "source": {
-      "name": "国連(UN News)",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "un_israel_lebanon_crimes_against_humanity_2026-12-01"
-  },
-  {
-    "id": "auto-84241",
-    "headline": {
-      "ja": "イスラエル入植者が西岸の教会を襲撃",
-      "en": "Israeli settlers attack 2 churches in West Bank"
-    },
-    "summary": {
-      "ja": "イスラエル入植者が西岸の2つの教会を襲撃した。",
-      "en": "Israeli settlers attacked two churches in the West Bank."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.8724,
-    "lon": 35.181,
-    "occurredAt": "2026-12-01T11:21:31+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CMlY2TGZDVWN3THdmQnVzNDcxSVVzcGdPZTRHUnZtQUE3X0NNSml3T2pTd29yY1NUOWRTN2RsMTY2LXd3NjFvUnlhRV9oZHhQMkYydldqcGdhLWJaSVFRVFZtbXNCa1FkNFFKSzl6T21SaXRzYlNVdTV3cUw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "westbank_church_attack_2026-12-01",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-83019",
-    "headline": {
-      "ja": "親ロシアのTelegramアカウントがチェルカッスィーの橋への攻撃について投稿",
-      "en": "rybar Telegram account reports on attack on Cherkasy bridge"
-    },
-    "summary": {
-      "ja": "親ロシアのTelegramアカウント rybar で、チェルカッスィーの橋への攻撃があったという投稿がなされた。",
-      "en": "A pro-Russian Telegram account reported on what it described as an attack on a bridge in Cherkasy."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 49.4445,
-    "lon": 32.0574,
-    "occurredAt": "2026-12-01T10:38:39+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85061"
-    },
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "ukraine_cherkasy_bridge_attack_2026-12-01",
-    "pushScore": 6,
-    "tags": [
-      "インフラ被害",
       "攻撃・その他"
     ]
   }
