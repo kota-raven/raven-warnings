@@ -50,6 +50,30 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-07-ru-000322",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Aldar Tsidenzhapov",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "Between Yonaguni and Iriomote Islands, transiting to Pacific",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の公式発表によると、ロシア海軍フリゲート艦1隻が与那国島と西表島の間の海域を南西進して太平洋へ向けて航行していることが確認された",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37959/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-07T21:20:55+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-07T00:00:00Z"
+  },
+  {
     "id": "2026-12-06-us-000318",
     "recordType": "individual",
     "country": "US",
@@ -146,6 +170,30 @@
     "observedAt": "2026-12-05T00:00:00Z"
   },
   {
+    "id": "2026-12-05-us-000321",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Wally Schirra",
+    "shipNumber": "T-AKE-8",
+    "shipType": "transport",
+    "position": {
+      "area": "Chennai, India",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米海軍第7艦隊の公式発表によると、ルイス・アンド・クラーク級貨物弾薬補給艦がインドでの整備を完了して出港した",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37930/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-07T21:20:55+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-05T00:00:00Z"
+  },
+  {
     "id": "2026-12-04-cn-000317",
     "recordType": "aggregate",
     "country": "CN",
@@ -196,6 +244,30 @@
     "count": 1,
     "periodStart": "2026-11-26T00:00:00Z",
     "periodEnd": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "2026-12-04-ru-000320",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Aldar Tsidenzhapov",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "Senkaku Islands waters",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の公式発表によると、尖閣諸島周辺を航行していたロシア海軍フリゲート艦から発艦したヘリコプターの飛行が確認された",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37925/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-07T21:20:55+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-04T00:00:00Z"
   },
   {
     "id": "2026-12-04-ru-000319",
@@ -703,8 +775,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "count": 4,
     "periodStart": null,
     "periodEnd": null
@@ -1241,8 +1313,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-23T21:21:41.535796+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-23T00:00:00Z"
   },
   {
@@ -1315,8 +1387,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-23T21:21:41.535796+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-22T00:00:00Z"
   },
   {
@@ -1339,8 +1411,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-22T00:00:00Z"
   },
   {
@@ -2110,7 +2182,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-15T21:21:11.462258+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-13T00:00:00Z"
   },
   {
