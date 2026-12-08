@@ -1,5 +1,32 @@
 [
   {
+    "id": "auto-93610",
+    "headline": {
+      "ja": "英国がウクライナへのストームシャドー追加供給を計画",
+      "en": "UK Plans Additional 'Storm Shadow' Missile Deliveries to Ukraine"
+    },
+    "summary": {
+      "ja": "英国がウクライナへのストームシャドー巡航ミサイルの新たな供給を発表した。",
+      "en": "UK announces plans to deliver a new tranche of 'Storm Shadow' cruise missiles to Ukraine as ongoing military support."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-07T18:19:17+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa05BLV9kazQ5OWRtMWR1cS14aEs0eFJoa2pxZ2pZa1FGb0pkZUdmNWh3dmNuQUJGOXVhR083WVlDMWJqclRFNndHSkR0R3lUOFBfQk5hZHNQZE03UFZXVlFKbWVfV0dFQU5lNHBDeXZCemQwOW45V2VoaFA0MGNWcWdha1ZRci1HYmR2ZlF6anRISktLYV9jbHpDWFd4aFYtMVE?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_uk_storm_shadow_2026-12",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-93220",
     "headline": {
       "ja": "イギリス、ウクライナへの大型ミサイル供給を発表",
@@ -25,6 +52,29 @@
       "攻撃・ミサイル",
       "攻撃・その他"
     ]
+  },
+  {
+    "id": "auto-93449",
+    "headline": {
+      "ja": "ミャンマー情勢が国連安保理の焦点に",
+      "en": "Myanmar Crisis in Focus at UN Security Council"
+    },
+    "summary": {
+      "ja": "最近の空爆激化と暴力増加を受け、国連安保理がミャンマーの地上情勢について月曜に協議を実施する。",
+      "en": "Following recent deadly airstrikes and escalating violence, the UN Security Council will hold briefings on Myanmar's ground situation on Monday."
+    },
+    "category": "conflict",
+    "country": "ミャンマー",
+    "lat": 19.745,
+    "lon": 96.1297,
+    "occurredAt": "2026-12-07T12:00:00+00:00",
+    "source": {
+      "name": "国連(UN News)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "myanmar_conflict_escalation_2026-12"
   },
   {
     "id": "auto-92701",
@@ -3127,35 +3177,6 @@
     "tags": [
       "エネルギー",
       "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-82061",
-    "headline": {
-      "ja": "韓国政府が山火事対応で全国消防動員令を発令",
-      "en": "South Korea issues national firefighting mobilization order over wildfire"
-    },
-    "summary": {
-      "ja": "韓国政府は大規模な山火事に対応するため、全国的な消防動員令を発令した。",
-      "en": "South Korea's government issued a nationwide firefighting mobilization order in response to a major wildfire."
-    },
-    "category": "disaster",
-    "country": "韓国",
-    "lat": 37.566,
-    "lon": 126.9784,
-    "occurredAt": "2026-11-30T23:46:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGJZTnl0enNhTmY5UXNBbEFDRUxZUjlkeTBOX0hxVUdEUlVTWFJzT090cmg1MTFNbDZkUmpaeG1PZXZ2RS1xNnZDbVB1U2F1OUdWM3NSQlhXYl93cUtnaUdLYlZTV0xSYlJEOW9lWmo3WURzNVA4c3M0ZDJYcTRZSFhxMEJWOU5Da18zNg?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "south_korea_wildfire_mobilization_2026-11-30",
-    "pushScore": 5,
-    "tags": [
-      "戦争拡大・戒厳",
-      "銃撃・地上攻撃",
-      "火災"
     ]
   }
 ]
