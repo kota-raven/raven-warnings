@@ -5614,54 +5614,6 @@
     "observedAt": "2026-10-13T00:00:00Z"
   },
   {
-    "id": "2026-10-10-gb-000003",
-    "recordType": "individual",
-    "country": "GB",
-    "shipName": "RFA Lyme Bay",
-    "shipNumber": "L3007",
-    "shipType": "transport",
-    "position": {
-      "area": "Indian Ocean",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "掃海支援母船、インド洋でホルムズ海峡付近に唯一の英国海軍駐留",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/12/u-k-royal-navy-destroyer-returns-home-from-middle-east-strait-of-hormuz-multinational-mission-in-limbo"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-10T12:00:00Z"
-  },
-  {
-    "id": "2026-10-10-gb-000002",
-    "recordType": "individual",
-    "country": "GB",
-    "shipName": "HMS Dragon",
-    "shipNumber": "D35",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Portsmouth, UK",
-      "lat": 50.8,
-      "lon": -1.1,
-      "approximate": false
-    },
-    "activity": "Type 45ディストロイヤー、7ヶ月の地中海・中東展開終了、ポーツマスに帰港",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/12/u-k-royal-navy-destroyer-returns-home-from-middle-east-strait-of-hormuz-multinational-mission-in-limbo"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-10T12:00:00Z"
-  },
-  {
     "id": "-au-000062",
     "recordType": "individual",
     "country": "AU",
