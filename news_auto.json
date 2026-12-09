@@ -1,5 +1,59 @@
 [
   {
+    "id": "auto-95219",
+    "headline": {
+      "ja": "イラン軍がカタール企業のLNG船を攻撃",
+      "en": "Iranian attack on Qatari LNG tanker"
+    },
+    "summary": {
+      "ja": "UAEの外務省が、イラン軍によるカタール企業の液化ガス輸送船への敵対的攻撃をを非難声明を発表。",
+      "en": "UAE Ministry of Foreign Affairs condemns Iranian hostile attack targeting Qatari gas transport company's LNG tanker."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-08T16:07:02+00:00",
+    "source": {
+      "name": "UAE 外務省(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00V2d2MExTX1FJbENIdzNic0FVY3pQdWtOc1J2VkdfdWR6NExsZzA3ejBzeFA4OWFaN2ZHdDFucE9oX3RaMVVKOW10UF9XcFhBOGxkUzFpOXNISHdtQWJtYkNuRDNtQWI3bFJMYg?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_attack_qatar_lng_tanker_2026-12-08",
+    "tags": [
+      "エネルギー",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-94947",
+    "headline": {
+      "ja": "イラン南部への米イスラエルミサイル攻撃",
+      "en": "US-Israeli missile attacks in southern Iran"
+    },
+    "summary": {
+      "ja": "イランのミナブ・ラメルド地域への米イスラエル軍によるミサイル攻撃で、現地の学校の生徒らが被害を受けたとイラン国営通信が報道。",
+      "en": "Iranian state media reports US-Israeli missile attacks on Minab and Lamerd in southern Iran, with schoolchildren among the casualties."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-08T14:21:30+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86344803/UNICEF-condemns-martyrdom-of-Iranian-schoolchildren-in-Minab"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_minab_lamerd_us_israel_missile_2026-12-08",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
     "id": "auto-94344",
     "headline": {
       "ja": "米国、ウクライナへの支援停止を検討",
@@ -2785,123 +2839,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_eisenkot_coalition_netanyahu_ouster_2026-12-02"
-  },
-  {
-    "id": "auto-84490",
-    "headline": {
-      "ja": "エルニーニョで強力化した嵐、ロサンゼルスで洪水の危機",
-      "en": "Powerful El Nino-fueled storm threatens deadly floods in Los Angeles"
-    },
-    "summary": {
-      "ja": "エルニーニョの影響で強力化した大規模嵐がロサンゼルスに接近しており、1日で1ヶ月分以上の降雨をもたらす可能性があり、致命的な洪水のリスクがある。",
-      "en": "A major storm intensified by El Nino is approaching Los Angeles and is expected to dump more than a month's worth of rain in a single day, raising the risk of deadly floods."
-    },
-    "category": "disaster",
-    "country": "アメリカ",
-    "lat": 34.0522,
-    "lon": -118.2437,
-    "occurredAt": "2026-12-02T00:45:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/world/la-storm-el-nino-floods/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "los_angeles_el_nino_storm_flood_risk_2026-12-02",
-    "tags": [
-      "台風・水害"
-    ]
-  },
-  {
-    "id": "auto-84492",
-    "headline": {
-      "ja": "北朝鮮の金正恩委員長が中国との関係を最優先外交政策と表明",
-      "en": "North Korea's Kim Jong Un declares China ties as top foreign policy priority"
-    },
-    "summary": {
-      "ja": "北朝鮮の金正恩委員長は、中国との関係を最優先の外交政策と表明し、両国の関係深化を推し進めている。これはトランプ米大統領が北朝鮮指導者との再協議の機会を探る中での発表となっている。",
-      "en": "North Korean leader Kim Jong Un has declared that ties with China are his top foreign policy priority and is moving to deepen bilateral relations. This comes as U.S. President Donald Trump seeks an opportunity to re-engage with the North Korean leader."
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 39.0339,
-    "lon": 125.7543,
-    "occurredAt": "2026-12-02T00:35:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/kim-jong-un-china-ties-priority/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "north_korea_kim_jong_un_china_priority_2026-12-02"
-  },
-  {
-    "id": "auto-84513",
-    "headline": {
-      "ja": "UN総会がイスラエルのパレスチナでの『違法な存在』の終結を支持",
-      "en": "UN General Assembly backs end to Israel's unlawful presence in Palestine"
-    },
-    "summary": {
-      "ja": "国連総会がイスラエルのパレスチナ占領地での『違法な存在』の終結を支持する決議を採択した。またシリア・ゴラン高原のイスラエル占領に反対し、パレスチナの自決権を再確認する決議も承認された。",
-      "en": "The UN General Assembly passed resolutions affirming Palestinian self-determination and backing the end to Israel's unlawful presence in Palestine, while also opposing Israel's occupation of the Syrian Golan Heights."
-    },
-    "category": "conflict",
-    "country": "イスラエル",
-    "lat": 31.769,
-    "lon": 35.2163,
-    "occurredAt": "2026-12-02T00:18:17+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "un_israel_palestine_unlawful_presence_2026-12-02"
-  },
-  {
-    "id": "auto-84481",
-    "headline": {
-      "ja": "エヌビディアCEOが議会聴取でスパイ疑惑を否定",
-      "en": "Nvidia CEO denies espionage allegations at congressional hearing"
-    },
-    "summary": {
-      "ja": "エヌビディアのCEOが米国議会の聴取に出席し、スパイ疑惑と対中半導体密輸の疑いを否定した。",
-      "en": "The CEO of Nvidia appeared before a US congressional hearing to deny allegations of espionage and illegal semiconductor exports to China."
-    },
-    "category": "economy",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-01T23:33:00+00:00",
-    "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026120200183&g=int&m=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "nvidia_ceo_congress_espionage_denial_2026-12-02"
-  },
-  {
-    "id": "auto-84468",
-    "headline": {
-      "ja": "中朝首脳が関係強化で合意",
-      "en": "China and North Korea leaders agree on strengthening relations"
-    },
-    "summary": {
-      "ja": "中国と北朝鮮の首脳が両国の関係強化で一致した。",
-      "en": "The leaders of China and North Korea agreed to strengthen bilateral relations between the two countries."
-    },
-    "category": "conflict",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-12-01T22:41:20+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(主要)",
-      "url": "https://news.yahoo.co.jp/pickup/6604742?source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_north_korea_relations_strengthening_2026-12-01"
   }
 ]
