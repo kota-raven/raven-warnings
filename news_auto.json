@@ -27,6 +27,52 @@
     ]
   },
   {
+    "id": "auto-96630",
+    "headline": {
+      "ja": "コンゴ民主共和国、東部での戦闘激化の中で人道的停止を支持",
+      "en": "DR Congo Backs Humanitarian Pause Amid Renewed Eastern Fighting"
+    },
+    "summary": {
+      "ja": "コンゴ民主共和国政府は、東部での戦闘が再び激化する中、人道的停止(人道支援の一時休止)を支持する立場を表明した。",
+      "en": "The Democratic Republic of Congo expressed support for a humanitarian pause as fighting intensifies in the eastern region."
+    },
+    "category": "conflict",
+    "country": "コンゴ民主共和国",
+    "lat": -4.3276,
+    "lon": 15.3136,
+    "occurredAt": "2026-12-09T11:59:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0xvbTFQWVB6X05aQ0JoN0t4MEZ5YTlYRHZyalBWZlgyQkFnVzFYZXdFV05XZkhDb29naXBIV1RieWozQjV3ak1ET0VTbERsZDZrMVkwT1F1ZS0wMWhYTFdkeHN0clhWSkxnLVJjS0xyOWZqNHM2d19XMmZfX1VUOTlhcUNUQQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "drc_humanitarian_pause_east_2026-12-09"
+  },
+  {
+    "id": "auto-96676",
+    "headline": {
+      "ja": "インド人権委員会、カルナタカ州の公立学生寮における42人の学生死亡を認識",
+      "en": "India NHRC Takes Cognizance of 42 Student Deaths in Karnataka Government Hostels"
+    },
+    "summary": {
+      "ja": "インド国家人権委員会は、カルナタカ州政府が運営する学生寮における過去3年間の42人の学生死亡について、自発的に認識し調査を開始した。",
+      "en": "India's National Human Rights Commission took suo motu cognizance of reported deaths of 42 students over three years in residential facilities run by the Karnataka Government."
+    },
+    "category": "disaster",
+    "country": "インド",
+    "lat": 12.9719,
+    "lon": 77.5937,
+    "occurredAt": "2026-12-09T11:48:00+00:00",
+    "source": {
+      "name": "インド 政府広報PIB(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5aWpyYjhvQi1pVHZVRFJIX01PRDBXNUg5OEVGLWhUWUxPTGZRbUVqZzd1NlJDTTNDY3FVQ1htVjFSNHkySVRsZWpSOTgteXBMVVh2azZHU0N4VnZiNzdRUmk1S2pUNmhXMGI0?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "india_karnataka_hostel_deaths_investigation_2026-12-09"
+  },
+  {
     "id": "auto-96992",
     "headline": {
       "ja": "ロシア外務省が日本の北海道ミサイル配備計画に言及",
@@ -2953,28 +2999,5 @@
     "tags": [
       "地震"
     ]
-  },
-  {
-    "id": "auto-86141",
-    "headline": {
-      "ja": "ロシア技術者がイランのロケットエンジン開発支援か",
-      "en": "Reports of Russian Engineers Assisting Iran's Rocket Engine Development"
-    },
-    "summary": {
-      "ja": "OSINTDefenderのアカウントで、ロシアのエンジニアがイランのRD-250ロケットエンジン技術開発を支援しているという報告があった。",
-      "en": "OSINTdefender posted reports that Russian engineers are assisting Iran in developing technology for the RD-250 rocket engine."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-02T18:55:09+00:00",
-    "source": {
-      "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
-      "url": "https://t.me/OSINTdefender/20887"
-    },
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "iran_russia_rd250_engine_development_2026-12"
   }
 ]
