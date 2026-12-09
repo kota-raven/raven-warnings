@@ -1,27 +1,5 @@
 [
   {
-    "id": "2026-12-06-07",
-    "headline": {
-      "ja": "6カ国外交トップがドーハで会合、イラン情勢の緊張緩和へ外交強化を呼びかけ",
-      "en": "Top diplomats from six countries meet in Doha, call for intensified diplomacy to de-escalate Iran war tensions"
-    },
-    "summary": {
-      "ja": "事実:カタール・ドーハで12月6日、6カ国の外交トップが会合し、イラン・米国間の戦争に関する緊張緩和に向けた外交努力の強化を呼びかけたという(Al Jazeeraのライブブログ)。イラン外相アラグチ氏は同日、米国との対立終結にあたり「信頼の欠如」が真の障害だと述べたという。推測:会合の参加国名・具体的な成果は本収集時点で確認できていない。[信頼性: 中](Al Jazeeraのライブブログに基づくが詳細は限定的)",
-      "en": "Fact: Top diplomats from six countries met in Doha, Qatar, on Dec 6 and called for intensified diplomacy to de-escalate tensions around the Iran-US war, according to Al Jazeera's live blog. Iran's Foreign Minister Araghchi said the same day that a lack of trust is the real obstacle to ending the conflict with the US. Speculation: the identities of the six countries and concrete outcomes of the meeting have not been confirmed as of this collection. [Reliability: Medium] (based on Al Jazeera's live blog, with limited detail)"
-    },
-    "category": "conflict",
-    "country": "カタール",
-    "region": "ドーハ",
-    "lat": 25.3548,
-    "lon": 51.1839,
-    "occurredAt": "2026-12-06T09:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera (live blog)",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    },
-    "reliability": "medium"
-  },
-  {
     "id": "2026-12-07-02",
     "headline": {
       "ja": "米5取引所、株式の週23時間取引を開始",
@@ -63,52 +41,6 @@
       "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
     },
     "reliability": "high"
-  },
-  {
-    "id": "2026-12-08-02",
-    "headline": {
-      "ja": "フーシ派、名指し威嚇の翌日にリヤド「アル・ファイサリーヤ・タワー」へドローン攻撃 サウジは被害「限定的」と発表",
-      "en": "Houthi drone strikes Riyadh's Al Faisaliah Tower a day after being named as target; Saudi says damage limited"
-    },
-    "summary": {
-      "ja": "事実:サウジアラビア・リヤドの高層ビル「アル・ファイサリーヤ・タワー」が12月6日(日)、フーシ派のドローン攻撃を受けたという。同タワーは前日(12月5日)にフーシ派軍事部門報道官ヤヒヤ・サリー氏が名指しで攻撃対象として威嚇していた建物で、威嚇の翌日に実際の攻撃が行われた形という(前日の威嚇はnews.json id: 2026-12-06-05で既報)。サウジ民間防衛当局は被害を限定的とし負傷者はいないと発表した一方、フーシ派側は直撃し甚大な損害を与えたと主張しており、被害の程度について両者の説明は一致していないという。報道によれば同タワーへの直撃確認は今回が初めてで、11月以降リヤド市内のオフィスタワーへのフーシ派の攻撃としては5件目という。サウジアラムコ本社への攻撃は本チェック時点で確認されていない。推測:前日の名指し威嚇が翌日に実行されたことで威嚇の実効性・継続性が改めて示された形だが、サウジ側発表によれば被害自体は限定的である。[信頼性: 高](ドローンの命中自体はサウジ民間防衛当局発表および複数の独立系主要メディアが一致して報道。ただし被害の程度〔限定的 vs 甚大〕はサウジ側発表とフーシ派側主張が対立しており未確定)",
-      "en": "Fact: A drone attack by Houthi forces struck the Al Faisaliah Tower skyscraper in Riyadh, Saudi Arabia, on Sunday Dec 6, a day after Houthi military spokesman Yahya Saree had named the tower as a target (the threat was previously reported as news.json id 2026-12-06-05). Saudi civil defense said damage was limited and no injuries were reported, while the Houthis claimed a direct hit causing significant damage — the two accounts do not match. Reports say this is the first confirmed direct hit on the tower, and the fifth Houthi strike on a Riyadh office tower since November. No attack on Aramco's headquarters has been confirmed as of this check. Speculation: the threat being carried out the next day underscores the Houthis' continued capability and intent, though Saudi officials describe the actual damage as limited. [Reliability: High] (the drone hitting the tower is consistently reported by Saudi civil defense and multiple independent major outlets; the extent of damage — limited vs. significant — remains disputed between Saudi and Houthi accounts)"
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "region": "リヤド",
-    "lat": 24.7136,
-    "lon": 46.6753,
-    "occurredAt": "2026-12-06T09:00:00+00:00",
-    "source": {
-      "name": "Al-Monitor / The Star / SBS News",
-      "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
-    },
-    "reliability": "high",
-    "severity": 3
-  },
-  {
-    "id": "2026-12-08-03",
-    "headline": {
-      "ja": "ナイジェリア中部プラトー州の連続襲撃、死者98人・行方不明11人に(団体発表)",
-      "en": "Plateau State, Nigeria attacks: death toll rises to 98, 11 still missing, local groups say"
-    },
-    "summary": {
-      "ja": "事実: ナイジェリア中部プラトー州(バーキン・ラディ地区、リヨム地区、バッサ地区等)の7つの村で、12月3日(木)から5日(土)にかけて武装集団による連続襲撃が発生したという。国際アムネスティ・ナイジェリア支部は12月6日(日)、少なくとも72人が死亡したと発表し、村ごとの死者数(最大はエグザンズ村の46人)も公表したという(AP通信配信)。地元の青年団体「ベロム・ユース・モルダーズ協会」は死者80人・多数の行方不明者がいると発表しているという。別の地元赤十字関係者は襲撃直後の時点で64人という数字を示していたという。一方、フラニ系牧畜民団体「ミエッティ・アラ全国牛飼育者協会」は、同団体関係者少なくとも40人が死亡したと発表しているという(各団体発表の死者が重複計上されているかは不明)。住宅1,000戸超が焼失・破壊されたとされ、犯行声明を出した勢力は本収集時点で確認されていない。プラトー州では農耕民(主にベロム系キリスト教徒)と牧畜民(主にフラニ系イスラム教徒)の間で土地・資源を巡る衝突が長年続いている。推測: 複数の当事者団体がそれぞれ独自に死者数を発表しており、全体の正確な死者数・内訳(民族別・加害主体)は本収集時点で確定していない。[信頼性: 高](AP通信配信記事〔Boston Globe、Korea Times、La Nación等〕および国際アムネスティ発表に基づくが、具体的な死者数は団体により64〜80人の範囲で相違) 追記(12月7日時点):アルジャジーラは12月7日、地域の共同体指導者らの情報として、死者数が98人に達し11人が依然行方不明、2,000戸超の住宅が破壊されたと報じたという。この98人という数字はナイジェリア政府の公式統計ではなく地元共同体・青年団体による集計である。[信頼性: 中](Al Jazeera、12月7日報道。地元共同体情報に基づき政府公式発表ではない)",
-      "en": "Fact: Armed groups carried out coordinated attacks on seven villages in Nigeria's Plateau State (Barkin Ladi, Riyom, Bassa and other areas) over three days, Thursday Dec 3 through Saturday Dec 5, according to AP wire reporting. Amnesty International Nigeria said on Sunday Dec 6 that at least 72 people were killed, giving a village-by-village breakdown (the highest toll, 46, in Exlands village). The Berom Youth Moulders Association (BYM), a local group, put the toll at 80 with many more missing. A local Red Cross worker had earlier given a figure of 64. Separately, the Miyetti Allah Cattle Breeders Association of Nigeria (MACBAN), a predominantly Fulani group, said at least 40 of its own members were killed (it is unclear whether this overlaps with the other tallies). More than 1,000 homes were reportedly destroyed, and no group has claimed responsibility as of this collection. Plateau State has a long history of land-and-resource conflict between predominantly Christian Berom farmers and predominantly Muslim Fulani herders. Speculation: because multiple parties have published their own, differing casualty counts, the overall death toll and breakdown by ethnicity/perpetrator cannot be confirmed as of this collection. [Reliability: High] (based on AP wire reporting carried by the Boston Globe, Korea Times, La Nación and others, plus Amnesty International's statement; specific death tolls range from 64 to 80 depending on source) Update (as of Dec 7): Al Jazeera reported on Dec 7, citing local community leaders, that the death toll had risen to 98 with 11 people still missing and more than 2,000 homes destroyed. This figure of 98 comes from local community and youth groups, not an official Nigerian government count. [Reliability: Medium] (Al Jazeera, Dec 7 report, based on local community sources rather than an official government statement)"
-    },
-    "category": "conflict",
-    "country": "ナイジェリア",
-    "region": "プラトー州",
-    "lat": 9.917,
-    "lon": 8.89,
-    "occurredAt": "2026-12-06T10:00:00+00:00",
-    "source": {
-      "name": "AP (The Boston Globe) / Amnesty International Nigeria",
-      "url": "https://www.bostonglobe.com/2026/12/06/world/simultaneous-attacks-in-nigeria-kill-at-least-72/"
-    },
-    "reliability": "high",
-    "severity": 3
   },
   {
     "id": "2026-12-09-01",
