@@ -50,6 +50,32 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-07-us-000325",
+    "recordType": "aggregate",
+    "country": "US",
+    "shipName": "U.S. Navy",
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "世界展開中",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "USNI News Fleet and Marine Tracker報道。2026年12月7日時点で、米海軍の展開中艦隊は総計101隻（うち46隻はFDNF、55隻はローテーション展開）",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "count": 101,
+    "periodStart": "2026-12-07T00:00:00Z",
+    "periodEnd": "2026-12-07T23:59:59Z"
+  },
+  {
     "id": "2026-12-07-ru-000322",
     "recordType": "individual",
     "country": "RU",
@@ -69,6 +95,54 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-07T21:20:55+00:00",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-07T00:00:00Z"
+  },
+  {
+    "id": "2026-12-07-us-000323",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Tripoli",
+    "shipNumber": "LHA-7",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "佐世保",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "USNI News報道。USS Tripoli (LHA-7)が佐世保港に停泊中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
+    "observedAt": "2026-12-07T00:00:00Z"
+  },
+  {
+    "id": "2026-12-07-us-000324",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Anchorage",
+    "shipNumber": "LPD-23",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "USNI News報道。Makin Island Amphibious Ready Groupに配属されたUSS Anchorage (LPD-23)が月曜日に出港",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-07T00:00:00Z"
@@ -1241,8 +1315,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-24T21:21:22.957440+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-24T00:00:00Z"
   },
   {
@@ -1265,8 +1339,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-24T21:21:22.957440+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-24T00:00:00Z"
   },
   {
@@ -1289,8 +1363,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-24T21:21:22.957440+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-24T00:00:00Z"
   },
   {
@@ -4786,7 +4860,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-20T21:21:33.338248+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T00:00:00Z"
   },
   {
