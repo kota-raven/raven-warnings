@@ -1,5 +1,91 @@
 [
   {
+    "id": "auto-95947",
+    "headline": {
+      "ja": "リヤドのキングダムタワーへのフーシ派ミサイル攻撃で13人負傷",
+      "en": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13"
+    },
+    "summary": {
+      "ja": "フーシ派はリヤドのキングダムタワーに対してミサイル攻撃を実施した。同派は事前に「正当な標的」として避難を呼びかけており、13人が負傷している。",
+      "en": "Houthis launched a missile attack on Kingdom Tower in Riyadh, Saudi Arabia, with 13 people injured. The group had warned people to evacuate the tower."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-09T02:02:32+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "saudi_riyadh_kingdom_tower_houthi_missile_attack_2026-12-09",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "インフラ被害",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-95664",
+    "headline": {
+      "ja": "サウジアラビアがフーシ派ミサイル2発を迎撃、リヤドで爆発",
+      "en": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles"
+    },
+    "summary": {
+      "ja": "サウジアラビア主導の有志連合は、イエメンのフーシ派から発射された2発のミサイルを迎撃したと発表。リヤド上空で爆発が観測された。",
+      "en": "Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen, with blast visible over Riyadh."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-09T01:16:30+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_riyadh_houthi_missile_intercept_2026-12-09",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-96025",
+    "headline": {
+      "ja": "リヤドへのミサイル攻撃で13人負傷",
+      "en": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower"
+    },
+    "summary": {
+      "ja": "フーシ派のミサイル攻撃によってリヤドの建物が被弾し、13人が負傷した。米国はイランへの新たな制裁を実施している。",
+      "en": "Houthi missile attack hit a tower in Riyadh with 13 people wounded. US simultaneously tightened sanctions on Iran."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-09T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "saudi_riyadh_houthi_missile_attack_2026-12-09",
+    "severity": 4,
+    "pushScore": 6,
+    "tags": [
+      "攻撃・ミサイル",
+      "制裁",
+      "ミサイル攻撃"
+    ]
+  },
+  {
     "id": "auto-95219",
     "headline": {
       "ja": "イラン軍がカタール企業のLNG船を攻撃",
@@ -51,6 +137,34 @@
     "tags": [
       "攻撃・ミサイル",
       "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-95651",
+    "headline": {
+      "ja": "ウクライナの子どもたちが「過去最悪の冬」に直面、UNICEF警告",
+      "en": "Drone strikes force children underground as Ukraine enters 'deadliest winter'"
+    },
+    "summary": {
+      "ja": "国連児童基金(UNICEF)は、ロシアの全面侵攻以来最悪となる冬に直面するウクライナの子どもたちに対し、ドローン攻撃と電力インフラ破壊による大規模停電が影響していると警告した。",
+      "en": "UNICEF warned that Ukrainian children are facing their deadliest winter due to intensifying drone strikes and power outages."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-08T12:00:00+00:00",
+    "source": {
+      "name": "国連(UN News)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_humanitarian_crisis_winter_2026",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
     ]
   },
   {
@@ -2721,123 +2835,5 @@
     "tags": [
       "核"
     ]
-  },
-  {
-    "id": "auto-85100",
-    "headline": {
-      "ja": "中国が新型宇宙兵器をテスト、米ペンタゴンが発表",
-      "en": "China tested a new space-based weapon, Pentagon says"
-    },
-    "summary": {
-      "ja": "米ペンタゴンは、中国が宇宙ベースの新型兵器をテストしたと発表した。米国も宇宙で兵器試験を実施しており、同様の中国の行動は米国の安保上の懸念事項である。",
-      "en": "The US Pentagon stated that China tested a new space-based weapon. As the US also conducts weapons testing in space, such Chinese weapons development is a matter of US national security concern."
-    },
-    "category": "conflict",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-12-02T04:17:13+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "china_space_weapon_test_20261202"
-  },
-  {
-    "id": "auto-84650",
-    "headline": {
-      "ja": "米国の台湾戦略はフィリピンの友好的な政治に依存",
-      "en": "America's Taiwan strategy hinges on friendly Philippine politics"
-    },
-    "summary": {
-      "ja": "米国の台湾戦略はフィリピン大統領の政治的立場に左右される。フィリピンのマルコス大統領が親米的であることに依存しており、彼の米国懐疑的な副大統領が後任となれば、この関係は悪化する可能性がある。",
-      "en": "U.S. Taiwan strategy depends on friendly Philippine politics, with ties reinforced since the 2022 election of President Ferdinand Marcos Jr. potentially unraveling if his U.S.-skeptic vice president succeeds him."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-02T02:17:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/america-taiwan-philippine-politics/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_taiwan_philippines_politics_2026-12-02"
-  },
-  {
-    "id": "auto-84507",
-    "headline": {
-      "ja": "レバノン兵がヘズボラ抗議中に殺害",
-      "en": "Lebanese soldier killed during Hezbollah protests"
-    },
-    "summary": {
-      "ja": "ヘズボラ支持者の抗議活動中にレバノン兵が殺害された。",
-      "en": "A Lebanese soldier was killed during protests by Hezbollah supporters."
-    },
-    "category": "conflict",
-    "country": "レバノン",
-    "lat": 33.8933,
-    "lon": 35.5016,
-    "occurredAt": "2026-12-02T01:53:44+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "lebanon_hezbollah_protest_death_2026-12-01"
-  },
-  {
-    "id": "auto-84508",
-    "headline": {
-      "ja": "メキシコのザカテカス州で爆発2件、カルテル抗争激化",
-      "en": "Two explosions rock Mexico's Zacatecas state amid cartel turf war"
-    },
-    "summary": {
-      "ja": "メキシコのザカテカス州で2件の爆発が発生し、カルテル間の勢力争いが激化している。当局は爆発の関連性を調査中であり、専門家は爆弾攻撃の増加傾向を報告している。",
-      "en": "Two explosions occurred in Mexico's Zacatecas state amid ongoing cartel turf war. Authorities are investigating possible connections, while experts report a rise in bomb attacks in the region."
-    },
-    "category": "conflict",
-    "country": "メキシコ",
-    "lat": 22.7684,
-    "lon": -102.5814,
-    "occurredAt": "2026-12-02T01:46:52+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "mexico_zacatecas_explosions_cartel_2026-12-02",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-84488",
-    "headline": {
-      "ja": "イスラエルのアイゼンコット氏がネタニヤフ排除の政府協定に近づく",
-      "en": "Israel's Eisenkot nears government deal to oust Netanyahu"
-    },
-    "summary": {
-      "ja": "イスラエルの前軍事責任者アイゼンコット氏は、連立パートナーとの協定を成立させ、ネタニヤフ首相を排除できる政府交代の可能性が高まった。",
-      "en": "Former Israeli military chief Eisenkot has reached agreements with coalition partners that could lead to a government change removing Prime Minister Netanyahu from power."
-    },
-    "category": "conflict",
-    "country": "イスラエル",
-    "lat": 31.769,
-    "lon": 35.2163,
-    "occurredAt": "2026-12-02T01:15:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/world/politics/israel-eisenkot-deal-netanyahu/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "israel_eisenkot_coalition_netanyahu_ouster_2026-12-02"
   }
 ]
