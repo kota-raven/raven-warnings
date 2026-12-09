@@ -1,22 +1,103 @@
 [
   {
-    "id": "auto-96455",
+    "id": "auto-97020",
     "headline": {
-      "ja": "北朝鮮が弾道ミサイル2発を発射",
-      "en": "North Korea fires two ballistic missiles"
+      "ja": "ロシア・タガンログへのドローン攻撃、27人が入院",
+      "en": "Drone attack on Russian city of Taganrog, 27 hospitalized"
     },
     "summary": {
-      "ja": "北朝鮮が弾道ミサイル2発を発射した。短時間で落下したと見られている。",
-      "en": "North Korea has fired two ballistic missiles, believed to have fallen shortly after launch."
+      "ja": "ロシア南部の都市タガンログでドローン攻撃があり、27人が病院に搬送された。",
+      "en": "A drone attack struck the Russian city of Taganrog in southern Russia, resulting in 27 people being hospitalized."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 47.2363,
+    "lon": 38.9053,
+    "occurredAt": "2026-12-09T13:49:48+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sa1JtRTZIZEpHYkRHenltSGU0Y2x2cUVDT3gwR0RzWlZELVRFZ1hDUkE3V1dCODRQSmF5bExSS2g0RXZvTEVHZnJEN3PSAVJBVV95cUxPWTNaYUs2Y0NuSVptUFNteUI2dFNxaUxPMlRJYXRaN01yZVlub012cldBQWtrR0Ric1JJVHdMczZwRVJDYmtzaVpEXzJrUC1TUUhn?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_taganrog_drone_attack_2026-12-09",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-96992",
+    "headline": {
+      "ja": "ロシア外務省が日本の北海道ミサイル配備計画に言及",
+      "en": "Russian Foreign Ministry comments on Japan's Hokkaido missile deployment plans"
+    },
+    "summary": {
+      "ja": "ロシア外務省は、日本の防衛省が北海道へのミサイルシステム配備計画について言及した。ロシア政府は日本のミサイル配備に関心を示した。",
+      "en": "The Russian Foreign Ministry stated views on Japan's Ministry of Defence plans to deploy missile systems in Hokkaido."
+    },
+    "category": "conflict",
+    "country": "日本",
+    "lat": 43.0687,
+    "lon": 141.8578,
+    "occurredAt": "2026-12-09T10:33:42+00:00",
+    "source": {
+      "name": "ロシア 外務省(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ETDUzcEE3ejg0U19BWXNrMnlkT0RoUk9UNGkwaHEzODBYSEJLenNudHZRcWQ2UHlZVmh1MUotS0VWazJ6N1NOQ29n?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_japan_hokkaido_missile_deployment_2026-12-09",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-96512",
+    "headline": {
+      "ja": "イエメン・フーシー派がサウジアラビアの象徴的建造物に攻撃",
+      "en": "Houthi forces attack Saudi Arabia's symbolic Kingdom Tower"
+    },
+    "summary": {
+      "ja": "イエメン・フーシー派がサウジアラビア・リヤドのキングダムタワーにミサイル攻撃を行い、同建造物が被害を受けた。複数の報道機関が同内容を確認。",
+      "en": "Yemen's Houthi forces conducted a missile attack on Saudi Arabia's Kingdom Tower in Riyadh, causing damage to the landmark building."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-09T10:33:41+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "yemen_houthi_saudi_riyadh_tower_attack_2026-12-09",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-97150",
+    "headline": {
+      "ja": "北朝鮮が複数の短距離弾道ミサイルを発射",
+      "en": "North Korea launches 'multiple' short-range ballistic missiles"
+    },
+    "summary": {
+      "ja": "北朝鮮は約1ヶ月ぶりに短距離弾道ミサイル複数発を発射した。地域の外交活動の最中での発射。",
+      "en": "North Korea launched multiple short-range ballistic missiles for the first time in about a month during ongoing regional diplomatic efforts."
     },
     "category": "conflict",
     "country": "北朝鮮",
     "lat": 39.0339,
     "lon": 125.7543,
-    "occurredAt": "2026-12-09T08:12:38+00:00",
+    "occurredAt": "2026-12-09T08:49:00+00:00",
     "source": {
-      "name": "Yahoo!ニュース トピックス(主要)",
-      "url": "https://news.yahoo.co.jp/pickup/6605607?source=rss"
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/"
     },
     "reliability": "high",
     "auto": true,
@@ -106,6 +187,33 @@
     "tags": [
       "インフラ被害",
       "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-96906",
+    "headline": {
+      "ja": "サウジアラビア防空、フーシー派クルーズミサイル2発を撃墜",
+      "en": "Saudi air defenses intercept two Houthi cruise missiles"
+    },
+    "summary": {
+      "ja": "サウジアラビアの防空システムがイエメン・フーシー派が発射したリヤド方面へのクルーズミサイル2発を撃墜した。",
+      "en": "Saudi Arabian air defense systems intercepted two cruise missiles fired by Houthi forces toward the Riyadh region."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-09T02:47:54+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjMxNThrczYtb09pRHZJejVSYXFNd3k1NHVaME8tbHdUTVQ1SHR6OFhpUTZVbExheFJ0Y3dIZFhDcGtoVlZKNHFJS0o1OHAyQjZhMVA3UzR6UWp6Rkp0YmFudFF6cHFKMjg0OFdPOUV4ODFrXzdXNUt1V0JrYjVrOEdqazdEMEczVTRDa3cyaV9uRkdHOXUxdWp0cmdEbVkwbUctYlI2ZWJqV1lSZjBBZzlvbGRrbHVvUlpNSVY4UjlIWWM?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "yemen_houthi_saudi_missile_interception_2026-12-09",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -2868,55 +2976,5 @@
     "reliability": "unconfirmed",
     "auto": true,
     "eventKey": "iran_russia_rd250_engine_development_2026-12"
-  },
-  {
-    "id": "auto-86215",
-    "headline": {
-      "ja": "ロシアのドローン攻撃、キーウ地域で8人殺害",
-      "en": "Russian Drone Attack on Kyiv Area Kills Eight"
-    },
-    "summary": {
-      "ja": "ウクライナのゼレンスキー大統領がロシアのドローン攻撃によりキーウ地域で8人が殺害され、多数が負傷したと報告した。",
-      "en": "Ukrainian President Zelensky reported that a Russian drone attack on the Kyiv area killed eight people with dozens more injured."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-02T17:08:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbW1Ea1o4cnVTaXV5eS1pUG1ORUFzUHpoR3NvVGZxMC1QTW5ZTGNBRU11OEtuVDlsVE05SkQyNm1yT2J4alhLYWM4OUVhWVN5UVByWDVqTXhYTjFOOGM5SEdXYU5Ud3AyTl91QXpEUVNXUjZsaDlheXBQVjVhQXloU1d6LTcxUQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_kyiv_drone_attack_2026-12-02",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-86175",
-    "headline": {
-      "ja": "ミャンマーの武力衝突激化で12人以上の子どもが殺害",
-      "en": "Myanmar Violence Escalation Kills Dozen-Plus Children"
-    },
-    "summary": {
-      "ja": "国連児童基金(UNICEF)がミャンマーの武力衝突激化に伴い、最近の空爆で12人以上の子どもが殺害されたと報告し、児童の保護強化を促している。",
-      "en": "UNICEF reports that escalating violence in Myanmar has resulted in over a dozen child deaths in recent airstrikes, calling for greater protection of children."
-    },
-    "category": "conflict",
-    "country": "ミャンマー",
-    "lat": 19.745,
-    "lon": 96.1297,
-    "occurredAt": "2026-12-02T12:00:00+00:00",
-    "source": {
-      "name": "国連(UN News)",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168915"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "myanmar_violence_children_deaths_2026-12"
   }
 ]
