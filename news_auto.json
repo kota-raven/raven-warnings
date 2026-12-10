@@ -1,5 +1,139 @@
 [
   {
+    "id": "auto-98670",
+    "headline": {
+      "ja": "イスラエルの空爆がガザ北部の警察車両を攻撃、警察官が死傷",
+      "en": "Israeli airstrike targets police vehicle in northern Gaza, killing and wounding officers"
+    },
+    "summary": {
+      "ja": "イスラエルの空爆がガザ北部の警察車両を攻撃し、複数の警察官が殺傷された。",
+      "en": "An Israeli airstrike targeted a police vehicle in northern Gaza, killing and wounding police officers."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-10T12:34:47+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUk0Smx3NTEtOEV5a3pXV2FJQkJiSGVLYjZZYlNqaGtlcnRhSllZdHpiZnBuc0lkdTN6UGs3Y1VmMFFSdHIxY3hUeExydC14NjFZN2FiQnNiOUdwYnVGakROYUlXOENBWHdJeW9GeVFsQ285OVFtcTFSSnZ4VThRamZFNGRSRkUzeEhCaklNLVpRT1JiaW8wQ3FVOFUyWGp4NEFveUFsVW9wX09IcEw5S2N6dWQzLThJbnFDckQzNXFqU1JDSHhj?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "gaza_israeli_airstrike_police_2026-12-10",
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-98982",
+    "headline": {
+      "ja": "ロシアの原子力発電所での爆発、軍事プロジェクト関連の科学者6人が死亡",
+      "en": "Russian nuclear plant blast kills six scientists in experimental military project"
+    },
+    "summary": {
+      "ja": "ロシアの原子力発電所で12月3日に起きた爆発で、実験的軍事プロジェクトに従事していた科学者6人が死亡した。ロシア政府発表より2人多い死傷者数が確認された。",
+      "en": "Six scientists working on experimental military projects were killed in a blast at a Russian nuclear facility on December 3, higher than the official Russian death toll of five."
+    },
+    "category": "disaster",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-10T10:42:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russian-nuclear-blast-scientists-killed/"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_nuclear_plant_blast_scientists_2026-12-03",
+    "tags": [
+      "インフラ被害"
+    ]
+  },
+  {
+    "id": "auto-98962",
+    "headline": {
+      "ja": "北朝鮮、10日も複数のミサイルを発射か",
+      "en": "North Korea reportedly fires multiple missiles on December 10"
+    },
+    "summary": {
+      "ja": "北朝鮮が12月10日も複数の弾道ミサイルを発射したと見られている。",
+      "en": "North Korea reportedly fired multiple ballistic missiles on December 10."
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 39.0339,
+    "lon": 125.7543,
+    "occurredAt": "2026-12-10T10:06:47+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(国際)",
+      "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "nkorea_ballistic_missile_launch_2026-12-10",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-98984",
+    "headline": {
+      "ja": "北朝鮮、2日連続でミサイルを発射",
+      "en": "North Korea fires ballistic missiles for second straight day"
+    },
+    "summary": {
+      "ja": "北朝鮮が12月9日と10日の連続2日間にわたり、複数の弾道ミサイルを発射した。",
+      "en": "North Korea fired ballistic missiles for the second consecutive day, following launches on December 9."
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 39.0339,
+    "lon": 125.7543,
+    "occurredAt": "2026-12-10T10:03:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "nkorea_consecutive_ballistic_missile_launches_2026-12-09-10",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-98098",
+    "headline": {
+      "ja": "コロンビア大統領のヘリが無人機攻撃の対象に、女性1人が死亡",
+      "en": "Colombian president's helicopter targeted in drone attack, woman killed"
+    },
+    "summary": {
+      "ja": "コロンビアのデラエスプリエラ大統領のヘリコプターがテロ攻撃の対象となり、無人機が民家に衝突して女性1人が殺害された。",
+      "en": "A drone crashed into a house near President Abelardo de la Espriella's helicopter in what he called a terrorist attack, killing a woman."
+    },
+    "category": "conflict",
+    "country": "コロンビア",
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "occurredAt": "2026-12-10T06:07:39+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "colombia_helicopter_drone_attack_2026-12-10",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
     "id": "auto-97997",
     "headline": {
       "ja": "コロンビア大統領、テロ無人機が自分を逃したが女性1人を殺害したと主張",
@@ -110,6 +244,34 @@
     ]
   },
   {
+    "id": "auto-98626",
+    "headline": {
+      "ja": "NATOと湾岸パートナーがドローン攻撃対応で卓上演習",
+      "en": "NATO and Gulf partners conduct tabletop exercise on drone attack response"
+    },
+    "summary": {
+      "ja": "NATOと湾岸パートナー国がクウェートで大規模ドローン攻撃への対応能力を検証する卓上演習を実施した。",
+      "en": "NATO and Gulf partners held a tabletop exercise in Kuwait to assess response capabilities to large-scale drone attacks."
+    },
+    "category": "conflict",
+    "country": "クウェート",
+    "lat": 29.367,
+    "lon": 47.9743,
+    "occurredAt": "2026-12-09T23:57:21+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS01KUTJSQlQ4Q25OWUtHYkhoRlZzbndkUHZvV3pTZjR4dmVVM2RfV01CU200bWRGTlFZUHF6czU5VDktUDZrc3ZhY1VHckVSV0FNczQ5RWV1UlNpaGxCTjNaQ2J2SG0xUEJQNE9SNGpneGRocFVUNjBwRVFFZDg2Q2ZBYWY2MG9nNTY4ekdBb3hQV24zVlFYTFkzZjdsUWxsanBpMzhHNmV2VF9xRnlVNVlnTmwtYVNoYk1ZTU9hX2ZObDlsS3B4OUZWTkJHWElqTkE?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "nato_gulf_drone_exercise_kuwait_2026-12-09",
+    "pushScore": 6,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
     "id": "auto-97231",
     "headline": {
       "ja": "コロンビア元首相を狙ったドローン攻撃で1人殺害",
@@ -191,6 +353,33 @@
     "pushScore": 5,
     "tags": [
       "部隊集結"
+    ]
+  },
+  {
+    "id": "auto-98273",
+    "headline": {
+      "ja": "パプアニューギニア南部でM5.1の地震が発生",
+      "en": "5.1-magnitude quake hits Papua New Guinea"
+    },
+    "summary": {
+      "ja": "パプアニューギニアのキンベ南方37kmを震源とするマグニチュード5.1の地震が発生した。",
+      "en": "A 5.1-magnitude earthquake struck 37 km south of Kimbe, Papua New Guinea."
+    },
+    "category": "disaster",
+    "country": "パプアニューギニア",
+    "lat": -5.5508,
+    "lon": 150.1377,
+    "occurredAt": "2026-12-09T22:03:15+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOTlhcktjYzU5ZEVyZ2JOX25pYmVMUklXWm9UM3VkVW9BS3cydzlFa25HODVVWjJ0d0cxNE45VVBjV1FoWC1tczE4eHFpSDhVd2Q3YVZaQ1pEbzZUbFB6aUlRVlNwWTJ0YTEwR2hSYUxfY3R5ekt1ekpTYUF5ejFaSEJlLUk4aGIxNkwxWA?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "png_kimbe_earthquake_2026-12-09",
+    "pushScore": 5,
+    "tags": [
+      "地震"
     ]
   },
   {
@@ -3053,337 +3242,6 @@
     "auto": true,
     "eventKey": "russia_kyiv_shopping_center_strike_2026-12-03",
     "severity": 4,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-87280",
-    "headline": {
-      "ja": "サウジアラビア海軍の高官がフーシ派の攻撃で殺害されたと報告",
-      "en": "Saudi naval chief reported killed in Houthi attack"
-    },
-    "summary": {
-      "ja": "シリア当局がBBCに対し、イエメンの反政府勢力フーシ派によるサウジアラビアの基地攻撃で、海軍高官が殺害されたと述べました。フーシ派は攻撃を主張しています。",
-      "en": "Syrian officials told BBC that Yemen's Houthi rebels killed a Saudi naval chief in an attack on a Saudi base. The Houthis claim responsibility for the attack."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-03T19:10:57+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_naval_chief_houthi_attack_2026-12-03",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-87829",
-    "headline": {
-      "ja": "西スーダンでドローン攻撃により民間人8名が死亡",
-      "en": "8 civilians killed in drone strikes in W. Sudan, humanitarian guesthouse hit"
-    },
-    "summary": {
-      "ja": "西スーダンでドローン攻撃により民間人8名が死亡し、人道支援団体のゲストハウスも被撃を受けたと人権団体が報告しています。",
-      "en": "Eight civilians were killed in drone strikes in western Sudan, with a humanitarian guesthouse also hit, according to rights groups."
-    },
-    "category": "disaster",
-    "country": "スーダン",
-    "lat": 15.5518,
-    "lon": 32.5324,
-    "occurredAt": "2026-12-03T18:30:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWtlNmZmNlA0RUh3TzNEOE1yU0VxaGxtalVqVEhDZENGYWtCVGJhRF9Eczlod2t2WDB1em5uN1JiWDhEWEp1YnlFX3k0YmtxTXhGYjZpZlphV09KbUR4eW83aTNiR3IycTY2OGM5NmRWb1N6N3BhOE5Wd0p1UHFLeEp3TXZxZw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "sudan_drone_strike_civilians_2026-12-03",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-87820",
-    "headline": {
-      "ja": "パナマで5.3の地震が発生",
-      "en": "5.3-magnitude earthquake hits Panama"
-    },
-    "summary": {
-      "ja": "パナマ地域で5.3の地震が観測されました。被害規模は報告されていません。",
-      "en": "A 5.3-magnitude earthquake was recorded in Panama. Damage extent has not been reported."
-    },
-    "category": "disaster",
-    "country": "パナマ",
-    "lat": 8.9936,
-    "lon": -79.5197,
-    "occurredAt": "2026-12-03T17:52:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJOallja1kzTjBoZ0NsUU5EaGNxT0FiLVRDaGlyTm1IOUJmem5YUXM2eHVacklRQkdzY2VBdjJZVkFPS3VGYlk5b2NxUGJGWVlMRlpRNDBvRWpuay1XUDJ6OHBRNmxzblNPWk5YeV81Y2tYbW1NenZPYXlSQUFKRmlUX1dxVzktMnBXaVVn?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "panama_earthquake_2026-12-03",
-    "pushScore": 5,
-    "tags": [
-      "地震"
-    ]
-  },
-  {
-    "id": "auto-88318",
-    "headline": {
-      "ja": "フーシ派、サウジアラビアのリヤド空港および軍事施設への攻撃を主張",
-      "en": "Houthis Claim Attacks on Riyadh Airport and Military Sites in Saudi Arabia"
-    },
-    "summary": {
-      "ja": "フーシ派がサウジアラビアのリヤド空港および軍事施設への攻撃を主張した。",
-      "en": "Houthis claimed responsibility for attacks on Riyadh airport and military sites in Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-03T17:02:27+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hYld3MmQ5QURmajlDSy14N1BYaVJKQ2lkb050VlZMVmhWdVVKeDJHekd4VFR1QVlwMGpaY19xeHBuYjVF0gFKQVVfeXFMTUFmcFdTVXJvbmJHTTM5NHU2RzJ1WlQwc1hIb2tubHp4VU15TkNjakFrcE5OQXVudElzenc4c2Y2dzNCYjJTSTdKbFE?oc=5"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "saudi_houthi_riyadh_attacks_2026-12-03",
-    "tags": [
-      "インフラ被害",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-87887",
-    "headline": {
-      "ja": "トンガ周辺で5.2の地震が発生",
-      "en": "5.2-magnitude earthquake hits Tonga Islands Region"
-    },
-    "summary": {
-      "ja": "トンガ島周辺で5.2の地震が観測されました。津波や被害の報告は確認されていません。",
-      "en": "A 5.2-magnitude earthquake was recorded near the Tonga Islands. No tsunami or damage reports have been confirmed."
-    },
-    "category": "disaster",
-    "country": "トンガ",
-    "lat": -21.1368,
-    "lon": -175.2011,
-    "occurredAt": "2026-12-03T17:00:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVB4VnNzVVpuWHZVcEZ0ZkxvcWs3ak52S2hiXzJicnQzdWZIQk5abGdKd29BTUN5X0tESUNCcEplTG5DTDdRYkw0RTRhR21rRXppQlM2UExja0dQOHRrdjVhM3FoMnVWUzF1cVVkRnhfQzJNaG5ueGlyU19RYW1FTUVDOV9Tbm9wSmtLNw?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "tonga_earthquake_2026-12-03",
-    "pushScore": 5,
-    "tags": [
-      "地震"
-    ]
-  },
-  {
-    "id": "auto-88050",
-    "headline": {
-      "ja": "フーシ派がサウジアラビアへの4度の攻撃を表明",
-      "en": "Yemen's Houthis claim 4 attacks against Saudi Arabia"
-    },
-    "summary": {
-      "ja": "イエメンの反政府勢力フーシ派は、サウジアラビアに対する4度の攻撃を実行したと主張しています。",
-      "en": "Yemen's Houthi rebels claimed responsibility for 4 separate attacks against Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-12-03T16:48:33+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXNLMUZlUXR0TGZtVUxOT1pGQ0ducmJVb2dKWlpLV2JoMk9KUHVoZXJ0Y3M1MWtiVWM1WDVoLTl5QnRJUEZpSU5iRnB1VXFpNVF5Q3Azbl9qSTU0R1FxZ21MSG5xQjBMZ3JadHAyb2RtdW9LTXFTZ0ZDZGMtekptV3hSRzBhS0pxX1dLMS1uQ3h0TVBQY3RyamhXSQ?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "houthi_saudi_attacks_claim_2026-12-03",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-88811",
-    "headline": {
-      "ja": "ウクライナがオレニフカ大量殺害から4年を記念",
-      "en": "Ukraine commemorates fourth anniversary of Olenivka mass killing"
-    },
-    "summary": {
-      "ja": "ウクライナ外務省が、ロシア軍によるオレニフカでの捕虜大量殺害から4周年経つことを記念し声明を発表した。",
-      "en": "Ukraine's Foreign Ministry released a statement commemorating the fourth anniversary of Russia's mass killing of Ukrainian prisoners of war in Olenivka."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-03T16:42:27+00:00",
-    "source": {
-      "name": "ウクライナ 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkFSR2Z5TUVDU0NWSHhkWFBsU0VMOE9mLWlraVRGY3FnZDROUUJSVUhsSDkwOGV4WW5HaGJiUGdCNHgyNGNrTXFieGFxOUllRjE4Mkhkd0RJdWhpeW9aV3c0WnBZQUtuMWZNYWdZRFFuLTh0VDA1NnlUWVpvSE50a0RpQ2s1SEVVWGs0TnhGb1JDTjNPZTVlaGdTOVBwcEJDbzhPOEZTWGNLcXp3bjhSN2pWbmNQaVVWMC14MXRBVjRDZmg2M2xXeVRMeC1BUHhGLUxwOXJaQQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_olenivka_mass_killing_anniversary_2026-12-03"
-  },
-  {
-    "id": "auto-88056",
-    "headline": {
-      "ja": "シリアの高級将校4名がサウジアラビアでの合同演習中に事故で死亡",
-      "en": "4 senior Syrian military officials killed in accident during joint exercise with Saudi Arabia"
-    },
-    "summary": {
-      "ja": "シリアの4名の高級軍事指導者がサウジアラビアとの合同演習中に事故で殺害されました。",
-      "en": "Four senior Syrian military officials were killed in an accident during a joint military exercise with Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "シリア",
-    "lat": 33.5102,
-    "lon": 36.2913,
-    "occurredAt": "2026-12-03T15:22:34+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWE1adURLeFRfVnZBVXlQYkZneXVTS2tVOXpsdThKOHlXNzd6bUU3dEZrVmh4RzZBa0VldWF5VUV2M1pDczdzUUI0QWtSRzcxQ1Ywak82djdnTEJwcW0xclVvMFRIaGpnVWdaSjIzNXZWU1JXcms4X2xHM3Y1SUFjZk9zWUkzUFdIQ3hrOHJhZFZZSGRJUE4yRVlDbERNdWhwOFJQWjVIQ2pyYk9HZTZVLUh1eWJobG5sU3piUEdORTMyc3I4Y21KQnN6SUNNbnc?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "syrian_military_officers_saudi_exercise_deaths_2026-12-03"
-  },
-  {
-    "id": "auto-88802",
-    "headline": {
-      "ja": "ロシア軍がキーウのショッピング・センターを攻撃",
-      "en": "Russian attack on Kyiv shopping center"
-    },
-    "summary": {
-      "ja": "ロシア軍がウクライナの首都キーウにあるショッピング・センターを攻撃した。",
-      "en": "Russian forces attacked a shopping center in Kyiv, the capital of Ukraine."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-03T13:42:17+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiR2RGTzhqaUVsU2U3dFdHNERFNHVVcFo1dWxfSkFBU1hTaXhnd3hMQmM5eUFQUDBIUzhzZklXYkVaVm5BZ0w1MkRyMGgxTXJGaGd4NS1xaW82S00?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_kyiv_shopping_center_attack_2026-12-03",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-88037",
-    "headline": {
-      "ja": "ガザ安定化部隊、60日以内に最大500兵力を配備予定",
-      "en": "Gaza Stabilization Force to Deploy up to 500 Troops within 60 Days"
-    },
-    "summary": {
-      "ja": "ガザ安定化部隊の司令官が、60日以内に最大500人の兵力を配備することを目指すと述べた。",
-      "en": "The Gaza stabilization force commander announced plans to deploy up to 500 troops within 60 days."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-12-03T13:17:32+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLXN5SFgxVVVCXzBuSGJLbmswem9GMmZIUG02OTBxSkNWWTk5NGVQZ2plUG1ENUZ1QWt1VXFrN2U4aHNQUWNLeDY2TEw0enlyY2dHV2xmUm5JejFfME52U3gtTm1kem5qelNpM3FEeklKVVAyc2pNS0IzV3VrYzlWdEIzTjA0bFlzb2VaVW0tcFVDVXFyMzhuRkZWN3dBcFZlQklPeEdaaTdOZUdsblk0Qm5pSTFpRjVpZ0FxX19oOWJOMkpq?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "gaza_un_stabilization_force_deployment_2026-12"
-  },
-  {
-    "id": "auto-87802",
-    "headline": {
-      "ja": "タンカーがホルムズ海峡東側で機雷により爆発",
-      "en": "Iran's IRGC says violating oil tanker exploded after hitting mines east of Hormuz Strait"
-    },
-    "summary": {
-      "ja": "イラン革命警衛隊によると、ホルムズ海峡東側で機雷に触れたタンカーが爆発したと発表しました。イランはタンカーを「国際ルール違反」と主張しています。",
-      "en": "Iran's IRGC says an oil tanker exploded after hitting mines east of the Hormuz Strait. Iran characterizes the tanker as 'violating' international norms."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-03T11:56:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByelZxSFA1WUZNa3J3SUpJTFkwYWdvdmZudHZMZWNHQzFFOW9FWFNVV3hPN0FQYklvSmFUeXVYNXNSM2pqaGN0YUdTTWxIZkxKZF9FenNFSHV2RVliLWxZbDd4c3JRMy1RemNPUE85a3hkUV9TdTc3UDBFbHg?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "hormuz_tanker_mine_explosion_2026-12-03",
-    "tags": [
-      "エネルギー",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-87812",
-    "headline": {
-      "ja": "シリア兵士がサウジアラビアでの訓練中に事故で死亡",
-      "en": "Syrian officers killed in training accident in Saudi Arabia"
-    },
-    "summary": {
-      "ja": "シリアの兵士4名がサウジアラビアでの合同訓練中に事故で殺害されたと報告されています。",
-      "en": "Four Syrian military officers were killed in a training accident during joint exercises with Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-03T11:53:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RSHZLaXdWRUtiN0RZMkNTb3hEVGJYYlRvLWpLQWhQOGstMkV5eVZFcVhBWUFRRUEzUWhva0k3a2c3R01xeTBtNldmaENFOHk1d1hvbEY4OVB5d0t1RkZYM3JXOUxzZURrM3hlRlhYbDRXU1V3eE9JUXh1NUk?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "syrian_soldiers_saudi_training_accident_2026-12-03"
-  },
-  {
-    "id": "auto-88267",
-    "headline": {
-      "ja": "パキスタン国防相、フーシ派のサウジ攻撃に軍事的対抗を表明",
-      "en": "Pakistan Defense Minister Vows Military Response to Houthi Attacks on Saudi Arabia"
-    },
-    "summary": {
-      "ja": "パキスタン国防相がサウジアラビアへのフーシ派による攻撃に対して軍事的対抗措置を取ると表明した。",
-      "en": "Pakistan's defense minister stated Pakistan would provide military response to Houthi attacks on Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-03T10:08:34+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBvamVvWG5aTVo1RHg3ak5wbklILVgtbmxMQi0tLXlGVGoxYUFEUnJiT0h5aVhYbjVqcWt3YTI1NUt1Tk9F0gFKQVVfeXFMUFRfLUQzNmt5TVdNdmZiUURXdEFlTDlUZlppN0JhYVVVajZNZVhpQzZjM3YzUWZaWTdEd0t4dnd5NDRpTlRVRXBlR3c?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_houthi_pakistan_response_2026-12-03",
     "tags": [
       "攻撃・その他"
     ]
