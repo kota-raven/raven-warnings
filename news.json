@@ -127,5 +127,70 @@
       "url": "https://www.newsquawk.com/headlines/us-fed-interest-rate-decision-4-vs-exp-4-prev-375"
     },
     "reliability": "medium"
+  },
+  {
+    "id": "2026-12-11-07",
+    "headline": {
+      "ja": "北朝鮮、日本海方向へ弾道ミサイル複数発発射 公表は約40日ぶり",
+      "en": "North Korea fires multiple ballistic missiles toward Sea of Japan, first disclosed launch in about 40 days"
+    },
+    "summary": {
+      "ja": "事実: 韓国軍参謀本部は12月9日、北朝鮮が短距離弾道ミサイル複数発を日本海(東海)方向へ発射したと発表した。うち1発は約800km飛行したとされる。日本側も同日、発射を検出したとした。北朝鮮による弾道ミサイル発射の公表は約40日ぶりで、金正恩氏の訪中から約1週間後のタイミングとなった。韓国大統領府は緊急の安保関連会議を開き、北朝鮮に自制を求めた。推測: 発射の意図について、今月のG20マイアミ首脳会議を見据えた外交的シグナルとの見方や、中国・ロシアから得た技術の試験との見方が報道で示されているが、いずれも分析者の見立てであり確定情報ではない。[信頼性: 高]",
+      "en": "Fact: South Korea's Joint Chiefs of Staff said on Dec 9 that North Korea fired multiple short-range ballistic missiles toward the Sea of Japan (East Sea), with one flying about 800 km; Japan also said it detected the launch the same day. It was North Korea's first disclosed ballistic launch in roughly 40 days, coming about a week after Kim Jong Un's visit to Beijing. South Korea's presidential office held an emergency security meeting and urged the North to show restraint. Speculation: Some reporting suggests the launch may be a diplomatic signal ahead of this month's G20 summit in Miami, or a test of technology obtained from China or Russia, but these are analysts' interpretations, not confirmed facts. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 40.3399,
+    "lon": 127.5101,
+    "occurredAt": "2026-12-09T00:00:00+00:00",
+    "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-11-08",
+    "headline": {
+      "ja": "パキスタン・アフガニスタン、越境空爆の応酬 アフガン側「ISI関連施設」攻撃を主張",
+      "en": "Pakistan and Afghanistan trade cross-border airstrikes; Kabul claims strike on ISI-linked site"
+    },
+    "summary": {
+      "ja": "事実: パキスタン軍機は12月7日深夜から8日にかけ、アフガニスタン・ニムローズ州の施設を空爆した。アフガニスタン側は兵士3人が死亡、4人が負傷したと発表。パキスタン情報省は「テロ計画拠点」を狙ったとし、11月末の「レコ・ディック」鉱山襲撃事件への関与を主張した。これに対しアフガニスタン国防省は12月9日、報復としてパキスタン・バロチスタン州ヌシュキ県の情報機関(ISI)関連施設を空爆したと発表し、治安・情報機関関係者24人が死傷したと主張した。パキスタン側はドローン1機を撃墜したと述べるのみで、アフガン側の主張する被害を確認していない。両国国境では今年、越境空爆・銃撃の応酬が繰り返されている。推測: 両政府の発表する死傷者数はいずれも一方的なもので、独立した検証はできていない。[信頼性: 中](死傷者数は両国政府の発表に基づき、独立確認は未了)",
+      "en": "Fact: Pakistani military aircraft struck a site in Afghanistan's Nimroz province overnight Dec 7-8; Afghan officials said 3 soldiers were killed and 4 wounded. Pakistan's information ministry said it hit a \"terrorist planning facility\" and linked it to the late-November attack on the Reko Diq mine. In response, Afghanistan's defense ministry said on Dec 9 its forces struck a Pakistani intelligence (ISI)-linked site in Nushki district, Balochistan province, claiming 24 Pakistani security/intelligence personnel were killed or wounded in retaliation. Pakistan said only that it shot down a drone and did not confirm Afghan casualty claims. Cross-border airstrikes and gunfire exchanges between the two countries have recurred repeatedly this year. Speculation: Casualty figures from both governments are one-sided claims that remain independently unverified. [Reliability: Medium] (casualty figures are based on each government's own statements and have not been independently confirmed)"
+    },
+    "category": "conflict",
+    "country": "パキスタン",
+    "region": "バロチスタン州",
+    "lat": 30.3753,
+    "lon": 69.3451,
+    "occurredAt": "2026-12-09T00:00:00+00:00",
+    "source": {
+      "name": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/afghanistan-says-retaliatory-strikes-pakistan-intelligence-site-killed-or-wounded"
+    },
+    "reliability": "medium",
+    "severity": 3
+  },
+  {
+    "id": "2026-12-11-09",
+    "headline": {
+      "ja": "ネパール、8月洪水の行方不明者3,915人を死亡認定 死者数5,366人に",
+      "en": "Nepal declares 3,915 missing August flood victims dead, raising toll to 5,366"
+    },
+    "summary": {
+      "ja": "事実: ネパール国家災害リスク低減管理局(NDRRMA)は12月3日、8月26日の氷河湖決壊洪水(ボーテコシ川)で行方不明となっていた3,915人(ネパール人3,292人、19カ国の外国人623人を含む)を、法的手続きに基づき死亡認定したと発表した。これにより同国の公式死者数は従来の約1,451人から5,366人に増加し、行方不明者は1,370人となった。10月の法改正で、行方不明者の死亡認定に必要な待機期間が12年から45日に短縮されたことが背景にある。死亡認定により遺族は死亡証明書の取得や補償申請が可能になる。災害当局者は、死亡認定者の一部が既に発見・確認済みの遺体と重複する可能性があり単純な合計ではないと注意を促した。チベット側の死者・不明者数は今回の発表に含まれていない。[信頼性: 高]",
+      "en": "Fact: Nepal's National Disaster Risk Reduction and Management Authority (NDRRMA) announced on Dec 3 that 3,915 people missing since the Aug 26 Bhotekoshi River glacial lake outburst flood — including 3,292 Nepali nationals and 623 foreigners from 19 countries — had been legally declared dead. This raised Nepal's official death toll from about 1,451 to 5,366, with 1,370 people still listed as missing. The declarations were enabled by an October law change that cut the waiting period for declaring a missing person dead from 12 years to 45 days, allowing families to obtain death certificates and seek compensation. A disaster official cautioned the new total is not a simple addition, as some declared-dead individuals may overlap with bodies already recovered and identified. Death/missing figures on the Tibetan side are not included in this announcement. [Reliability: High]"
+    },
+    "category": "disaster",
+    "country": "ネパール",
+    "lat": 28.3949,
+    "lon": 84.124,
+    "occurredAt": "2026-12-03T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
+    },
+    "reliability": "high"
   }
 ]
