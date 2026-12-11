@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-99902",
+    "headline": {
+      "ja": "イラン、ホルムズ海峡で米国の無人潜水機を3番目に拿捕",
+      "en": "Iran announces capture of third US unmanned underwater vehicle in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イラン政府は、ホルムズ海峡でイスラム革命防衛隊(IRGC)海軍が米国の3番目の無人潜水機(UUV)を拿捕したと発表した。",
+      "en": "Iran announced that the Islamic Revolution Guards Corps (IRGC) Navy seized a third unmanned underwater vehicle belonging to the US military in the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-11T07:28:57+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86346677/Iran-captures-third-US-underwater-vehicle-in-Strait-of-Hormuz"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_strait_usa_underwater_vehicle_capture_2026-12",
+    "tags": [
+      "要衝海域"
+    ]
+  },
+  {
     "id": "auto-99373",
     "headline": {
       "ja": "ウクライナの首都キーウで爆発、ミサイルの脅威が続く",
@@ -3209,133 +3235,6 @@
     "eventKey": "eu_ukraine_military_aid_1_8_billion_2026-12-04",
     "tags": [
       "軍事支援"
-    ]
-  },
-  {
-    "id": "auto-88854",
-    "headline": {
-      "ja": "ロシア・サロフの核施設で事故の報告",
-      "en": "Report of Nuclear Facility Incident at Sarov, Russia"
-    },
-    "summary": {
-      "ja": "@rybarのアカウントでロシア・サロフの核施設で事故が発生したという投稿があった。",
-      "en": "An account reported an incident at the Sarov nuclear facility in Russia."
-    },
-    "category": "disaster",
-    "country": "ロシア",
-    "lat": 54.948,
-    "lon": 43.3152,
-    "occurredAt": "2026-12-04T07:43:13+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85136"
-    },
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "russia_sarov_nuclear_incident_2026-12-04",
-    "severity": 4,
-    "tags": [
-      "事故"
-    ]
-  },
-  {
-    "id": "auto-88852",
-    "headline": {
-      "ja": "北朝鮮が初の原子力潜水艦を最終建設段階へ",
-      "en": "North Korea's first nuclear-powered submarine in final construction stage"
-    },
-    "summary": {
-      "ja": "韓国国防当局によると、北朝鮮が開発中の初の原子力潜水艦が最終建設段階にあり、平壌の核戦力をより検出困難にする可能性があるという。",
-      "en": "South Korean defense officials report that North Korea's first nuclear-powered submarine is in its final construction stage, which could make Pyongyang's nuclear forces harder to detect."
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 39.0339,
-    "lon": 125.7543,
-    "occurredAt": "2026-12-04T07:13:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/north-korea-nuclear-submarine/"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "northkorea_nuclear_submarine_construction_2026-12-04"
-  },
-  {
-    "id": "auto-88735",
-    "headline": {
-      "ja": "インドネシア・パプア地域の騒乱で62人以上が殺害",
-      "en": "At least 62 killed in unrest in Indonesia's Papua region"
-    },
-    "summary": {
-      "ja": "インドネシア警察によると、パプア地域での騒乱により少なくとも62人が殺害された。",
-      "en": "Indonesian police reported that at least 62 people were killed in unrest in the Papua region."
-    },
-    "category": "conflict",
-    "country": "インドネシア",
-    "lat": -2.4311,
-    "lon": 139.9665,
-    "occurredAt": "2026-12-04T07:08:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXFiT3hmUlBFOWVVeXBTUXo0cTc4blhuRlpYVHBKWTB1TEtJN2tfVHJtZUlhblFoSThndXNYTDF0T1VwZjVFVGpQdHRDX2tNMWJjdXhWMUZINmVQdTZxbVRjYVdGbk5keG1IbmpPLUJzV25JX0lRMmJ1Yl95T0p1aWl0VGY5LTAtTXZjcw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "indonesia_papua_unrest_2026-12-04"
-  },
-  {
-    "id": "auto-88710",
-    "headline": {
-      "ja": "ウクライナの橋が破壊されたとの報告",
-      "en": "Report of bridge destruction in Ukraine"
-    },
-    "summary": {
-      "ja": "親ロシア系のTelegramアカウント(@rybar)で、橋の一部が破壊されたという投稿がありました。同じ投稿は重要な軍事施設への攻撃も指摘しています。",
-      "en": "A pro-Russian Telegram account (@rybar) posted about partial destruction of a bridge. The post also mentions attacks on important military facilities."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-04T06:54:38+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85135"
-    },
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "ukraine_bridge_strike_2026-12-04",
-    "pushScore": 7,
-    "tags": [
-      "インフラ被害"
-    ]
-  },
-  {
-    "id": "auto-88641",
-    "headline": {
-      "ja": "サウジ主導連合、リヤド上空でフーシ派巡航ミサイルを迎撃",
-      "en": "Saudi-Led Coalition Intercepts Houthi Cruise Missile Over Riyadh"
-    },
-    "summary": {
-      "ja": "サウジアラビア主導の連合がリヤド上空でフーシ派の巡航ミサイルを迎撃し、断固たる対抗を誓った。",
-      "en": "The Saudi-led coalition intercepted a Houthi cruise missile over Riyadh and vowed a firm response."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-04T05:38:29+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGdVakN1MEdjekRmRlpSQTlrMjZzZzRnZF9HNGZ2enltaDhXQjF1aFFrX3FEM1NFbURXeFpnQ2VnMHQ0MEtNbkN6WFpfYVFod2lmUnRCaEZUOHloRkl4cG9RdV8wQ3ZRX0xOdVJiY01JdFdPNF95NjdxaFJtRndGY2t2c3BsaGFQU28zc2ZjcmtQOEpLdExKOG1Ka2xkbkJ1YjNHeDVXUDByb0RWblExcnJQWFBkMi0xbEpGMDBaTGdtUQ?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "saudi_houthi_riyadh_missile_interception_2026-12-04",
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
     ]
   }
 ]
