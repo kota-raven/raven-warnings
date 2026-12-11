@@ -50,6 +50,54 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-10-us-000333",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Zumwalt",
+    "shipNumber": "DDG-1000",
+    "shipType": "destroyer",
+    "position": {
+      "area": "United States",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米海軍の公式発表によると、DDG-1000ズムウォルト級駆逐艦が極超音速ミサイルシステム「CPS」搭載に向けた近代化改修を完了し、155mm砲2基を垂直発射システムに換装した",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39346/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-10T21:21:07.255170+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-10"
+  },
+  {
+    "id": "2026-12-08-ru-000329",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "알'дар Tsidenjapov",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "尖閣諸島の接続水域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "統合幕僚監部の発表によると、ロシア海軍フリゲート「アルダー・ツィデンジャポフ」が尖閣諸島の接続水域で艦載ヘリが発艦し、空自戦闘機が緊急発進した",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37925/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-10T21:21:07.255170+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-08"
+  },
+  {
     "id": "2026-12-07-us-000325",
     "recordType": "aggregate",
     "country": "US",
@@ -220,6 +268,56 @@
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
+    "id": "2026-12-07-cn-000330",
+    "recordType": "aggregate",
+    "country": "CN",
+    "shipName": "China Coast Guard",
+    "shipNumber": "4304",
+    "shipType": "coast_guard",
+    "position": {
+      "area": "Luzon Strait",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "USNI Newsの報道によると、ルソン海峡で中国海警局のカッター2隻がフィリピン沿岸警備隊のBRP Teresa Magbanuaに対してウォーターキャノンを使用した",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-10T21:21:07.255170+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 2,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
+    "id": "2026-12-07-us-000331",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Zumwalt",
+    "shipNumber": "DDG-1000",
+    "shipType": "destroyer",
+    "position": {
+      "area": "Pascagoula, Mississippi",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "USNI Newsの報道によると、DDG-1000ズムウォルト級駆逐艦が3年間の近代化改修を完了し、ハンティントン・インガルス・インダストリーズの造船所から出港した",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-10T21:21:07.255170+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-07"
+  },
+  {
     "id": "2026-12-06-us-000318",
     "recordType": "individual",
     "country": "US",
@@ -242,6 +340,32 @@
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": "2026-12-06-jp-000332",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "JS Murasame",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "沖縄東方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "海上自衛隊とアメリカ海軍は、沖縄東方海域で日米共同訓練を実施。護衛艦むらさめが米空母ジョージ・ワシントンなど3隻と訓練に参加",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-37996/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-10T21:21:07.255170+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": "2026-12-05",
+    "periodEnd": "2026-12-06"
   },
   {
     "id": "2026-12-05-cn-000310",
@@ -435,8 +559,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-06T21:21:33.999228+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-04T00:00:00Z"
   },
   {

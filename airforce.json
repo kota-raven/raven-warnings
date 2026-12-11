@@ -26,6 +26,32 @@
     "periodEnd": "2027-12-31T23:59:59Z"
   },
   {
+    "id": "2026-12-09-tw-000334",
+    "recordType": "aggregate",
+    "country": "TW",
+    "unitName": "Taiwan Air Force",
+    "unitNumber": null,
+    "aircraftType": "drone",
+    "position": {
+      "area": "Hualien Air Base",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "USNI Newsの報道によると、中華民国空軍が最初のMQ-9B SkyGuardian無人航空機を正式に運用開始し、花蓮空軍基地で就役式を実施した",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-10T21:21:07.255170+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
     "id": "2026-11-30-cn-000293",
     "recordType": "aggregate",
     "country": "CN",
