@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-99373",
+    "headline": {
+      "ja": "ウクライナの首都キーウで爆発、ミサイルの脅威が続く",
+      "en": "Explosions reported in Kyiv amid ongoing missile threat"
+    },
+    "summary": {
+      "ja": "ウクライナの首都キーウがミサイル攻撃の脅威下にあり、爆発の報告があった。ロシアによる継続的な空爆キャンペーンの一環。",
+      "en": "The Ukrainian capital Kyiv faces ongoing missile threat with explosions reported amid continued Russian air campaign."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-10T18:31:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2kxb3pWY2J2Yml4MjRPcjJsazVkWThKcVhHdGNnVjd5UjFpQlBKWXVqWmFFQ3VBNndqNVRjbnZzb0trNVVBMHJMcFdwR0NjWWZ0OFZIblhwY2x1anhNUnNpRTZ2Q1JXUnQ5OC1hbXZVOTdWak1oN1c2Uk1udWNCdFRMSmpDZw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_kyiv_missile_attack_2026-12-10",
+    "pushScore": 6,
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-98666",
     "headline": {
       "ja": "ゼレンスキーがロシアのカリーニングラード駐留40,000兵の配置計画を指摘",
@@ -21,6 +49,33 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "ukraine_russia_kaliningrad_deployment_2026-12-10"
+  },
+  {
+    "id": "auto-99036",
+    "headline": {
+      "ja": "ウクライナ北部チェルニヒウの商業施設がロシア空爆で被害",
+      "en": "Russian air strike destroys shopping centre in northern Ukraine"
+    },
+    "summary": {
+      "ja": "ウクライナ北部の都市チェルニヒウの商業施設がロシア軍による空爆を受け、少なくとも1人が死亡した。",
+      "en": "A Russian air attack on a shopping centre in Chernihiv has killed at least one person."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 51.5054,
+    "lon": 31.2866,
+    "occurredAt": "2026-12-10T15:41:14+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_chernihiv_shopping_center_airstrike_2026-12-10",
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
   },
   {
     "id": "auto-98670",
@@ -3281,110 +3336,6 @@
     "tags": [
       "攻撃・ミサイル",
       "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-87712",
-    "headline": {
-      "ja": "ポーランド国防相がNATOの防空能力不足を指摘",
-      "en": "Polish defence chief says NATO lacks air defence to handle Russian threats"
-    },
-    "summary": {
-      "ja": "ポーランドの国防総長が11月30日付の書簡で、ロシアの脅威に対応するNATOの防空能力不足を指摘しました。先週、3機のKh-101巡航ミサイルがポーランド領空に侵入した事例が背景にあります。",
-      "en": "Poland's defence chief's letter dated Nov. 30 indicates NATO lacks sufficient air defence systems to counter Russian threats. This follows three Kh-101 cruise missiles that flew into Polish airspace."
-    },
-    "category": "conflict",
-    "country": "ポーランド",
-    "lat": 52.2298,
-    "lon": 21.0118,
-    "occurredAt": "2026-12-04T01:08:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/04/world/nato-air-defense-lacking/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "poland_nato_air_defense_concern_2026-11-30"
-  },
-  {
-    "id": "auto-87318",
-    "headline": {
-      "ja": "フーシ派のミサイルがリヤド上空で迎撃される",
-      "en": "Houthi missile intercepted over Riyadh"
-    },
-    "summary": {
-      "ja": "サウジアラビアの防空システムがイエメンのフーシ派のミサイルをリヤド上空で迎撃しました。フーシ派による対サウジ攻撃は2日連続です。",
-      "en": "Saudi air defences intercepted another Houthi missile targeting Riyadh. This marks the second consecutive day of Houthi attacks on Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-04T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_houthi_missile_riyadh_2026-12-03",
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-88822",
-    "headline": {
-      "ja": "ロシア軍、ヘルソン地域でウクライナドローン大規模攻撃を撃退",
-      "en": "Russian Forces Repel Massive Ukrainian Drone Attack on Kherson Region"
-    },
-    "summary": {
-      "ja": "ロシア軍がヘルソン地域でウクライナ軍によるドローンの大規模攻撃を撃退したと発表した。",
-      "en": "Russian military announced repelling a massive Ukrainian drone attack in the Kherson region."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 46.6369,
-    "lon": 32.6146,
-    "occurredAt": "2026-12-03T22:45:59+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CejdOTk5iTURmS19FaDVVbEpEdnVhb3d1aHhibGhTUDB2eHVJVURLTlVUaU5iUTI0SW1WcFkyZ3FGVmFYZTducVV4Y1prd9IBTkFVX3lxTE9CejdOTk5iTURmS19FaDVVbEpEdnVhb3d1aHhibGhTUDB2eHVJVURLTlVUaU5iUTI0SW1WcFkyZ3FGVmFYZTducVV4Y1prdw?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_kherson_drone_attacks_2026-12-03",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-87281",
-    "headline": {
-      "ja": "ロシアがキーウのショッピングセンターを攻撃、多数の犠牲者",
-      "en": "Russia strikes Kyiv shopping centre with deadly casualties"
-    },
-    "summary": {
-      "ja": "ロシアの大規模なドローン・ミサイル攻撃の波によってキーウのショッピングセンターが襲撃されました。空気防御システムが攻撃の量に対応できず、死傷者が出ています。",
-      "en": "A wave of Russian drone and missile strikes hit a shopping centre in Kyiv. Air defence systems were overwhelmed by the volume of attacks, causing casualties."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-03T22:21:29+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_kyiv_shopping_center_strike_2026-12-03",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
     ]
   }
 ]
