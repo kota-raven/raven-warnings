@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-101267",
+    "headline": {
+      "ja": "ロシア大統領府、プーチン・トランプ電話会談の内容を発表",
+      "en": "Kremlin Announces Details of Putin-Trump Phone Call"
+    },
+    "summary": {
+      "ja": "ロシア大統領府は、プーチン大統領とトランプ米大統領が12月11日に電話会談を行ったと発表した。会談の詳細はウシャコフ大統領補佐官が説明したという。",
+      "en": "The Kremlin announced that President Putin held a phone call with US President Trump on December 11, with aide Yuri Ushakov describing the details of the discussion."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-11T17:30:00+00:00",
+    "updatedAt": "2026-12-12T22:05:00+00:00",
+    "source": {
+      "name": "ロシア 大統領府(Kremlin)",
+      "url": "http://kremlin.ru/events/president/news/81523"
+    },
+    "sources": [
+      {
+        "name": "ロシア 大統領府(Kremlin)",
+        "url": "http://kremlin.ru/events/president/news/81523",
+        "publishedAt": "2026-12-12T22:05:00+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+        "publishedAt": "2026-12-11T23:44:00+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+        "publishedAt": "2026-12-12T04:05:40+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_ukraine_holiday_ceasefire_2026-12",
+    "severity": 4
+  },
+  {
     "id": "auto-101760",
     "headline": {
       "ja": "ガザ空爆で母親死亡、赤ちゃんを医師が救命",
@@ -57,6 +100,107 @@
     ]
   },
   {
+    "id": "auto-101413",
+    "headline": {
+      "ja": "米、サウジの原子力協定延期 アブラハム合意参加条件か",
+      "en": "US Reportedly to Delay Saudi Civil Nuclear Deal Until Riyadh Joins Abraham Accords"
+    },
+    "summary": {
+      "ja": "米国は、サウジアラビアがアブラハム合意に参加するまで、同国との民生用原子力協定を延期する方針だと報じられた。",
+      "en": "A report says the United States plans to delay a civil nuclear deal with Saudi Arabia until Riyadh joins the Abraham Accords."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-12T00:24:42+00:00",
+    "updatedAt": "2026-12-12T09:25:42+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmZSdGhKTTlSMk0yRFNocEN4aUUxbm9NQjM1akJHcV9zMWxnZkZHV2tTME1Ub0gzbS1MNXhYY3IyRDRyeGNQWUtxNmVhMnRUVE9jZnNwLVQ4ZXVadzlOR01LQUdUUDhEVDk0eFVBbFBfS0c2clZVOFNveTFBamZ2c0xwNTR5bmdjRlB0Tjd5cVpzTFZyd0N4T09vWnI5OExabExOdVlNdGN4WExiRUN4a215SVZ3UFE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmZSdGhKTTlSMk0yRFNocEN4aUUxbm9NQjM1akJHcV9zMWxnZkZHV2tTME1Ub0gzbS1MNXhYY3IyRDRyeGNQWUtxNmVhMnRUVE9jZnNwLVQ4ZXVadzlOR01LQUdUUDhEVDk0eFVBbFBfS0c2clZVOFNveTFBamZ2c0xwNTR5bmdjRlB0Tjd5cVpzTFZyd0N4T09vWnI5OExabExOdVlNdGN4WExiRUN4a215SVZ3UFE?oc=5",
+        "publishedAt": "2026-12-12T00:24:42+00:00"
+      },
+      {
+        "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+        "url": "https://t.me/OSINTdefender/20962",
+        "publishedAt": "2026-12-12T09:25:42+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "us_saudi_nuclear_deal_abraham_accords_condition_2026-12"
+  },
+  {
+    "id": "auto-101561",
+    "headline": {
+      "ja": "ハイチ、カルフールから住民が避難 対ギャング策を批判",
+      "en": "Haitians Flee Carrefour, Criticize Government's Anti-Gang Efforts"
+    },
+    "summary": {
+      "ja": "ハイチのカルフール地区で住民らが避難しており、政府の対ギャング対策を批判している。",
+      "en": "Residents are fleeing the Carrefour area of Haiti, criticizing the government's efforts to combat gang violence."
+    },
+    "category": "conflict",
+    "country": "ハイチ",
+    "lat": 18.5333,
+    "lon": -72.4,
+    "occurredAt": "2026-12-12T09:24:17+00:00",
+    "updatedAt": "2026-12-12T09:24:17+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+        "publishedAt": "2026-12-12T09:24:17+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "haiti_carrefour_gang_violence_displacement_2026-12"
+  },
+  {
+    "id": "auto-101563",
+    "headline": {
+      "ja": "フーシ派、タイズの通信を遮断 包囲は70日目に",
+      "en": "Houthis Cut Taiz Communications as Siege Enters 70th Day"
+    },
+    "summary": {
+      "ja": "イエメンのフーシ派が、包囲下にあるタイズ市の通信を遮断した。政府軍は複数の前線で攻撃を撃退したとしている。包囲は70日目を迎えた。",
+      "en": "Yemen's Houthis cut communications in the besieged city of Taiz. Government forces say they have repelled attacks on several fronts as the siege enters its 70th day."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 13.5795,
+    "lon": 44.0209,
+    "occurredAt": "2026-12-12T09:13:31+00:00",
+    "updatedAt": "2026-12-12T09:13:31+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+        "publishedAt": "2026-12-12T09:13:31+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_taiz_blockade_2026-12"
+  },
+  {
     "id": "auto-101571",
     "headline": {
       "ja": "セルビアの工場爆発、700人超が負傷し避難",
@@ -101,9 +245,19 @@
         "name": "Al Jazeera All",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
         "publishedAt": "2026-12-12T08:35:15+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+        "publishedAt": "2026-12-12T08:38:21+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDJURVY5ODlhSm5uV3hTM2FNbEJMN2NWaFJmcVNYWWg2MDhQaGtmWDdpZTBhVmM3bnU2NjNjN0hIU2RSX3pWZGJpQnVvRmhYU2xHdUhXTDJ6d0xqaTQwVGRodjd6VE0zVHY3RG5KQjhxa3hhaE5veHdMLVB5bXNyT1VfOGlPdw?oc=5",
+        "publishedAt": "2026-12-12T08:52:00+00:00"
       }
     ],
-    "reportCount": 5,
+    "reportCount": 7,
     "reliability": "high",
     "auto": true,
     "eventKey": "serbia_explosives_factory_blast_2026-12-12",
@@ -111,6 +265,333 @@
     "tags": [
       "爆発物・自爆攻撃"
     ]
+  },
+  {
+    "id": "auto-101572",
+    "headline": {
+      "ja": "米国、日本の防衛費増額計画を評価 さらなる努力要請",
+      "en": "US 'Encouraged' by Japan Defense Spending Plan, but Says More Work Ahead"
+    },
+    "summary": {
+      "ja": "米国は日本の防衛費増額計画を前向きに評価したが、2031年までにGDP比3.5%という目標には届かないとして、さらなる取り組みを求めた。",
+      "en": "The United States said it was encouraged by Japan's defense spending plan but noted the plan falls short of a key demand to raise core defense spending to 3.5% of GDP by 2031."
+    },
+    "category": "conflict",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-11T08:34:00+00:00",
+    "updatedAt": "2026-12-12T09:08:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
+        "publishedAt": "2026-12-12T09:08:00+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
+        "publishedAt": "2026-12-11T08:34:00+00:00"
+      },
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0oxWW9pRjZ1aERza2xCSzh4R0gtcm9RY2ZMN2tTQmxxLURGSHd5QkFMeGp0VnZ4WkFoNFlqTnE4VERqWFlCVW03SFVZclU1Q2QzUEk4Z1ZoaGZHY281WlFPRV9UOVpLNFoySVRiRm8xX0NTa3puZnE5UnlBWlNiVmZKWmZKMzFaTDRFb181SQ?oc=5",
+        "publishedAt": "2026-12-12T06:27:38+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "japan_defense_spending_five_year_plan_2026-12"
+  },
+  {
+    "id": "auto-101558",
+    "headline": {
+      "ja": "行方不明の小型機、海底で機体発見 海保",
+      "en": "Coast Guard Finds Wreckage of Missing Light Aircraft on Seabed"
+    },
+    "summary": {
+      "ja": "海上保安庁は、行方不明になっていた小型機の機体を海底で発見したと発表した。",
+      "en": "The Japan Coast Guard said it found the wreckage of the missing light aircraft on the seabed."
+    },
+    "category": "disaster",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-11T02:56:30+00:00",
+    "updatedAt": "2026-12-12T09:01:03+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(主要)",
+      "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss"
+    },
+    "sources": [
+      {
+        "name": "Yahoo!ニュース トピックス(主要)",
+        "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
+        "publishedAt": "2026-12-12T09:01:03+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDB4bUE2UzRTdk5yQXl2TC1BSElnMTlNaGlFeDlFZG4tYnNpYU90bmJ5cWdHVWthOHVUT3VNbXlyWXpvYTAyQTRZLTdXNjhueE9yLXRlRHlIeldad2FWZDBHbjJmekxuRnFvdlVvTUdLakRzalozd0loM1dUZkhyVWV2NmctcG1IVXN6Ug?oc=5",
+        "publishedAt": "2026-12-11T02:56:30+00:00"
+      },
+      {
+        "name": "Yahoo!ニュース トピックス(主要)",
+        "url": "https://news.yahoo.co.jp/pickup/6605944?source=rss",
+        "publishedAt": "2026-12-12T03:29:01+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "japan_aircraft_missing_training_2026-12-11"
+  },
+  {
+    "id": "auto-101550",
+    "headline": {
+      "ja": "イラン、IAEAに核施設攻撃の独立報告書公表を要求",
+      "en": "Iran Urges IAEA Chief to Publish Independent Report on Attacks on Its Nuclear Sites"
+    },
+    "summary": {
+      "ja": "イラン政府は、国際原子力機関(IAEA)に対し、米国とイスラエルによる自国の核施設への攻撃に関する独立した報告書を公表するよう求めた。",
+      "en": "Iran's government called on the International Atomic Energy Agency to publish an independent report on US-Israeli attacks on Iran's nuclear facilities."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-12T08:33:58+00:00",
+    "updatedAt": "2026-12-12T08:33:58+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86347471/Iran-urges-IAEA-chief-to-publish-independent-report-on-attacks"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86347471/Iran-urges-IAEA-chief-to-publish-independent-report-on-attacks",
+        "publishedAt": "2026-12-12T08:33:58+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "iran_iaea_nuclear_sites_attack_report_demand_2026-12",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-101505",
+    "headline": {
+      "ja": "コンゴのエボラ感染者が1.3万人超に",
+      "en": "Ebola Infections in Congo Exceed 13,000"
+    },
+    "summary": {
+      "ja": "コンゴ民主共和国でのエボラ出血熱の感染者数が1万3000人を超えた。",
+      "en": "The number of Ebola virus infections in the Democratic Republic of the Congo has exceeded 13,000."
+    },
+    "category": "disaster",
+    "country": "コンゴ民主共和国",
+    "lat": -4.3276,
+    "lon": 15.3136,
+    "occurredAt": "2026-12-12T08:21:56+00:00",
+    "updatedAt": "2026-12-12T08:21:56+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(国際)",
+      "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss"
+    },
+    "sources": [
+      {
+        "name": "Yahoo!ニュース トピックス(国際)",
+        "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
+        "publishedAt": "2026-12-12T08:21:56+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "congo_ebola_outbreak_2026-12",
+    "severity": 4
+  },
+  {
+    "id": "auto-101466",
+    "headline": {
+      "ja": "モスクワ州に向け600機超のドローン検知と当局発表",
+      "en": "Over 600 Drones Detected Flying Toward Moscow Region Since Friday, Official Says"
+    },
+    "summary": {
+      "ja": "ロシア当局は、金曜日以降モスクワ州に向かって飛行する600機を超えるドローンが検知されたと発表した。",
+      "en": "A Russian official said more than 600 drones have been detected flying toward the Moscow region since Friday."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-12T08:00:00+00:00",
+    "updatedAt": "2026-12-12T08:00:00+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93a1c3aHNHRHFiN3BGNjMyWXY3TlBHc1hWdWkzbTc1ekx4SlUxRlRUTFFhUzhoaXUzM2syM2dKRXRqRWp0SmdRN9IBTkFVX3lxTE85elFjcWFkR2FpeGY3VVF4MFFsa3pWTzZUUnZrUUpUeUhwenFWYkpObUt1TXQwS2JwRlVJOVMtczB0T1ljb08xM3VmSzRtZw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93a1c3aHNHRHFiN3BGNjMyWXY3TlBHc1hWdWkzbTc1ekx4SlUxRlRUTFFhUzhoaXUzM2syM2dKRXRqRWp0SmdRN9IBTkFVX3lxTE85elFjcWFkR2FpeGY3VVF4MFFsa3pWTzZUUnZrUUpUeUhwenFWYkpObUt1TXQwS2JwRlVJOVMtczB0T1ljb08xM3VmSzRtZw?oc=5",
+        "publishedAt": "2026-12-12T08:00:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_moscow_region_drone_wave_2026-12-12",
+    "severity": 4
+  },
+  {
+    "id": "auto-101269",
+    "headline": {
+      "ja": "イスラエル国防相、入植者の行政拘禁再開の意向",
+      "en": "Israeli Defense Minister Intends to Reinstate Administrative Detention Against Violent Settlers"
+    },
+    "summary": {
+      "ja": "イスラエルの国防相は、暴力的な入植者に対する行政拘禁制度を再開する意向を示した。新華社(中国国営)が報じた。",
+      "en": "Israel's defense minister has signaled intent to reinstate administrative detention measures against violent settlers, China's Xinhua news agency reported."
+    },
+    "category": "conflict",
+    "country": "イスラエル",
+    "lat": 31.769,
+    "lon": 35.2163,
+    "occurredAt": "2026-12-12T07:45:17+00:00",
+    "updatedAt": "2026-12-12T07:45:17+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oSnFROHF3ZVVHSHRBRS1QRXg3RTNfU3MzVllFdzV3NmN5MG1EMER3TnlVRXNxcGRqb1ptRUl1cF9neHIybGRtWDJsSkVRSEpBU1hDUXpkOUpQX2JPSjVCaFlNeHZhSDdmX1JkLXA5YS1HUUdUd0ZrY3VYS3U?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oSnFROHF3ZVVHSHRBRS1QRXg3RTNfU3MzVllFdzV3NmN5MG1EMER3TnlVRXNxcGRqb1ptRUl1cF9neHIybGRtWDJsSkVRSEpBU1hDUXpkOUpQX2JPSjVCaFlNeHZhSDdmX1JkLXA5YS1HUUdUd0ZrY3VYS3U?oc=5",
+        "publishedAt": "2026-12-12T07:45:17+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_settler_administrative_detention_reinstatement_2026-12"
+  },
+  {
+    "id": "auto-101534",
+    "headline": {
+      "ja": "ガザの元代表バスケ選手、イスラエルの攻撃で死亡",
+      "en": "Palestinian Basketball Player Musa Killed in Israeli Attack on Gaza"
+    },
+    "summary": {
+      "ja": "パレスチナ代表だったバスケットボール選手ムサ・ハレド・ムサ氏が、ガザ中部のアルマガジ難民キャンプへの攻撃で死亡した。",
+      "en": "Musa Khaled Musa, who had represented Palestine in basketball, was killed in an attack on the al-Maghazi refugee camp in central Gaza."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-12T06:59:50+00:00",
+    "updatedAt": "2026-12-12T07:31:09+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+        "publishedAt": "2026-12-12T06:59:50+00:00"
+      },
+      {
+        "name": "パレスチナ WAFA通信(公式)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WcG9WQmZlUnBWa2VaTDFBc1dyUng5V00tTmtoZGY5X2cxYUZtU25FN2FLUnpNLWM1MjdYRXRmVmYyb0JnS1ZWVG1pQ25MZzVIb1Z5UWJfbw?oc=5",
+        "publishedAt": "2026-12-12T07:31:09+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "gaza_al_maghazi_refugee_camp_strike_death_2026-12-12",
+    "tags": [
+      "攻撃・その他",
+      "攻撃・ミサイル"
+    ]
+  },
+  {
+    "id": "auto-101271",
+    "headline": {
+      "ja": "イラン、米国のドローン3機を南部領空で捕捉と発表",
+      "en": "Iran Says It Captured 3 US Red Dragon Drones in Southern Airspace"
+    },
+    "summary": {
+      "ja": "イラン政府は、米国の「レッド・ドラゴン」無人機3機を自国南部の領空で捕捉したと発表した。",
+      "en": "Iran's government announced that it captured three US Red Dragon drones in its southern airspace."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-12T07:25:45+00:00",
+    "updatedAt": "2026-12-12T07:25:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QM3hxdWNBWnpOcTBITlVUVU5IQXRkWnNuc2lmTTZfWFdKM3NFbmNuRzBUMVZFQ2J5Q2duNy1iQjFSNnh2WTBmWGZMcGQ3MGR5Z0pETmx2b2JTSWpNQjEzQWFadDBzZUcyWFo1N2djNEY0ak9yeXNhWC1uQmE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QM3hxdWNBWnpOcTBITlVUVU5IQXRkWnNuc2lmTTZfWFdKM3NFbmNuRzBUMVZFQ2J5Q2duNy1iQjFSNnh2WTBmWGZMcGQ3MGR5Z0pETmx2b2JTSWpNQjEzQWFadDBzZUcyWFo1N2djNEY0ak9yeXNhWC1uQmE?oc=5",
+        "publishedAt": "2026-12-12T07:25:45+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_captures_3_us_drones_southern_airspace_2026-12"
+  },
+  {
+    "id": "auto-101533",
+    "headline": {
+      "ja": "ヒズボラ支持者、ベイルートで道路封鎖 行進前に",
+      "en": "Hezbollah Supporters Close Beirut Roads Overnight Ahead of Planned March"
+    },
+    "summary": {
+      "ja": "ヒズボラ支持者らが、計画されている行進に先立ち、ベイルートの道路を一晩封鎖した。レバノン政府との対立が続いている。",
+      "en": "Hezbollah supporters closed roads in Beirut overnight ahead of a planned march, as a standoff with the Lebanese government continues."
+    },
+    "category": "conflict",
+    "country": "レバノン",
+    "lat": 33.8933,
+    "lon": 35.5016,
+    "occurredAt": "2026-12-10T01:40:10+00:00",
+    "updatedAt": "2026-12-12T07:21:53+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
+        "publishedAt": "2026-12-12T07:21:53+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmtXRFVManpWSjRrZG8yN0w0SWFyUGFjSVVOSFFqY3Iyb3pEbDRMZ0ZGd3hIM3lVTGE2WVMydVRQdXd4Y1EtdG5TR0w5Uk5GV0JlVlB1Y1ozVVhvaUcwU0M0SVl6RUc2Vk1CdWQ2QVR2XzBYYXF0WHBIaVhxYi0tOXVxMGRsU19Pdy0tNGkwV0MyX1p0OUdYRGloNVVRMFA4dXM2V1JkWHh4eDJHc3RnUDN4a3ItWEgyWGhxTkdoVkY?oc=5",
+        "publishedAt": "2026-12-10T01:40:10+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "lebanon_hezbollah_beirut_clash_2026-12-10"
   },
   {
     "id": "auto-101275",
@@ -142,9 +623,14 @@
         "name": "中国 新華社(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzNkS1F6Sl9vdE1GWjNhdHNpSHRzYkM5QklVTDRHWmtqSXBudTdpY01mVF9FOThuUXVjaW53UlRLai1sWU9Oa21XbzRiSnZjYzFORWZDZER3b3g5TzAxbDdWbW1XbVc5TjM0ckFlU1FzYU9RT0dqZW14UmRGRE5icHg4SVBFdw?oc=5",
         "publishedAt": "2026-12-12T05:35:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlRzZZTjY3MHZwZzJDbjAwUVZhNFFMd0xib1FVdzZ1RUh3UmZFdG40bURPREQ4SldiTFU0MlVMY0tEajh30gFKQVVfeXFMTzdQNDR0Q0VtcERjQjhxRW5xWEdGWHo2UXhFTUNpU2kwekdFdENCaHA3YUNrNmNiVThWNGFjbVZUZDM0WlBTT21wdlE?oc=5",
+        "publishedAt": "2026-12-12T06:52:05+00:00"
       }
     ],
-    "reportCount": 2,
+    "reportCount": 3,
     "reliability": "medium",
     "auto": true,
     "eventKey": "serbia_belgrade_explosions_2026-12-12",
@@ -154,40 +640,386 @@
     ]
   },
   {
-    "id": "auto-100049",
+    "id": "auto-101551",
     "headline": {
-      "ja": "フーシ派がリヤドを攻撃、イエメン戦闘激化",
-      "en": "Houthi ballistic missile attack on Riyadh as Yemen fighting escalates"
+      "ja": "イラン大統領、電力危機への米国の圧力発言に反論",
+      "en": "Iranian President Pushes Back on US Remarks About Power Outages, Economic Pressure"
     },
     "summary": {
-      "ja": "イエメンのフーシ派がリヤド近郊に弾道ミサイルを発射した。同時にイエメン内でも戦闘が激化し、包囲下にあるタイズの情勢が緊迫している。",
-      "en": "Houthi forces fire ballistic missiles at Riyadh while fighting intensifies in Yemen and pressure mounts on besieged Taiz."
+      "ja": "イランのペゼシュキアン大統領は、経済的圧力と停電について発言した米国のトランプ大統領やベセント財務長官に反論した。",
+      "en": "Iranian President Masoud Pezeshkian responded to remarks by US President Trump and Treasury Secretary Bessent regarding economic pressure and power outages in Iran."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-12T07:13:19+00:00",
+    "updatedAt": "2026-12-12T07:13:19+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86347427/President-Pezeshkian-Iran-s-power-switch-is-not-on-US-Treasury"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86347427/President-Pezeshkian-Iran-s-power-switch-is-not-on-US-Treasury",
+        "publishedAt": "2026-12-12T07:13:19+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "iran_us_power_outage_pressure_dispute_2026-12"
+  },
+  {
+    "id": "auto-101552",
+    "headline": {
+      "ja": "イラン、ミナーブの『虐殺』を忘れてはならないと表明",
+      "en": "Iran Says Minab 'Massacre' Must Never Be Forgotten"
+    },
+    "summary": {
+      "ja": "イラン政府は、南部ミナーブの小学校への米国による攻撃を「虐殺」であり戦争犯罪だとし、決して忘れてはならないと述べた。",
+      "en": "Iran's government said a US attack on a primary school in the southern city of Minab was a massacre and a war crime that must never be forgotten."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 27.131,
+    "lon": 57.0872,
+    "occurredAt": "2026-12-12T06:58:30+00:00",
+    "updatedAt": "2026-12-12T06:58:30+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86347330/On-UNICEF-anniversary-Iran-says-Minab-massacre-must-never-be"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86347330/On-UNICEF-anniversary-Iran-says-Minab-massacre-must-never-be",
+        "publishedAt": "2026-12-12T06:58:30+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_minab_school_attack_claim_2026-12"
+  },
+  {
+    "id": "auto-101170",
+    "headline": {
+      "ja": "米上院、つなぎ予算案可決 政府閉鎖回避へ",
+      "en": "US Senate Passes Stopgap Budget Bill, Averting Government Shutdown"
+    },
+    "summary": {
+      "ja": "米国上院は、暫定的な予算執行を可能にする「つなぎ予算案」を可決した。これにより、連邦政府機関の閉鎖が回避される見通しとなった。",
+      "en": "The U.S. Senate passed a stopgap spending bill, paving the way to avoid a federal government shutdown."
+    },
+    "category": "economy",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-12T02:34:00+00:00",
+    "updatedAt": "2026-12-12T06:55:01+00:00",
+    "source": {
+      "name": "時事通信 ランキング",
+      "url": "https://www.jiji.com/jc/article?k=2026121200304&g=int&m=rss"
+    },
+    "sources": [
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121200304&g=int&m=rss",
+        "publishedAt": "2026-12-12T02:34:00+00:00"
+      },
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRi03ZWFlVjFuVUxDWVkxMC1tY1NVYW1mNjgwZjkzTG1Xck5FNVZxdllTTVFaYlYyMl9EeDQ3U1JSNzk5MmxOVS00TDhJbU1mUXFQSzFnanRfYWRCS2d6dXRCTG9VY2F4LXNxN0RYRnNFMGhWY3BQUVZiYndWZk9lRGxWZmUxTkQ3ZWFadHE3S28?oc=5",
+        "publishedAt": "2026-12-12T06:55:01+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_senate_stopgap_budget_bill_2026-12"
+  },
+  {
+    "id": "auto-101396",
+    "headline": {
+      "ja": "ブラジル沖で漁船沈没、15人不明・10人救助",
+      "en": "10 Rescued, 15 Missing After Fishing Vessel Sinks Off Brazil"
+    },
+    "summary": {
+      "ja": "ブラジル沖で漁船が沈没し、10人が救助された一方、15人が行方不明となっている。",
+      "en": "A fishing vessel sank off the coast of Brazil, with 10 people rescued and 15 others still missing."
+    },
+    "category": "disaster",
+    "country": "ブラジル",
+    "lat": -15.7797,
+    "lon": -47.9297,
+    "occurredAt": "2026-12-12T06:07:46+00:00",
+    "updatedAt": "2026-12-12T06:07:46+00:00",
+    "source": {
+      "name": "UAE 国営WAM通信(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXJrYW5PNVdMaHJwWk1Ec09XeFhOZGxhbk5sNGJHQ045QUlJVDVsSWxORFRjWF9hQ2w5MXNrbGxka1hHUm1yQzRjOHE2MWZwR0RyeVdTUjJWUm9OUlg0eDQxcDI3SGg0Mk1NRzdiM254dUkyb1JiSTBzNThTOHNQbDN4TlF0NVR6SVdWTQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXJrYW5PNVdMaHJwWk1Ec09XeFhOZGxhbk5sNGJHQ045QUlJVDVsSWxORFRjWF9hQ2w5MXNrbGxka1hHUm1yQzRjOHE2MWZwR0RyeVdTUjJWUm9OUlg0eDQxcDI3SGg0Mk1NRzdiM254dUkyb1JiSTBzNThTOHNQbDN4TlF0NVR6SVdWTQ?oc=5",
+        "publishedAt": "2026-12-12T06:07:46+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "brazil_fishing_vessel_sinking_2026-12",
+    "tags": [
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-101542",
+    "headline": {
+      "ja": "ミルウォーキー銃撃、イスラム教指導者らが反応",
+      "en": "Muslim Leaders Respond to Milwaukee Shooting"
+    },
+    "summary": {
+      "ja": "ミルウォーキーのモスク付近で起きた銃撃事件について、同モスクを運営するイスラム協会の指導者らが反応を示した。",
+      "en": "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 43.0389,
+    "lon": -87.9065,
+    "occurredAt": "2026-12-11T21:43:24+00:00",
+    "updatedAt": "2026-12-12T05:23:26+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
+        "publishedAt": "2026-12-12T05:23:26+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmFTX1JFUlhXWGhaSFZvLTJRYjlWazU0cm8ybE8wWFBldUF1Rkt6TE1CalJBaWFzVWM0TTFJbXhZb3VwLXJTUk56bFpFTkRxMFVQSnlVc05VZUxwMnBCZmNLNVJJQktHRWttcU10ekxVdm40Zk1fV2xPaTNKYWhnZlh5Wll6TXJMWW1GQjljbXJrT3B2?oc=5",
+        "publishedAt": "2026-12-11T21:43:24+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXpKaklRRzZNb1hKS0pHNEZ5QzJoam9uRjlWbnVnUzJuUENDNTJLMjNyempNMllRcFVIdHpBdFpUZ2xBWVYyRUZQdjFwRTlNSTQzdUtmSHh4ZnFkRVVGNEV2d1hMd1ZYdDN1aW9tS09idFM1REl3TEZ0Z1MwcFBqWmNQclFaRzJNc25MMnVGNjU1VmdNaGxjTU9PLTU5amRraUZLeFhZZXEwNVdueGVER3ZLSGs1VWthNFE?oc=5",
+        "publishedAt": "2026-12-11T22:03:37+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/",
+        "publishedAt": "2026-12-11T23:43:00+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVp0Y1Baa3BLN3RFZzdIY0luLUFQVFp3MldnT1hETkRPd1RwSjRtT3ZEMlBHMEtsUFdTbnM5ZGV3OVozdXpsSGtWd1RyNXNuVm9tM0ZtblpKTWpHTlRxR3c1UzZvX3hURXhJU1dHOHFVbnFvd1JkQnRfeXhvMGlDcmJFNTN5cURHMnQ5S3hmLUhmYWtNVV9lLWM1ZnBueFZGRnUxM1RlQlM4ZXEyWHVpWA?oc=5",
+        "publishedAt": "2026-12-12T01:57:25+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+        "publishedAt": "2026-12-12T03:41:25+00:00"
+      }
+    ],
+    "reportCount": 6,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "usa_midwest_mosque_shooting_2026-12-12",
+    "tags": [
+      "銃撃・地上攻撃"
+    ]
+  },
+  {
+    "id": "auto-101426",
+    "headline": {
+      "ja": "サウジ主導連合、フーシ派の無人機2機をリヤド周辺で迎撃",
+      "en": "Saudi-Led Coalition Intercepts 2 Houthi Drones Targeting Riyadh, Western Saudi Arabia"
+    },
+    "summary": {
+      "ja": "サウジアラビア主導の連合軍は、リヤドやサウジ西部を狙ったフーシ派の無人機2機を迎撃したと発表した。",
+      "en": "A Saudi-led coalition said it intercepted two Houthi drones targeting Riyadh and western Saudi Arabia."
     },
     "category": "conflict",
     "country": "サウジアラビア",
     "lat": 24.6877,
     "lon": 46.7219,
     "occurredAt": "2026-12-12T00:00:00+00:00",
-    "updatedAt": "2026-12-12T00:00:00+00:00",
+    "updatedAt": "2026-12-12T04:26:51+00:00",
     "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTVFelhsRmJTbllwS3Qwb2FyTE5PTnJiclZnTjYwRTY4V3E3SlVZTGlTN0t6S0Z6R1VJSy0tLVhfY001NU1zZF9RczJGck5DcjQtLVdpVnNUNldrQjQ5SGlabC04cUE3TWkyOFBqdWRpbWN1emFqdmNMSTA4V0tzRGdRWlJ5bTF2ZnVvdnh4WFdfZE9Rbm0tb1lvX2Vxbmp3dnQxMmFlbEhNNFFfUjRLU2s4QWZiRHVOY2pzUnJybzN0cGZIVFJzbA?oc=5"
     },
     "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTVFelhsRmJTbllwS3Qwb2FyTE5PTnJiclZnTjYwRTY4V3E3SlVZTGlTN0t6S0Z6R1VJSy0tLVhfY001NU1zZF9RczJGck5DcjQtLVdpVnNUNldrQjQ5SGlabC04cUE3TWkyOFBqdWRpbWN1emFqdmNMSTA4V0tzRGdRWlJ5bTF2ZnVvdnh4WFdfZE9Rbm0tb1lvX2Vxbmp3dnQxMmFlbEhNNFFfUjRLU2s4QWZiRHVOY2pzUnJybzN0cGZIVFJzbA?oc=5",
+        "publishedAt": "2026-12-12T04:26:51+00:00"
+      },
       {
         "name": "Al Jazeera All",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
         "publishedAt": "2026-12-12T00:00:00+00:00"
       }
     ],
-    "reportCount": 1,
-    "reliability": "high",
+    "reportCount": 2,
+    "reliability": "medium",
     "auto": true,
     "eventKey": "yemen_houthi_missile_riyadh_2026-12-12",
+    "severity": 4,
     "tags": [
+      "ドローン攻撃",
       "攻撃・ミサイル",
       "ミサイル攻撃"
     ]
+  },
+  {
+    "id": "auto-101467",
+    "headline": {
+      "ja": "トランプ氏、年内にキューバで軍事作戦か 米誌報道",
+      "en": "Trump May Order Military Operation in Cuba by Year-End: Magazine"
+    },
+    "summary": {
+      "ja": "トランプ米大統領が年内にキューバで軍事作戦を命じる可能性があると、米国の雑誌が報じた。ロシアのタス通信が伝えた。",
+      "en": "A US magazine reported that President Trump may order a military operation in Cuba by the end of the year, according to Russia's TASS news agency."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-12T03:50:14+00:00",
+    "updatedAt": "2026-12-12T03:50:14+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3NzZiZ3dDQ29iaWVVaEtSUi1wdGZveHI1eExwbGVyYXY1NGVLaXEyUXo1Y3RWdVpUVi1jaGl2Nkg4SGVm?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3NzZiZ3dDQ29iaWVVaEtSUi1wdGZveHI1eExwbGVyYXY1NGVLaXEyUXo1Y3RWdVpUVi1jaGl2Nkg4SGVm?oc=5",
+        "publishedAt": "2026-12-12T03:50:14+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "us_trump_cuba_military_operation_rumor_2026-12"
+  },
+  {
+    "id": "auto-101240",
+    "headline": {
+      "ja": "IMF、ウクライナは支援なければ事実上債務不履行と評価",
+      "en": "IMF Deems Ukraine Effectively Insolvent Without Donor Support"
+    },
+    "summary": {
+      "ja": "国際通貨基金(IMF)は、国際的な支援がなければウクライナは事実上の債務不履行に陥るとの見方を示した。ロイター通信が報じたとタス通信が伝えた。",
+      "en": "The International Monetary Fund has assessed that Ukraine would be effectively insolvent without international donor support, according to a Reuters report cited by TASS."
+    },
+    "category": "economy",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-12T02:39:49+00:00",
+    "updatedAt": "2026-12-12T02:39:49+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1QQ0Vma3dBV19vRmJVLVVPQllyM1pxMEhpREg5TkFDajJ2SzRZRnFUYjNUN3BWMkV4UU9UdTkyQzczSHFT0gFKQVVfeXFMUEVOZVp0OGhKV1BKSmdiU0NkcEljRHBTVEVGYWxtWFozenh3WGNlNnh5cmVkOXJvOGVZVnF4d1d2N1R1aWtYcUI3U1E?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1QQ0Vma3dBV19vRmJVLVVPQllyM1pxMEhpREg5TkFDajJ2SzRZRnFUYjNUN3BWMkV4UU9UdTkyQzczSHFT0gFKQVVfeXFMUEVOZVp0OGhKV1BKSmdiU0NkcEljRHBTVEVGYWxtWFozenh3WGNlNnh5cmVkOXJvOGVZVnF4d1d2N1R1aWtYcUI3U1E?oc=5",
+        "publishedAt": "2026-12-12T02:39:49+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_imf_insolvency_warning_2026-12"
+  },
+  {
+    "id": "auto-101427",
+    "headline": {
+      "ja": "ホルムズ海峡でタンカーに正体不明の発射体が命中 英海事当局発表",
+      "en": "Tanker Struck by Unidentified Projectile in Strait of Hormuz: UK Maritime Agency"
+    },
+    "summary": {
+      "ja": "英国の海事当局は、ホルムズ海峡でタンカーが正体不明の発射体に撃たれたと発表した。",
+      "en": "A UK maritime agency said a tanker was struck by an unidentified projectile in the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-11T00:08:03+00:00",
+    "updatedAt": "2026-12-12T01:57:25+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2dWYlZjbVRLSDhKSkVyM3o5SUUtRmF0RGlGY3kzR0l6R21DMDBONGt3b2xKdmtzajFMYktxZjRxajhmdEtKWEN6MmllQXVGWnRlUG9Lb2p0eFRVcnpKM0wzMXVVbjRRRFNDcjJhb1c4OHlfNFZHbnlDbUJTdEw4a1JKQWY2VHR1bHU0cnhjN09IQXF3d1BvQXFmRkhiLVNRbVE0SXI2QW1nMzBsYTAwQ2NDR1RDbTZvQm9oOQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2dWYlZjbVRLSDhKSkVyM3o5SUUtRmF0RGlGY3kzR0l6R21DMDBONGt3b2xKdmtzajFMYktxZjRxajhmdEtKWEN6MmllQXVGWnRlUG9Lb2p0eFRVcnpKM0wzMXVVbjRRRFNDcjJhb1c4OHlfNFZHbnlDbUJTdEw4a1JKQWY2VHR1bHU0cnhjN09IQXF3d1BvQXFmRkhiLVNRbVE0SXI2QW1nMzBsYTAwQ2NDR1RDbTZvQm9oOQ?oc=5",
+        "publishedAt": "2026-12-12T01:57:25+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5",
+        "publishedAt": "2026-12-11T00:08:03+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelJZY1IyeHo0MVVCREoxUW1fSjYyUzRZOGFySjZmeExoMlQxWVdKbUlkTFIwMW9wbUd3VWpsbDVTdEU1TFY0Q1lEczNsWWFYRzdsZHE4ZENrV0ROekp4N0lrQWNfRVdCZEprbG5qYnRtVV9FTmh0ZzZITGoyblJ6dEQ0YkcxOTRvWlJHRVhJTUh5YzVEbkRmRGs5T2hEZl9yQUNhTDJvVEVfd2dPS1JxQ3prZ2Q0SHhxS0wwNGp3?oc=5",
+        "publishedAt": "2026-12-11T10:40:49+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_oil_tanker_incident_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "要衝海域",
+      "エネルギー"
+    ]
+  },
+  {
+    "id": "auto-101519",
+    "headline": {
+      "ja": "中国のスパイ疑惑研究機関、米欧で研究資金提供",
+      "en": "China Institute Accused of Spy Links Funds Research Across US and Europe"
+    },
+    "summary": {
+      "ja": "スパイとの関係が指摘されている中国の研究機関が、米国や欧州にわたる研究に資金提供していることが明らかになった。この資金提供の規模はこれまで報じられていなかった。",
+      "en": "A Chinese research institute accused of links to espionage has been funding research across the US and Europe, with the scope of its funding not previously reported."
+    },
+    "category": "conflict",
+    "country": "中国",
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "occurredAt": "2026-12-11T23:46:00+00:00",
+    "updatedAt": "2026-12-11T23:46:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/china-institute-spy-links-us-europe/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/china-institute-spy-links-us-europe/",
+        "publishedAt": "2026-12-11T23:46:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "china_institute_spy_links_research_funding_2026-12"
   },
   {
     "id": "auto-100030",
@@ -261,6 +1093,41 @@
     ]
   },
   {
+    "id": "auto-101422",
+    "headline": {
+      "ja": "アフガニスタン北東部で大規模な洪水",
+      "en": "Devastating Floods Hit Northeastern Afghanistan"
+    },
+    "summary": {
+      "ja": "アフガニスタン北東部で壊滅的な洪水が発生した。",
+      "en": "Devastating floods have struck northeastern Afghanistan."
+    },
+    "category": "disaster",
+    "country": "アフガニスタン",
+    "lat": 34.5281,
+    "lon": 69.1723,
+    "occurredAt": "2026-12-11T18:51:13+00:00",
+    "updatedAt": "2026-12-11T18:51:13+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWEpETWxjRXhhenBub0JGM25qa0FTNkdnY3htU3VQa25KZ3dQU3lYWkxaRjFodVlqMFEwZkI4V0JteV9hU2txeGZGcm1Ma2FDd19RMERCTkJ3M201NHJ5U2tyZ0NUX1lDXzJ4bWdrSFZPLWJhb19xT3J4T0Q3cjN0N0poM0dGOThKdnRzOFJvZVg5QQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWEpETWxjRXhhenBub0JGM25qa0FTNkdnY3htU3VQa25KZ3dQU3lYWkxaRjFodVlqMFEwZkI4V0JteV9hU2txeGZGcm1Ma2FDd19RMERCTkJ3M201NHJ5U2tyZ0NUX1lDXzJ4bWdrSFZPLWJhb19xT3J4T0Q3cjN0N0poM0dGOThKdnRzOFJvZVg5QQ?oc=5",
+        "publishedAt": "2026-12-11T18:51:13+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "afghanistan_northeast_floods_2026-12",
+    "tags": [
+      "台風・水害"
+    ]
+  },
+  {
     "id": "auto-101292",
     "headline": {
       "ja": "アリューシャン列島でマグニチュード5.1の地震",
@@ -294,6 +1161,42 @@
     "pushScore": 5,
     "tags": [
       "地震"
+    ]
+  },
+  {
+    "id": "auto-101224",
+    "headline": {
+      "ja": "イスラエル軍によるガザ攻撃、新政権発足初日に9人死亡",
+      "en": "Israeli Attacks Kill 9 Palestinians in Gaza on First Day of Eisenkot's Government"
+    },
+    "summary": {
+      "ja": "イスラエル軍の攻撃により、ガザでパレスチナ人9人が死亡した。アイゼンコット新首相による政権発足の初日の出来事とされる。",
+      "en": "Israeli attacks killed nine Palestinians in Gaza, reportedly on the first day of Prime Minister Eisenkot's new government."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2026-12-10T12:00:00+00:00",
+    "updatedAt": "2026-12-11T17:34:54+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWpfd3FPR1RzR3FhV3o2Qk1zV0tBQUptZUZSYTlnSVdBM0ZxLWJVd2E1bGpaZTVwWGxFWm1YTHh4aFM4WUhkSi1OSWJBQUNGdFBhZmZubEVUb3o5S2NkaXAzVFFLV2Z1M3ZZUnFPNXBxLXFBWHptWDZISUZZN04tTXdqbF9HVURWeFFVT0JRMThpbFBIaHNiX1BQQU5EanVlcVVIa0M4Q0oxVERkMTVaU19aN2Q4TktrWEEwVw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWpfd3FPR1RzR3FhV3o2Qk1zV0tBQUptZUZSYTlnSVdBM0ZxLWJVd2E1bGpaZTVwWGxFWm1YTHh4aFM4WUhkSi1OSWJBQUNGdFBhZmZubEVUb3o5S2NkaXAzVFFLV2Z1M3ZZUnFPNXBxLXFBWHptWDZISUZZN04tTXdqbF9HVURWeFFVT0JRMThpbFBIaHNiX1BQQU5EanVlcVVIa0M4Q0oxVERkMTVaU19aN2Q4TktrWEEwVw?oc=5",
+        "publishedAt": "2026-12-11T17:34:54+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "gaza_israeli_strikes_eisenkot_first_day_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
     ]
   },
   {
@@ -468,6 +1371,47 @@
     ]
   },
   {
+    "id": "auto-97823",
+    "headline": {
+      "ja": "日本の防衛政策草案、緊急時の核兵器保有を容認する方針",
+      "en": "Japan security policy draft reportedly allows nuclear weapons in emergencies"
+    },
+    "summary": {
+      "ja": "日本の防衛政策の草案では、緊急事態における核兵器の使用や保有を容認する可能性があることが報じられた。",
+      "en": "Japan's security policy draft reportedly permits possession and use of nuclear weapons in emergency situations."
+    },
+    "category": "conflict",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-10T03:04:30+00:00",
+    "updatedAt": "2026-12-11T15:55:25+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYzFJc2tRSzJpY01JTmxrS0JKMS1nSkRFSGZyNnNnXzh4SVpBRHR3YUlnMVZ1SkFGV1pyXzRfczZLRjRnMUt4VG5HUm5hWGtpX2g0MDAycFd6djhZT3JiRTVWRVo1Uk82bDFETlVzUDJuanNWOTE0akVtRFY?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYzFJc2tRSzJpY01JTmxrS0JKMS1nSkRFSGZyNnNnXzh4SVpBRHR3YUlnMVZ1SkFGV1pyXzRfczZLRjRnMUt4VG5HUm5hWGtpX2g0MDAycFd6djhZT3JiRTVWRVo1Uk82bDFETlVzUDJuanNWOTE0akVtRFY?oc=5",
+        "publishedAt": "2026-12-10T03:04:30+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xUWpLVjhoMVlYVFdnMmlwaWdDSzF4VHhhQ3dKSlltWU1ialgydV8wdDdPZjkxNGZYVklCclViTjRBZVph?oc=5",
+        "publishedAt": "2026-12-11T15:55:25+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "japan_nuclear_weapons_policy_draft_2026-12-10",
+    "severity": 4,
+    "tags": [
+      "核"
+    ]
+  },
+  {
     "id": "auto-100906",
     "headline": {
       "ja": "ウクライナ将官がキーウでの爆破で死亡",
@@ -502,6 +1446,74 @@
     "tags": [
       "爆発物・自爆攻撃"
     ]
+  },
+  {
+    "id": "auto-101239",
+    "headline": {
+      "ja": "イランのクウェート基地攻撃、米兵負傷者数非公表と米紙報道",
+      "en": "US Reportedly Redacts Number of Troops Injured in Iranian Attack on Kuwaiti Base"
+    },
+    "summary": {
+      "ja": "イランによるクウェートの米軍基地への攻撃で負傷した米兵の人数を、米国が明らかにしていないと米紙が報じた。タス通信(ロシア国営)が伝えた。",
+      "en": "A US newspaper reported that the United States has not disclosed the number of troops injured in an Iranian attack on a base in Kuwait, according to Russia's TASS news agency."
+    },
+    "category": "conflict",
+    "country": "クウェート",
+    "lat": 29.367,
+    "lon": 47.9743,
+    "occurredAt": "2026-12-11T13:12:00+00:00",
+    "updatedAt": "2026-12-11T13:12:00+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBJSEJVM3ZiUWlSa3M5U1NocE5FNElPcGllRWFIOEhwVGJwT3luYlFUWmQyY3FYQ1NZaWV3YWFTVnpXNVNM0gFKQVVfeXFMTW1xd000S0NpalJoZUp0NE5ndktnOHJIT3hOSG84c1hIYnpPY3kwSmlNeEQtZFlsZERwQW16UEd3cW16YVVwalgzeFE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBJSEJVM3ZiUWlSa3M5U1NocE5FNElPcGllRWFIOEhwVGJwT3luYlFUWmQyY3FYQ1NZaWV3YWFTVnpXNVNM0gFKQVVfeXFMTW1xd000S0NpalJoZUp0NE5ndktnOHJIT3hOSG84c1hIYnpPY3kwSmlNeEQtZFlsZERwQW16UEd3cW16YVVwalgzeFE?oc=5",
+        "publishedAt": "2026-12-11T13:12:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "iran_attack_kuwait_us_base_2026-12",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-101460",
+    "headline": {
+      "ja": "ロシア軍、キロフ近郊で敵の包囲突破阻止と発表",
+      "en": "Russian Military Says Drone Units Prevented Enemy Breakout Near Kirov"
+    },
+    "summary": {
+      "ja": "ロシア軍は、無人機部隊がキロフ近郊で敵部隊の包囲突破を阻止したと発表した。",
+      "en": "Russia's military said its drone crews prevented enemy forces from breaking out of an encirclement near Kirov."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-11T12:58:45+00:00",
+    "updatedAt": "2026-12-11T12:58:45+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WVVJSEVnb1N2WUVIbkE5dXZCUUFVc0NzUUgzRnhBNms4TXNwdlJncTdDUkdIZU9QSTdsQ0NOaW8takh0bE5V0gFMQVVfeXFMUHNmQWRWTWlGNDNscEtzcVF5eFkzdllTRFR0LTctNWlVMlcwa3FEYmt6SnVsZ2tpY25sOFZMUVlLbUl2cE5wWXMxdkJqVA?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WVVJSEVnb1N2WUVIbkE5dXZCUUFVc0NzUUgzRnhBNms4TXNwdlJncTdDUkdIZU9QSTdsQ0NOaW8takh0bE5V0gFMQVVfeXFMUHNmQWRWTWlGNDNscEtzcVF5eFkzdllTRFR0LTctNWlVMlcwa3FEYmt6SnVsZ2tpY25sOFZMUVlLbUl2cE5wWXMxdkJqVA?oc=5",
+        "publishedAt": "2026-12-11T12:58:45+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_kirov_encirclement_claim_2026-12",
+    "severity": 4
   },
   {
     "id": "auto-100882",
@@ -775,38 +1787,6 @@
     ]
   },
   {
-    "id": "auto-99595",
-    "headline": {
-      "ja": "日本南西部で訓練中の航空機が行方不明",
-      "en": "Three-Person Aircraft Goes Missing Off Southwestern Japan During Pilot Training"
-    },
-    "summary": {
-      "ja": "日本南西部で操縦訓練中の3人乗り航空機が行方不明になった。",
-      "en": "A three-person aircraft went missing off southwestern Japan while conducting pilot training."
-    },
-    "category": "disaster",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-11T02:56:30+00:00",
-    "updatedAt": "2026-12-11T02:56:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDB4bUE2UzRTdk5yQXl2TC1BSElnMTlNaGlFeDlFZG4tYnNpYU90bmJ5cWdHVWthOHVUT3VNbXlyWXpvYTAyQTRZLTdXNjhueE9yLXRlRHlIeldad2FWZDBHbjJmekxuRnFvdlVvTUdLakRzalozd0loM1dUZkhyVWV2NmctcG1IVXN6Ug?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDB4bUE2UzRTdk5yQXl2TC1BSElnMTlNaGlFeDlFZG4tYnNpYU90bmJ5cWdHVWthOHVUT3VNbXlyWXpvYTAyQTRZLTdXNjhueE9yLXRlRHlIeldad2FWZDBHbjJmekxuRnFvdlVvTUdLakRzalozd0loM1dUZkhyVWV2NmctcG1IVXN6Ug?oc=5",
-        "publishedAt": "2026-12-11T02:56:30+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "japan_aircraft_missing_training_2026-12-11"
-  },
-  {
     "id": "auto-99817",
     "headline": {
       "ja": "中国人民解放軍が台湾周辺で軍事活動継続",
@@ -874,42 +1854,6 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_eisenkot_government_formation_2026-12-10"
-  },
-  {
-    "id": "auto-99508",
-    "headline": {
-      "ja": "ホルムズ海峡での油送船火災",
-      "en": "Oil tanker catches fire after hitting mine in Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン政府が、ホルムズ海峡東部で地雷に接触した油送船が火災を起こしたと報告した。",
-      "en": "Iran reports an oil tanker caught fire after hitting a mine east of the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-11T00:08:03+00:00",
-    "updatedAt": "2026-12-11T00:08:03+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5",
-        "publishedAt": "2026-12-11T00:08:03+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_oil_tanker_incident_2026-12-11",
-    "tags": [
-      "要衝海域",
-      "エネルギー"
-    ]
   },
   {
     "id": "auto-99862",
@@ -1484,42 +2428,6 @@
     ]
   },
   {
-    "id": "auto-97823",
-    "headline": {
-      "ja": "日本の防衛政策草案、緊急時の核兵器保有を容認する方針",
-      "en": "Japan security policy draft reportedly allows nuclear weapons in emergencies"
-    },
-    "summary": {
-      "ja": "日本の防衛政策の草案では、緊急事態における核兵器の使用や保有を容認する可能性があることが報じられた。",
-      "en": "Japan's security policy draft reportedly permits possession and use of nuclear weapons in emergency situations."
-    },
-    "category": "conflict",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-10T03:04:30+00:00",
-    "updatedAt": "2026-12-10T03:04:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYzFJc2tRSzJpY01JTmxrS0JKMS1nSkRFSGZyNnNnXzh4SVpBRHR3YUlnMVZ1SkFGV1pyXzRfczZLRjRnMUt4VG5HUm5hWGtpX2g0MDAycFd6djhZT3JiRTVWRVo1Uk82bDFETlVzUDJuanNWOTE0akVtRFY?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYzFJc2tRSzJpY01JTmxrS0JKMS1nSkRFSGZyNnNnXzh4SVpBRHR3YUlnMVZ1SkFGV1pyXzRfczZLRjRnMUt4VG5HUm5hWGtpX2g0MDAycFd6djhZT3JiRTVWRVo1Uk82bDFETlVzUDJuanNWOTE0akVtRFY?oc=5",
-        "publishedAt": "2026-12-10T03:04:30+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "japan_nuclear_weapons_policy_draft_2026-12-10",
-    "severity": 4,
-    "tags": [
-      "核"
-    ]
-  },
-  {
     "id": "auto-98622",
     "headline": {
       "ja": "クネセト、ネタニヤフ首相に信任投票前に辞任命令",
@@ -1550,38 +2458,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "israel_netanyahu_confidence_vote_2026-12"
-  },
-  {
-    "id": "auto-98630",
-    "headline": {
-      "ja": "ベイルートでヘズボラ支持者と治安部隊が衝突",
-      "en": "Fresh clashes between Hezbollah supporters and security forces in Beirut"
-    },
-    "summary": {
-      "ja": "ベイルートでヘズボラ支持者と治安部隊の間で新たな衝突が発生した。",
-      "en": "Fresh clashes erupted between Hezbollah supporters and security forces in Beirut."
-    },
-    "category": "conflict",
-    "country": "レバノン",
-    "lat": 33.8933,
-    "lon": 35.5016,
-    "occurredAt": "2026-12-10T01:40:10+00:00",
-    "updatedAt": "2026-12-10T01:40:10+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmtXRFVManpWSjRrZG8yN0w0SWFyUGFjSVVOSFFqY3Iyb3pEbDRMZ0ZGd3hIM3lVTGE2WVMydVRQdXd4Y1EtdG5TR0w5Uk5GV0JlVlB1Y1ozVVhvaUcwU0M0SVl6RUc2Vk1CdWQ2QVR2XzBYYXF0WHBIaVhxYi0tOXVxMGRsU19Pdy0tNGkwV0MyX1p0OUdYRGloNVVRMFA4dXM2V1JkWHh4eDJHc3RnUDN4a3ItWEgyWGhxTkdoVkY?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmtXRFVManpWSjRrZG8yN0w0SWFyUGFjSVVOSFFqY3Iyb3pEbDRMZ0ZGd3hIM3lVTGE2WVMydVRQdXd4Y1EtdG5TR0w5Uk5GV0JlVlB1Y1ozVVhvaUcwU0M0SVl6RUc2Vk1CdWQ2QVR2XzBYYXF0WHBIaVhxYi0tOXVxMGRsU19Pdy0tNGkwV0MyX1p0OUdYRGloNVVRMFA4dXM2V1JkWHh4eDJHc3RnUDN4a3ItWEgyWGhxTkdoVkY?oc=5",
-        "publishedAt": "2026-12-10T01:40:10+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "lebanon_hezbollah_beirut_clash_2026-12-10"
   },
   {
     "id": "auto-98626",
@@ -4481,43 +5357,6 @@
     "eventKey": "nigeria_terrorist_attack_2026-12-05",
     "severity": 4,
     "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-91055",
-    "headline": {
-      "ja": "ホルムズ海峡で5隻の油タンカーが火災",
-      "en": "Explosions and Fires Reported on 5 Oil Tankers in Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン関係筋によれば、ホルムズ海峡で5隻の油タンカーで爆発と火災が報告された。グローバルなエネルギー供給に対する潜在的リスクとなる。",
-      "en": "Iran reported explosions and fires aboard five oil tankers in the Strait of Hormuz, raising concerns about global energy supplies."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-05T19:19:22+00:00",
-    "updatedAt": "2026-12-05T19:19:22+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWFxR1RFNHRtY1hDd1VLRVA1UldaVW9zbXA2emZIS1pHc3pvWWNDcDNJd3pod3JtSjFDXzdOQ2JqbU5rdVE3U2IxcUFqemhnbXRBZExjYWg0LTJQSVhEZ0Q1cnpwbUVQQzNER3NVdkVmX3d3V1hGYXdjQXNaVUluczhZZ0hNZ1Z4dTExT1Z4bTk0OHV2cjFqd2s0Ykl6NEc1SERvS1I3QXFMNXZWQ2hQWDFNWVdnY0E?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWFxR1RFNHRtY1hDd1VLRVA1UldaVW9zbXA2emZIS1pHc3pvWWNDcDNJd3pod3JtSjFDXzdOQ2JqbU5rdVE3U2IxcUFqemhnbXRBZExjYWg0LTJQSVhEZ0Q1cnpwbUVQQzNER3NVdkVmX3d3V1hGYXdjQXNaVUluczhZZ0hNZ1Z4dTExT1Z4bTk0OHV2cjFqd2s0Ykl6NEc1SERvS1I3QXFMNXZWQ2hQWDFNWVdnY0E?oc=5",
-        "publishedAt": "2026-12-05T19:19:22+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "hormuz_strait_tanker_incident_2026-12-05",
-    "tags": [
-      "要衝海域",
-      "エネルギー",
       "攻撃・その他"
     ]
   }
