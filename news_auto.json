@@ -1,29 +1,29 @@
 [
   {
-    "id": "auto-101665",
+    "id": "auto-101760",
     "headline": {
-      "ja": "ガザ攻撃で妊婦と夫ら5人死亡、停戦後も攻撃継続",
-      "en": "Pregnant woman and husband among five killed in Israeli attacks on Gaza"
+      "ja": "ガザ空爆で母親死亡、赤ちゃんを医師が救命",
+      "en": "Doctors save baby after mother killed in Israeli strike in Gaza"
     },
     "summary": {
-      "ja": "イスラエルによるガザへの攻撃が続き、妊婦とその夫を含む5人が死亡したと報じられている。新政権発足から2日目も攻撃が続いているという。",
-      "en": "Israeli attacks on Gaza continued into the second day of the new government led by Eisenkot, killing five people including a pregnant woman and her husband."
+      "ja": "イスラエル軍の空爆で死亡した母親から生まれた赤ちゃんを、ガザの医師が救命した。停戦後も攻撃が続き、新首相就任への期待に影を落としている。",
+      "en": "Gaza doctors delivered and saved a baby after the mother was killed in an Israeli air strike, as continued attacks undercut hopes raised by the arrival of Israel's new prime minister."
     },
     "category": "conflict",
     "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
+    "lat": 31.7834,
+    "lon": 35.2339,
     "occurredAt": "2026-12-11T12:00:00+00:00",
-    "updatedAt": "2026-12-12T10:02:37+00:00",
+    "updatedAt": "2026-12-12T11:25:39+00:00",
     "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss"
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
     },
     "sources": [
       {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-        "publishedAt": "2026-12-12T10:02:37+00:00"
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T11:25:39+00:00"
       },
       {
         "name": "トルコ アナドル通信(国営)(Google News経由)",
@@ -39,14 +39,21 @@
         "name": "トルコ アナドル通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0J1RHFBd1F1VG92a2xYV2p3enhYczY3RDBjc0JHb251SGU4MkxkYjF5WXhsTE9TdHB0VGNqVVdsX3k5aG1RanFXUWloWm5iaDJSTVN2M2FWdFpSYklhQmVMSjE1MmhTeE9lbmxMRHlfYWhPUmR6a3ZsT3lEWDY5aXhJSzNubGZjV0hUSkhza2dQOGxqYUVtTlJZb1hkSm5xT2MxVU4tdUVhV2szeUc5amE1NjFNUW9VOW5xLV9hZkw0M01DLXY1TWpSaDlRVm56ODNVak1B?oc=5",
         "publishedAt": "2026-12-12T07:38:03+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+        "publishedAt": "2026-12-12T10:02:37+00:00"
       }
     ],
-    "reportCount": 4,
-    "reliability": "medium",
+    "reportCount": 5,
+    "reliability": "high",
     "auto": true,
     "eventKey": "gaza_ceasefire_violation_deaths_2026-12",
+    "severity": 4,
     "tags": [
-      "攻撃・その他"
+      "攻撃・ミサイル",
+      "爆撃・空爆"
     ]
   },
   {
@@ -1147,6 +1154,52 @@
     "eventKey": "israel_ben_gvir_alaqsa_mosque_2026-12-10"
   },
   {
+    "id": "auto-98951",
+    "headline": {
+      "ja": "防衛省、北朝鮮のミサイル発射情報を発表",
+      "en": "Japan's Defense Ministry issues flash report on North Korea missile activity"
+    },
+    "summary": {
+      "ja": "日本の防衛省は、北朝鮮による弾道ミサイル等に関する速報情報を発表した。被害や発射の詳細は明らかにされていない。",
+      "en": "Japan's Ministry of Defense released a flash bulletin regarding North Korea missile-related activity, without providing further details on damage or launch specifics."
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 39.0339,
+    "lon": 125.7543,
+    "occurredAt": "2026-12-10T08:11:12+00:00",
+    "updatedAt": "2026-12-10T10:44:25+00:00",
+    "source": {
+      "name": "日本 防衛省(報道・防衛政策)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWW4tcmlSeU54TVpGczVTU01nQ3pKS2JmZ3ZmZTY2Nm9US1c4bThuVTZyeVJqZFhaVDduQWctRjEtVEQxdGlKazlqZ0YxSUlxRFU1NmN5RmlMUmVDNmlmSw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "日本 防衛省(報道・防衛政策)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWW4tcmlSeU54TVpGczVTU01nQ3pKS2JmZ3ZmZTY2Nm9US1c4bThuVTZyeVJqZFhaVDduQWctRjEtVEQxdGlKazlqZ0YxSUlxRFU1NmN5RmlMUmVDNmlmSw?oc=5",
+        "publishedAt": "2026-12-10T10:44:25+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43YTBZQ2E1TnN1cjRGdDlRZWdqN3ZpckRaalMzS2JfVk8td1V1YVZ1STA0amVNZ2VBTjBYTTJ5ZTV4UXlt0gFKQVVfeXFMTTJJWHRXMm5yZjlVakUxLWtNOXh2U0hGZEt3VnROWmJMOTVyWnViM284S3UxejdzN0V0NlFaTEZVdTQzSkhuek13Qmc?oc=5",
+        "publishedAt": "2026-12-10T08:11:12+00:00"
+      },
+      {
+        "name": "Yahoo!ニュース トピックス(国際)",
+        "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
+        "publishedAt": "2026-12-10T10:06:47+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "nkorea_ballistic_missile_launch_2026-12-10",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
     "id": "auto-98982",
     "headline": {
       "ja": "ロシアの原子力発電所での爆発、軍事プロジェクト関連の科学者6人が死亡",
@@ -1212,47 +1265,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "russia_kaliningrad_defense_2026-12-10"
-  },
-  {
-    "id": "auto-98962",
-    "headline": {
-      "ja": "北朝鮮、10日も複数のミサイルを発射か",
-      "en": "North Korea reportedly fires multiple missiles on December 10"
-    },
-    "summary": {
-      "ja": "北朝鮮が12月10日も複数の弾道ミサイルを発射したと見られている。",
-      "en": "North Korea reportedly fired multiple ballistic missiles on December 10."
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 39.0339,
-    "lon": 125.7543,
-    "occurredAt": "2026-12-10T08:11:12+00:00",
-    "updatedAt": "2026-12-10T10:06:47+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国際)",
-      "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
-        "publishedAt": "2026-12-10T10:06:47+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43YTBZQ2E1TnN1cjRGdDlRZWdqN3ZpckRaalMzS2JfVk8td1V1YVZ1STA0amVNZ2VBTjBYTTJ5ZTV4UXlt0gFKQVVfeXFMTTJJWHRXMm5yZjlVakUxLWtNOXh2U0hGZEt3VnROWmJMOTVyWnViM284S3UxejdzN0V0NlFaTEZVdTQzSkhuek13Qmc?oc=5",
-        "publishedAt": "2026-12-10T08:11:12+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "nkorea_ballistic_missile_launch_2026-12-10",
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
   },
   {
     "id": "auto-98984",
@@ -4508,178 +4520,5 @@
       "エネルギー",
       "攻撃・その他"
     ]
-  },
-  {
-    "id": "auto-91428",
-    "headline": {
-      "ja": "フランスがロシア市民へのビザ発給を2027年に半減へ",
-      "en": "France to halve tourist visa issuance to Russian citizens in 2027"
-    },
-    "summary": {
-      "ja": "フランスが、2027年にロシア市民への観光ビザ発給数を50%削減する方針を発表した。",
-      "en": "France announced it will halve tourist visa issuance to Russian citizens in 2027."
-    },
-    "category": "economy",
-    "country": "フランス",
-    "lat": 48.8534,
-    "lon": 2.3488,
-    "occurredAt": "2026-12-05T16:35:30+00:00",
-    "updatedAt": "2026-12-05T16:35:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUJDWklOV2dsWGxTR09SaFBHNlpGU1h6ODFIV2M2ZmtZbndmUmxDWEJKR1pFc0ZUMDB6ZWxmSUdKNlFVdlRNQTFFczlyQ0RPWXdTM3cxVlRmTmEzSWxyZUxOYnkwVG1RS01rRVFwa2RCTmdhMzUyY250TkFFQU5zSGxud0gzdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUJDWklOV2dsWGxTR09SaFBHNlpGU1h6ODFIV2M2ZmtZbndmUmxDWEJKR1pFc0ZUMDB6ZWxmSUdKNlFVdlRNQTFFczlyQ0RPWXdTM3cxVlRmTmEzSWxyZUxOYnkwVG1RS01rRVFwa2RCTmdhMzUyY250TkFFQU5zSGxud0gzdw?oc=5",
-        "publishedAt": "2026-12-05T16:35:30+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "france_russia_visa_reduction_2027"
-  },
-  {
-    "id": "auto-90657",
-    "headline": {
-      "ja": "ロシア政府、モスクワへのドローン攻撃を撃退と発表",
-      "en": "Russia reports air defense thwarts drone attack on Moscow"
-    },
-    "summary": {
-      "ja": "ロシア政府はモスクワに対するドローン攻撃を防空システムで撃退したと発表した。",
-      "en": "Russian authorities announced that air defense systems thwarted a drone attack on Moscow."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-05T16:19:50+00:00",
-    "updatedAt": "2026-12-05T16:19:50+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6U3hVcGpheXpYa2I0TVYyMWhYRm1yWEtlZVNneFdtcVVJX3I0N1N3WlJEek5jVFR6Q3Y4a2lCWFMxcnowZWxv0gFMQVVfeXFMT2ZrQjdSY0dPWkwtRDl6TlFLVnpBLXQ1ODVsYmtsZE81NE10dk5NNG85WkJwUGRXNVctMkhhVEItTkVxTGc0MDhLV0NjZg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6U3hVcGpheXpYa2I0TVYyMWhYRm1yWEtlZVNneFdtcVVJX3I0N1N3WlJEek5jVFR6Q3Y4a2lCWFMxcnowZWxv0gFMQVVfeXFMT2ZrQjdSY0dPWkwtRDl6TlFLVnpBLXQ1ODVsYmtsZE81NE10dk5NNG85WkJwUGRXNVctMkhhVEItTkVxTGc0MDhLV0NjZg?oc=5",
-        "publishedAt": "2026-12-05T16:19:50+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_moscow_drone_attack_2026-12-05",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-90323",
-    "headline": {
-      "ja": "サウジ連合、フーシ派のドローン・ミサイル攻撃に対応",
-      "en": "Saudi-led coalition reports Houthi attacks"
-    },
-    "summary": {
-      "ja": "イエメンのフーシ派がサウジ主導の連合軍に対してドローンとミサイルで攻撃を実施。サナアの燃料施設を標的にした。",
-      "en": "Yemen's Houthis launched drone and missile attacks against Saudi-led coalition forces, targeting fuel facilities in Sanaa."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-12-05T15:54:00+00:00",
-    "updatedAt": "2026-12-05T15:54:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcFhGYkVnZkxSd3plYWJucW5HT0xKRjVILWVlTzNuZHA2SVRHRWhaamt5ZURvbWhMUkVkRGlJck9RLUtIYlVFbkFUbWRpY0F3OXNCWFowZkRlN29Bcnc3Z3hhNkZ5eW5VOEhiMENCc283cFJvZWgtZmZZbGQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcFhGYkVnZkxSd3plYWJucW5HT0xKRjVILWVlTzNuZHA2SVRHRWhaamt5ZURvbWhMUkVkRGlJck9RLUtIYlVFbkFUbWRpY0F3OXNCWFowZkRlN29Bcnc3Z3hhNkZ5eW5VOEhiMENCc283cFJvZWgtZmZZbGQ?oc=5",
-        "publishedAt": "2026-12-05T15:54:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "yemen_houthi_saudi_coalition_attack_2026-12-05",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃",
-      "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-91333",
-    "headline": {
-      "ja": "中国東部のトンネル火災で5人を逮捕",
-      "en": "5 held following deadly tunnel fire in east China"
-    },
-    "summary": {
-      "ja": "中国東部でのトンネル火災による死亡事件を受け、警察が5人を逮捕した。",
-      "en": "Five people have been arrested by police following a deadly tunnel fire in east China."
-    },
-    "category": "disaster",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-12-05T15:53:15+00:00",
-    "updatedAt": "2026-12-05T15:53:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZFZTSy1hNndfczQ5cmJZWXd4bGpXQ1JIMmU3cE1XMkNQa1dwcVJXdmJCX1dXSXRhY2QwNjJSU2o2bl8xb1FMQ0JpX0M1emRQY0llb3JXdzJXUGR5ejlfOXdfaWdCOC1IYjdwQmdZdmJvb2RPSjRCYmtzSF8?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZFZTSy1hNndfczQ5cmJZWXd4bGpXQ1JIMmU3cE1XMkNQa1dwcVJXdmJCX1dXSXRhY2QwNjJSU2o2bl8xb1FMQ0JpX0M1emRQY0llb3JXdzJXUGR5ejlfOXdfaWdCOC1IYjdwQmdZdmJvb2RPSjRCYmtzSF8?oc=5",
-        "publishedAt": "2026-12-05T15:53:15+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_tunnel_fire_east_2026-12",
-    "tags": [
-      "火災"
-    ]
-  },
-  {
-    "id": "auto-90699",
-    "headline": {
-      "ja": "英国推計、ロシア兵60万人超が死亡か",
-      "en": "UK estimates Russian casualties exceed 600,000"
-    },
-    "summary": {
-      "ja": "英国はウクライナ侵攻でのロシア軍の死傷者が60万人を超えたと推計。東側への大規模な人的損失を示唆している。",
-      "en": "UK estimates Russian military casualties in Ukraine invasion exceed 600,000, indicating massive human losses."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-05T14:09:34+00:00",
-    "updatedAt": "2026-12-05T14:09:34+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(主要)",
-      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(主要)",
-        "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-        "publishedAt": "2026-12-05T14:09:34+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_russia_war_casualties_2026-12",
-    "severity": 4
   }
 ]
