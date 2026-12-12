@@ -1,5 +1,164 @@
 [
   {
+    "id": "auto-100049",
+    "headline": {
+      "ja": "フーシ派がリヤドを攻撃、イエメン戦闘激化",
+      "en": "Houthi ballistic missile attack on Riyadh as Yemen fighting escalates"
+    },
+    "summary": {
+      "ja": "イエメンのフーシ派がリヤド近郊に弾道ミサイルを発射した。同時にイエメン内でも戦闘が激化し、包囲下にあるタイズの情勢が緊迫している。",
+      "en": "Houthi forces fire ballistic missiles at Riyadh while fighting intensifies in Yemen and pressure mounts on besieged Taiz."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-12T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "yemen_houthi_missile_riyadh_2026-12-12",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-100030",
+    "headline": {
+      "ja": "ウクライナ軍上級幹部死亡、キーウでバス攻撃 25 人以上殺害",
+      "en": "Ukrainian military leaders killed, 25+ dead in Kyiv bus attacks"
+    },
+    "summary": {
+      "ja": "ウクライナのゼレンスキー大統領は、ロシアの攻撃によってバスへの攻撃があり、キーウではウクライナ軍の上級幹部3人が車爆発で死亡したと述べた。都市内での複数同時攻撃で 25 人以上が殺害された。",
+      "en": "Ukrainian military senior figures killed in Kyiv car explosion; Russian strikes on buses kill 25+ in the city, President Zelensky calls the attacks 'insane'."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-11T22:21:56+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_kyiv_attacks_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-100696",
+    "headline": {
+      "ja": "ポーランド外相、カリニングラードのロシア核兵器がヨーロッパに『現実的脅威』と指摘",
+      "en": "Russian nuclear weapons in Kaliningrad pose 'real threat' to Europe, Polish foreign minister says"
+    },
+    "summary": {
+      "ja": "ポーランド外相は、カリニングラード地域に配備されたロシアの核兵器がヨーロッパに対する『現実的な脅威』となっていると述べた。",
+      "en": "Polish foreign minister states that Russian nuclear weapons deployed in Kaliningrad pose a 'real threat' to Europe."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 54.7064,
+    "lon": 20.511,
+    "occurredAt": "2026-12-11T19:16:08+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzN6QktQR3hBLVVHWjBlSUNHZU1ZZWdRcmhYSHVZZmpJZGtYQVgxaFZnTW82Sm1aeUhuTFEyeEdhTERDTTZ6Si1UbWZ1MVJvR1YxVDVRMEJHRXBtWThFYzdYVFRDUWlKSUg5THRROHVTbFQ2emhWZUFKVm96UnlzRmNoalJoeTM3QVZKZjhYbkVQS090Nm0ya0g3YUx2aTFTUDctVEtXRDk3VVJQWnBvNHh6X1M4QjBoQTN3dXI0clZxUVpnbjNaQ2w5elptUQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_kaliningrad_nuclear_weapons_threat_2026-12",
+    "tags": [
+      "核"
+    ]
+  },
+  {
+    "id": "auto-100191",
+    "headline": {
+      "ja": "ソマリア軍ヘリコプター墜落、13 人が乗船していた",
+      "en": "Somali military aircraft crashes, killing 13 on board"
+    },
+    "summary": {
+      "ja": "ソマリア軍のヘリコプターが墜落し、乗船していた 13 人全員が死亡した。",
+      "en": "Somali military helicopter crashes; all 13 people on board killed."
+    },
+    "category": "disaster",
+    "country": "ソマリア",
+    "lat": 2.0371,
+    "lon": 45.3438,
+    "occurredAt": "2026-12-11T16:45:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMWtoNWl2QWU4SW82S2J0c2NzUGY0R2huVGtKYU94NUtrc2dUcHFNTzdvSVNiVzZhX3RDazg1dUxTbzVaQzZtWEo5ODFYT21zUVNUUU1GR1hpbFFJV0FrRDZVSl81Ny1STExaUGRQQmxsMW1LZVI1a3hKbzg3dEdUTlUtNVlEdw?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "somalia_helicopter_crash_mogadishu_2026-12-12",
+    "tags": [
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-100039",
+    "headline": {
+      "ja": "ウクライナ軍指揮官がキーウで車爆弾攻撃で死亡",
+      "en": "Ukrainian military commanders killed in Kyiv car bombing"
+    },
+    "summary": {
+      "ja": "キーウにおける車爆弾攻撃により、ウクライナ軍の複数の高級指揮官が殺害された。ロシアの標的型攻撃と見られている。",
+      "en": "Multiple Ukrainian military officers killed in targeted car bombing in Kyiv, appears to be Russian strike."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-11T16:43:48+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_kyiv_car_bombing_military_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "爆発物・自爆攻撃"
+    ]
+  },
+  {
+    "id": "auto-100665",
+    "headline": {
+      "ja": "ウクライナ、ザポリージャの公共交通機関への 2 度のロシア攻撃で 25 人が死亡と発表",
+      "en": "Ukraine says 25 killed in 2 Russian attacks on public transportation in Zaporizhzhia"
+    },
+    "summary": {
+      "ja": "ウクライナ政府は、ザポリージャで公共交通機関を標的にしたロシアの 2 度の攻撃により、25 人が殺害されたと発表した。",
+      "en": "Ukraine government reports 25 killed in 2 separate Russian attacks on public transportation in Zaporizhzhia."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 47.5161,
+    "lon": 35.3691,
+    "occurredAt": "2026-12-11T16:35:45+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVhQSnBZa0s3MzcxYlJGZEJScXpYWHdsRnZLcDBHb21LUGlUU0JUM08zQ3k5YXo5TG0xMUNtbnYwZUVlR2xRU2lpWmZpbGg1MDd4ZlE3dk9VQlI3eFVHeWZ3cDZ4YUFNYTFCeFVJeHZaSy0xLXIwdFJUWFdzUW85NlVfYUpiRkdsN2JvWFAzYk9Jc2dpODJ6ZEdjWW5HQ0tEWU1aSTNmNWs1ZEllZWY0WWlxRGxMQ1REQk9ySm0zNGo0enZ2Z0ZYS21RcGktU3Vpc1E?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_zaporizhzhia_bus_attack_2026-12-11",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-99902",
     "headline": {
       "ja": "イラン、ホルムズ海峡で米国の無人潜水機を3番目に拿捕",
@@ -3155,8 +3314,7 @@
     "tags": [
       "攻撃・ミサイル",
       "要衝海域",
-      "攻撃・その他",
-      "事故"
+      "攻撃・その他"
     ]
   },
   {
@@ -3313,112 +3471,6 @@
       "攻撃・ミサイル",
       "要衝海域",
       "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-89217",
-    "headline": {
-      "ja": "中国東部の高速道路トンネルで大火災：22人死亡",
-      "en": "22 killed in highway tunnel fire in east China"
-    },
-    "summary": {
-      "ja": "中国東部の高速道路トンネルで大火災が発生し、22人が死亡した。",
-      "en": "A major fire in a highway tunnel in east China killed 22 people."
-    },
-    "category": "disaster",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-12-05T01:47:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tT3V1VWlocWhNa0lJZDdCMHJNYm05RDREaTQ5N1BZazlQMjJtbC1sMnNpNVpjNGp3aV9LMUE4TjJmY1l3blVuc2Y0MmRwLW5EZFV0MDhtVmlSTmRmM2FqeDNHbHg4NzA0NUh2eFRSVG5JNVR6SjRQTDNqcEo?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_highway_tunnel_fire_2026-12-05",
-    "severity": 4,
-    "tags": [
-      "火災"
-    ]
-  },
-  {
-    "id": "auto-89006",
-    "headline": {
-      "ja": "中国が衛星兵器を初めて実演：ミサイル迎撃の新軍事技術",
-      "en": "China demonstrates satellite weapon in unprecedented anti-missile test"
-    },
-    "summary": {
-      "ja": "中国がミサイル迎撃用の衛星兵器を初めて公開実演した。軍事宇宙技術の重大な進展を示している。",
-      "en": "China conducted the first public demonstration of a satellite-based anti-missile weapon system."
-    },
-    "category": "conflict",
-    "country": "中国",
-    "lat": 39.9075,
-    "lon": 116.3972,
-    "occurredAt": "2026-12-04T23:18:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_satellite_weapon_anti_missile_test_2026-12-05",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-89722",
-    "headline": {
-      "ja": "EUがロシアに対する新規制裁を発表",
-      "en": "EU Announces New Sanctions Against Russia"
-    },
-    "summary": {
-      "ja": "欧州連合（EU）がロシアのウクライナへの継続的な攻撃に対応するため、新たな制裁を発表した。",
-      "en": "The European Union announced new sanctions against Russia in response to its continued attacks on Ukraine."
-    },
-    "category": "economy",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-04T23:09:34+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVy1YekpDemc1clVPTk1pZVl0ODQ4bmVRaWlvWWxQUnN4UkUxUlhhTzNoS1VOX2Vad0hSUGxkejRnTTh0LWs2bXAwc0p0bHVZMjJMck9xLWdrUVY1ajRZcVlRM3JDV3NiVDVLbkRqaUpYd2tlWUExXzUtRXNzb0tQVi00QzNZR2ZEY1VLQjZvS3FmSk9BVDY3dkhlMjhZdHI3QWQ2ZktwbHhNajBKeFFkRmtzVFYwWk1mLWlfMTdCYUFsNUg5?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "eu_russia_sanctions_ukraine_2026-12-04"
-  },
-  {
-    "id": "auto-89270",
-    "headline": {
-      "ja": "ウクライナ首都キーウへの弾道ミサイル攻撃：少なくとも1人死亡",
-      "en": "At least one killed in ballistic missile strike on Ukrainian capital"
-    },
-    "summary": {
-      "ja": "ウクライナの首都キーウへの弾道ミサイル攻撃により、少なくとも1人が死亡した。",
-      "en": "At least one person was killed in a ballistic missile strike on the Ukrainian capital Kyiv."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-04T22:53:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcTVhZ3o5ay01MnAwM0FJVllTanZJU2s0U2ZxWTQwa1hmZWZYVS1hUVJRVkkxa3R3WjE5cG5JenNKaWRqU01fd3RFTGVla2cwWEprY2J3eDMtXzVaMXBfV2hNajdDUGZvYl9LWEVBVDJpQU9PWm5wREtVb0ZGY2RRWmRlUHg5dw?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_kyiv_ballistic_missile_attack_2026-12-04",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
     ]
   }
 ]
