@@ -456,5 +456,51 @@
       "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-12-11",
+    "headline": {
+      "ja": "ロシア軍、ザポリッジャの民間バス・ミニバスを攻撃 27人死亡",
+      "en": "Russian strikes on buses in Zaporizhzhia kill 27"
+    },
+    "summary": {
+      "ja": "事実:ロシア軍は12月11日、ウクライナ・ザポリッジャ市内で乗客を乗せたミニバス(午前)と路線バス(夕方)をそれぞれ攻撃し、子ども1人を含む少なくとも27人が死亡、50人超(報道により71人とも)が負傷したという。ゼレンスキー大統領は路線バスへの攻撃について「絶対に異常だ」とし、ロシア側が標的を誤認したとは考えられないと非難したという。ザポリッジャ州は哀悼の日を設けたという。[信頼性: 高](複数の主要メディアが死者27人という数字で一致して報じているが、攻撃ごとの死者内訳・負傷者数には差がある)",
+      "en": "Fact: Russian forces struck a passenger minibus in the morning and a city bus in the evening in Zaporizhzhia on Dec 11, killing at least 27 people, including one child, and injuring more than 50 (some reports say 71). President Zelensky called the bus strike 'absolutely insane,' saying Russia could not have mistaken the target. Zaporizhzhia Oblast declared a day of mourning. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "ザポリッジャ州",
+    "lat": 47.8388,
+    "lon": 35.1396,
+    "occurredAt": "2026-12-11T00:00:00+00:00",
+    "source": {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+    },
+    "reliability": "high",
+    "severity": 4
+  },
+  {
+    "id": "2026-12-12-12",
+    "headline": {
+      "ja": "キーウ中心部で車両爆発、准将ら要人4人死亡 SBUはテロ攻撃と断定",
+      "en": "Car bomb in central Kyiv kills brigadier general and 3 others; SBU calls it terrorism"
+    },
+    "summary": {
+      "ja": "事実:12月11日、ロシア軍によるキーウへの大規模空爆と同時並行して、キーウ中心部で車両爆発が発生し、セルヒー・シルチェンコ准将を含む将官・将校ら4人が死亡したという(死者の内訳は報道により一部差異がある)。ウクライナ保安庁(SBU)は本件をロシアによるウクライナ不安定化政策の一環としたテロ攻撃と断定し、テロ容疑で捜査を開始したという。犯行声明は出ておらず、ロシア政府からの直接コメントも本チェック時点で確認できていないが、ロシア側の軍事系ブロガーらは、ウクライナ側によるロシア軍人暗殺への「遅すぎた報復」として歓迎する論調を示しているという。将官級の人物が車両爆発で殺害されたのは2026年では今回が初めてとされる(独立系メディアAgentstvoによれば、軍関係者を狙った車両爆発は2026年に入り6件目だが、将官が対象となったのは初めて)。[信頼性: 中](爆発の発生・死者4人・SBUのテロ認定は複数の主要メディアが報じているが、実行者・背後関係は未確定であるため)",
+      "en": "Fact: On Dec 11, amid a large-scale Russian air attack on Kyiv, a car bomb exploded in central Kyiv, killing four people including Brigadier General Serhii Sirchenko and other officers (exact victim list varies slightly by outlet). Ukraine's SBU classified it as a terrorist attack tied to Russia's campaign to destabilize Ukraine and opened a terrorism investigation. No group has claimed responsibility and Russian officials have not directly commented, though Russian military bloggers reportedly welcomed it as 'overdue' retaliation for Ukrainian killings of Russian servicemen. This is reportedly the first time a general officer has been killed this way in 2026. [Reliability: Medium]"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "キーウ",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "occurredAt": "2026-12-11T00:00:00+00:00",
+    "source": {
+      "name": "Anchorage Daily News (AP)",
+      "url": "https://www.adn.com/nation-world/2026/12/11/kyiv-car-bomb-kills-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue/"
+    },
+    "reliability": "medium",
+    "severity": 4
   }
 ]
