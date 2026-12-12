@@ -502,5 +502,48 @@
     },
     "reliability": "medium",
     "severity": 4
+  },
+  {
+    "id": "2026-12-12-13",
+    "headline": {
+      "ja": "セルビア・ベオグラード近郊の爆薬工場で爆発、死者数は報道により差(最大7人)・負傷者数百〜千人規模",
+      "en": "Explosion at explosives factory near Belgrade, Serbia; death toll disputed (up to 7), hundreds to over 1,000 injured"
+    },
+    "summary": {
+      "ja": "事実:12月12日未明(現地時間午前3時30分頃)、セルビア・ベオグラード近郊バリッチ(オブレノヴァツ市)の爆薬工場プルヴァ・イスクラ・ナメンスカで爆発が発生し、その後も複数回の爆発が連鎖した。周辺住宅が損壊し住民が避難、火災は隣接工場やトラック駐車場にも延焼した。死者・負傷者数は速報段階で報道により差があり、NBC Newsは消防士1人を含む死者7人・負傷者約1,300人、ABC News(オーストラリア)は死者1人・負傷者約1,000人、Al Jazeeraは速報時点で負傷者約700人と報じている。原因は未確認。工場関係者は、爆薬の乾燥工程で最初の爆発が発生し他の建屋への爆発の連鎖を引き起こしたと説明しているが、当局は出火原因を確認していない。サヴァ川の水質への影響を懸念する指摘もある。[信頼性: 中](爆発の発生自体は複数の主要メディアが一致して報じているが、死者・負傷者数は速報段階で報道間の差が大きいため)",
+      "en": "Fact: In the early hours of Dec 12 (around 03:30 local time), an explosion struck the Prva Iskra-Namenska explosives plant in Barič, near Belgrade, Serbia, followed by a chain of further blasts. Nearby homes were damaged and residents evacuated; the fire also spread to an adjacent factory and a truck parking area. Casualty figures vary widely in early reporting: NBC News reports 7 dead (including a firefighter) and about 1,300 injured; ABC News (Australia) reports 1 dead and about 1,000 injured; Al Jazeera's early report cited about 700 injured. The cause is unconfirmed; a factory official said the first blast occurred in the explosives drying area and triggered a chain reaction in other buildings, though authorities have not confirmed the trigger. Some officials have raised concern about possible contamination of the Sava River. [Reliability: Medium — the explosion itself is confirmed by multiple major outlets, but casualty counts differ significantly across early reports]"
+    },
+    "category": "disaster",
+    "country": "セルビア",
+    "region": "バリッチ(オブレノヴァツ市、ベオグラード近郊)",
+    "lat": 44.6667,
+    "lon": 20.3333,
+    "occurredAt": "2026-12-12T02:30:00+00:00",
+    "source": {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-12-14",
+    "headline": {
+      "ja": "希少な大型サイクロン「カーニ」がモルディブに上陸、国家災害事態を宣言・死傷者なし",
+      "en": "Rare major cyclone Kaani makes landfall in Maldives; national disaster declared, no casualties reported"
+    },
+    "summary": {
+      "ja": "事実:熱帯サイクロン「カーニ」が12月11日、最大風速時速128km前後でモルディブ中部の環礁(ターア環礁・ラーム環礁など)を通過・上陸した。1878年以来となる大型熱帯低気圧の直接上陸とされる。モルディブ政府は国家災害事態を宣言し、低地の住民約5,000人を事前に安全な場所へ避難させた。多数の住宅・公共施設の屋根が損壊し樹木が倒れ、環礁の一部が洪水に見舞われた(ヴィルフシ島等で被害が大きいという)。モルディブ国家災害管理庁(NDMA)は、死者・負傷者の報告はなく、被害は想定より小さかったとしている。観光施設に重大な被害や危険事案は確認されていないが、強風のためヴェラナ国際空港発着の国際線数十便が運休した。[信頼性: 高](モルディブ当局の発表を複数の主要メディア・通信社が報じている)",
+      "en": "Fact: Tropical Cyclone Kaani crossed and made landfall over the Maldives' central atolls (including Thaa and Laamu) on Dec 11, with maximum sustained winds of around 128 km/h — reportedly the first direct landfall of a major tropical cyclone in the Maldives since 1878. The government declared a national disaster and pre-evacuated about 5,000 residents from low-lying areas. Many homes and public buildings lost roofs, trees fell, and parts of the atolls flooded, with Vilufushi reported among the hardest hit. The National Disaster Management Authority said no deaths or injuries were reported and that damage was less than feared. No significant damage or dangerous incidents were confirmed at tourist facilities, though dozens of international flights to/from Velana International Airport were cancelled due to strong winds. [Reliability: High]"
+    },
+    "category": "disaster",
+    "country": "モルディブ",
+    "lat": 4.1755,
+    "lon": 73.5093,
+    "occurredAt": "2026-12-11T00:00:00+00:00",
+    "source": {
+      "name": "Gulf News (AFP)",
+      "url": "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
+    },
+    "reliability": "high"
   }
 ]
