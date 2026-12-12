@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-101286",
+    "headline": {
+      "ja": "ベオグラード郊外で複数爆発、被害状況不明",
+      "en": "Multiple explosions hit Belgrade suburb, casualties unclear"
+    },
+    "summary": {
+      "ja": "セルビアの首都ベオグラード郊外で複数の爆発が発生した。被害状況は明確でないが、テロまたは軍事作戦の可能性がある。",
+      "en": "Multiple explosions occurred in a Belgrade suburb. Casualty details remain unclear, with potential causes including terrorism or military operations."
+    },
+    "category": "conflict",
+    "country": "セルビア",
+    "lat": 44.804,
+    "lon": 20.4651,
+    "occurredAt": "2026-12-12T05:35:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzNkS1F6Sl9vdE1GWjNhdHNpSHRzYkM5QklVTDRHWmtqSXBudTdpY01mVF9FOThuUXVjaW53UlRLai1sWU9Oa21XbzRiSnZjYzFORWZDZER3b3g5TzAxbDdWbW1XbVc5TjM0ckFlU1FzYU9RT0dqZW14UmRGRE5icHg4SVBFdw?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "serbia_belgrade_explosions_2026-12-12",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-100049",
     "headline": {
       "ja": "フーシ派がリヤドを攻撃、イエメン戦闘激化",
@@ -77,6 +103,59 @@
     "eventKey": "russia_kaliningrad_nuclear_weapons_threat_2026-12",
     "tags": [
       "核"
+    ]
+  },
+  {
+    "id": "auto-101292",
+    "headline": {
+      "ja": "アリューシャン列島でマグニチュード5.1の地震",
+      "en": "5.1-magnitude quake hits Andreanof Islands"
+    },
+    "summary": {
+      "ja": "米国地質調査所(GFZ)が、アリューシャン列島のアンドレアノフ諸島でマグニチュード5.1の地震を観測した。同地域は無人島であり、被害報告はない。",
+      "en": "GFZ observed a magnitude 5.1 earthquake in the Andreanof Islands of the Aleutian Islands. The area consists of uninhabited islands with no reported damage."
+    },
+    "category": "disaster",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-11T17:44:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVRCUHQ4LUZZTjlkVU9BZm9jT1Y4M0kxRjJHd3pieHdiQ044cXpDMndfbVBKcEo0TVVobVBFZ1BGajlNUFczSGxFVFBLejQzTnhNazBfMXlRSmxVbkprOEU1RF9aMGZQNnNxUHB1R1V1OHVTRnR2TnloT0hiNG5pX3kyZDJfYUpfVFNzaw?oc=5"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "aleutian_islands_earthquake_2026-12-11",
+    "pushScore": 5,
+    "tags": [
+      "地震"
+    ]
+  },
+  {
+    "id": "auto-100756",
+    "headline": {
+      "ja": "イラン、ホルムズ海峡で米国無人機を捕捉",
+      "en": "Iran says it seized US underwater drone in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イラン当局が、ホルムズ海峡で米国の水中無人機を捕捉・確保したと発表した。米国との海洋活動をめぐる緊張が続いている。",
+      "en": "Iran announced it seized a US underwater drone in the Strait of Hormuz, escalating maritime tensions with the United States."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-11T17:22:51+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnZ4cHNMM1AtUHVucjlxOWpLU2V1R210M2Y5VWZFUndwME9SQ0tQaG5SMk9lNWJfM0JMQzBWWS01bkwtLWVtV2RWZFVxUTJvWXZ6X3pQWFBrVHBLNEpqakU3RXBTUEE2MXNDWlVzLXNLOTE0b182NlZuYzR4ak9LMzQ0cktmSGJIZDhrcFBVdVF1VUZhN29hMFJCTk81SVE?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_us_drone_strait_hormuz_2026-12",
+    "tags": [
+      "要衝海域"
     ]
   },
   {
@@ -159,6 +238,59 @@
     ]
   },
   {
+    "id": "auto-100906",
+    "headline": {
+      "ja": "ウクライナ将官がキーウでの爆破で死亡",
+      "en": "Ukrainian general killed in car blast in Kiev"
+    },
+    "summary": {
+      "ja": "ロシアメディアは、ウクライナの将官がキーウでの車爆破で殺害されたと報じた。ウクライナ当局による確認待ち。",
+      "en": "Russian media reported that a Ukrainian general was killed in a car explosion in Kiev. Official Ukrainian confirmation is pending."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-11T13:23:41+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGZXRlVGw3a2I2LUxlZXZYdkhaMTBQc20yWkQycUFzakNtNEtZV3NwMTkxeFAxeU53NFh1TkdiTEVGeC1Q0gFKQVVfeXFMT0kxNHdmemtqOVlHbVZnandsWmpvMUgzV2h6Tm9JbkIzbE02SnI2djdvQmR0bDJlWVd1LTF0VDBEaV9Ba0EtS1NkUEE?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_military_casualty_kyiv_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "爆発物・自爆攻撃"
+    ]
+  },
+  {
+    "id": "auto-100882",
+    "headline": {
+      "ja": "キーウで車爆破、4人が死亡",
+      "en": "Four killed in car explosion in central Kiev"
+    },
+    "summary": {
+      "ja": "キーウ中心部で車が爆破され、4人が死亡したと伝えられている。軍事作戦との関連性については詳細不明。",
+      "en": "A car explosion in central Kiev killed four people. The connection to military operations remains unclear."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-11T10:34:30+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15c3pTb3lWLVlCMDdfeXY0Mnd0ak9OMGxwZHRBdnd2NWJoR0Y1RmRKOU9FMU1TZXNaN2w3cm1UNjMydHp00gFKQVVfeXFMUGNEVzJ3cU9MWllGTjhNemwzMnFjbWphbVEwTHgwTXYyWFFMb3JqcFBxWE9ONExGdzlKeks3NTFLREYtdGtIdzhKSXc?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_kyiv_car_explosion_2026-12-11",
+    "tags": [
+      "爆発物・自爆攻撃"
+    ]
+  },
+  {
     "id": "auto-99902",
     "headline": {
       "ja": "イラン、ホルムズ海峡で米国の無人潜水機を3番目に拿捕",
@@ -182,6 +314,35 @@
     "eventKey": "iran_hormuz_strait_usa_underwater_vehicle_capture_2026-12",
     "tags": [
       "要衝海域"
+    ]
+  },
+  {
+    "id": "auto-100875",
+    "headline": {
+      "ja": "ロシア政府、キーウへの大規模ミサイル攻撃を発表",
+      "en": "Massive Russian strike hits Kiev bridge, power substations"
+    },
+    "summary": {
+      "ja": "ロシア政府は、キーウの橋およびインフラ施設への大規模なミサイル攻撃を実施したと発表した。複数の変電所が被害を受けたとされている。",
+      "en": "Russia announced a massive missile strike targeting a Kiev bridge and power substations. Multiple substations reportedly sustained damage."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-11T06:50:53+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wRlBIWkxqOE11Z0NuN3hpd1BvdU5DTzRZT0I1Zk1CM0d3bmFRR0dwRGJhMXB0MDh2djZCb1JCeXJlLVI3ajhB0gFMQVVfeXFMT1RSOUZueUdnR3NmbDdUN0Jjcnl4N0dtV2RxQTQ5bWJVNDJmRDhhSHVYZ0VRTUQ5a1dvR252TkJBMU9uNzBHODc4b3VpZQ?oc=5"
+    },
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_kyiv_russian_missile_strike_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "インフラ被害",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -3362,115 +3523,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "ukraine_zaporozhye_nuclear_ceasefire_2026-12"
-  },
-  {
-    "id": "auto-89171",
-    "headline": {
-      "ja": "イラン革命警備隊がホルムズ海峡で米無人艦艇を捕獲",
-      "en": "IRGC Navy seizes US unmanned vessel in Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン革命警備隊海軍がホルムズ海峡で米国の無人艦艇を捕獲したと発表した。",
-      "en": "Iran's Islamic Revolution Guards Corps Navy announced the capture of a U.S. unmanned vessel in the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-05T08:54:40+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86341090/IRGC-Navy-seizes-US-unmanned-vessel-in-Strait-of-Hormuz"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_us_unmanned_vessel_capture_2026-12-05",
-    "tags": [
-      "要衝海域"
-    ]
-  },
-  {
-    "id": "auto-90537",
-    "headline": {
-      "ja": "イラン政府、ホルムズ海峡で米国のドローン船を拿捕と主張",
-      "en": "Iran claims seizure of US unmanned vessel in Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン政府は、ホルムズ海峡で米国の無人艦艇を捕獲したと発表した。",
-      "en": "Iran announced the seizure of a US unmanned vessel in the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-05T08:35:11+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQThiWEdYZGNSaUVhcXl0WV9GT003Z0I3MFVUN3NmQ0htQVFKUndSTlV6d0FWLTNzaEgxTU9SZnZFUENxcHFyR05LMFlWR3JQZ3lwaHZ3RjVud1BFLWdlaU9qOGJHQm9nWTVoaXduQktzTEp1cUtOQ3VURVYtcFFrakd5cEV1OEIxR2VpVmoyZmIwdUJsT2o4MGFKc21iSWRrZUNv?oc=5"
-    },
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_us_strait_hormuz_incident_2026-12-05",
-    "tags": [
-      "要衝海域"
-    ]
-  },
-  {
-    "id": "auto-89173",
-    "headline": {
-      "ja": "イラン軍がF-16撃墜はアメリカの別機による攻撃と主張",
-      "en": "Iran claims US F-16 was struck by missile fired by another US fighter"
-    },
-    "summary": {
-      "ja": "イラン軍中央司令部がホルムズ海峡近くで墜落した米F-16戦闘機はアメリカの別のF-16戦闘機から発射されたミサイルで被弾したと主張した。",
-      "en": "Iran's military command claimed the U.S. F-16 was hit by a missile fired from another American F-16 fighter jet."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-05T08:27:21+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86341041/Iranian-military-command-says-US-F-16-was-hit-by-another-American"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_us_f16_friendly_fire_claim_2026-12-05",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-89238",
-    "headline": {
-      "ja": "イランが米F-16戦闘機をホルムズ海峡で撃墜と発表",
-      "en": "Iran claims downing of U.S. F-16 fighter jet over Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "イラン軍がホルムズ海峡でアメリカのF-16戦闘機を撃墜したと発表した。",
-      "en": "Iran announced the downing of a U.S. F-16 fighter jet over the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-05T07:02:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vSDVJSkh5NmJOYjBwSDFyeGJfbDZ0SjViVWpGY1AtRHpnLUFhRjZpWm1uRlV1bHpvQlVvb05WdjFMaVJqOGE1X280N3NqTlRaa1libG1CT1FmY1RJa1ItSW5kRUtaYVJSWDdIMXFGTk1CSFdxNGN1RW1hd2Q?oc=5"
-    },
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "iran_strait_of_hormuz_us_f16_shoot_down_2026-12-05",
-    "severity": 4,
-    "pushScore": 6,
-    "tags": [
-      "攻撃・ミサイル",
-      "要衝海域",
-      "攻撃・その他"
-    ]
   }
 ]
