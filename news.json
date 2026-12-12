@@ -347,5 +347,114 @@
       "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-12-06",
+    "headline": {
+      "ja": "北朝鮮、弾道ミサイル発射が2日連続に 日本は飛行870km超を確認",
+      "en": "North Korea fires ballistic missiles for second straight day; Japan tracks flight over 870km"
+    },
+    "summary": {
+      "ja": "事実: 韓国軍は12月10日、北朝鮮が前日に続き2日連続で日本海方向へ短距離弾道ミサイル数発を発射したと発表した。前日(12月9日)の発射では1発が約800km飛行したと確認されていたが、日本側は当該ミサイルについて870km超飛行したとの分析を示した。韓国大統領府は改めて北朝鮮に発射停止を求めた。[信頼性: 高]",
+      "en": "Fact: South Korea's military said on Dec 10 North Korea fired several more short-range ballistic missiles toward the Sea of Japan for a second consecutive day, a day after a Dec 9 launch in which one missile was confirmed to fly about 800km (Japan assessed it at over 870km). Seoul's presidential office again called on Pyongyang to halt the launches. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 40.3399,
+    "lon": 127.5101,
+    "occurredAt": "2026-12-10T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-12-07",
+    "headline": {
+      "ja": "ホルムズ海峡周辺でイランの船舶攻撃が「ほぼ毎日」化、タンカー回避の動きも",
+      "en": "Iranian attacks on shipping near Strait of Hormuz turn 'near-daily,' tankers increasingly avoid area"
+    },
+    "summary": {
+      "ja": "事実: 保険業界専門誌Insurance Journalは12月9日、イランがホルムズ海峡付近の商船に対しミサイル・無人機による攻撃を「ほぼ毎日」行っていると報じた。国際海事機関(IMO)はペルシャ湾・ホルムズ海峡・オマーン湾で商船が関わる海事インシデントを151件確認しているとされる。Bloombergは12月10日、海峡直近での原油積み取りを計画していたタンカーの多くが当該海域への接近を避け始めたと報じた。米海軍はイランの原油輸出能力を制約する海上の取り締まりを続けているとされる。[信頼性: 高]",
+      "en": "Fact: Insurance Journal reported on Dec 9 that Iran is carrying out near-daily missile and drone attacks on commercial shipping near the Strait of Hormuz. The IMO has reportedly confirmed 151 maritime incidents involving commercial vessels across the Persian Gulf, Strait of Hormuz and Gulf of Oman since the conflict began. Bloomberg reported on Dec 10 that many tankers that had planned to load crude just outside the strait are now avoiding the area, amid a continuing US naval effort to constrain Iran's oil exports. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "region": "ホルムズ海峡",
+    "lat": 26.5,
+    "lon": 56.3,
+    "occurredAt": "2026-12-09T00:00:00+00:00",
+    "source": {
+      "name": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-12-08",
+    "headline": {
+      "ja": "イスラエル、ガザ市を空爆 停戦下の死者が1,746人に(ガザ当局発表)",
+      "en": "Israeli strike hits Gaza City as Gaza officials put ceasefire-period death toll at 1,746"
+    },
+    "summary": {
+      "ja": "事実: Al Jazeeraは12月7日、イスラエル軍によるガザ市への空爆で少なくとも2人が死亡したと報じた。ガザの政府メディア局は前日の12月6日、2025年10月10日の停戦発効以降、イスラエル側が6,600件の現地・人道上の違反を行い、1,746人のパレスチナ人が死亡したと発表した。イスラエル側はこうした攻撃をハマスの活動への対応と説明しているとされる。[信頼性: 中](パレスチナ側発表の死者数・違反件数は独立検証未了のため)",
+      "en": "Fact: Al Jazeera reported on Dec 7 that an Israeli air strike on Gaza City killed at least two people. Gaza's Government Media Office said a day earlier (Dec 6) that Israel had committed 6,600 field and humanitarian violations and killed 1,746 Palestinians since the October 10, 2025 ceasefire took effect. Israel has generally described such strikes as responses to Hamas activity. [Reliability: Medium] (Palestinian-side casualty and violation figures are not independently verified)"
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "region": "ガザ市",
+    "lat": 31.5017,
+    "lon": 34.4668,
+    "occurredAt": "2026-12-07T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-12-09",
+    "headline": {
+      "ja": "ボーイング、民間機部門で約2,500人の人員削減通知を開始 737生産遅延が背景",
+      "en": "Boeing begins layoff notices for about 2,500 commercial jobs amid 737 production delays"
+    },
+    "summary": {
+      "ja": "事実: ボーイングは12月9日、737MAXの増産計画の遅れを背景に11月に発表していた民間機部門の人員削減(約2,500人、全体の約5%)について、レイオフ通知の発送を開始した。初回対象は組合員約500人で、60日前通知(WARN法)が送付され、大半がワシントン州の従業員だという。希望退職・買収プログラムは実施せず、さらなる削減の可能性も排除していないとされる。同社は737の生産目標を2027年前半に月47機、後半に月52機としている。[信頼性: 高]",
+      "en": "Fact: Boeing began sending layoff notices on Dec 9 as part of the roughly 2,500-job (about 5%) cut to its Commercial Airplanes workforce announced in November, tied to delays in ramping up 737 MAX production. The first notices, under 60-day WARN requirements, went to about 500 unionized workers, nearly all in Washington state. Boeing is not offering voluntary buyouts and has not ruled out further cuts; it now targets a 737 production rate of 47/month in early 2027, rising to 52/month later in the year. [Reliability: High]"
+    },
+    "category": "economy",
+    "country": "米国",
+    "region": "ワシントン州",
+    "lat": 47.4009,
+    "lon": -121.4905,
+    "occurredAt": "2026-12-09T00:00:00+00:00",
+    "source": {
+      "name": "Leeham News",
+      "url": "https://leehamnews.com/2026/12/09/boeings-layoff-notices-concentrated-in-washington-so-far/"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-12-10",
+    "headline": {
+      "ja": "パラグアイで暴風雨、少なくとも11人死亡 首都アスンシオンなど大規模停電・断水",
+      "en": "Storm kills at least 11 in Paraguay, triggers nationwide power and water outages"
+    },
+    "summary": {
+      "ja": "事実: パラグアイでは12月8日夜、最大時速101kmの暴風を伴う暴風雨が首都アスンシオンを含む全国を襲い、消防当局によると少なくとも11人(ロイター通信は12人と報道)が死亡した。倒木や建物倒壊、電線関連の事故が死因の多くを占める。パラグアイ川の増水による洪水も発生し3,000世帯超が避難した。全国で大規模な停電が発生し、約80万人が断水の影響を受けたとされる。アリアナ大統領は緊急事態を宣言し、予定していたバチカン訪問を取りやめた。[信頼性: 高]",
+      "en": "Fact: A storm with winds up to 101 km/h hit Paraguay, including the capital Asunción, on the night of Dec 8, killing at least 11 people according to firefighters (Reuters put the toll at 12). Most deaths were caused by falling trees, building collapses and power-line accidents. Flooding from the rising Paraguay River also forced the evacuation of more than 3,000 families. Nationwide power outages followed, and about 800,000 people were reportedly left without drinking water. President Pedro Alliana declared an emergency and cancelled a planned trip to the Vatican. [Reliability: High]"
+    },
+    "category": "disaster",
+    "country": "パラグアイ",
+    "region": "アスンシオン(首都)",
+    "lat": -25.2637,
+    "lon": -57.5759,
+    "occurredAt": "2026-12-08T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
+    },
+    "reliability": "high"
   }
 ]
