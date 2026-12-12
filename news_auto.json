@@ -1,5 +1,32 @@
 [
   {
+    "id": "auto-101571",
+    "headline": {
+      "ja": "セルビアの工場爆発、700人超が負傷し避難",
+      "en": "Serbia factory blasts injure hundreds, force evacuations"
+    },
+    "summary": {
+      "ja": "セルビアの爆薬工場で爆発が起き、少なくとも700人が負傷し一部死亡、周辺住民の避難が行われた。",
+      "en": "Blasts at an explosives factory in Serbia injured at least 700 people, killed some, and forced evacuations."
+    },
+    "category": "disaster",
+    "country": "セルビア",
+    "lat": 44.804,
+    "lon": 20.4651,
+    "occurredAt": "2026-12-12T09:13:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/"
+    },
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "serbia_explosives_factory_blast_2026-12-12",
+    "severity": 4,
+    "tags": [
+      "爆発物・自爆攻撃"
+    ]
+  },
+  {
     "id": "auto-101286",
     "headline": {
       "ja": "ベオグラード郊外で複数爆発、被害状況不明",
@@ -3477,28 +3504,5 @@
       "要衝海域",
       "攻撃・その他"
     ]
-  },
-  {
-    "id": "auto-91323",
-    "headline": {
-      "ja": "ウクライナがブダペスト覚書32周年声明",
-      "en": "Ukraine marks 32nd anniversary of Budapest Memorandum signing"
-    },
-    "summary": {
-      "ja": "ウクライナ外務省が、ブダペスト覚書の署名32周年に関する声明を発表した。",
-      "en": "Ukraine's Ministry of Foreign Affairs issued a statement on the 32nd anniversary of the Budapest Memorandum signing."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-05T10:45:00+00:00",
-    "source": {
-      "name": "ウクライナ 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTd5WFJIVF8xdmRrY25xbWV3VDhVbS03SHN3Q1hyczhzUndtX3V6S0NzcHp0ajdCcDNickM3UXVaelVSaEE4UzVrUmN3T1dPdlhxRzdhZWNUbXI1Z1VaaUlfOFVvczd0bl8ySVRhY2JJdlpRR2FGWDZPWTFVbkIwNUk5ZURYbmpFX3dTbTlDeFNmaTBoQmhqenVkcThfUWlVNEE?oc=5"
-    },
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_budapest_memorandum_anniversary_2026-12"
   }
 ]
