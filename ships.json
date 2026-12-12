@@ -5762,54 +5762,6 @@
     "observedAt": null
   },
   {
-    "id": "2026-10-13-us-000014",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Theodore Roosevelt",
-    "shipNumber": "CVN-71",
-    "shipType": "carrier",
-    "position": {
-      "area": "Pacific Ocean (7th Fleet)",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "Carrier strike group transiting Pacific westward on deployment",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/13/usni-news-fleet-and-marine-tracker-oct-13-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-15T21:21:28.440302+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-13T19:11:00Z"
-  },
-  {
-    "id": "2026-10-13-us-000013",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Tripoli",
-    "shipNumber": "LHA-7",
-    "shipType": "amphibious_assault",
-    "position": {
-      "area": "Sasebo, Japan",
-      "lat": null,
-      "lon": null,
-      "approximate": false
-    },
-    "activity": "Amphibious ready group in port",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/13/usni-news-fleet-and-marine-tracker-oct-13-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-15T21:21:28.440302+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-13T19:11:00Z"
-  },
-  {
     "id": "-au-000062",
     "recordType": "individual",
     "country": "AU",
