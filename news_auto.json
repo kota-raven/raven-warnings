@@ -1,5 +1,73 @@
 [
   {
+    "id": "auto-102209",
+    "headline": {
+      "ja": "トランプ氏、プーチン氏はG20に『Zoom』参加と発言",
+      "en": "Trump says Putin will 'Zoom' into G20, sidelining Zelenskyy"
+    },
+    "summary": {
+      "ja": "トランプ氏は、プーチン氏がG20にオンラインで参加する一方、ゼレンスキー氏は参加させない意向だと述べた。",
+      "en": "Trump said Putin would join the G20 via video call while Zelenskyy would be sidelined."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-13T09:34:00+00:00",
+    "updatedAt": "2026-12-13T09:34:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
+        "publishedAt": "2026-12-13T09:34:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "trump_putin_g20_zoom_zelenskyy_2026-12-13"
+  },
+  {
+    "id": "auto-102172",
+    "headline": {
+      "ja": "イラン革命防衛隊、米MQ-9無人機の撃墜数59機と発表",
+      "en": "Iran's IRGC says it has downed 59th US MQ-9 drone"
+    },
+    "summary": {
+      "ja": "イラン革命防衛隊は、イラン南部ブーシェフル州上空で米軍のMQ-9無人機を撃墜し、同型機の撃墜数が59機になったと発表した。",
+      "en": "Iran's IRGC said it shot down another US MQ-9 drone over southern Bushehr Province, bringing the total number of such drones downed to 59."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 28.9689,
+    "lon": 50.8366,
+    "occurredAt": "2026-12-13T06:13:44+00:00",
+    "updatedAt": "2026-12-13T06:13:44+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86348210/IRGC-downs-59th-US-MQ-9-drone-over-southern-Iran"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86348210/IRGC-downs-59th-US-MQ-9-drone-over-southern-Iran",
+        "publishedAt": "2026-12-13T06:13:44+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_irgc_downs_59th_us_mq9_drone_2026-12-13",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
     "id": "auto-101267",
     "headline": {
       "ja": "ロシア大統領府、プーチン・トランプ電話会談の内容を発表",
@@ -41,6 +109,42 @@
     "auto": true,
     "eventKey": "russia_ukraine_holiday_ceasefire_2026-12",
     "severity": 4
+  },
+  {
+    "id": "auto-101790",
+    "headline": {
+      "ja": "イエメン軍、アデン沿岸警備隊本部へのドローン攻撃発表",
+      "en": "Yemen's army reports drone attack on coastguard HQ in Aden"
+    },
+    "summary": {
+      "ja": "イエメン軍は、フーシ派がアデンのアルタワヒ地区の沿岸警備隊本部を自爆型ドローン3機で攻撃し、4人が死亡したと発表した。",
+      "en": "Yemen's army said the Houthis attacked the coastguard headquarters in Aden's al-Tawahi district with three suicide drones, killing four people."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 12.7796,
+    "lon": 45.0385,
+    "occurredAt": "2026-12-12T12:00:00+00:00",
+    "updatedAt": "2026-12-12T16:27:37+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+        "publishedAt": "2026-12-12T16:27:37+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_aden_coastguard_drone_attack_2026-12-12",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
   },
   {
     "id": "auto-101781",
@@ -123,6 +227,39 @@
       "爆発物・自爆攻撃",
       "銃撃・地上攻撃"
     ]
+  },
+  {
+    "id": "auto-101813",
+    "headline": {
+      "ja": "露系チャンネル、米「核艦隊」新設主張に疑義投稿",
+      "en": "Pro-Russian channel questions claim of new US 'nuclear fleet'"
+    },
+    "summary": {
+      "ja": "rybarのアカウントで、米国が艦船を新造せずに『核艦隊』を編成したとする主張は誇張だという投稿があった。",
+      "en": "A post on the pro-Russian Telegram channel rybar suggested that US claims of forming an entire 'nuclear fleet' without building new ships are exaggerated."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-12T12:08:55+00:00",
+    "updatedAt": "2026-12-12T12:08:55+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85304"
+    },
+    "sources": [
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85304",
+        "publishedAt": "2026-12-12T12:08:55+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "rybar_us_nuclear_fleet_claim_2026-12-12",
+    "pushScore": 6
   },
   {
     "id": "auto-101761",
@@ -244,6 +381,58 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "germany_afd_saxony_anhalt_state_win_2026-12"
+  },
+  {
+    "id": "auto-101427",
+    "headline": {
+      "ja": "ホルムズ海峡でタンカーに正体不明の発射体が命中 英海事当局発表",
+      "en": "Tanker Struck by Unidentified Projectile in Strait of Hormuz: UK Maritime Agency"
+    },
+    "summary": {
+      "ja": "英国の海事当局は、ホルムズ海峡でタンカーが正体不明の発射体に撃たれたと発表した。",
+      "en": "A UK maritime agency said a tanker was struck by an unidentified projectile in the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-11T00:08:03+00:00",
+    "updatedAt": "2026-12-12T10:56:35+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2dWYlZjbVRLSDhKSkVyM3o5SUUtRmF0RGlGY3kzR0l6R21DMDBONGt3b2xKdmtzajFMYktxZjRxajhmdEtKWEN6MmllQXVGWnRlUG9Lb2p0eFRVcnpKM0wzMXVVbjRRRFNDcjJhb1c4OHlfNFZHbnlDbUJTdEw4a1JKQWY2VHR1bHU0cnhjN09IQXF3d1BvQXFmRkhiLVNRbVE0SXI2QW1nMzBsYTAwQ2NDR1RDbTZvQm9oOQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2dWYlZjbVRLSDhKSkVyM3o5SUUtRmF0RGlGY3kzR0l6R21DMDBONGt3b2xKdmtzajFMYktxZjRxajhmdEtKWEN6MmllQXVGWnRlUG9Lb2p0eFRVcnpKM0wzMXVVbjRRRFNDcjJhb1c4OHlfNFZHbnlDbUJTdEw4a1JKQWY2VHR1bHU0cnhjN09IQXF3d1BvQXFmRkhiLVNRbVE0SXI2QW1nMzBsYTAwQ2NDR1RDbTZvQm9oOQ?oc=5",
+        "publishedAt": "2026-12-12T01:57:25+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5",
+        "publishedAt": "2026-12-11T00:08:03+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelJZY1IyeHo0MVVCREoxUW1fSjYyUzRZOGFySjZmeExoMlQxWVdKbUlkTFIwMW9wbUd3VWpsbDVTdEU1TFY0Q1lEczNsWWFYRzdsZHE4ZENrV0ROekp4N0lrQWNfRVdCZEprbG5qYnRtVV9FTmh0ZzZITGoyblJ6dEQ0YkcxOTRvWlJHRVhJTUh5YzVEbkRmRGs5T2hEZl9yQUNhTDJvVEVfd2dPS1JxQ3prZ2Q0SHhxS0wwNGp3?oc=5",
+        "publishedAt": "2026-12-11T10:40:49+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUV9JaW5zTTYyUnFrYnlPUm1aTG9tQ01NTTI4djE0cG9NWGtYVHFWX3pCaWtpdmZDNGxzTWhPYkNMb1hHVUR0T0ZVekNITVU2UFRjSllzNmhlVVJrSjlxV2dmODF0bGN5N2tnUm5VNHZXUzlRZFVzVHp6UV9Xa1ZXWkhoV25kMVV1ZnljblN1TU85MXJ6UVNZYll1RkR0OXJJUlQ3czNXa2hRSjhqeklSdy1SZEQ3bG8?oc=5",
+        "publishedAt": "2026-12-12T10:56:35+00:00"
+      }
+    ],
+    "reportCount": 4,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_oil_tanker_incident_2026-12-11",
+    "severity": 4,
+    "tags": [
+      "要衝海域",
+      "エネルギー"
+    ]
   },
   {
     "id": "auto-101751",
@@ -1145,53 +1334,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "ukraine_imf_insolvency_warning_2026-12"
-  },
-  {
-    "id": "auto-101427",
-    "headline": {
-      "ja": "ホルムズ海峡でタンカーに正体不明の発射体が命中 英海事当局発表",
-      "en": "Tanker Struck by Unidentified Projectile in Strait of Hormuz: UK Maritime Agency"
-    },
-    "summary": {
-      "ja": "英国の海事当局は、ホルムズ海峡でタンカーが正体不明の発射体に撃たれたと発表した。",
-      "en": "A UK maritime agency said a tanker was struck by an unidentified projectile in the Strait of Hormuz."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-11T00:08:03+00:00",
-    "updatedAt": "2026-12-12T01:57:25+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2dWYlZjbVRLSDhKSkVyM3o5SUUtRmF0RGlGY3kzR0l6R21DMDBONGt3b2xKdmtzajFMYktxZjRxajhmdEtKWEN6MmllQXVGWnRlUG9Lb2p0eFRVcnpKM0wzMXVVbjRRRFNDcjJhb1c4OHlfNFZHbnlDbUJTdEw4a1JKQWY2VHR1bHU0cnhjN09IQXF3d1BvQXFmRkhiLVNRbVE0SXI2QW1nMzBsYTAwQ2NDR1RDbTZvQm9oOQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2dWYlZjbVRLSDhKSkVyM3o5SUUtRmF0RGlGY3kzR0l6R21DMDBONGt3b2xKdmtzajFMYktxZjRxajhmdEtKWEN6MmllQXVGWnRlUG9Lb2p0eFRVcnpKM0wzMXVVbjRRRFNDcjJhb1c4OHlfNFZHbnlDbUJTdEw4a1JKQWY2VHR1bHU0cnhjN09IQXF3d1BvQXFmRkhiLVNRbVE0SXI2QW1nMzBsYTAwQ2NDR1RDbTZvQm9oOQ?oc=5",
-        "publishedAt": "2026-12-12T01:57:25+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?oc=5",
-        "publishedAt": "2026-12-11T00:08:03+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelJZY1IyeHo0MVVCREoxUW1fSjYyUzRZOGFySjZmeExoMlQxWVdKbUlkTFIwMW9wbUd3VWpsbDVTdEU1TFY0Q1lEczNsWWFYRzdsZHE4ZENrV0ROekp4N0lrQWNfRVdCZEprbG5qYnRtVV9FTmh0ZzZITGoyblJ6dEQ0YkcxOTRvWlJHRVhJTUh5YzVEbkRmRGs5T2hEZl9yQUNhTDJvVEVfd2dPS1JxQ3prZ2Q0SHhxS0wwNGp3?oc=5",
-        "publishedAt": "2026-12-11T10:40:49+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_oil_tanker_incident_2026-12-11",
-    "severity": 4,
-    "tags": [
-      "要衝海域",
-      "エネルギー"
-    ]
   },
   {
     "id": "auto-101519",
@@ -4897,361 +5039,5 @@
     "tags": [
       "地震"
     ]
-  },
-  {
-    "id": "auto-92227",
-    "headline": {
-      "ja": "トルコ外相、米イラン戦争と地域紛争拡大の危機を警告",
-      "en": "Turkish Foreign Minister warns of risk of renewed US-Iran war and wider regional escalation"
-    },
-    "summary": {
-      "ja": "トルコ外相は、米国とイランの間で戦争が再開される危険性と、それに伴う中東地域全体の紛争拡大の可能性について警告した。",
-      "en": "Turkish Foreign Minister warned of the risk of renewed US-Iran war and potential wider escalation across the Middle East region."
-    },
-    "category": "conflict",
-    "country": "トルコ",
-    "lat": 39.9199,
-    "lon": 32.8543,
-    "occurredAt": "2026-12-06T17:09:07+00:00",
-    "updatedAt": "2026-12-06T17:09:07+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3o4bFRUWDBZUGdRZEFPc0NjbVhsOUdQcXJ5Ql9vZ0hWS21mMmlGblNuMW5COWdETFRpMlFQNUV6bnBuVGlTTEFhUXFKdzM1LUdlZXIwdFZ4S3k1TEMyd2JsRExVLVZNdHc2WW5NNVNGOXlaZTYzVWQ3N01zS3JleXJWak1WLWFmT1ZrejlERlZmRDBFTHY4OEVEdXdIb3BkQU1lV0pueVUwTnRkY2JmaFlkT0lHUGVtYS1Sbm5ac3Jfdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3o4bFRUWDBZUGdRZEFPc0NjbVhsOUdQcXJ5Ql9vZ0hWS21mMmlGblNuMW5COWdETFRpMlFQNUV6bnBuVGlTTEFhUXFKdzM1LUdlZXIwdFZ4S3k1TEMyd2JsRExVLVZNdHc2WW5NNVNGOXlaZTYzVWQ3N01zS3JleXJWak1WLWFmT1ZrejlERlZmRDBFTHY4OEVEdXdIb3BkQU1lV0pueVUwTnRkY2JmaFlkT0lHUGVtYS1Sbm5ac3Jfdw?oc=5",
-        "publishedAt": "2026-12-06T17:09:07+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "turkey_usa_iran_conflict_warning_2026-12-06"
-  },
-  {
-    "id": "auto-92245",
-    "headline": {
-      "ja": "ポーランド、バルト海上空でロシア偵察機を迎撃",
-      "en": "Poland intercepts Russian reconnaissance aircraft over Baltic Sea"
-    },
-    "summary": {
-      "ja": "ポーランドはバルト海上空でロシアの偵察機を迎撃したと報告した。",
-      "en": "Poland intercepted a Russian reconnaissance aircraft over the Baltic Sea."
-    },
-    "category": "conflict",
-    "country": "ポーランド",
-    "lat": 52.2298,
-    "lon": 21.0118,
-    "occurredAt": "2026-12-06T16:57:14+00:00",
-    "updatedAt": "2026-12-06T16:57:14+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2NXbFNGZHMwcUdRQXlCVHpKelVEWlhUSkV6bmpnV0dnRGlTdGJBQ0oyTVBiSy1pVC1vM2tGQ1NoT2k0cjkxaEtQZTVkaTh6c1k4U3RFRVFVZFljMEs5NUdoQ3l2VVlDekpOLVk2T0pVdWpoeGVDUi02QzhJOTY3aFBwcXN1anZhT1dIRUtrY0xGSmdneEljeUNXTWZYUElGWjhv?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2NXbFNGZHMwcUdRQXlCVHpKelVEWlhUSkV6bmpnV0dnRGlTdGJBQ0oyTVBiSy1pVC1vM2tGQ1NoT2k0cjkxaEtQZTVkaTh6c1k4U3RFRVFVZFljMEs5NUdoQ3l2VVlDekpOLVk2T0pVdWpoeGVDUi02QzhJOTY3aFBwcXN1anZhT1dIRUtrY0xGSmdneEljeUNXTWZYUElGWjhv?oc=5",
-        "publishedAt": "2026-12-06T16:57:14+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "poland_russia_aircraft_interception_baltics_2026-12-06"
-  },
-  {
-    "id": "auto-92230",
-    "headline": {
-      "ja": "米国の水陸両用戦闘群、中央軍地域に到着",
-      "en": "Fresh US amphibious group arrives in CENTCOM region amid Iran war"
-    },
-    "summary": {
-      "ja": "米国の新しい水陸両用戦闘群がイランとの緊張が高まる中、中央軍(CENTCOM)の管轄地域に到着した。",
-      "en": "A new US amphibious group arrived in the CENTCOM region amid escalating tensions with Iran."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-06T16:50:25+00:00",
-    "updatedAt": "2026-12-06T16:50:25+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzh3cW84REVwaHh2bXRsbnZncXNmY0RfQ1pxb044c1M2ajAxaXJPdE9WN3dqVkoxd1hkTXIyZlN1NVhhaGJXWFZjZGZzVVhRZnRVTG5jVnhMUm9jTXp6NnQ0ZXdsV3gyb1gxemVpRk1GS3o4ME8zSUpPODNYT3pIWXpaZ2JLYVpDLTNmMGxjWFIxVVRQaTBZeHFNdWg3Sk5LNHVCaEpwd2Ytd3M?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzh3cW84REVwaHh2bXRsbnZncXNmY0RfQ1pxb044c1M2ajAxaXJPdE9WN3dqVkoxd1hkTXIyZlN1NVhhaGJXWFZjZGZzVVhRZnRVTG5jVnhMUm9jTXp6NnQ0ZXdsV3gyb1gxemVpRk1GS3o4ME8zSUpPODNYT3pIWXpaZ2JLYVpDLTNmMGxjWFIxVVRQaTBZeHFNdWg3Sk5LNHVCaEpwd2Ytd3M?oc=5",
-        "publishedAt": "2026-12-06T16:50:25+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "usa_amphibious_group_centcom_2026-12-06"
-  },
-  {
-    "id": "auto-91767",
-    "headline": {
-      "ja": "サウジ首都リヤドで大爆発、アルファイサリア・タワーが被弾の報告",
-      "en": "Loud explosions reported in Riyadh, Al Faisaliah Tower reportedly hit"
-    },
-    "summary": {
-      "ja": "サウジアラビアの首都リヤドで大きな爆発音があり、アルファイサリア・タワーが被弾したと報告された。",
-      "en": "Loud explosions were reported in Riyadh with reports that the Al Faisaliah Tower was hit."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-06T15:10:30+00:00",
-    "updatedAt": "2026-12-06T16:36:31+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTmlfQkNsMVVXTnBWQVU3d09mR2ZsSU9ycnk5U3hUUUxSZU9nOGZaUG5uRjd2cEVmSjBiMFo5SzN0c3pYODh0Sk1jQUZYMm05aVdqR1lOSms4eDlCNDcxdVltNHFoMVZsVUE4TFhYNmZ4bVZFa2h6N3BxWHQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTmlfQkNsMVVXTnBWQVU3d09mR2ZsSU9ycnk5U3hUUUxSZU9nOGZaUG5uRjd2cEVmSjBiMFo5SzN0c3pYODh0Sk1jQUZYMm05aVdqR1lOSms4eDlCNDcxdVltNHFoMVZsVUE4TFhYNmZ4bVZFa2h6N3BxWHQ?oc=5",
-        "publishedAt": "2026-12-06T15:19:30+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZNXpCMFdVOEN6NkZYcGYzODhzTUYzMHBJbEFpbFA5ZEd0dWVKWHJ6TEI2VlZQMXFxdGJLVEFaVHZjc0hqMzAyM3U1MXhEbkFYenBWYjdjQjdnS3ZVRmpNSmFMQi1CbG1fZWlHTHJGOUFKaEFpZkg2NnZzZ0E?oc=5",
-        "publishedAt": "2026-12-06T15:10:30+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11N0I5RzZFRXpvYldnLXJscXdSN0dzY1hCd2tqXzVLWkowVXl1SThfWUttLUtTclBUY3JRVGJZYzloQVMzSzZxZ0NqbGJXN1hBTlNPU2c1enMxTTBfNzN2NzVFdG1QVU4yVWJJemZlV0h4enZlQlZuVFVUTFc?oc=5",
-        "publishedAt": "2026-12-06T16:36:31+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_riyadh_bombing_2026-12-06",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-91891",
-    "headline": {
-      "ja": "ハマス確認：軍事部門指導者と司令官3人がガザシティで殺害",
-      "en": "Hamas confirms military wing chief and 3 commanders killed in Gaza City"
-    },
-    "summary": {
-      "ja": "ハマスは、軍事部門の指導者を含む4名の司令官がガザシティでイスラエルの攻撃により殺害されたことを確認した。",
-      "en": "Hamas confirmed the death of its military wing chief and 3 commanders killed in an Israeli strike in Gaza City."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-12-06T13:05:38+00:00",
-    "updatedAt": "2026-12-06T14:15:52+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2hqa3Jxdy04TnI0MWp6VUFORWV5MU5ZMlMtb2l2UGxOc2pRSzR5LVRrVGlDZlhKT1F0SUV4bDl5N0NoMG14LV81enloX2pXaGVVbUV4VEprdFdZVXBjUHhHbHRPYTRVaFBibWNMdktfclgtQWs0bjIyY0w1RkE5U2lpT1k5aEkzSElSMG8yc2dydW1LUmhYZmI4d1Vta3lKZFdDdjNiMnFwOVlaWkZUMFF2V20ydERMSW0xb1NsV01KZVBwU0xIUElrbnNwUXlQQnc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2hqa3Jxdy04TnI0MWp6VUFORWV5MU5ZMlMtb2l2UGxOc2pRSzR5LVRrVGlDZlhKT1F0SUV4bDl5N0NoMG14LV81enloX2pXaGVVbUV4VEprdFdZVXBjUHhHbHRPYTRVaFBibWNMdktfclgtQWs0bjIyY0w1RkE5U2lpT1k5aEkzSElSMG8yc2dydW1LUmhYZmI4d1Vta3lKZFdDdjNiMnFwOVlaWkZUMFF2V20ydERMSW0xb1NsV01KZVBwU0xIUElrbnNwUXlQQnc?oc=5",
-        "publishedAt": "2026-12-06T14:15:52+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
-        "publishedAt": "2026-12-06T13:05:38+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_hamas_commander_assassination_2026-12-06",
-    "severity": 4
-  },
-  {
-    "id": "auto-91535",
-    "headline": {
-      "ja": "ウクライナが12月15日から動員猶予を一括解除へ",
-      "en": "Ukraine to lift mobilization deferrals starting December 15"
-    },
-    "summary": {
-      "ja": "@rybarのアカウントでは、ウクライナ政府が12月15日から動員猶予を大量に一括解除すると投稿された。",
-      "en": "According to Rybar's Telegram account, Ukraine will begin lifting mobilization deferrals starting December 15."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-06T13:34:28+00:00",
-    "updatedAt": "2026-12-06T13:34:28+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85174"
-    },
-    "sources": [
-      {
-        "name": "Telegram @rybar(親ロシア・東側)",
-        "url": "https://t.me/rybar/85174",
-        "publishedAt": "2026-12-06T13:34:28+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "ukraine_mobilization_deferral_lift_2026-12-15",
-    "pushScore": 6,
-    "tags": [
-      "戦争拡大・戒厳"
-    ]
-  },
-  {
-    "id": "auto-91519",
-    "headline": {
-      "ja": "ハマス軍事部門長、ガザで殺害",
-      "en": "Hamas military chief killed in Gaza strike"
-    },
-    "summary": {
-      "ja": "イスラエル軍がハマスの軍事部門指導者ナフェズ・サビフをガザで殺害したと発表した。同氏は同組織の軍事活動を主導していた。",
-      "en": "Israel's IDF announced killing Nafez Sabih, the head of Hamas's military wing, in Gaza. He had led the organization's military operations."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-12-06T12:17:02+00:00",
-    "updatedAt": "2026-12-06T12:17:02+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-    },
-    "sources": [
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-06T12:17:02+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-91506",
-    "headline": {
-      "ja": "ガザの民間建物へのイスラエル空爆で7人が殺害",
-      "en": "7 killed in Israeli airstrike on residential building in Gaza"
-    },
-    "summary": {
-      "ja": "イスラエルによるガザの民間建物への空爆で、7人が殺害された。",
-      "en": "Seven people were killed in an Israeli airstrike on a residential building in Gaza."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.7834,
-    "lon": 35.2339,
-    "occurredAt": "2026-12-06T11:04:19+00:00",
-    "updatedAt": "2026-12-06T11:04:19+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2FzMHM3QTA1ay02NzlUUUNoY2VYZkZSelU2a0F4VjYtY3BsVmd5LU5BcmZtSkFwaWg3dVJNNF9ja19yQXo5YWs4cnJBLS0xcHNORnpOV3JiaWVQTHNqT05yOUVTOEdTUjlNd1Nlc2RFU1JIaks1blJ5MzVjUEwta2lITHRCT0x3cEZZaFRBYzhpUzU3MHRNbjFOSmZfN0pmOXc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2FzMHM3QTA1ay02NzlUUUNoY2VYZkZSelU2a0F4VjYtY3BsVmd5LU5BcmZtSkFwaWg3dVJNNF9ja19yQXo5YWs4cnJBLS0xcHNORnpOV3JiaWVQTHNqT05yOUVTOEdTUjlNd1Nlc2RFU1JIaks1blJ5MzVjUEwta2lITHRCT0x3cEZZaFRBYzhpUzU3MHRNbjFOSmZfN0pmOXc?oc=5",
-        "publishedAt": "2026-12-06T11:04:19+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "gaza_israel_airstrike_2026-12-06",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
-  },
-  {
-    "id": "auto-91505",
-    "headline": {
-      "ja": "ホルムズ海峡でタンカーが機雷に接触し火災、イランが報告",
-      "en": "Tanker catches fire after hitting sea mine in Hormuz, Iran says"
-    },
-    "summary": {
-      "ja": "イランによると、ホルムズ海峡でタンカーが機雷に接触して火災が発生した。",
-      "en": "Iran reported that a tanker caught fire after hitting a sea mine in the Hormuz Strait."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-06T10:39:18+00:00",
-    "updatedAt": "2026-12-06T10:39:18+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZk9PcUIyb3BENFptdFhoN1EtYnAzUFpKcC1rQkpHSlg2cU5pOWhnbzNfbmhBQjhyZHQ1enRGNWFyREhERXJ0eWlHOUM4TzVpM2pzTVN1ZFB6NDYxTWljYmlvaFp6V3l4eU1BVkNDR3dvTUFyemJMMU80TkVXRnRrcUxwdkNCRk5maHE2VE5TOU9uemhQMTFlamJKNV9oMDdlc2lScnZuS01jR2M?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZk9PcUIyb3BENFptdFhoN1EtYnAzUFpKcC1rQkpHSlg2cU5pOWhnbzNfbmhBQjhyZHQ1enRGNWFyREhERXJ0eWlHOUM4TzVpM2pzTVN1ZFB6NDYxTWljYmlvaFp6V3l4eU1BVkNDR3dvTUFyemJMMU80TkVXRnRrcUxwdkNCRk5maHE2VE5TOU9uemhQMTFlamJKNV9oMDdlc2lScnZuS01jR2M?oc=5",
-        "publishedAt": "2026-12-06T10:39:18+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "hormuz_strait_tanker_mine_incident_2026-12-06",
-    "tags": [
-      "要衝海域"
-    ]
-  },
-  {
-    "id": "auto-91407",
-    "headline": {
-      "ja": "ウクライナ大統領がロシアの戦死者推定170万人を報告",
-      "en": "Zelenskyy reports Russia estimates 1.7 million war casualties"
-    },
-    "summary": {
-      "ja": "ウクライナのゼレンスキー大統領が、ロシアの推定戦死者数が170万人に達していると述べた。",
-      "en": "Ukrainian President Zelenskyy stated that Russia estimates its war casualties at 1.7 million."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-06T10:15:23+00:00",
-    "updatedAt": "2026-12-06T10:15:23+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2hWTm1lOVA2bnZKbUdFbXFCRmw0ZEFKX0pZTXNCbU5OWEFna0RoM2dQYVVBN2JYcW0wdmdodmx4V3VLcWVlUUdvNjNfbjZIWEtobzUxY21odzhxWmMzRHlTcHhpclRSdnBiSFVFMmhLMHljdnp4WEVjdGRCVVFLVzhqZnI3clRnVE1ld2VfT2tscVI1aXZnQ0lCRy1PRWdydW9R?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2hWTm1lOVA2bnZKbUdFbXFCRmw0ZEFKX0pZTXNCbU5OWEFna0RoM2dQYVVBN2JYcW0wdmdodmx4V3VLcWVlUUdvNjNfbjZIWEtobzUxY21odzhxWmMzRHlTcHhpclRSdnBiSFVFMmhLMHljdnp4WEVjdGRCVVFLVzhqZnI3clRnVE1ld2VfT2tscVI1aXZnQ0lCRy1PRWdydW9R?oc=5",
-        "publishedAt": "2026-12-06T10:15:23+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_russia_war_casualties_1.7m_2026-12",
-    "severity": 4
   }
 ]
