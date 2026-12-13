@@ -1,35 +1,399 @@
 [
   {
-    "id": "auto-102209",
+    "id": "auto-102896",
     "headline": {
-      "ja": "トランプ氏、プーチン氏はG20に『Zoom』参加と発言",
-      "en": "Trump says Putin will 'Zoom' into G20, sidelining Zelenskyy"
+      "ja": "イラン革命防衛隊、米軍MQ-1無人機21機目撃墜と発表",
+      "en": "IRGC says it shoots down 21st US MQ-1 drone south of Qeshm Island"
     },
     "summary": {
-      "ja": "トランプ氏は、プーチン氏がG20にオンラインで参加する一方、ゼレンスキー氏は参加させない意向だと述べた。",
-      "en": "Trump said Putin would join the G20 via video call while Zelenskyy would be sidelined."
+      "ja": "イラン革命防衛隊は、ケシム島南方で米軍のMQ-1無人機を撃墜したと発表した。これで撃墜数は21機目になるという。",
+      "en": "Iran's IRGC said it shot down another US MQ-1 drone over waters south of Qeshm Island, the 21st such drone."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-13T19:17:14+00:00",
+    "updatedAt": "2026-12-13T20:12:20+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86348989/IRGC-says-it-shoots-down-21st-US-MQ-1-drone-south-of-Qeshm-Island"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86348989/IRGC-says-it-shoots-down-21st-US-MQ-1-drone-south-of-Qeshm-Island",
+        "publishedAt": "2026-12-13T19:17:14+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2tZREV1MU1uaEhfbVIzcDY4WWcxNXhQN3F5VTIwZ3UwcVlqQVVPWURmSVZPS0ZxaW1mbDVYOFJBTENfeHlIYUlSNWpfbXJkakZ3eHY5MXZlb3ZfNGFfYnNXbHdhVTFrNGZINDN6NnBoLVd1SDUyUUhFdFZZRHZQOGd1eFRaRnRfUndLTkU3ZTJlUW1kN09zanhfTE1DN01oTmc?oc=5",
+        "publishedAt": "2026-12-13T20:12:20+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "iran_irgc_downs_21st_us_mq1_drone_2026-12-13",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-102254",
+    "headline": {
+      "ja": "セルビア爆発物工場爆発、死者13人に増加",
+      "en": "Serbia factory explosion death toll rises to 13"
+    },
+    "summary": {
+      "ja": "セルビアの爆発物工場爆発による死者数が13人に増え、ベオグラード近郊で負傷者は1700人を超えた。政府は3日間の喪に服すと発表した。",
+      "en": "The death toll from an explosives factory blast near Belgrade, Serbia has risen to 13, with more than 1,700 injured; the government declared three days of mourning."
+    },
+    "category": "disaster",
+    "country": "セルビア",
+    "lat": 44.804,
+    "lon": 20.4651,
+    "occurredAt": "2026-12-12T06:30:24+00:00",
+    "updatedAt": "2026-12-13T18:20:16+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+        "publishedAt": "2026-12-13T12:25:50+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazExSTZyNm9jZGs3cWVkMFBwckJrdHIzZFVzT0lqcFVtcTItWVYzSlpyRzRXUnpjdmxDeTF5OXhZV3hCcW8xSzlkRWdyWXhPQmI3N1B4aTlxZVhkSXB2SmQ5SExHdExBM29LN3ZhTDBDRUx6aktMelo5TXFGcXZPN2hnSjRJMDFFMUg3TE9Ca1RfZHB0V21JOA?oc=5",
+        "publishedAt": "2026-12-12T06:30:24+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+        "publishedAt": "2026-12-12T06:51:55+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGNWUHRIanJGZ3V0cjBFWWVKcHN1SmJ6cHBlenRLTTRKM3pwQWI3UHMybGpxWkN1bTl2S1dTOUpIYUd1eXZMNEh1eXUxeDZrUkJ0WUNCbWtjS3hHMXl3eWk5YWVBcUNuZkRxUHo2cXR6ckJaTmZjREZBU0FmRjdnLXp0NmlDWUlFbE1Wbkk3QVYyNWhidVZ4RkRJTU5oVVZlbjU5YTFPRW0waDM2WUI4NUdR?oc=5",
+        "publishedAt": "2026-12-12T07:28:46+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+        "publishedAt": "2026-12-12T08:35:15+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+        "publishedAt": "2026-12-12T08:38:21+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDJURVY5ODlhSm5uV3hTM2FNbEJMN2NWaFJmcVNYWWg2MDhQaGtmWDdpZTBhVmM3bnU2NjNjN0hIU2RSX3pWZGJpQnVvRmhYU2xHdUhXTDJ6d0xqaTQwVGRodjd6VE0zVHY3RG5KQjhxa3hhaE5veHdMLVB5bXNyT1VfOGlPdw?oc=5",
+        "publishedAt": "2026-12-12T08:52:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lekVacHpnVXVSdUhkV2J0blo3RUxzRU93N3U1aHRLaTF4b0tBdnpIWVE2ZXZoM1RwWHhsYzR0M19RaDJD0gFKQVVfeXFMTVhPd3RhVkhBbU5ZemdtVllhTTVlM0ZFYUZrUkdRell6emlnWl9kRlZ6LTVzaDNhNmJUY3VnMmI2cVRkZHpFRUpUbVE?oc=5",
+        "publishedAt": "2026-12-12T08:59:32+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+        "publishedAt": "2026-12-12T09:13:00+00:00"
+      },
+      {
+        "name": "Yahoo!ニュース トピックス(国際)",
+        "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
+        "publishedAt": "2026-12-12T09:50:35+00:00"
+      }
+    ],
+    "reportCount": 18,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "serbia_explosives_factory_blast_2026-12-12",
+    "severity": 4,
+    "tags": [
+      "爆発物・自爆攻撃",
+      "銃撃・地上攻撃",
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-102909",
+    "headline": {
+      "ja": "イラン革命防衛隊、ホルムズ海峡でタンカー2隻が機雷で爆発と発表",
+      "en": "Iran's IRGC says 2 more oilers exploded in Hormuz Strait after hitting mines"
+    },
+    "summary": {
+      "ja": "イラン革命防衛隊は、ホルムズ海峡で『違反』タンカー2隻が機雷に接触して爆発したと発表した。",
+      "en": "Iran's IRGC said two more \"violating\" oil tankers exploded in the Strait of Hormuz after hitting mines."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-13T18:14:30+00:00",
+    "updatedAt": "2026-12-13T18:14:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kV0hYWkZvTGphc2lMZ2hxMGNsSUY3dlM5M0JNX3k3aWEwMG5ZcTNIczdjbHBfS0pRRVdHckZUTDY1bGQ3aU5xTWlpU1UxdUFteW15UXRHQ3pzUndjNVZKelhBNmZiNExJdGtLSFB0emhYd3NfajFnN0tNcFo?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kV0hYWkZvTGphc2lMZ2hxMGNsSUY3dlM5M0JNX3k3aWEwMG5ZcTNIczdjbHBfS0pRRVdHckZUTDY1bGQ3aU5xTWlpU1UxdUFteW15UXRHQ3pzUndjNVZKelhBNmZiNExJdGtLSFB0emhYd3NfajFnN0tNcFo?oc=5",
+        "publishedAt": "2026-12-13T18:14:30+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_tankers_mine_explosion_2026-12-13",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-103120",
+    "headline": {
+      "ja": "イラン、米軍MQM-170無人機12機目拿捕と発表",
+      "en": "Iran says it captured 12th US MQM-170 drone near Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イランは、ホルムズ海峡付近で米軍のMQM-170無人機を拿捕したと発表した。これで拿捕数は12機目になるという。",
+      "en": "Iran said it captured a 12th US MQM-170 drone near the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-13T16:19:41+00:00",
+    "updatedAt": "2026-12-13T16:19:41+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmFmNFBaU05odU5Jb3IyaXlDQnIwckpCNlZNMXR4YjBoWTFFUGdONlhiZXo4RjR2c1laT19xeXFnWW5mUEZIVkdISFRpOEt2MUM1a3V0NUp4eWJOWWswNFJ0ZC1QWGdUMGlmU2dMbnlKVWcxRGFlVUVDVzR0N1RNd3h3aldma0l4Uy05c2VVWXBnV2tRcmhyRUZyMURlQWV1ZEpBamE4emVHZC1GVG93?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmFmNFBaU05odU5Jb3IyaXlDQnIwckpCNlZNMXR4YjBoWTFFUGdONlhiZXo4RjR2c1laT19xeXFnWW5mUEZIVkdISFRpOEt2MUM1a3V0NUp4eWJOWWswNFJ0ZC1QWGdUMGlmU2dMbnlKVWcxRGFlVUVDVzR0N1RNd3h3aldma0l4Uy05c2VVWXBnV2tRcmhyRUZyMURlQWV1ZEpBamE4emVHZC1GVG93?oc=5",
+        "publishedAt": "2026-12-13T16:19:41+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_captures_12th_us_mqm170_drone_2026-12-13",
+    "tags": [
+      "要衝海域"
+    ]
+  },
+  {
+    "id": "auto-102874",
+    "headline": {
+      "ja": "コロンビア兵士6人死亡、ベネズエラ国境で攻撃",
+      "en": "Six Colombian soldiers killed in attack near Venezuelan border"
+    },
+    "summary": {
+      "ja": "コロンビア軍兵士6人がベネズエラ国境付近での攻撃で死亡した。大統領は加害者追及を誓い、武装集団による暴力の激化が指摘されている。",
+      "en": "Six Colombian soldiers were killed in an attack near the Venezuelan border; the president vowed to pursue those responsible as armed group violence escalates."
+    },
+    "category": "conflict",
+    "country": "コロンビア",
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "occurredAt": "2026-12-13T14:26:45+00:00",
+    "updatedAt": "2026-12-13T16:00:03+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+        "publishedAt": "2026-12-13T16:00:03+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTm96Rzc1YmdNNWVmZ2hLallLcW11YTREX0xIaDZyQ1oyTUV0TEVURXdaQ1Z0ZUJ4UDBIaklfbXNLZDQ2a0N6dWpHZy1oZDNKQnhNQV9YY1dMTlpxVFBoMURJOVV2LUhOSC1aekZvZXBSMVFwbnFHcUdOeUVtMVd2T1lWd2lJanJtaV9sRGxB?oc=5",
+        "publishedAt": "2026-12-13T14:26:45+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGtpMFhrOVlHQkpkSWMyVkJoNXg2V280bEdDd2xQa280dUlsZHZPZHlCTXRObkx3VjRWakhlYTJqX0kwMFhmd18yb000dmVFNDVoVG9ZcmpBMTdFUzh1eGI1amYwUzVwUllUN1Ffb0N1aGdZNFF2dXZKR3dvMHpDMW1NYS1Ha1FOOW1tYTFBLTNjSkFnbUluTGF3?oc=5",
+        "publishedAt": "2026-12-13T14:50:25+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "colombia_venezuela_border_soldiers_killed_2026-12-13",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-102740",
+    "headline": {
+      "ja": "ロシア、ベルゴロド州ドローン攻撃で2人死亡と発表",
+      "en": "Russia says 2 killed, 16 injured in Ukrainian drone attack on Belgorod region"
+    },
+    "summary": {
+      "ja": "ロシア政府は、ウクライナ軍によるベルゴロド州へのドローン攻撃で2人が死亡、16人が負傷したと発表した。",
+      "en": "Russian authorities said a Ukrainian drone attack on the Belgorod region killed 2 people and injured 16."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-13T12:27:12+00:00",
+    "updatedAt": "2026-12-13T12:27:12+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUNWMi01eDhEa1FpN3ByUDF1ZlI4YzVMeDNEZjBCa1lCaTZEOVl6ZzNsZVQ0MnNXZU9IZ050cHd3R0VLY1hsZG1HcUx5Z0RucUJvRF9xMkFJdDB4Q1QxeHgwaVhGelBuWEVhTG1jc1BldVpfcFd1bUY3b3VCdkNrWGcwWndicC1XMGplYkxhNmtqMktyckNXSVV0REJUOE1CcHU4Q0N0NTBEcXByQTlUbkd0ZVFOZ2c?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUNWMi01eDhEa1FpN3ByUDF1ZlI4YzVMeDNEZjBCa1lCaTZEOVl6ZzNsZVQ0MnNXZU9IZ050cHd3R0VLY1hsZG1HcUx5Z0RucUJvRF9xMkFJdDB4Q1QxeHgwaVhGelBuWEVhTG1jc1BldVpfcFd1bUY3b3VCdkNrWGcwWndicC1XMGplYkxhNmtqMktyckNXSVV0REJUOE1CcHU4Q0N0NTBEcXByQTlUbkd0ZVFOZ2c?oc=5",
+        "publishedAt": "2026-12-13T12:27:12+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_belgorod_region_drone_attack_2026-12-13",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-103194",
+    "headline": {
+      "ja": "プーチン氏、サルマトミサイルは南北両極飛行可能と発言",
+      "en": "Sarmat missile can fly over both North, South Poles — Putin"
+    },
+    "summary": {
+      "ja": "プーチン大統領は、新型サルマト・ミサイルが北極と南極の両方の上空を飛行できると述べた。",
+      "en": "President Putin said the new Sarmat missile can fly over both the North and South Poles."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-13T09:00:58+00:00",
+    "updatedAt": "2026-12-13T12:17:48+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FRHRocGliVDRFUmhZOFBXOFp4UTg0azJQbW90em51clM0RURhZk01THZ6bjBveklJMlh3T3NNNnFVSGVIUFlr0gFMQVVfeXFMTy1CS0VnRWoyb3hPbkprdGlXZVFwUF9UUW5pTjNFaGNqR3VKbmZ4dGtvb3ByN3ZkQUtkdlJmVlZiR2hwZ01OVDdvZTdLbw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FRHRocGliVDRFUmhZOFBXOFp4UTg0azJQbW90em51clM0RURhZk01THZ6bjBveklJMlh3T3NNNnFVSGVIUFlr0gFMQVVfeXFMTy1CS0VnRWoyb3hPbkprdGlXZVFwUF9UUW5pTjNFaGNqR3VKbmZ4dGtvb3ByN3ZkQUtkdlJmVlZiR2hwZ01OVDdvZTdLbw?oc=5",
+        "publishedAt": "2026-12-13T12:17:48+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXRGT203UU5OUk5fWFpUTnExd21KSjZLcFRrZXoxSXhVVU9kUG9rcmlGbzBvVTNUX3FDR2pxS2dSaGdZS2pHQVNaZUotOUszYk5yeVhpQ3RQOHhDR0drUE84bklZeXdHWU9BN01WRTBVbHhyN0RHai1kbzAtWXMwN3lWVUx6YWlUcURuWVVISWN1bzFPMG5XSEdHME1YdzN5TnhsVVp4MVBySTNp?oc=5",
+        "publishedAt": "2026-12-13T09:00:58+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_sarmat_missile_combat_duty_2026-12-13",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-102256",
+    "headline": {
+      "ja": "ナイジェリア大統領候補、暗殺未遂から生還",
+      "en": "Nigerian presidential candidate survives assassination attempt"
+    },
+    "summary": {
+      "ja": "ナイジェリアの野党は、元副大統領アティク・アブバカル氏が暗殺未遂に遭い生還したと発表した。同氏は来年1月の大統領選で現職に挑む予定。",
+      "en": "Nigeria's opposition party said former Vice President Atiku Abubakar survived an assassination attempt; he is set to challenge the incumbent president in January's election."
+    },
+    "category": "conflict",
+    "country": "ナイジェリア",
+    "lat": 9.0579,
+    "lon": 7.4951,
+    "occurredAt": "2026-12-13T12:12:04+00:00",
+    "updatedAt": "2026-12-13T12:12:04+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+        "publishedAt": "2026-12-13T12:12:04+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "nigeria_atiku_assassination_attempt_2026-12-13",
+    "tags": [
+      "政変・暗殺"
+    ]
+  },
+  {
+    "id": "auto-103116",
+    "headline": {
+      "ja": "トランプ氏、ロシア攻撃停止へ プーチン氏G20へ仮想参加",
+      "en": "Putin to join G20 summit virtually, Trump says Russia will stop Ukraine attacks"
+    },
+    "summary": {
+      "ja": "トランプ氏は、ロシアがウクライナへの攻撃を停止する見通しだと述べた。プーチン大統領はG20首脳会議にオンラインで参加する予定という。",
+      "en": "Trump said Russia would stop its attacks on Ukraine, while Putin is expected to join the G20 summit virtually."
     },
     "category": "conflict",
     "country": "アメリカ",
     "lat": 38.8951,
     "lon": -77.0364,
-    "occurredAt": "2026-12-13T09:34:00+00:00",
+    "occurredAt": "2026-12-13T08:25:03+00:00",
     "updatedAt": "2026-12-13T09:34:00+00:00",
     "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/"
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0Vwa1dRZk0tVUtibG84MzdrUGJPY3B6YTJ3R1B1UmlVSDh4UEI3b1YtWVZCWGNnTHZ5WVNMQzBBZkd0cjd1ZXhKRXJXbXNic0FjcVlFYXlTeFZYdG1nUnhtUWVPenA4LVhES1hwNldBbHdnSmxtLTRmd2xpUVg4Y0R1VE5LQXlwNjlBQkhqQmp4VU0?oc=5"
     },
     "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0Vwa1dRZk0tVUtibG84MzdrUGJPY3B6YTJ3R1B1UmlVSDh4UEI3b1YtWVZCWGNnTHZ5WVNMQzBBZkd0cjd1ZXhKRXJXbXNic0FjcVlFYXlTeFZYdG1nUnhtUWVPenA4LVhES1hwNldBbHdnSmxtLTRmd2xpUVg4Y0R1VE5LQXlwNjlBQkhqQmp4VU0?oc=5",
+        "publishedAt": "2026-12-13T08:25:03+00:00"
+      },
       {
         "name": "The Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
         "publishedAt": "2026-12-13T09:34:00+00:00"
       }
     ],
-    "reportCount": 1,
+    "reportCount": 2,
     "reliability": "medium",
     "auto": true,
-    "eventKey": "trump_putin_g20_zoom_zelenskyy_2026-12-13"
+    "eventKey": "trump_putin_g20_zoom_zelenskyy_2026-12-13",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-102172",
@@ -82,7 +446,7 @@
     "lat": 55.752,
     "lon": 37.6178,
     "occurredAt": "2026-12-11T17:30:00+00:00",
-    "updatedAt": "2026-12-12T22:05:00+00:00",
+    "updatedAt": "2026-12-13T05:03:15+00:00",
     "source": {
       "name": "ロシア 大統領府(Kremlin)",
       "url": "http://kremlin.ru/events/president/news/81523"
@@ -102,13 +466,91 @@
         "name": "Al Jazeera All",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
         "publishedAt": "2026-12-12T04:05:40+00:00"
+      },
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85312",
+        "publishedAt": "2026-12-13T05:03:15+00:00"
       }
     ],
-    "reportCount": 3,
+    "reportCount": 4,
     "reliability": "high",
     "auto": true,
     "eventKey": "russia_ukraine_holiday_ceasefire_2026-12",
-    "severity": 4
+    "severity": 4,
+    "pushScore": 6
+  },
+  {
+    "id": "auto-102718",
+    "headline": {
+      "ja": "フーシ派、サウジの石油施設やリヤド金融街への攻撃主張",
+      "en": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah port"
+    },
+    "summary": {
+      "ja": "フーシ派は、サウジアラビアの石油パイプラインとリヤドの金融街、ジッダ港に対する攻撃を実施したと主張した。",
+      "en": "Yemen's Houthis claimed to have carried out attacks on a Saudi oil pipeline, Riyadh's financial district, and Jeddah Port."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-12T22:49:21+00:00",
+    "updatedAt": "2026-12-12T22:49:21+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5",
+        "publishedAt": "2026-12-12T22:49:21+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_houthi_claims_saudi_oil_pipeline_riyadh_jeddah_attacks_2026-12-12",
+    "tags": [
+      "インフラ被害",
+      "エネルギー",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-102703",
+    "headline": {
+      "ja": "報道、新首相がガザでの『暗殺政策』継続指示と伝える",
+      "en": "Report: Eisenkot orders continuation of Netanyahu's 'assassination policy' in Gaza"
+    },
+    "summary": {
+      "ja": "報道によると、イスラエルのアイゼンコット新首相が、ネタニヤフ政権下で行われていたガザでの要人殺害を狙う『暗殺政策』の継続を指示したという。",
+      "en": "According to a report, Israel's new Prime Minister Eisenkot ordered the continuation of the 'assassination policy' targeting Gaza pursued under the Netanyahu government."
+    },
+    "category": "conflict",
+    "country": "イスラエル",
+    "lat": 31.769,
+    "lon": 35.2163,
+    "occurredAt": "2026-12-12T17:55:00+00:00",
+    "updatedAt": "2026-12-12T17:55:00+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTZ1QTVIZVczcnZ0TGM4NTlNbXVOTWt2VzRUMmhkOThTbHR2eXQ2Vjh2TzBOYVEydEtkVktVR213eXJmVXBzS1c0VlhTc0xfX01PcXZFQWp6NzlDLXZTRXdRdFk1Z3BaTVZWZkVFbzNmLXlBVF9YSHQ0d1pnYTVSamRDNmJmMUh6UGVwZDQ2SENEeVhHQzN2QWZXWE02Tnh0Zk0wSGh0M3hTMjY1WGV1Z2RxOTlVakdCdlNEbS1tSG42UQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTZ1QTVIZVczcnZ0TGM4NTlNbXVOTWt2VzRUMmhkOThTbHR2eXQ2Vjh2TzBOYVEydEtkVktVR213eXJmVXBzS1c0VlhTc0xfX01PcXZFQWp6NzlDLXZTRXdRdFk1Z3BaTVZWZkVFbzNmLXlBVF9YSHQ0d1pnYTVSamRDNmJmMUh6UGVwZDQ2SENEeVhHQzN2QWZXWE02Tnh0Zk0wSGh0M3hTMjY1WGV1Z2RxOTlVakdCdlNEbS1tSG42UQ?oc=5",
+        "publishedAt": "2026-12-12T17:55:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_eisenkot_gaza_assassination_policy_continuation_2026-12-13",
+    "tags": [
+      "政変・暗殺"
+    ]
   },
   {
     "id": "auto-101790",
@@ -144,88 +586,6 @@
     "tags": [
       "攻撃・ミサイル",
       "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-101781",
-    "headline": {
-      "ja": "セルビア爆発物工場で爆発、死者7人負傷1300人",
-      "en": "Explosion at explosives factory in Serbia kills 7, injures 1,300"
-    },
-    "summary": {
-      "ja": "セルビアの爆発物製造工場で爆発が発生し、7人が死亡、1300人が負傷した。",
-      "en": "An explosion at an explosives manufacturing plant in Serbia killed seven people and injured 1,300, Japan's Jiji Press reported."
-    },
-    "category": "disaster",
-    "country": "セルビア",
-    "lat": 44.804,
-    "lon": 20.4651,
-    "occurredAt": "2026-12-12T06:30:24+00:00",
-    "updatedAt": "2026-12-12T13:41:00+00:00",
-    "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026121200548&g=int&m=rss"
-    },
-    "sources": [
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026121200548&g=int&m=rss",
-        "publishedAt": "2026-12-12T13:41:00+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazExSTZyNm9jZGs3cWVkMFBwckJrdHIzZFVzT0lqcFVtcTItWVYzSlpyRzRXUnpjdmxDeTF5OXhZV3hCcW8xSzlkRWdyWXhPQmI3N1B4aTlxZVhkSXB2SmQ5SExHdExBM29LN3ZhTDBDRUx6aktMelo5TXFGcXZPN2hnSjRJMDFFMUg3TE9Ca1RfZHB0V21JOA?oc=5",
-        "publishedAt": "2026-12-12T06:30:24+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-        "publishedAt": "2026-12-12T06:51:55+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGNWUHRIanJGZ3V0cjBFWWVKcHN1SmJ6cHBlenRLTTRKM3pwQWI3UHMybGpxWkN1bTl2S1dTOUpIYUd1eXZMNEh1eXUxeDZrUkJ0WUNCbWtjS3hHMXl3eWk5YWVBcUNuZkRxUHo2cXR6ckJaTmZjREZBU0FmRjdnLXp0NmlDWUlFbE1Wbkk3QVYyNWhidVZ4RkRJTU5oVVZlbjU5YTFPRW0waDM2WUI4NUdR?oc=5",
-        "publishedAt": "2026-12-12T07:28:46+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-        "publishedAt": "2026-12-12T08:35:15+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-        "publishedAt": "2026-12-12T08:38:21+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDJURVY5ODlhSm5uV3hTM2FNbEJMN2NWaFJmcVNYWWg2MDhQaGtmWDdpZTBhVmM3bnU2NjNjN0hIU2RSX3pWZGJpQnVvRmhYU2xHdUhXTDJ6d0xqaTQwVGRodjd6VE0zVHY3RG5KQjhxa3hhaE5veHdMLVB5bXNyT1VfOGlPdw?oc=5",
-        "publishedAt": "2026-12-12T08:52:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lekVacHpnVXVSdUhkV2J0blo3RUxzRU93N3U1aHRLaTF4b0tBdnpIWVE2ZXZoM1RwWHhsYzR0M19RaDJD0gFKQVVfeXFMTVhPd3RhVkhBbU5ZemdtVllhTTVlM0ZFYUZrUkdRell6emlnWl9kRlZ6LTVzaDNhNmJUY3VnMmI2cVRkZHpFRUpUbVE?oc=5",
-        "publishedAt": "2026-12-12T08:59:32+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-        "publishedAt": "2026-12-12T09:13:00+00:00"
-      },
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
-        "publishedAt": "2026-12-12T09:50:35+00:00"
-      }
-    ],
-    "reportCount": 13,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "serbia_explosives_factory_blast_2026-12-12",
-    "severity": 4,
-    "tags": [
-      "爆発物・自爆攻撃",
-      "銃撃・地上攻撃"
     ]
   },
   {
@@ -4692,352 +5052,6 @@
     "pushScore": 6,
     "tags": [
       "戦争拡大・戒厳"
-    ]
-  },
-  {
-    "id": "auto-91999",
-    "headline": {
-      "ja": "ホルムズ海峡東部でタンカー爆発",
-      "en": "Oil tanker explodes after hitting mines east of Strait of Hormuz"
-    },
-    "summary": {
-      "ja": "ホルムズ海峡東部でタンカーが機雷に接触して爆発した。イラン革命警衛隊が報告した。",
-      "en": "An oil tanker exploded after hitting mines east of the Strait of Hormuz, according to IRGC report."
-    },
-    "category": "disaster",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-06T21:04:45+00:00",
-    "updatedAt": "2026-12-06T21:04:45+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uX2o5VHZ5YnRBTENLOE5HaGhERjlzMjNEdmpiV3FQV0JONlcwc2RUWWoyYXVLdDlkUHRHU2FWRU0xOEV2VXg2RFVhdUQ2eE9FZ0ZSdnVsZ3JXNzlBNWJ1TGN5bVFQdGxJY2tvQ04wTlkydVNQM2FNZnprbWM?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uX2o5VHZ5YnRBTENLOE5HaGhERjlzMjNEdmpiV3FQV0JONlcwc2RUWWoyYXVLdDlkUHRHU2FWRU0xOEV2VXg2RFVhdUQ2eE9FZ0ZSdnVsZ3JXNzlBNWJ1TGN5bVFQdGxJY2tvQ04wTlkydVNQM2FNZnprbWM?oc=5",
-        "publishedAt": "2026-12-06T21:04:45+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "hormuz_strait_tanker_explosion_2026-12-06",
-    "tags": [
-      "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-92020",
-    "headline": {
-      "ja": "フーシ派、サウジの空爆で15人が死亡と報告",
-      "en": "Houthis report 15 killed in Saudi strikes"
-    },
-    "summary": {
-      "ja": "フーシ派はサウジアラビアの空爆で15人が殺害されたと報告し、連合国側はリヤド上空でドローンを迎撃したと発表した。",
-      "en": "Houthis reported 15 killed in Saudi coalition strikes, while the coalition claimed interception of a drone over Riyadh."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-06T21:02:45+00:00",
-    "updatedAt": "2026-12-06T21:02:45+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBST191T2huVHRYUVBGN0Qwam1wSjJ5WmtHX2J1bGExRVRQdzEya0Y3VEtSX3dHa0xZbkd0MEozWFlNVGtfd1BrRDlydkNTOTFCWjRKbUJtN25oRzRjWFM1U2RIMEZTLThBUHVkWDliYm1QWDladFdnbEo4eDU?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBST191T2huVHRYUVBGN0Qwam1wSjJ5WmtHX2J1bGExRVRQdzEya0Y3VEtSX3dHa0xZbkd0MEozWFlNVGtfd1BrRDlydkNTOTFCWjRKbUJtN25oRzRjWFM1U2RIMEZTLThBUHVkWDliYm1QWDladFdnbEo4eDU?oc=5",
-        "publishedAt": "2026-12-06T21:02:45+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "yemen_houthis_saudi_airstrikes_2026-12-06",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
-  },
-  {
-    "id": "auto-92013",
-    "headline": {
-      "ja": "米F-16パイロット、味方機による誤射で脱出",
-      "en": "US F-16 pilot ejects after mistaken targeting by another US aircraft"
-    },
-    "summary": {
-      "ja": "米国中央司令部(CENTCOM)は、米国のF-16戦闘機のパイロットが別の米国機による誤った目標指定後に脱出したと報告した。",
-      "en": "US Central Command reported that a US F-16 pilot ejected after being mistakenly targeted by another US aircraft."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-06T20:50:15+00:00",
-    "updatedAt": "2026-12-06T20:50:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TOU5sa0d0Q1NRTWQtdWp0cHZLWEw1elNCbjVaUVZTTjRrMGdEcU1TRlgzRDlXbVNuUkk1QWJLeEFxd3VvMTNVQlBERXUwU28tdEVISG1iSzMxSjQzMjlMYmZZMWVsUWUzZHVvblJwSjY3X0ExbWMtNnRLalc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TOU5sa0d0Q1NRTWQtdWp0cHZLWEw1elNCbjVaUVZTTjRrMGdEcU1TRlgzRDlXbVNuUkk1QWJLeEFxd3VvMTNVQlBERXUwU28tdEVISG1iSzMxSjQzMjlMYmZZMWVsUWUzZHVvblJwSjY3X0ExbWMtNnRLalc?oc=5",
-        "publishedAt": "2026-12-06T20:50:15+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "usa_f16_friendly_fire_incident_2026-12-06"
-  },
-  {
-    "id": "auto-92278",
-    "headline": {
-      "ja": "米国航空機、イラン禁輸に違反する商用タンカーを無力化",
-      "en": "US aircraft disables commercial tanker breaching Iran blockade"
-    },
-    "summary": {
-      "ja": "米国の航空機は、イランの禁輸に違反する商用タンカーを無力化した。",
-      "en": "US aircraft disabled a commercial tanker that was breaching Iran's blockade."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-06T20:34:27+00:00",
-    "updatedAt": "2026-12-06T20:34:27+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHpaS1JGdEU5SzNQeXN4RjZpd0RmR0NndmJXSE42ZHF1YnZFNFBIcEQ3Z0dEQzR4NjlxYUg2VHNoa1NjMy1odTNXZ1d5VmJaMkZHRWttQ1gzZFFqYjRCb2EtS0dmT1NjQXBjOTd5T1ZUQnljczgzc0NKZmQ4QWZkaDZLREdGTElfZFNDNEE5YTh2VTFYWUJBaFBvWDFNT0FLNXdnSEhhMWV1MDRTbHJBUA?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHpaS1JGdEU5SzNQeXN4RjZpd0RmR0NndmJXSE42ZHF1YnZFNFBIcEQ3Z0dEQzR4NjlxYUg2VHNoa1NjMy1odTNXZ1d5VmJaMkZHRWttQ1gzZFFqYjRCb2EtS0dmT1NjQXBjOTd5T1ZUQnljczgzc0NKZmQ4QWZkaDZLREdGTElfZFNDNEE5YTh2VTFYWUJBaFBvWDFNT0FLNXdnSEhhMWV1MDRTbHJBUA?oc=5",
-        "publishedAt": "2026-12-06T20:34:27+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "usa_tanker_iran_blockade_2026-12-06"
-  },
-  {
-    "id": "auto-92523",
-    "headline": {
-      "ja": "カムチャッカ東岸付近でマグニチュード5.0の地震",
-      "en": "5.0-magnitude quake hits near East Coast of Kamchatka"
-    },
-    "summary": {
-      "ja": "ロシア・カムチャッカの東岸付近でマグニチュード 5.0 の地震が発生した",
-      "en": "A 5.0-magnitude earthquake struck near the east coast of Kamchatka, Russia"
-    },
-    "category": "disaster",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-06T20:05:45+00:00",
-    "updatedAt": "2026-12-06T20:05:45+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTZlRXgwSzJnSndPQkRkbTVNMEoxdlJwZUV3czhoZ05rRk92ek5rbTNKOXQ1TGp3TkJmTWJQQjZ3bTVmVVhkcWd3VUVCOWFydkx3NENwRkJsVjI2YlVzNVdFT01jRmhNTGg1QnlHX2hJSkQySzN5WmNQcy0wM3hmblZkM2xUNlExbDVrZw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTZlRXgwSzJnSndPQkRkbTVNMEoxdlJwZUV3czhoZ05rRk92ek5rbTNKOXQ1TGp3TkJmTWJQQjZ3bTVmVVhkcWd3VUVCOWFydkx3NENwRkJsVjI2YlVzNVdFT01jRmhNTGg1QnlHX2hJSkQySzN5WmNQcy0wM3hmblZkM2xUNlExbDVrZw?oc=5",
-        "publishedAt": "2026-12-06T20:05:45+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "kamchatka_earthquake_2026-12-06",
-    "pushScore": 5,
-    "tags": [
-      "地震"
-    ]
-  },
-  {
-    "id": "auto-92270",
-    "headline": {
-      "ja": "オマン湾で油タンカーが機雷に接触して火災",
-      "en": "Oil tanker hits sea mine and catches fire in Sea of Oman"
-    },
-    "summary": {
-      "ja": "オマン湾でタンカーが機雷に接触して火災が発生したとイランが報告した。",
-      "en": "Iran reported that an oil tanker struck a sea mine and caught fire in the Sea of Oman."
-    },
-    "category": "disaster",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-06T18:41:47+00:00",
-    "updatedAt": "2026-12-06T18:41:47+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0xCMXZUZ2xZdlh0SzAtNGliQVhZVzNJOHVuTkpfMS1LcUEybjFIZjdTSFpLRzRCeEdkVWc2ZFFjUndpWEF2M1RkTGhiaGRVZE1WMks0RDY0ZGprRGxQdk05MVNaeG1wNlJscVhjN0FYVVZGUzJraGlaOXZsYTh6ME0tT3FDQ1lFaWZNa2lvbUdNYWFJdDVINnFxNE5FV2tKY2VVa05OUE9PNG8?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0xCMXZUZ2xZdlh0SzAtNGliQVhZVzNJOHVuTkpfMS1LcUEybjFIZjdTSFpLRzRCeEdkVWc2ZFFjUndpWEF2M1RkTGhiaGRVZE1WMks0RDY0ZGprRGxQdk05MVNaeG1wNlJscVhjN0FYVVZGUzJraGlaOXZsYTh6ME0tT3FDQ1lFaWZNa2lvbUdNYWFJdDVINnFxNE5FV2tKY2VVa05OUE9PNG8?oc=5",
-        "publishedAt": "2026-12-06T18:41:47+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "oman_sea_tanker_mine_fire_2026-12-06",
-    "tags": [
-      "火災",
-      "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-91991",
-    "headline": {
-      "ja": "イラン、ホルムズ海峡の再開提案を継続",
-      "en": "Iran maintains proposal for Strait of Hormuz reopening"
-    },
-    "summary": {
-      "ja": "イラン外相アラグチは、ホルムズ海峡の再開と外交による紛争解決の提案が有効であり続けていると述べ、米国が交渉への公約を示すべき段階だと主張した。",
-      "en": "Iranian Foreign Minister Araghchi stated Iran's proposal to reopen the Strait of Hormuz and resolve conflicts through diplomacy remains on table, saying the US must now demonstrate commitment to negotiations."
-    },
-    "category": "economy",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-06T18:07:24+00:00",
-    "updatedAt": "2026-12-06T18:07:24+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86342814/Araghchi-says-ball-is-in-Washington-s-court-over-Hormuz-reopening"
-    },
-    "sources": [
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86342814/Araghchi-says-ball-is-in-Washington-s-court-over-Hormuz-reopening",
-        "publishedAt": "2026-12-06T18:07:24+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_strait_diplomacy_2026-12-06"
-  },
-  {
-    "id": "auto-92004",
-    "headline": {
-      "ja": "インドネシア北西部でマグニチュード5.3の地震",
-      "en": "5.3-magnitude quake hits 71 km NW of Baa, Indonesia"
-    },
-    "summary": {
-      "ja": "インドネシア北西部のバア地点から北西 71km でマグニチュード 5.3 の地震が発生した",
-      "en": "A 5.3-magnitude earthquake struck 71 kilometers northwest of Baa, Indonesia"
-    },
-    "category": "disaster",
-    "country": "インドネシア",
-    "lat": -6.2146,
-    "lon": 106.8451,
-    "occurredAt": "2026-12-06T18:02:00+00:00",
-    "updatedAt": "2026-12-06T18:02:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmVFZFRDTFBwd0Z2VDhGRkZRbDY1QV95b2NkeU9hZ2RuU2UxcnNBamQtLVh3eHZLT1RpTDl1WmxtSURtdEEyX0VrdGNSXzZuQXJSODdseUNNZWRCME8xVWF2SDJ3czRFYVF3akc0eGx1aHB0ZElJZ3NvZDljNDRvZGE3VmtjbUMzYzB3Wg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmVFZFRDTFBwd0Z2VDhGRkZRbDY1QV95b2NkeU9hZ2RuU2UxcnNBamQtLVh3eHZLT1RpTDl1WmxtSURtdEEyX0VrdGNSXzZuQXJSODdseUNNZWRCME8xVWF2SDJ3czRFYVF3akc0eGx1aHB0ZElJZ3NvZDljNDRvZGE3VmtjbUMzYzB3Wg?oc=5",
-        "publishedAt": "2026-12-06T18:02:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "indonesia_earthquake_2026-12-06",
-    "pushScore": 5,
-    "tags": [
-      "地震"
-    ]
-  },
-  {
-    "id": "auto-92008",
-    "headline": {
-      "ja": "イエメン Houthis がリヤドの高層ビルへの攻撃を主張",
-      "en": "Yemen's Houthis claim attack on Al Faisaliah Tower in Riyadh"
-    },
-    "summary": {
-      "ja": "イエメン反政府勢力の Houthis がサウジアラビアの首都リヤドにある Al Faisaliah Tower への攻撃を主張した",
-      "en": "Yemen's Houthi rebels claimed an attack on the Al Faisaliah Tower in Riyadh, Saudi Arabia"
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-06T17:46:00+00:00",
-    "updatedAt": "2026-12-06T17:46:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiSVZZU3I4UzhGamt3d2pVZGp0UklXbi1ZR3Z3dmpRN1BoV1hrQnZxVUdkRDBUNDY4TUJpQmtKSHpfSWNpX1F5UHQ2dXRDQ1EtVjRFV0wzQnhCVFZmOFRYU3JnTFh6YW5xOERnNDZLRWU1eEJTUG1OWkhyeWo?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiSVZZU3I4UzhGamt3d2pVZGp0UklXbi1ZR3Z3dmpRN1BoV1hrQnZxVUdkRDBUNDY4TUJpQmtKSHpfSWNpX1F5UHQ2dXRDQ1EtVjRFV0wzQnhCVFZmOFRYU3JnTFh6YW5xOERnNDZLRWU1eEJTUG1OWkhyeWo?oc=5",
-        "publishedAt": "2026-12-06T17:46:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "yemen_houthis_riyadh_attack_2026-12-06",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-92007",
-    "headline": {
-      "ja": "インドネシア・サヴ海でマグニチュード5.4の地震",
-      "en": "5.4-magnitude quake hits Savu Sea"
-    },
-    "summary": {
-      "ja": "インドネシア東部のサヴ海でマグニチュード 5.4 の地震が発生した",
-      "en": "A 5.4-magnitude earthquake occurred in the Savu Sea east of Indonesia"
-    },
-    "category": "disaster",
-    "country": "インドネシア",
-    "lat": -6.2146,
-    "lon": 106.8451,
-    "occurredAt": "2026-12-06T17:43:15+00:00",
-    "updatedAt": "2026-12-06T17:43:15+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYnh4SVNFRVFoVjRBMnlMazBLZTlNQnVrTlFWWEJMNHlkaG1PRnYtWFNFVWVOU2lMc1g5QXM0NVoxOHVaU1BTN0x1N1Z0YkZQT1pRVzRBODdrYW5ta00tZVM5eE53ajR4TUZiOFktbHk5dkhBaS0wZWZ2V0FyMHN4azd6Zm8wQ2haX1RGMg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYnh4SVNFRVFoVjRBMnlMazBLZTlNQnVrTlFWWEJMNHlkaG1PRnYtWFNFVWVOU2lMc1g5QXM0NVoxOHVaU1BTN0x1N1Z0YkZQT1pRVzRBODdrYW5ta00tZVM5eE53ajR4TUZiOFktbHk5dkhBaS0wZWZ2V0FyMHN4azd6Zm8wQ2haX1RGMg?oc=5",
-        "publishedAt": "2026-12-06T17:43:15+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "savu_sea_earthquake_2026-12-06",
-    "pushScore": 5,
-    "tags": [
-      "地震"
     ]
   }
 ]
