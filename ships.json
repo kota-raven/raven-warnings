@@ -50,6 +50,198 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-12-us-000343",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "横須賀港",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "米原子力空母ジョージ・ワシントン(CVN-73)が横須賀港に入港。7ヶ月近くの遠方配備から帰港",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39518/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-12T09:00:00Z"
+  },
+  {
+    "id": "2026-12-12-jp-000344",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "戦闘支援型多目的USV",
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "気仙沼",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛装備庁 艦艇装備研究所が研究開発中の戦闘支援型多目的USV(無人水上機)が進水式を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39220/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-12T00:00:00Z"
+  },
+  {
+    "id": "2026-12-12-us-000346",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Zumwalt",
+    "shipNumber": "DDG-1000",
+    "shipType": "destroyer",
+    "position": {
+      "area": null,
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "米駆逐艦ズムウォルト(DDG-1000)が極超音速ミサイルシステム(CPS)搭載に向けた近代化改修を完了。155mm砲2基を垂直発射システムに換装",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39346/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-12T00:00:00Z"
+  },
+  {
+    "id": "2026-12-12-us-000347",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "横須賀",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "米原子力空母ジョージ・ワシントン(CVN-73)がほぼ7ヶ月間の遠方配備から横須賀に帰港。5月に出発して中東に3ヶ月滞在",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-12T00:00:00Z"
+  },
+  {
+    "id": "2026-12-11-jp-000345",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "海上自衛隊掃海艦",
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "大隅海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "海上自衛隊のSH-60K哨戒ヘリコプターが9月に亡失したソーナードームを12月11日から掃海艦で捜索開始。発見後は潜水艦救難艦で回収予定",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39460/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "2026-12-11-jp-000342",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "試験艦あすか",
+    "shipNumber": "ASE-6102",
+    "shipType": "other",
+    "position": {
+      "area": "硫黄島近海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "海上自衛隊試験艦あすかが12式地対艦誘導弾能力向上型(艦発型)の発射試験を実施。計6回の試験で予定性能を確認",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39513/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "2026-12-11-us-000348",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "日本南方太平洋",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米原子力空母ジョージ・ワシントン(CVN-73)と駆逐艦ハワード(DDG-83)、ミサイル駆逐艦が日本海上自衛隊の艦船と訓練を実施",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "2026-12-10-jp-000339",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "護衛艦たかなみ",
+    "shipNumber": "DD-124",
+    "shipType": "destroyer",
+    "position": {
+      "area": "関東南方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米空母ジョージ・ワシントン、ミサイル駆逐艦ハワードと日米共同訓練を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39530/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-10T00:00:00Z"
+  },
+  {
     "id": "2026-12-10-us-000335",
     "recordType": "individual",
     "country": "US",
@@ -69,6 +261,54 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-11T02:40:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "2026-12-10-us-000340",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "関東南方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "日本の護衛艦たかなみ、護衛艦むらさめと日米共同訓練",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39530/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "2026-12-10-us-000341",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Howard",
+    "shipNumber": "DDG-83",
+    "shipType": "destroyer",
+    "position": {
+      "area": "関東南方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "日米共同訓練",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39530/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-12T21:21:22.533877+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-10T00:00:00Z"
@@ -1091,8 +1331,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -1193,8 +1433,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-28T21:21:08+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-27T13:13:00Z"
   },
   {
@@ -2691,8 +2931,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-09T21:00:00+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-11-09T00:00:00Z"
   },
   {
@@ -4259,8 +4499,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-27T21:21:45.280465+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -5686,82 +5926,6 @@
     "observedAt": "2026-10-14T17:41:35Z"
   },
   {
-    "id": "2026-10-14-cn-000022",
-    "recordType": "aggregate",
-    "country": "CN",
-    "shipName": "遼寧",
-    "shipNumber": "16",
-    "shipType": "carrier",
-    "position": {
-      "area": "Miyako Strait",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "4 ships including carrier transiting Miyako Strait southeastward toward Pacific",
-    "source": {
-      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
-      "url": "https://funeco.jp/news/news-34460/"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-15T21:21:28.440302+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
-    "count": 4,
-    "periodStart": null,
-    "periodEnd": null
-  },
-  {
-    "id": "2026-10-14-ph-000010",
-    "recordType": "aggregate",
-    "country": "PH",
-    "shipName": null,
-    "shipNumber": null,
-    "shipType": null,
-    "position": {
-      "area": "スカボロー・ショアル/セカンド・トーマス・ショアル/スプラトリー諸島/ルソン海峡",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "フィリピン・中国軍による危機的な交戦が複数回発生。スカボロー・ショアル、セカンド・トーマス・ショアル、スプラトリー諸島、ルソン海峡で小型ボート・カッター・航空機による領土権の強化行動",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/09/philippine-and-chinese-incidents-spike-in-south-china-sea-luzon-strait"
-    },
-    "confidence": "media_based",
-    "lastCheckedAt": "2026-10-14T21:21:55.191694+00:00",
-    "anomalyLevel": "none",
-    "anomalyNote": null,
-    "count": null,
-    "periodStart": "2026-10-01T00:00:00Z",
-    "periodEnd": "2026-10-14T00:00:00Z"
-  },
-  {
-    "id": "2026-10-14-ru-000133",
-    "recordType": "individual",
-    "country": "RU",
-    "shipName": "ノイストラシムイ",
-    "shipNumber": "177",
-    "shipType": "frigate",
-    "position": {
-      "area": "イギリス周辺・イギリス海峡",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "英海軍駆逐艦HMS Dauntless (D33)と哨戒艇HMS Tyne (P281)がロシア海軍フリゲートRFS Neustrashimy (177)を追跡した。同艦は制裁対象の貨物船を護衛していた",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/11/03/u-k-forces-track-russian-warships-in-3-operations-spanning-2-weeks"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-11-03T21:24:59.200855+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
-    "observedAt": null
-  },
-  {
     "id": "-au-000062",
     "recordType": "individual",
     "country": "AU",
@@ -5877,8 +6041,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
