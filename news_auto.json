@@ -1,5 +1,73 @@
 [
   {
+    "id": "auto-103773",
+    "headline": {
+      "ja": "イラン革命防衛隊、クウェートの米軍無人機通信拠点破壊と発表",
+      "en": "Iran's IRGC says it destroyed US drone comms center in Kuwait"
+    },
+    "summary": {
+      "ja": "イランの革命防衛隊(IRGC)は、クウェートのアリ・アルサーレム空軍基地内にあった米軍の無人機通信センターを破壊したと発表した。同基地は『不法な活動』に使われていたとしている。",
+      "en": "Iran's Islamic Revolution Guards Corps said it destroyed a US drone communications center at Ali Al Salem Air Base in Kuwait, claiming the facility was used for 'illicit activities.'"
+    },
+    "category": "conflict",
+    "country": "クウェート",
+    "lat": 29.367,
+    "lon": 47.9743,
+    "occurredAt": "2026-12-14T05:30:27+00:00",
+    "updatedAt": "2026-12-14T05:30:27+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86349110/IRGC-destroys-US-drone-communications-center-in-Kuwait"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86349110/IRGC-destroys-US-drone-communications-center-in-Kuwait",
+        "publishedAt": "2026-12-14T05:30:27+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_irgc_destroys_us_drone_comms_center_kuwait_2026-12-14",
+    "severity": 4,
+    "tags": [
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-103803",
+    "headline": {
+      "ja": "日銀短観、企業景況感91年以来の高水準",
+      "en": "BOJ Tankan shows business confidence at highest since 1991"
+    },
+    "summary": {
+      "ja": "日銀短観で企業の景況感が1991年以来の高水準となった。日銀のさらなる金融引き締めの地ならしになるとみられている。",
+      "en": "The Bank of Japan's Tankan survey showed business confidence at its highest level since 1991, a strong reading that sets the stage for further monetary tightening by the BOJ."
+    },
+    "category": "economy",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-14T05:25:00+00:00",
+    "updatedAt": "2026-12-14T05:25:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+        "publishedAt": "2026-12-14T05:25:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "japan_boj_tankan_survey_highest_since_1991_2026-12-14"
+  },
+  {
     "id": "auto-103804",
     "headline": {
       "ja": "中国甘粛省の地震、2026年最悪の死者数に",
@@ -81,6 +149,130 @@
     ]
   },
   {
+    "id": "auto-103796",
+    "headline": {
+      "ja": "消費減税法案、参院で可決し成立",
+      "en": "Japan's consumption tax cut bill passes upper house, becomes law"
+    },
+    "summary": {
+      "ja": "消費税減税を盛り込んだ法案が参議院で可決され、成立した。与党は衆院に続き参院でも可決にこぎつけた。",
+      "en": "A bill to cut Japan's consumption tax was passed by the upper house and enacted into law, after the ruling coalition secured approval following the earlier lower house vote."
+    },
+    "category": "economy",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-13T20:16:00+00:00",
+    "updatedAt": "2026-12-14T05:17:39+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(主要)",
+      "url": "https://news.yahoo.co.jp/pickup/6606197?source=rss"
+    },
+    "sources": [
+      {
+        "name": "Yahoo!ニュース トピックス(主要)",
+        "url": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+        "publishedAt": "2026-12-14T05:17:39+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121400126&g=pol&m=rss",
+        "publishedAt": "2026-12-13T20:16:00+00:00"
+      },
+      {
+        "name": "Yahoo!ニュース トピックス(国内)",
+        "url": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
+        "publishedAt": "2026-12-13T22:39:23+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "japan_consumption_tax_cut_bill_plenary_vote_2026-12-14"
+  },
+  {
+    "id": "auto-103733",
+    "headline": {
+      "ja": "愛媛沖墜落機、機体引き揚げのめど立たず",
+      "en": "No timeline yet for salvage of plane that crashed off Ehime"
+    },
+    "summary": {
+      "ja": "愛媛県沖で墜落した小型機について、機体の引き揚げ時期のめどが立っていない。",
+      "en": "There is still no prospect for when the wreckage of the small plane that crashed off Ehime Prefecture will be salvaged."
+    },
+    "category": "disaster",
+    "country": "日本",
+    "lat": 33.7717,
+    "lon": 132.9276,
+    "occurredAt": "2026-12-14T00:48:00+00:00",
+    "updatedAt": "2026-12-14T04:48:38+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(主要)",
+      "url": "https://news.yahoo.co.jp/pickup/6606194?source=rss"
+    },
+    "sources": [
+      {
+        "name": "Yahoo!ニュース トピックス(主要)",
+        "url": "https://news.yahoo.co.jp/pickup/6606194?source=rss",
+        "publishedAt": "2026-12-14T04:48:38+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/missing-plane-wing-ehime/",
+        "publishedAt": "2026-12-14T00:48:00+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "japan_ehime_small_plane_crash_2026-12-14",
+    "tags": [
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-103802",
+    "headline": {
+      "ja": "帰国のアステラス社員『心から安堵』",
+      "en": "Returned Astellas employee says he feels 'deeply relieved'"
+    },
+    "summary": {
+      "ja": "中国で服役していたアステラス製薬の社員は、帰国できたことに『心から安堵している』と述べた。",
+      "en": "The Astellas Pharma employee who had been imprisoned in China said he feels deeply relieved to have been able to return to Japan."
+    },
+    "category": "conflict",
+    "country": "中国",
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "occurredAt": "2026-12-14T04:01:00+00:00",
+    "updatedAt": "2026-12-14T04:25:00+00:00",
+    "source": {
+      "name": "時事通信 ランキング",
+      "url": "https://www.jiji.com/jc/article?k=2026121400631&g=int&m=rss"
+    },
+    "sources": [
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121400631&g=int&m=rss",
+        "publishedAt": "2026-12-14T04:25:00+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121400610&g=int&m=rss",
+        "publishedAt": "2026-12-14T04:01:00+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121400603&g=int&m=rss",
+        "publishedAt": "2026-12-14T04:05:00+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "japan_pharma_employee_detained_china_returns_home_2026-12-14"
+  },
+  {
     "id": "auto-103302",
     "headline": {
       "ja": "イラン革命防衛隊、クウェートの米軍基地攻撃と主張",
@@ -120,6 +312,46 @@
     "tags": [
       "ドローン攻撃",
       "攻撃・ミサイル"
+    ]
+  },
+  {
+    "id": "auto-103801",
+    "headline": {
+      "ja": "バンコクでフェリー桟橋衝突事故、邦人ら26人負傷",
+      "en": "Ferry collision at Bangkok pier injures 26, including Japanese nationals"
+    },
+    "summary": {
+      "ja": "タイ・バンコクでフェリーが桟橋に衝突する事故があり、日本人を含む26人が負傷した。負傷者は治療を受けて帰宅した。",
+      "en": "A ferry collided with a pier in Bangkok, injuring 26 people including Japanese nationals, who received treatment and were able to return home."
+    },
+    "category": "disaster",
+    "country": "タイ",
+    "lat": 13.754,
+    "lon": 100.5014,
+    "occurredAt": "2026-12-13T14:34:54+00:00",
+    "updatedAt": "2026-12-14T04:15:00+00:00",
+    "source": {
+      "name": "時事通信 ランキング",
+      "url": "https://www.jiji.com/jc/article?k=2026121400584&g=int&m=rss"
+    },
+    "sources": [
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121400584&g=int&m=rss",
+        "publishedAt": "2026-12-14T04:15:00+00:00"
+      },
+      {
+        "name": "Yahoo!ニュース トピックス(国際)",
+        "url": "https://news.yahoo.co.jp/pickup/6606136?source=rss",
+        "publishedAt": "2026-12-13T14:34:54+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "thailand_pier_accident_24_injured_japanese_2026-12-13",
+    "tags": [
+      "事故"
     ]
   },
   {
@@ -219,6 +451,41 @@
     "eventKey": "tanker_hit_unknown_projectile_oman_coast_fire_2026-12-14"
   },
   {
+    "id": "auto-103684",
+    "headline": {
+      "ja": "米政権、半導体規制巡り中国の威嚇に屈せずと表明",
+      "en": "US won't bow to China threats over chip export curbs, trade chief says"
+    },
+    "summary": {
+      "ja": "米国の通商担当高官は、対中半導体輸出規制を巡り中国の報復威嚇に屈することはないと表明し、国家安全保障を優先する姿勢を示した。",
+      "en": "A senior US trade official said the United States will not back down from Chinese threats of retaliation over tightened chip export controls, prioritizing national security while still seeking stable relations with Beijing."
+    },
+    "category": "economy",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-14T02:44:00+00:00",
+    "updatedAt": "2026-12-14T02:44:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/",
+        "publishedAt": "2026-12-14T02:44:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_china_chip_export_curbs_trade_chief_statement_2026-12-14",
+    "tags": [
+      "貿易・関税"
+    ]
+  },
+  {
     "id": "auto-103292",
     "headline": {
       "ja": "インド炭鉱爆発、40人閉じ込めの恐れ 2人死亡",
@@ -294,6 +561,147 @@
     "tags": [
       "攻撃・その他"
     ]
+  },
+  {
+    "id": "auto-103273",
+    "headline": {
+      "ja": "セルビア爆発、死者14人に増加 1700人超負傷",
+      "en": "Serbia Explosion Death Toll Rises to 14 as Thousands Remain Displaced"
+    },
+    "summary": {
+      "ja": "セルビアのバリッチで起きた爆発事故による死者は14人に増え、負傷者は1700人を超えた。原因は依然不明で、当局は憶測を控えるよう呼びかけている。",
+      "en": "The death toll from the explosion in Baric, Serbia has risen to 14, with more than 1,700 people injured; the cause remains unclear and officials have urged against speculation."
+    },
+    "category": "disaster",
+    "country": "セルビア",
+    "lat": 44.6507,
+    "lon": 20.2594,
+    "occurredAt": "2026-12-12T06:30:24+00:00",
+    "updatedAt": "2026-12-14T01:29:00+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T20:14:46+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazExSTZyNm9jZGs3cWVkMFBwckJrdHIzZFVzT0lqcFVtcTItWVYzSlpyRzRXUnpjdmxDeTF5OXhZV3hCcW8xSzlkRWdyWXhPQmI3N1B4aTlxZVhkSXB2SmQ5SExHdExBM29LN3ZhTDBDRUx6aktMelo5TXFGcXZPN2hnSjRJMDFFMUg3TE9Ca1RfZHB0V21JOA?oc=5",
+        "publishedAt": "2026-12-12T06:30:24+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+        "publishedAt": "2026-12-12T06:51:55+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGNWUHRIanJGZ3V0cjBFWWVKcHN1SmJ6cHBlenRLTTRKM3pwQWI3UHMybGpxWkN1bTl2S1dTOUpIYUd1eXZMNEh1eXUxeDZrUkJ0WUNCbWtjS3hHMXl3eWk5YWVBcUNuZkRxUHo2cXR6ckJaTmZjREZBU0FmRjdnLXp0NmlDWUlFbE1Wbkk3QVYyNWhidVZ4RkRJTU5oVVZlbjU5YTFPRW0waDM2WUI4NUdR?oc=5",
+        "publishedAt": "2026-12-12T07:28:46+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+        "publishedAt": "2026-12-12T08:35:15+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+        "publishedAt": "2026-12-12T08:38:21+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDJURVY5ODlhSm5uV3hTM2FNbEJMN2NWaFJmcVNYWWg2MDhQaGtmWDdpZTBhVmM3bnU2NjNjN0hIU2RSX3pWZGJpQnVvRmhYU2xHdUhXTDJ6d0xqaTQwVGRodjd6VE0zVHY3RG5KQjhxa3hhaE5veHdMLVB5bXNyT1VfOGlPdw?oc=5",
+        "publishedAt": "2026-12-12T08:52:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lekVacHpnVXVSdUhkV2J0blo3RUxzRU93N3U1aHRLaTF4b0tBdnpIWVE2ZXZoM1RwWHhsYzR0M19RaDJD0gFKQVVfeXFMTVhPd3RhVkhBbU5ZemdtVllhTTVlM0ZFYUZrUkdRell6emlnWl9kRlZ6LTVzaDNhNmJUY3VnMmI2cVRkZHpFRUpUbVE?oc=5",
+        "publishedAt": "2026-12-12T08:59:32+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+        "publishedAt": "2026-12-12T09:13:00+00:00"
+      },
+      {
+        "name": "Yahoo!ニュース トピックス(国際)",
+        "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
+        "publishedAt": "2026-12-12T09:50:35+00:00"
+      }
+    ],
+    "reportCount": 27,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "serbia_explosives_factory_blast_2026-12-12",
+    "severity": 4,
+    "tags": [
+      "爆発物・自爆攻撃",
+      "銃撃・地上攻撃",
+      "事故",
+      "火災"
+    ]
+  },
+  {
+    "id": "auto-102870",
+    "headline": {
+      "ja": "ベングビール氏ら、新政権に抗議",
+      "en": "Jerusalem Daily: Israelis protest new government"
+    },
+    "summary": {
+      "ja": "前閣僚イタマル・ベングビール氏を含むイスラエル国民が、アイゼンコット新政権に抗議した。",
+      "en": "Israelis, including ousted politician Itamar Ben-Gvir, protested against Eisenkot's new government."
+    },
+    "category": "conflict",
+    "country": "イスラエル",
+    "lat": 31.769,
+    "lon": 35.2163,
+    "occurredAt": "2026-12-12T20:55:05+00:00",
+    "updatedAt": "2026-12-14T01:08:00+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+        "publishedAt": "2026-12-13T16:32:36+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObFFtUjlwRG1NTjNLNEs3ZTJQM3haVXR6LTh4OG5mUkVka1dDRVVtX2FkZnFSb0JFT2dUcEhmY1RwbnR1RmdhcGg1UkZ3SmRCb3lQYnhLSjladXJCQU1NcElTUnBXbFN6SVlRbkUzMVI4UlptWU1adTZFcEFmSHZkQlNBTkJjbXBBcUREVVdQUjdaNFp3Zk9lUy1UZVdtckNzQkNOaV9BTVdTcTFNY1dlWFN5eXNzLTJFS2c?oc=5",
+        "publishedAt": "2026-12-12T20:55:05+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEb2NjNTVHaEZiRzJfQ3laYnhGcHFlblNzSXVQRFhWT2w5WUlET3ZoRXBja3NxaktBd0FJTkpJWG81WFFyYXpzSjFSVnJlM1dycFR3bVZFZ3lpYW8xSTNoMVV6M2haU0pHc0dXNWZMZWZtbkpJQ0lvY0xJc0c?oc=5",
+        "publishedAt": "2026-12-12T22:00:30+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX29FQmd1QzRUNnFhSkQ3dVpwT3NCWXhETmFnV05JQU9IMVo0YXNNS1F0RWV5REphdXFXTUxaN1lNWXJRX05XZXJ1T0pnTmZFN09UUHJzc01ORXZiX3FMOGFTOGZhWGVsb0JSOVZrM0ZRQWtyS0RLT2Zzc19mUGtLZlh5LXBqbVRBQTJMR0thM0p4QUdFZVpCd1VxSQ?oc=5",
+        "publishedAt": "2026-12-12T22:34:47+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGtsVzZUNXhBVjRaY19Mejh3YnYzQUJLS0FVazZWWGV0SkV6eU9EamNMNkFFWlRBMVV4RUFEZFZYazdTUWZVNWxzZ2dxOThUUEtUSmtVS01teDctUkpySkVmYXZIMUFqMnZ1emktMTNEVnd3aUR6RjBTRU1zanN0UVptMmd5MHNhbWNEVTEtZ3hRa1h5dzNOQkVfWWNNcF9ucXlBLQ?oc=5",
+        "publishedAt": "2026-12-12T23:36:01+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/",
+        "publishedAt": "2026-12-14T01:08:00+00:00"
+      }
+    ],
+    "reportCount": 6,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "israel_netanyahu_protests_against_eisenkot_government_2026-12-12"
   },
   {
     "id": "auto-103512",
@@ -428,38 +836,6 @@
     "tags": [
       "銃撃・地上攻撃"
     ]
-  },
-  {
-    "id": "auto-103664",
-    "headline": {
-      "ja": "消費減税法案、本会議で採決へ",
-      "en": "Consumption Tax Cut Bill to Be Voted on in Japan's Plenary Session Today"
-    },
-    "summary": {
-      "ja": "消費税の減税を盛り込んだ法案が、本日の国会本会議で採決される見通しとなった。",
-      "en": "A bill to cut Japan's consumption tax is set to be voted on in the Diet's plenary session today."
-    },
-    "category": "economy",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-13T22:39:23+00:00",
-    "updatedAt": "2026-12-13T22:39:23+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国内)",
-      "url": "https://news.yahoo.co.jp/pickup/6606149?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(国内)",
-        "url": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
-        "publishedAt": "2026-12-13T22:39:23+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "japan_consumption_tax_cut_bill_plenary_vote_2026-12-14"
   },
   {
     "id": "auto-103332",
@@ -765,90 +1141,6 @@
     ]
   },
   {
-    "id": "auto-103273",
-    "headline": {
-      "ja": "セルビア爆発、死者14人に増加 1700人超負傷",
-      "en": "Serbia Explosion Death Toll Rises to 14 as Thousands Remain Displaced"
-    },
-    "summary": {
-      "ja": "セルビアのバリッチで起きた爆発事故による死者は14人に増え、負傷者は1700人を超えた。原因は依然不明で、当局は憶測を控えるよう呼びかけている。",
-      "en": "The death toll from the explosion in Baric, Serbia has risen to 14, with more than 1,700 people injured; the cause remains unclear and officials have urged against speculation."
-    },
-    "category": "disaster",
-    "country": "セルビア",
-    "lat": 44.6507,
-    "lon": 20.2594,
-    "occurredAt": "2026-12-12T06:30:24+00:00",
-    "updatedAt": "2026-12-13T20:14:46+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
-    },
-    "sources": [
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-13T20:14:46+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazExSTZyNm9jZGs3cWVkMFBwckJrdHIzZFVzT0lqcFVtcTItWVYzSlpyRzRXUnpjdmxDeTF5OXhZV3hCcW8xSzlkRWdyWXhPQmI3N1B4aTlxZVhkSXB2SmQ5SExHdExBM29LN3ZhTDBDRUx6aktMelo5TXFGcXZPN2hnSjRJMDFFMUg3TE9Ca1RfZHB0V21JOA?oc=5",
-        "publishedAt": "2026-12-12T06:30:24+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-        "publishedAt": "2026-12-12T06:51:55+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGNWUHRIanJGZ3V0cjBFWWVKcHN1SmJ6cHBlenRLTTRKM3pwQWI3UHMybGpxWkN1bTl2S1dTOUpIYUd1eXZMNEh1eXUxeDZrUkJ0WUNCbWtjS3hHMXl3eWk5YWVBcUNuZkRxUHo2cXR6ckJaTmZjREZBU0FmRjdnLXp0NmlDWUlFbE1Wbkk3QVYyNWhidVZ4RkRJTU5oVVZlbjU5YTFPRW0waDM2WUI4NUdR?oc=5",
-        "publishedAt": "2026-12-12T07:28:46+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-        "publishedAt": "2026-12-12T08:35:15+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-        "publishedAt": "2026-12-12T08:38:21+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDJURVY5ODlhSm5uV3hTM2FNbEJMN2NWaFJmcVNYWWg2MDhQaGtmWDdpZTBhVmM3bnU2NjNjN0hIU2RSX3pWZGJpQnVvRmhYU2xHdUhXTDJ6d0xqaTQwVGRodjd6VE0zVHY3RG5KQjhxa3hhaE5veHdMLVB5bXNyT1VfOGlPdw?oc=5",
-        "publishedAt": "2026-12-12T08:52:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lekVacHpnVXVSdUhkV2J0blo3RUxzRU93N3U1aHRLaTF4b0tBdnpIWVE2ZXZoM1RwWHhsYzR0M19RaDJD0gFKQVVfeXFMTVhPd3RhVkhBbU5ZemdtVllhTTVlM0ZFYUZrUkdRell6emlnWl9kRlZ6LTVzaDNhNmJUY3VnMmI2cVRkZHpFRUpUbVE?oc=5",
-        "publishedAt": "2026-12-12T08:59:32+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-        "publishedAt": "2026-12-12T09:13:00+00:00"
-      },
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
-        "publishedAt": "2026-12-12T09:50:35+00:00"
-      }
-    ],
-    "reportCount": 25,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "serbia_explosives_factory_blast_2026-12-12",
-    "severity": 4,
-    "tags": [
-      "爆発物・自爆攻撃",
-      "銃撃・地上攻撃",
-      "事故",
-      "火災"
-    ]
-  },
-  {
     "id": "auto-102896",
     "headline": {
       "ja": "イラン革命防衛隊、米軍MQ-1無人機21機目撃墜と発表",
@@ -992,6 +1284,43 @@
     "eventKey": "israel_eu_discuss_removing_anti_israel_sanctions_2026-12-13"
   },
   {
+    "id": "auto-103724",
+    "headline": {
+      "ja": "イスラエル新外相、ガザの苦境は『人道的悲劇』と発言",
+      "en": "Israel's new FM Lapid calls Gaza suffering a 'human tragedy'"
+    },
+    "summary": {
+      "ja": "イスラエルのラピド新外相は初の主要演説で、ガザ住民の苦境は『人道的悲劇』だと述べ、パレスチナ人の苦しみはイスラエルの安全保障に資するものではなかったと語った。",
+      "en": "In his first major speech, Israeli Foreign Minister Yair Lapid said the suffering of Palestinians in Gaza was a 'human tragedy' that 'contributed nothing to Israel's security.'"
+    },
+    "category": "conflict",
+    "country": "イスラエル",
+    "lat": 31.769,
+    "lon": 35.2163,
+    "occurredAt": "2026-12-13T15:10:57+00:00",
+    "updatedAt": "2026-12-13T18:45:13+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T18:45:13+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHd2Z3lwRzdWMEltRDRBWEdBR29CeGdzT3NhdElCQWhBaHhIWWVxRkJrX1dvYXlKTFQyYk02dUVDWGZUSjJPM3VYRWVwTVU4ZE1WbDlVSVdvVC1nNmtnYWRlWTVVMUpnbmhyaXF0Wl9jNXAtZ1FpNEFHakJpLWZJSW96dThDaWZGSzM5T2ZhbUNQRFNMMHFTOGhkcEZKZFdUOXRFS3hpc21keDVmZFlvMHlVWGxsN3I3VVlhTWNtSFR6WS1PMUN5M2x4X2ZyeVE?oc=5",
+        "publishedAt": "2026-12-13T15:10:57+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_fm_lapid_gaza_tent_dwellers_human_tragedy_2026-12-13"
+  },
+  {
     "id": "auto-102936",
     "headline": {
       "ja": "ガザでイスラエル軍の銃撃、子供含む6人死亡",
@@ -1089,58 +1418,6 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_fm_lapid_settlers_terrorists_comment_2026-12-13"
-  },
-  {
-    "id": "auto-102870",
-    "headline": {
-      "ja": "ベングビール氏ら、新政権に抗議",
-      "en": "Jerusalem Daily: Israelis protest new government"
-    },
-    "summary": {
-      "ja": "前閣僚イタマル・ベングビール氏を含むイスラエル国民が、アイゼンコット新政権に抗議した。",
-      "en": "Israelis, including ousted politician Itamar Ben-Gvir, protested against Eisenkot's new government."
-    },
-    "category": "conflict",
-    "country": "イスラエル",
-    "lat": 31.769,
-    "lon": 35.2163,
-    "occurredAt": "2026-12-12T20:55:05+00:00",
-    "updatedAt": "2026-12-13T16:32:36+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
-        "publishedAt": "2026-12-13T16:32:36+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObFFtUjlwRG1NTjNLNEs3ZTJQM3haVXR6LTh4OG5mUkVka1dDRVVtX2FkZnFSb0JFT2dUcEhmY1RwbnR1RmdhcGg1UkZ3SmRCb3lQYnhLSjladXJCQU1NcElTUnBXbFN6SVlRbkUzMVI4UlptWU1adTZFcEFmSHZkQlNBTkJjbXBBcUREVVdQUjdaNFp3Zk9lUy1UZVdtckNzQkNOaV9BTVdTcTFNY1dlWFN5eXNzLTJFS2c?oc=5",
-        "publishedAt": "2026-12-12T20:55:05+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEb2NjNTVHaEZiRzJfQ3laYnhGcHFlblNzSXVQRFhWT2w5WUlET3ZoRXBja3NxaktBd0FJTkpJWG81WFFyYXpzSjFSVnJlM1dycFR3bVZFZ3lpYW8xSTNoMVV6M2haU0pHc0dXNWZMZWZtbkpJQ0lvY0xJc0c?oc=5",
-        "publishedAt": "2026-12-12T22:00:30+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX29FQmd1QzRUNnFhSkQ3dVpwT3NCWXhETmFnV05JQU9IMVo0YXNNS1F0RWV5REphdXFXTUxaN1lNWXJRX05XZXJ1T0pnTmZFN09UUHJzc01ORXZiX3FMOGFTOGZhWGVsb0JSOVZrM0ZRQWtyS0RLT2Zzc19mUGtLZlh5LXBqbVRBQTJMR0thM0p4QUdFZVpCd1VxSQ?oc=5",
-        "publishedAt": "2026-12-12T22:34:47+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGtsVzZUNXhBVjRaY19Mejh3YnYzQUJLS0FVazZWWGV0SkV6eU9EamNMNkFFWlRBMVV4RUFEZFZYazdTUWZVNWxzZ2dxOThUUEtUSmtVS01teDctUkpySkVmYXZIMUFqMnZ1emktMTNEVnd3aUR6RjBTRU1zanN0UVptMmd5MHNhbWNEVTEtZ3hRa1h5dzNOQkVfWWNNcF9ucXlBLQ?oc=5",
-        "publishedAt": "2026-12-12T23:36:01+00:00"
-      }
-    ],
-    "reportCount": 5,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "israel_netanyahu_protests_against_eisenkot_government_2026-12-12"
   },
   {
     "id": "auto-103122",
@@ -1528,38 +1805,6 @@
     ]
   },
   {
-    "id": "auto-103155",
-    "headline": {
-      "ja": "イスラエル外相、ガザのテント生活140万人を『人道的悲劇』と表現",
-      "en": "Israeli FM Calls Plight of 1.4M Gazans Living in Tents a 'Human Tragedy'"
-    },
-    "summary": {
-      "ja": "イスラエルのラピド外相は、ガザのテントで暮らす140万人のパレスチナ人の状況を『人道的悲劇』だと述べた。",
-      "en": "Israeli Foreign Minister Lapid described the situation of 1.4 million Palestinians living in tents in Gaza as a 'human tragedy.'"
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.7834,
-    "lon": 35.2339,
-    "occurredAt": "2026-12-13T15:10:57+00:00",
-    "updatedAt": "2026-12-13T15:10:57+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHd2Z3lwRzdWMEltRDRBWEdBR29CeGdzT3NhdElCQWhBaHhIWWVxRkJrX1dvYXlKTFQyYk02dUVDWGZUSjJPM3VYRWVwTVU4ZE1WbDlVSVdvVC1nNmtnYWRlWTVVMUpnbmhyaXF0Wl9jNXAtZ1FpNEFHakJpLWZJSW96dThDaWZGSzM5T2ZhbUNQRFNMMHFTOGhkcEZKZFdUOXRFS3hpc21keDVmZFlvMHlVWGxsN3I3VVlhTWNtSFR6WS1PMUN5M2x4X2ZyeVE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaHd2Z3lwRzdWMEltRDRBWEdBR29CeGdzT3NhdElCQWhBaHhIWWVxRkJrX1dvYXlKTFQyYk02dUVDWGZUSjJPM3VYRWVwTVU4ZE1WbDlVSVdvVC1nNmtnYWRlWTVVMUpnbmhyaXF0Wl9jNXAtZ1FpNEFHakJpLWZJSW96dThDaWZGSzM5T2ZhbUNQRFNMMHFTOGhkcEZKZFdUOXRFS3hpc21keDVmZFlvMHlVWGxsN3I3VVlhTWNtSFR6WS1PMUN5M2x4X2ZyeVE?oc=5",
-        "publishedAt": "2026-12-13T15:10:57+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_fm_lapid_gaza_tent_dwellers_human_tragedy_2026-12-13"
-  },
-  {
     "id": "auto-103568",
     "headline": {
       "ja": "イスラエル新外相、周辺国との和平模索の意向",
@@ -1627,6 +1872,38 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "us_draft_initiative_disarm_hezbollah_lebanon_2026-12-12"
+  },
+  {
+    "id": "auto-103778",
+    "headline": {
+      "ja": "オフェル収容所の収監者、非人道的衛生状態と報道",
+      "en": "Prisoners in Israel's Ofer jail face inhumane health conditions, WAFA reports"
+    },
+    "summary": {
+      "ja": "パレスチナの公式通信WAFAは、イスラエルが管理するオフェル収容所の収監者が非人道的な衛生・医療環境に置かれていると報じた。",
+      "en": "The official Palestinian news agency WAFA reported that prisoners held in Israel's Ofer jail are facing inhumane health and sanitary conditions."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-13T14:49:04+00:00",
+    "updatedAt": "2026-12-13T14:49:04+00:00",
+    "source": {
+      "name": "パレスチナ WAFA通信(公式)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VV25sUVdndlV6VklBTW1DV0tlSG1UZXUxaW0wekhvczRib01qMlZqLU54UlJZMVVjTDF0ZFhtYi1ZWWxyTURwdUFtSmpwQzIzbmZtUmpn?oc=5"
+    },
+    "sources": [
+      {
+        "name": "パレスチナ WAFA通信(公式)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VV25sUVdndlV6VklBTW1DV0tlSG1UZXUxaW0wekhvczRib01qMlZqLU54UlJZMVVjTDF0ZFhtYi1ZWWxyTURwdUFtSmpwQzIzbmZtUmpn?oc=5",
+        "publishedAt": "2026-12-13T14:49:04+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_ofer_prison_inhumane_health_conditions_2026-12-13"
   },
   {
     "id": "auto-103499",
@@ -1772,41 +2049,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "usa_milwaukee_jake_lang_detained_clash_2026-12-13"
-  },
-  {
-    "id": "auto-103265",
-    "headline": {
-      "ja": "タイで桟橋事故、日本人5人含む24人負傷",
-      "en": "Pier Accident in Thailand Injures 24, Including Five Japanese Nationals"
-    },
-    "summary": {
-      "ja": "タイで桟橋の事故が発生し、日本人5人を含む24人が負傷した。",
-      "en": "An accident at a pier in Thailand left 24 people injured, including five Japanese nationals."
-    },
-    "category": "disaster",
-    "country": "タイ",
-    "lat": 13.754,
-    "lon": 100.5014,
-    "occurredAt": "2026-12-13T14:34:54+00:00",
-    "updatedAt": "2026-12-13T14:34:54+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国際)",
-      "url": "https://news.yahoo.co.jp/pickup/6606136?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6606136?source=rss",
-        "publishedAt": "2026-12-13T14:34:54+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "thailand_pier_accident_24_injured_japanese_2026-12-13",
-    "tags": [
-      "事故"
-    ]
   },
   {
     "id": "auto-102927",
@@ -2227,6 +2469,43 @@
     ]
   },
   {
+    "id": "auto-103697",
+    "headline": {
+      "ja": "日EU、経済安保協力の深化へ EV優遇除外の是正要求",
+      "en": "Japan and EU to deepen economic security cooperation"
+    },
+    "summary": {
+      "ja": "日本とEUは経済安全保障分野での協力深化に合意する見通し。日本側は、日本製EVを優遇対象から除外するEUの法案修正を求める方針。",
+      "en": "Japan and the EU are set to agree to deepen cooperation on economic security, with Japan planning to urge the EU to revise proposed legislation that would exclude Japanese-made electric vehicles from preferential treatment."
+    },
+    "category": "economy",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-13T09:22:00+00:00",
+    "updatedAt": "2026-12-13T11:34:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/",
+        "publishedAt": "2026-12-13T11:34:00+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121300362&g=pol&m=rss",
+        "publishedAt": "2026-12-13T09:22:00+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "japan_eu_economic_security_cooperation_ev_subsidy_2026-12-13"
+  },
+  {
     "id": "auto-103173",
     "headline": {
       "ja": "イスラエル拘禁中のパレスチナ人、ネゲブ刑務所で死亡",
@@ -2332,36 +2611,36 @@
     ]
   },
   {
-    "id": "auto-103270",
+    "id": "auto-103698",
     "headline": {
-      "ja": "日EU、経済安保協力の深化で合意へ 首脳会談",
-      "en": "Japan, EU to Deepen Economic Security Cooperation, Eyeing EV Subsidy Fix"
+      "ja": "中国副首相、日本の軍国主義復活は認めないと表明",
+      "en": "China won't allow revival of Japanese militarism, vice premier says"
     },
     "summary": {
-      "ja": "日本とEUは、EVの優遇措置における除外規定の是正などを念頭に、経済安全保障分野での協力を深化させることで首脳会談において合意する見通しとなった。",
-      "en": "Japan and the EU are set to agree at a summit to deepen economic security cooperation, with an eye toward correcting exclusions in EV subsidy preferences."
+      "ja": "中国の副首相は、日本の軍国主義復活を認めないと述べた。防衛力強化を進める高市政権への牽制とみられる。",
+      "en": "A Chinese vice premier said China will not allow a revival of Japanese militarism, in remarks seen as a warning to Prime Minister Takaichi's administration as it works to strengthen Japan's defenses."
     },
-    "category": "economy",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-13T09:22:00+00:00",
-    "updatedAt": "2026-12-13T09:22:00+00:00",
+    "category": "conflict",
+    "country": "中国",
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "occurredAt": "2026-12-13T09:24:00+00:00",
+    "updatedAt": "2026-12-13T09:24:00+00:00",
     "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026121300362&g=pol&m=rss"
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/china-vice-premier-japan-militarism/"
     },
     "sources": [
       {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026121300362&g=pol&m=rss",
-        "publishedAt": "2026-12-13T09:22:00+00:00"
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/china-vice-premier-japan-militarism/",
+        "publishedAt": "2026-12-13T09:24:00+00:00"
       }
     ],
     "reportCount": 1,
     "reliability": "medium",
     "auto": true,
-    "eventKey": "japan_eu_economic_security_cooperation_ev_subsidy_2026-12-13"
+    "eventKey": "china_warns_japan_militarism_revival_2026-12-13"
   },
   {
     "id": "auto-103221",
@@ -6786,281 +7065,5 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "us_ukraine_support_halt_2026-12"
-  },
-  {
-    "id": "auto-94361",
-    "headline": {
-      "ja": "ザポロジエ州病院副院長、ウクライナのドローン攻撃で死亡",
-      "en": "Hospital deputy chief killed in Zaporozhye drone attack"
-    },
-    "summary": {
-      "ja": "ロシア側はザポロジエ州の病院がウクライナのドローン攻撃を受け、副院長が殺害されたと報告した。",
-      "en": "Russian forces reported that a hospital in Zaporozhye Region was struck by a Ukrainian drone attack, killing the deputy chief physician."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 47.8517,
-    "lon": 35.1171,
-    "occurredAt": "2026-12-07T20:32:40+00:00",
-    "updatedAt": "2026-12-07T20:32:40+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HUXo0NTkwRXotTDZoOHpSSnItZzJUQzB2VVBCLU9NNUZnVGFfZ1Y1Y09WSmRQU09NTi1iUXI2OU1Ec2pGVG8yY9IBTkFVX3lxTE42ZzV3eE5MSF8wZFR5RTBWRS16S3d1RjBVMDVSOGs2V3p2dzhMYmhhT3BmZlR5ek1CS2ZBVEhlVFZzVFhhNXdFLUllN3JfZw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HUXo0NTkwRXotTDZoOHpSSnItZzJUQzB2VVBCLU9NNUZnVGFfZ1Y1Y09WSmRQU09NTi1iUXI2OU1Ec2pGVG8yY9IBTkFVX3lxTE42ZzV3eE5MSF8wZFR5RTBWRS16S3d1RjBVMDVSOGs2V3p2dzhMYmhhT3BmZlR5ek1CS2ZBVEhlVFZzVFhhNXdFLUllN3JfZw?oc=5",
-        "publishedAt": "2026-12-07T20:32:40+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-94380",
-    "headline": {
-      "ja": "スーダン紛争で民間人ほぼ1万人が犠牲",
-      "en": "Nearly 10,000 civilians killed in Sudan armed conflict"
-    },
-    "summary": {
-      "ja": "スーダンの武力紛争により、2026年1月以降ほぼ10,000人の民間人が殺害されたと報告された。",
-      "en": "Nearly 10,000 civilians have been killed in the armed conflict in Sudan since January 2026, according to reports."
-    },
-    "category": "disaster",
-    "country": "スーダン",
-    "lat": 15.5518,
-    "lon": 32.5324,
-    "occurredAt": "2026-12-07T19:10:32+00:00",
-    "updatedAt": "2026-12-07T19:10:32+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xRVprR2xjTTFkNGdxb3dnYm1Fa1REdzBrTjczUDFxVGhrblNDY09uQXN4c1U0cFpMbWRlZU5XbzhGMXpE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xRVprR2xjTTFkNGdxb3dnYm1Fa1REdzBrTjczUDFxVGhrblNDY09uQXN4c1U0cFpMbWRlZU5XbzhGMXpE?oc=5",
-        "publishedAt": "2026-12-07T19:10:32+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "sudan_civilian_casualties_2026"
-  },
-  {
-    "id": "auto-93610",
-    "headline": {
-      "ja": "英国がウクライナへのストームシャドー追加供給を計画",
-      "en": "UK Plans Additional 'Storm Shadow' Missile Deliveries to Ukraine"
-    },
-    "summary": {
-      "ja": "英国がウクライナへのストームシャドー巡航ミサイルの新たな供給を発表した。",
-      "en": "UK announces plans to deliver a new tranche of 'Storm Shadow' cruise missiles to Ukraine as ongoing military support."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-07T18:19:17+00:00",
-    "updatedAt": "2026-12-07T18:19:17+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa05BLV9kazQ5OWRtMWR1cS14aEs0eFJoa2pxZ2pZa1FGb0pkZUdmNWh3dmNuQUJGOXVhR083WVlDMWJqclRFNndHSkR0R3lUOFBfQk5hZHNQZE03UFZXVlFKbWVfV0dFQU5lNHBDeXZCemQwOW45V2VoaFA0MGNWcWdha1ZRci1HYmR2ZlF6anRISktLYV9jbHpDWFd4aFYtMVE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa05BLV9kazQ5OWRtMWR1cS14aEs0eFJoa2pxZ2pZa1FGb0pkZUdmNWh3dmNuQUJGOXVhR083WVlDMWJqclRFNndHSkR0R3lUOFBfQk5hZHNQZE03UFZXVlFKbWVfV0dFQU5lNHBDeXZCemQwOW45V2VoaFA0MGNWcWdha1ZRci1HYmR2ZlF6anRISktLYV9jbHpDWFd4aFYtMVE?oc=5",
-        "publishedAt": "2026-12-07T18:19:17+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_uk_storm_shadow_2026-12",
-    "tags": [
-      "攻撃・ミサイル",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-94352",
-    "headline": {
-      "ja": "ロシア、ウクライナによる民間施設への砲撃を発表",
-      "en": "Russia reports Ukraine fired over 35,000 projectiles at civilian targets"
-    },
-    "summary": {
-      "ja": "ロシア政府は、ウクライナ軍が11月にロシアの民間施設に対して35,000以上の砲弾を発射したと発表した。",
-      "en": "Russian government reports that Ukrainian forces fired over 35,000 projectiles at civilian facilities in Russia during November."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-07T15:08:07+00:00",
-    "updatedAt": "2026-12-07T15:08:07+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLclpOSjFOeHhFTVN6V3dMcWJDMkxfckRhaERHaHU4cjc4TDM2V3VZTWR2OEFRcE9Cb1JQUzdPQ1BBbFVGdWFUX9IBTkFVX3lxTFBOYU52dnBnd2NiQXgtbkJvT3NPRXZSSXlDN3lPMzNycXRaaWJIVDc4U1dFeWpNVmZNdDNocHI3ZGRxZm54VGZ2eUlobnpSdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLclpOSjFOeHhFTVN6V3dMcWJDMkxfckRhaERHaHU4cjc4TDM2V3VZTWR2OEFRcE9Cb1JQUzdPQ1BBbFVGdWFUX9IBTkFVX3lxTFBOYU52dnBnd2NiQXgtbkJvT3NPRXZSSXlDN3lPMzNycXRaaWJIVDc4U1dFeWpNVmZNdDNocHI3ZGRxZm54VGZ2eUlobnpSdw?oc=5",
-        "publishedAt": "2026-12-07T15:08:07+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "russia_ukraine_civilian_attacks_november_2026",
-    "tags": [
-      "攻撃・ミサイル",
-      "砲撃"
-    ]
-  },
-  {
-    "id": "auto-93220",
-    "headline": {
-      "ja": "イギリス、ウクライナへの大型ミサイル供給を発表",
-      "en": "Britain announces significant missile supply package for Ukraine"
-    },
-    "summary": {
-      "ja": "イギリス政府がウクライナへのストームシャドウミサイルの大型供給パッケージを発表した。",
-      "en": "Britain announced a significant package of Storm Shadow missiles for Ukraine."
-    },
-    "category": "conflict",
-    "country": "イギリス",
-    "lat": 51.5085,
-    "lon": -0.1257,
-    "occurredAt": "2026-12-07T13:20:03+00:00",
-    "updatedAt": "2026-12-07T13:20:03+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NSllIbHc2dUd0NHpVV2lHRk8wRmFfU1VwWUUxd21Mc243cERVOXJYNUt3UG9PUFdPRGhmZ1VBYmdwRVZ00gFKQVVfeXFMTU9PYkVMQ0RBSXlQZElCb0VZbVZmQTNsQXAtUm02VWVUX2xNc3FFOHYwSlF2T2gzVklXdU1Ua0MzTG1Hc0FXWmZqVVE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NSllIbHc2dUd0NHpVV2lHRk8wRmFfU1VwWUUxd21Mc243cERVOXJYNUt3UG9PUFdPRGhmZ1VBYmdwRVZ00gFKQVVfeXFMTU9PYkVMQ0RBSXlQZElCb0VZbVZmQTNsQXAtUm02VWVUX2xNc3FFOHYwSlF2T2gzVklXdU1Ua0MzTG1Hc0FXWmZqVVE?oc=5",
-        "publishedAt": "2026-12-07T13:20:03+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "uk_storm_shadow_missiles_ukraine_2026-12-07",
-    "tags": [
-      "攻撃・ミサイル",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-93449",
-    "headline": {
-      "ja": "ミャンマー情勢が国連安保理の焦点に",
-      "en": "Myanmar Crisis in Focus at UN Security Council"
-    },
-    "summary": {
-      "ja": "最近の空爆激化と暴力増加を受け、国連安保理がミャンマーの地上情勢について月曜に協議を実施する。",
-      "en": "Following recent deadly airstrikes and escalating violence, the UN Security Council will hold briefings on Myanmar's ground situation on Monday."
-    },
-    "category": "conflict",
-    "country": "ミャンマー",
-    "lat": 19.745,
-    "lon": 96.1297,
-    "occurredAt": "2026-12-07T12:00:00+00:00",
-    "updatedAt": "2026-12-07T12:00:00+00:00",
-    "source": {
-      "name": "国連(UN News)",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
-    },
-    "sources": [
-      {
-        "name": "国連(UN News)",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-        "publishedAt": "2026-12-07T12:00:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "myanmar_conflict_escalation_2026-12"
-  },
-  {
-    "id": "auto-93808",
-    "headline": {
-      "ja": "ミャンマー・ロヒンギャ虐殺、国際司法裁判所で判決",
-      "en": "Myanmar Rohingya genocide case: ICJ ruling issued"
-    },
-    "summary": {
-      "ja": "国際司法裁判所（ICJ）がロヒンギャ虐殺事件で歴史的判決を下し、安全保障理事会の対応が試される状況となった。",
-      "en": "The International Court of Justice issued a historic ruling in the Rohingya genocide case, with the UN Security Council's response now in question."
-    },
-    "category": "conflict",
-    "country": "ミャンマー",
-    "lat": 19.745,
-    "lon": 96.1297,
-    "occurredAt": "2026-12-07T12:00:00+00:00",
-    "updatedAt": "2026-12-07T12:00:00+00:00",
-    "source": {
-      "name": "国連(UN News)",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
-    },
-    "sources": [
-      {
-        "name": "国連(UN News)",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-        "publishedAt": "2026-12-07T12:00:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": ""
-  },
-  {
-    "id": "auto-92701",
-    "headline": {
-      "ja": "イスラエルがガザで空爆、停戦合意中に民間人2人殺害",
-      "en": "Israeli airstrike kills Palestinians in Gaza during ceasefire"
-    },
-    "summary": {
-      "ja": "ガザ民間防衛がイスラエル空爆で2人の遺体を収容。停戦合意中の事件。",
-      "en": "Gaza Civil Defence recovered two bodies after Israeli airstrike during ceasefire agreement."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-12-07T10:02:39+00:00",
-    "updatedAt": "2026-12-07T10:02:39+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-        "publishedAt": "2026-12-07T10:02:39+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_airstrike_gaza_2026-12-07",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
   }
 ]
