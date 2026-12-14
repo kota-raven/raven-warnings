@@ -1,313 +1,5 @@
 [
   {
-    "id": "2026-12-12-01",
-    "headline": {
-      "ja": "ナイジェリア・プラトー州襲撃、死者106人に増加 新たに遺体8体発見",
-      "en": "Nigeria's Plateau State attacks: death toll rises to 106 as more bodies found"
-    },
-    "summary": {
-      "ja": "ナイジェリア中部プラトー州バーキンラディ地区で12月3〜4日に発生した襲撃事件について、Guardian Nigeriaが12月9日報じたところによると、新たに遺体8体が発見され、死者数は106人に増加した(行方不明者は3人)。襲撃の実行主体は現時点で特定されていない。前回(12月7日時点)の死者98人・行方不明11人から更新。",
-      "en": "Guardian Nigeria reported on December 9 that eight more bodies were found following the December 3-4 attacks in Barkin Ladi, Plateau State, raising the death toll to 106, with 3 people still missing. The perpetrators remain unidentified. This updates the previously reported figure of 98 dead and 11 missing as of December 7."
-    },
-    "category": "conflict",
-    "country": "ナイジェリア",
-    "region": "プラトー州",
-    "lat": 9.917,
-    "lon": 8.89,
-    "occurredAt": "2026-12-09T00:00:00+00:00",
-    "source": {
-      "name": "Guardian Nigeria",
-      "url": "https://guardian.ng/?p=2971489"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-12-02",
-    "headline": {
-      "ja": "米財務省、イラン原油密輸ネットワークに制裁 ロシア国籍者が主導",
-      "en": "US Treasury sanctions network accused of shipping Iranian oil, led by Russian national"
-    },
-    "summary": {
-      "ja": "米財務省は12月8日、イラン産原油の密輸に関与したとされる国際的なネットワークに制裁を科したと発表した。対象は個人11人・法人22社・船舶2隻。ウクライナの元議員でロシア国籍者とされるヴィクトル・バランスキー氏が主導したネットワークで、タンカー「ベラ1」などを通じ数億ドル相当のイラン産原油を輸送したとされる。対イラン経済圧力策「Operation Economic Outcast」の一環。",
-      "en": "The US Treasury Department announced on December 8 sanctions on an international network accused of helping ship Iranian oil, targeting 11 individuals, 22 entities and 2 vessels. The network was reportedly led by Viktor Baranskyi, a former Ukrainian lawmaker now described as a Russian national, and allegedly moved hundreds of millions of dollars' worth of Iranian oil via vessels including the tanker Bella 1. The action is part of the US 'Operation Economic Outcast' pressure campaign against Iran."
-    },
-    "category": "economy",
-    "country": "米国",
-    "lat": 37.0902,
-    "lon": -95.7129,
-    "occurredAt": "2026-12-08T00:00:00+00:00",
-    "source": {
-      "name": "U.S. Department of the Treasury",
-      "url": "https://home.treasury.gov/news/press-releases/jy2777"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-12-03",
-    "headline": {
-      "ja": "フーシ派、ジッダ港とリヤド金融街タワーへの退避警告 標的を港湾に拡大",
-      "en": "Houthis warn Jeddah port and Riyadh financial-district towers to evacuate, widening target list to a major port"
-    },
-    "summary": {
-      "ja": "事実: フーシ派軍事部門報道官ヤヒヤ・サリー氏は12月11日、サウジアラビアのジッダ・イスラミック港周辺住民に即時退避を呼びかけ、海運各社にも同港への接近を避けるよう警告する声明を出したという。サウジによるイエメン・ホデイダ港への攻撃への報復として同港が「正当な標的」になったと主張しているという。同氏は別の声明で、リヤドの「キング・アブドラ金融街」(KAFD)のタワー群についても「計画中の軍事作戦」に先立つ退避を呼びかけたという。サウジ主導連合は、同国西部地域に向けて発射されたフーシ派ドローン1機を防空システムが迎撃・撃破したと発表したが、ジッダ市内か同港が標的だったかは明らかにしていないという。威嚇対象が初めて国際的な港湾施設に及んだ新規事実であり、本チェック時点でジッダ港・KAFDタワー群への実際の攻撃は確認されていない。[信頼性: 中]",
-      "en": "Fact: Houthi military spokesman Yahya Saree said on Dec 11 he was urging people to immediately leave the area around Saudi Arabia's Jeddah Islamic Port and warning shipping firms to avoid it, calling it a \"legitimate target\" in retaliation for Saudi strikes on Yemen's Hodeidah port, according to reports. In a separate statement he also urged evacuation of towers in Riyadh's King Abdullah Financial District (KAFD) ahead of what he called planned military operations. The Saudi-led coalition said its air defenses intercepted and destroyed a Houthi drone launched toward the kingdom's western region, without saying whether Jeddah city or the port itself was the target. This is the first time the Houthi threat list has extended to a major international port; no actual strike on Jeddah port or the KAFD towers had been confirmed as of this check. [Reliability: Medium]"
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "region": "ジッダ",
-    "lat": 21.4858,
-    "lon": 39.1653,
-    "occurredAt": "2026-12-11T00:00:00+00:00",
-    "source": {
-      "name": "Xinhua / Al-Monitor",
-      "url": "https://english.news.cn/20261211/baa0c87ba8644fb387df49f731c681c1/c.html"
-    },
-    "reliability": "medium",
-    "severity": 4
-  },
-  {
-    "id": "2026-12-12-04",
-    "headline": {
-      "ja": "サウジ主導連合、イエメン・サアダの刑務所を空爆 フーシ派発表で死者32人に",
-      "en": "Saudi-led coalition strikes prison in Yemen's Saada; Houthi authorities say death toll rises to 32"
-    },
-    "summary": {
-      "ja": "事実: フーシ派側は12月11〜12日、サウジ主導連合による空爆がイエメンのサヌア・ホデイダ・サアダの複数地点に対して行われたと発表しているという。サアダの刑務所への空爆について、フーシ派当局は当初(12月11日時点)死者約10人としていたが、12月12日時点の発表では死者32人・負傷者23人に上ったとしており、救助活動が続いているという。サヌア・バニマタール地区の燃料施設への空爆でも暫定的に死者8人が出たとフーシ派系メディア(アル・マシーラ)が報じているという。これらの死傷者数はいずれもフーシ派側発表に基づくものであり、サウジ側からの独立した確認・コメントは本チェック時点で確認できていない。[信頼性: 中](空爆の実施自体は複数の主要メディアが報じているが、死傷者数はフーシ派系メディア発表のみに基づく)",
-      "en": "Fact: Houthi authorities said Saudi-led coalition airstrikes hit multiple sites in Yemen's Sanaa, Hodeidah and Saada on Dec 11-12. For a strike on a prison in Saada, Houthi officials initially put the toll at about 10 dead (as of Dec 11) but by Dec 12 said it had risen to 32 killed and 23 wounded, with rescue efforts ongoing. Houthi-run media (Al-Masirah) also reported a preliminary toll of 8 killed in a strike on a fuel facility in Sanaa's Bani Matar district. All casualty figures come from Houthi-side statements; no independent confirmation or comment from Saudi Arabia was found as of this check. [Reliability: Medium] (that strikes occurred is reported by multiple major outlets, but casualty figures rest solely on Houthi-affiliated media)"
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "region": "サアダ",
-    "lat": 16.9402,
-    "lon": 43.7638,
-    "occurredAt": "2026-12-11T00:00:00+00:00",
-    "source": {
-      "name": "Xinhua",
-      "url": "https://english.news.cn/20261212/ae90b8c7b58d4c2fa0794bb02fcc3b53/c.html"
-    },
-    "reliability": "medium",
-    "severity": 3
-  },
-  {
-    "id": "2026-12-12-05",
-    "headline": {
-      "ja": "イスラエル、エイゼンコット新首相が就任 クネセト信任投票でネタニヤフ氏退陣",
-      "en": "Israel: Eisenkot sworn in as new PM after Knesset confidence vote ousts Netanyahu"
-    },
-    "summary": {
-      "ja": "事実: イスラエル国会(クネセト)は12月10日、ガディ・エイゼンコット元参謀総長が率いる新政権への信任投票を実施し、賛成58・反対50(棄権11、欠席1)で可決した。これにより同氏が同国首相に就任し、ネタニヤフ首相(リクード)は退陣した。新政権は、超正統派政党ならびに連立外のアラブ系政党の支持(容認・棄権)を得て成立した一方、クネセト過半数(61議席)には届かない少数派政権となった。国防相にはアヴィグドル・リーベルマン氏、外相にはヤイル・ラピド氏が就く見通しと複数メディアが報じているという。本件は前回(12/12 05:00 JST)収集時点で投票結果未確定として採用を見送っていた事案の確定情報。[信頼性: 高](Bloomberg・AP・PBS等の複数主要メディアが一致して報道)",
-      "en": "Fact: Israel's Knesset held a confidence vote on Dec 10 for the new government led by former IDF chief of staff Gadi Eisenkot, passing it 58-50 (11 abstentions, 1 absent). Eisenkot was sworn in as prime minister, and Netanyahu (Likud) left office. The new government was formed with support (or abstention) from ultra-Orthodox parties and Arab-led parties outside the coalition, making it a minority government short of the 61-seat Knesset majority. Multiple outlets report Avigdor Liberman is expected as defense minister and Yair Lapid as foreign minister. This confirms an outcome that was pending and not yet adopted at the prior (Dec 12, 05:00 JST) collection. [Reliability: High] (Consistently reported by multiple major outlets including Bloomberg, AP, and PBS)"
-    },
-    "category": "conflict",
-    "country": "イスラエル",
-    "lat": 31.0461,
-    "lon": 34.8516,
-    "occurredAt": "2026-12-10T12:00:00+00:00",
-    "source": {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-12-06",
-    "headline": {
-      "ja": "北朝鮮、弾道ミサイル発射が2日連続に 日本は飛行870km超を確認",
-      "en": "North Korea fires ballistic missiles for second straight day; Japan tracks flight over 870km"
-    },
-    "summary": {
-      "ja": "事実: 韓国軍は12月10日、北朝鮮が前日に続き2日連続で日本海方向へ短距離弾道ミサイル数発を発射したと発表した。前日(12月9日)の発射では1発が約800km飛行したと確認されていたが、日本側は当該ミサイルについて870km超飛行したとの分析を示した。韓国大統領府は改めて北朝鮮に発射停止を求めた。[信頼性: 高]",
-      "en": "Fact: South Korea's military said on Dec 10 North Korea fired several more short-range ballistic missiles toward the Sea of Japan for a second consecutive day, a day after a Dec 9 launch in which one missile was confirmed to fly about 800km (Japan assessed it at over 870km). Seoul's presidential office again called on Pyongyang to halt the launches. [Reliability: High]"
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 40.3399,
-    "lon": 127.5101,
-    "occurredAt": "2026-12-10T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-12-07",
-    "headline": {
-      "ja": "ホルムズ海峡周辺でイランの船舶攻撃が「ほぼ毎日」化、タンカー回避の動きも",
-      "en": "Iranian attacks on shipping near Strait of Hormuz turn 'near-daily,' tankers increasingly avoid area"
-    },
-    "summary": {
-      "ja": "事実: 保険業界専門誌Insurance Journalは12月9日、イランがホルムズ海峡付近の商船に対しミサイル・無人機による攻撃を「ほぼ毎日」行っていると報じた。国際海事機関(IMO)はペルシャ湾・ホルムズ海峡・オマーン湾で商船が関わる海事インシデントを151件確認しているとされる。Bloombergは12月10日、海峡直近での原油積み取りを計画していたタンカーの多くが当該海域への接近を避け始めたと報じた。米海軍はイランの原油輸出能力を制約する海上の取り締まりを続けているとされる。[信頼性: 高]",
-      "en": "Fact: Insurance Journal reported on Dec 9 that Iran is carrying out near-daily missile and drone attacks on commercial shipping near the Strait of Hormuz. The IMO has reportedly confirmed 151 maritime incidents involving commercial vessels across the Persian Gulf, Strait of Hormuz and Gulf of Oman since the conflict began. Bloomberg reported on Dec 10 that many tankers that had planned to load crude just outside the strait are now avoiding the area, amid a continuing US naval effort to constrain Iran's oil exports. [Reliability: High]"
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "region": "ホルムズ海峡",
-    "lat": 26.5,
-    "lon": 56.3,
-    "occurredAt": "2026-12-09T00:00:00+00:00",
-    "source": {
-      "name": "Insurance Journal",
-      "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-12-08",
-    "headline": {
-      "ja": "イスラエル、ガザ市を空爆 停戦下の死者が1,746人に(ガザ当局発表)",
-      "en": "Israeli strike hits Gaza City as Gaza officials put ceasefire-period death toll at 1,746"
-    },
-    "summary": {
-      "ja": "事実: Al Jazeeraは12月7日、イスラエル軍によるガザ市への空爆で少なくとも2人が死亡したと報じた。ガザの政府メディア局は前日の12月6日、2025年10月10日の停戦発効以降、イスラエル側が6,600件の現地・人道上の違反を行い、1,746人のパレスチナ人が死亡したと発表した。イスラエル側はこうした攻撃をハマスの活動への対応と説明しているとされる。[信頼性: 中](パレスチナ側発表の死者数・違反件数は独立検証未了のため)",
-      "en": "Fact: Al Jazeera reported on Dec 7 that an Israeli air strike on Gaza City killed at least two people. Gaza's Government Media Office said a day earlier (Dec 6) that Israel had committed 6,600 field and humanitarian violations and killed 1,746 Palestinians since the October 10, 2025 ceasefire took effect. Israel has generally described such strikes as responses to Hamas activity. [Reliability: Medium] (Palestinian-side casualty and violation figures are not independently verified)"
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "region": "ガザ市",
-    "lat": 31.5017,
-    "lon": 34.4668,
-    "occurredAt": "2026-12-07T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-12-09",
-    "headline": {
-      "ja": "ボーイング、民間機部門で約2,500人の人員削減通知を開始 737生産遅延が背景",
-      "en": "Boeing begins layoff notices for about 2,500 commercial jobs amid 737 production delays"
-    },
-    "summary": {
-      "ja": "事実: ボーイングは12月9日、737MAXの増産計画の遅れを背景に11月に発表していた民間機部門の人員削減(約2,500人、全体の約5%)について、レイオフ通知の発送を開始した。初回対象は組合員約500人で、60日前通知(WARN法)が送付され、大半がワシントン州の従業員だという。希望退職・買収プログラムは実施せず、さらなる削減の可能性も排除していないとされる。同社は737の生産目標を2027年前半に月47機、後半に月52機としている。[信頼性: 高]",
-      "en": "Fact: Boeing began sending layoff notices on Dec 9 as part of the roughly 2,500-job (about 5%) cut to its Commercial Airplanes workforce announced in November, tied to delays in ramping up 737 MAX production. The first notices, under 60-day WARN requirements, went to about 500 unionized workers, nearly all in Washington state. Boeing is not offering voluntary buyouts and has not ruled out further cuts; it now targets a 737 production rate of 47/month in early 2027, rising to 52/month later in the year. [Reliability: High]"
-    },
-    "category": "economy",
-    "country": "米国",
-    "region": "ワシントン州",
-    "lat": 47.4009,
-    "lon": -121.4905,
-    "occurredAt": "2026-12-09T00:00:00+00:00",
-    "source": {
-      "name": "Leeham News",
-      "url": "https://leehamnews.com/2026/12/09/boeings-layoff-notices-concentrated-in-washington-so-far/"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-12-10",
-    "headline": {
-      "ja": "パラグアイで暴風雨、少なくとも11人死亡 首都アスンシオンなど大規模停電・断水",
-      "en": "Storm kills at least 11 in Paraguay, triggers nationwide power and water outages"
-    },
-    "summary": {
-      "ja": "事実: パラグアイでは12月8日夜、最大時速101kmの暴風を伴う暴風雨が首都アスンシオンを含む全国を襲い、消防当局によると少なくとも11人(ロイター通信は12人と報道)が死亡した。倒木や建物倒壊、電線関連の事故が死因の多くを占める。パラグアイ川の増水による洪水も発生し3,000世帯超が避難した。全国で大規模な停電が発生し、約80万人が断水の影響を受けたとされる。アリアナ大統領は緊急事態を宣言し、予定していたバチカン訪問を取りやめた。[信頼性: 高]",
-      "en": "Fact: A storm with winds up to 101 km/h hit Paraguay, including the capital Asunción, on the night of Dec 8, killing at least 11 people according to firefighters (Reuters put the toll at 12). Most deaths were caused by falling trees, building collapses and power-line accidents. Flooding from the rising Paraguay River also forced the evacuation of more than 3,000 families. Nationwide power outages followed, and about 800,000 people were reportedly left without drinking water. President Pedro Alliana declared an emergency and cancelled a planned trip to the Vatican. [Reliability: High]"
-    },
-    "category": "disaster",
-    "country": "パラグアイ",
-    "region": "アスンシオン(首都)",
-    "lat": -25.2637,
-    "lon": -57.5759,
-    "occurredAt": "2026-12-08T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-12-11",
-    "headline": {
-      "ja": "ロシア軍、ザポリッジャの民間バス・ミニバスを攻撃 27人死亡",
-      "en": "Russian strikes on buses in Zaporizhzhia kill 27"
-    },
-    "summary": {
-      "ja": "事実:ロシア軍は12月11日、ウクライナ・ザポリッジャ市内で乗客を乗せたミニバス(午前)と路線バス(夕方)をそれぞれ攻撃し、子ども1人を含む少なくとも27人が死亡、50人超(報道により71人とも)が負傷したという。ゼレンスキー大統領は路線バスへの攻撃について「絶対に異常だ」とし、ロシア側が標的を誤認したとは考えられないと非難したという。ザポリッジャ州は哀悼の日を設けたという。[信頼性: 高](複数の主要メディアが死者27人という数字で一致して報じているが、攻撃ごとの死者内訳・負傷者数には差がある)",
-      "en": "Fact: Russian forces struck a passenger minibus in the morning and a city bus in the evening in Zaporizhzhia on Dec 11, killing at least 27 people, including one child, and injuring more than 50 (some reports say 71). President Zelensky called the bus strike 'absolutely insane,' saying Russia could not have mistaken the target. Zaporizhzhia Oblast declared a day of mourning. [Reliability: High]"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "ザポリッジャ州",
-    "lat": 47.8388,
-    "lon": 35.1396,
-    "occurredAt": "2026-12-11T00:00:00+00:00",
-    "source": {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
-    },
-    "reliability": "high",
-    "severity": 4
-  },
-  {
-    "id": "2026-12-12-12",
-    "headline": {
-      "ja": "キーウ中心部で車両爆発、准将ら要人4人死亡 SBUはテロ攻撃と断定",
-      "en": "Car bomb in central Kyiv kills brigadier general and 3 others; SBU calls it terrorism"
-    },
-    "summary": {
-      "ja": "事実:12月11日、ロシア軍によるキーウへの大規模空爆と同時並行して、キーウ中心部で車両爆発が発生し、セルヒー・シルチェンコ准将を含む将官・将校ら4人が死亡したという(死者の内訳は報道により一部差異がある)。ウクライナ保安庁(SBU)は本件をロシアによるウクライナ不安定化政策の一環としたテロ攻撃と断定し、テロ容疑で捜査を開始したという。犯行声明は出ておらず、ロシア政府からの直接コメントも本チェック時点で確認できていないが、ロシア側の軍事系ブロガーらは、ウクライナ側によるロシア軍人暗殺への「遅すぎた報復」として歓迎する論調を示しているという。将官級の人物が車両爆発で殺害されたのは2026年では今回が初めてとされる(独立系メディアAgentstvoによれば、軍関係者を狙った車両爆発は2026年に入り6件目だが、将官が対象となったのは初めて)。[信頼性: 中](爆発の発生・死者4人・SBUのテロ認定は複数の主要メディアが報じているが、実行者・背後関係は未確定であるため)",
-      "en": "Fact: On Dec 11, amid a large-scale Russian air attack on Kyiv, a car bomb exploded in central Kyiv, killing four people including Brigadier General Serhii Sirchenko and other officers (exact victim list varies slightly by outlet). Ukraine's SBU classified it as a terrorist attack tied to Russia's campaign to destabilize Ukraine and opened a terrorism investigation. No group has claimed responsibility and Russian officials have not directly commented, though Russian military bloggers reportedly welcomed it as 'overdue' retaliation for Ukrainian killings of Russian servicemen. This is reportedly the first time a general officer has been killed this way in 2026. [Reliability: Medium]"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "キーウ",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "occurredAt": "2026-12-11T00:00:00+00:00",
-    "source": {
-      "name": "Anchorage Daily News (AP)",
-      "url": "https://www.adn.com/nation-world/2026/12/11/kyiv-car-bomb-kills-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue/"
-    },
-    "reliability": "medium",
-    "severity": 4
-  },
-  {
-    "id": "2026-12-12-13",
-    "headline": {
-      "ja": "セルビア爆薬工場爆発、死者11人・負傷者1,700人超に上昇、政府が3日間の国家追悼を宣言",
-      "en": "Serbia explosives factory blast: toll rises to 11 dead, over 1,700 injured; government declares three days of mourning"
-    },
-    "summary": {
-      "ja": "事実:12月12日未明にセルビア・ベオグラード近郊バリッチの爆薬工場プルヴァ・イスクラ・ナメンスカで発生した爆発について、当局は死者11人・負傷者1,700人超と発表した(既報2026-12-12-13時点の速報〈死者最大7人・負傷者数百〜千人規模〉から上方修正)。セルビア政府は3日間の国家追悼を宣言した。当局者は原因について「サボタージュ(破壊工作)の可能性も排除しない」と述べており、事故か破壊工作かは未確定。[信頼性: 中](公式発表に基づくが、原因は調査中で確定していないため)",
-      "en": "Fact: Authorities raised the toll from the early blast at the Prva Iskra-Namenska explosives plant in Baric, near Belgrade (early hours of Dec 12), to 11 dead and more than 1,700 injured (up from the initial reports of up to 7 dead and hundreds-to-roughly-1,000 injured). Serbia's government declared three days of national mourning. An official said sabotage has not been ruled out as a cause. Whether this was an accident or sabotage remains unconfirmed. [Reliability: Medium — based on official statements, but the cause is still under investigation]"
-    },
-    "category": "disaster",
-    "country": "セルビア",
-    "region": "バリッチ(オブレノヴァツ市、ベオグラード近郊)",
-    "lat": 44.6667,
-    "lon": 20.3333,
-    "occurredAt": "2026-12-12T02:30:00+00:00",
-    "source": {
-      "name": "CBS News",
-      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-12-14",
-    "headline": {
-      "ja": "希少な大型サイクロン「カーニ」がモルディブに上陸、国家災害事態を宣言・死傷者なし",
-      "en": "Rare major cyclone Kaani makes landfall in Maldives; national disaster declared, no casualties reported"
-    },
-    "summary": {
-      "ja": "事実:熱帯サイクロン「カーニ」が12月11日、最大風速時速128km前後でモルディブ中部の環礁(ターア環礁・ラーム環礁など)を通過・上陸した。1878年以来となる大型熱帯低気圧の直接上陸とされる。モルディブ政府は国家災害事態を宣言し、低地の住民約5,000人を事前に安全な場所へ避難させた。多数の住宅・公共施設の屋根が損壊し樹木が倒れ、環礁の一部が洪水に見舞われた(ヴィルフシ島等で被害が大きいという)。モルディブ国家災害管理庁(NDMA)は、死者・負傷者の報告はなく、被害は想定より小さかったとしている。観光施設に重大な被害や危険事案は確認されていないが、強風のためヴェラナ国際空港発着の国際線数十便が運休した。[信頼性: 高](モルディブ当局の発表を複数の主要メディア・通信社が報じている)",
-      "en": "Fact: Tropical Cyclone Kaani crossed and made landfall over the Maldives' central atolls (including Thaa and Laamu) on Dec 11, with maximum sustained winds of around 128 km/h — reportedly the first direct landfall of a major tropical cyclone in the Maldives since 1878. The government declared a national disaster and pre-evacuated about 5,000 residents from low-lying areas. Many homes and public buildings lost roofs, trees fell, and parts of the atolls flooded, with Vilufushi reported among the hardest hit. The National Disaster Management Authority said no deaths or injuries were reported and that damage was less than feared. No significant damage or dangerous incidents were confirmed at tourist facilities, though dozens of international flights to/from Velana International Airport were cancelled due to strong winds. [Reliability: High]"
-    },
-    "category": "disaster",
-    "country": "モルディブ",
-    "lat": 4.1755,
-    "lon": 73.5093,
-    "occurredAt": "2026-12-11T00:00:00+00:00",
-    "source": {
-      "name": "Gulf News (AFP)",
-      "url": "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-13-01",
     "headline": {
       "ja": "ガザ各地へのイスラエル軍攻撃で10人死亡、イスラム聖戦幹部も死亡と報道",
@@ -521,6 +213,72 @@
     "source": {
       "name": "NPR",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-15-01",
+    "headline": {
+      "ja": "ホルムズ海峡でタンカー複数隻が被弾・出火、イランは機雷攻撃と無人機撃墜59機目を主張 米側は否定",
+      "en": "Multiple tankers hit and ablaze near Strait of Hormuz; Iran claims mine strikes and downing of 59th US drone, US disputes"
+    },
+    "summary": {
+      "ja": "事実: イラン革命防衛隊(IRGC)は12月13日、米軍機に護衛されていたタンカー3隻(一部報道では最大5隻)がホルムズ海峡付近で機雷に接触し出火したと発表した。IRGCはまた、ブーシェフル州上空で米軍のMQ-9無人機を撃墜し、これが59機目だと主張した。米中央軍(CENTCOM)は「国際的に認められた航路を航行中に機雷に接触した船舶はない」として機雷攻撃を否定した。英国海事貿易活動機関(UKMTO)は、オマーン沖リマ北東約11海里の地点でタンカー1隻が協定世界時12月13日0時5分頃に「飛翔体」による攻撃を受けたと報告しており、機雷とは異なる説明をしている。国際海事機関(IMO)によれば、同海域ではこれまでに商船少なくとも66隻が被弾し、船員少なくとも2人が死亡・26人が負傷したとされる。[信頼性: 低(イラン側・米側・UKMTOの説明が相互に食い違い、独立した検証は得られていない)]",
+      "en": "Fact: Iran's Revolutionary Guard (IRGC) said on Dec 13 that three US-escorted tankers (other reports say up to five) struck sea mines and caught fire near the Strait of Hormuz. The IRGC also claimed it downed a US MQ-9 drone over Bushehr province, its 59th. US Central Command disputed the mine claim, saying no ship has hit a mine while transiting internationally recognized lanes. The UK Maritime Trade Operations center gave a different account, reporting a tanker was struck by a 'projectile' about 11 nautical miles northeast of Limah, off Oman, at 00:05 GMT on Dec 13. The IMO says at least 66 vessels have been hit in the area to date, killing at least 2 mariners and injuring 26. [Reliability: Low — Iranian, US and UKMTO accounts conflict and remain independently unverified]"
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "region": "ホルムズ海峡",
+    "lat": 26.5,
+    "lon": 56.3,
+    "occurredAt": "2026-12-13T00:05:00+00:00",
+    "source": {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+    },
+    "reliability": "low"
+  },
+  {
+    "id": "2026-12-15-02",
+    "headline": {
+      "ja": "スーダン、ハルツームへの無人機攻撃で死傷者 南ダルフールでも無人機攻撃で18人死亡と報道",
+      "en": "Sudan: drone attack on Khartoum causes casualties; South Darfur drone strikes reported to have killed 18"
+    },
+    "summary": {
+      "ja": "事実: スーダン軍(SAF)は12月14日未明、首都ハルツームに対する自爆型無人機複数機による攻撃を防空システムで迎撃したと発表した。スーダン医師ネットワークによると、ハルツーム近郊アルカウィートへの無人機攻撃で女性1人が死亡、複数の民間人が負傷した。スーダン軍は即応支援部隊(RSF)の犯行と非難し、無人機はエチオピア領内から発射されたと主張しているが、エチオピアは関与を繰り返し否定している。推測: RSFは本件について執筆時点でコメントしていない。別途、現地報道Darfur24は12月13日付で、南ダルフール州アルラドゥームとラハド・アルバルディの2地点における無人機攻撃で合わせて18人が死亡・14人以上が負傷したと報じており、現地情報源はこの無人機がスーダン軍によるものとみられるとしている(ハルツーム側の非難とは逆の構図)。[信頼性: 低〜中(現地・党派的な情報源が中心で、国連等による独立検証は確認できていない)]",
+      "en": "Fact: Sudan's army (SAF) said its air defenses intercepted multiple suicide drones targeting the capital Khartoum at dawn on Dec 14. The Sudan Doctors Network said a drone strike on Khartoum's Arkaweet suburb killed one woman and wounded several civilians. The army blamed the paramilitary RSF and said the drones were launched from Ethiopian territory, which Ethiopia has repeatedly denied. Speculation: the RSF had not commented at time of writing. Separately, local outlet Darfur24 reported on Dec 13 that drone strikes in two South Darfur localities, Al-Radoum and Rahad al-Bardi, killed 18 people combined and wounded 14 or more, with local sources suggesting the drone was Sudanese army-operated — the reverse attribution of the Khartoum incident. [Reliability: Low-to-medium — mostly local/partisan sources, no independent UN verification found]"
+    },
+    "category": "conflict",
+    "country": "スーダン",
+    "region": "ハルツーム",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "occurredAt": "2026-12-14T04:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-15-03",
+    "headline": {
+      "ja": "G20マイアミ首脳会議、共同宣言採択で異例の難航 中国・ブラジル等が貿易・エネルギー条項に反対",
+      "en": "G20 Miami summit struggles over joint declaration as China, Brazil resist US trade and energy language"
+    },
+    "summary": {
+      "ja": "事実: 米フロリダ州マイアミ近郊で開催中のG20首脳会議(12月14〜15日)で、米国が提示した首脳宣言案の貿易・エネルギー条項に中国・ブラジル・ロシア・インドネシアなどが反対し、現地時間12月14日朝の時点で共同宣言も議長国(米国)声明もG20公式サイトに公表されていない。ブラジルはエネルギー分野の条項に正式に異議を申し立てており、宣言が成立するかはルーラ大統領の判断に懸かっているという。複数の主要メディアは、共同宣言が不成立に終われば2008年のG20首脳会議開始以来初めてになると報じている。推測: 一部報道は、首脳らが12月15日午後に最終的な形式(共同宣言か議長国声明か)を発表する見通しだとしている。[信頼性: 高(複数の主要メディアが同様の内容を報道)]",
+      "en": "Fact: At the G20 leaders' summit (Dec 14-15) near Miami, Florida, China, Brazil, Russia and Indonesia are resisting the trade and energy language in the US-drafted leaders' declaration; as of Monday morning local time, neither a joint declaration nor a US chair's statement had been published on the G20's official site. Brazil has formally objected to the energy section, with President Lula reportedly set to decide whether Brazil can accept it. Multiple major outlets report that a failure to produce a joint declaration would be the first since the G20 leaders' summit began in 2008. Speculation: some reports say leaders are expected to announce the final format (joint declaration vs. chair's statement) on the afternoon of Dec 15. [Reliability: High — consistently reported across multiple major outlets]"
+    },
+    "category": "economy",
+    "country": "米国",
+    "region": "フロリダ州",
+    "lat": 27.7663,
+    "lon": -81.6868,
+    "occurredAt": "2026-12-14T15:00:00+00:00",
+    "source": {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3378044/g20-miami-summit-enters-final-day-world-leaders-wrap-talks"
     },
     "reliability": "high"
   }
