@@ -26,6 +26,32 @@
     "periodEnd": "2027-12-31T23:59:59Z"
   },
   {
+    "id": "2026-12-15-cn-000350",
+    "recordType": "aggregate",
+    "country": "CN",
+    "unitName": "人民解放軍空軍・海軍",
+    "unitNumber": null,
+    "aircraftType": "other",
+    "position": {
+      "area": "珠海",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "2026年珠海エアショーで人民解放軍が最新の超音速・弾道ミサイルなど軍事装備を展示。艦対艦巡航ミサイルなども紹介。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-13T21:21:09.517652+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-12-09T00:00:00Z",
+    "periodEnd": "2026-12-15T00:00:00Z"
+  },
+  {
     "id": "2026-12-09-tw-000334",
     "recordType": "aggregate",
     "country": "TW",
@@ -97,8 +123,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-02T21:22:22.062322+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-29T00:00:00Z"
   },
   {
