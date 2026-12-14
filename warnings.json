@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:25:30.181Z",
+  "generatedAt": "2026-12-14T07:41:40.378Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
   "count": 186,
   "warnings": [
@@ -3234,28 +3234,34 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
-      "id": "NAVTEX-262412",
+      "id": "NAVTEX-262414",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
-      "category": "曳航",
-      "number": "2412",
-      "title": "伊良湖水道航路−三河港、起重機船えい航",
-      "publishedAt": "2026-12-13T21:00:00+09:00",
+      "category": "訓練試験",
+      "number": "2414",
+      "title": "沖縄島南西、照明弾を使用した救難訓練",
+      "publishedAt": "2026-12-14T13:00:00+09:00",
       "geometry": {
-        "type": "line",
+        "type": "point",
         "coordinates": [
-          [
-            137,
-            34.56666666666667
-          ],
-          [
-            137.26666666666668,
-            34.766666666666666
-          ]
+          126.91666666666667,
+          25.75
         ]
       },
-      "rawText": "番号:26-2412    発表日時:2026年12月13日 21時\r\n\n\r\n伊良湖水道航路-三河港、\r\r\n曳船(つるぎ、MMSI 431000584)による起重機船\r\r\n(金剛、長さ85メートル)えい航、伊良湖水道航路\r\r\n(34-34N 137-00E)12月14日0300通過、\r\r\n三河港付近(34-46N 137-16E)14日0620\r\r\n到着予定、速力約6ノット、長さ最大340メートル。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262412&LANG=JP"
+      "rawText": "番号:26-2414    発表日時:2026年12月14日 13時\r\n\n\r\n沖縄島南西、\r\r\n照明弾を使用した救難訓練、12月14日1730-2000、\r\r\n25-20N 25-45N 126-55E 127-25E\r\r\nの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262414&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262413",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2413",
+      "title": "石垣島北、射撃中止",
+      "publishedAt": "2026-12-14T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2413    発表日時:2026年12月14日 13時\r\n\n\r\n石垣島北、\r\r\n射撃中止。\r\r\n(2379削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262413&LANG=JP"
     },
     {
       "id": "NAVTEX-262411",
@@ -3588,18 +3594,6 @@
       },
       "rawText": "番号:26-2381    発表日時:2026年12月09日 13時\r\n\n\r\n龍飛埼西南西、\r\r\n射撃、12月14日-16日(予備17日-20日)毎日0600\r\r\n-1800、40-55-09N 139-04-48Eを中心と\r\r\nする半径10海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262381&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262379",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2379",
-      "title": "石垣島北、射撃",
-      "publishedAt": "2026-12-09T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2379    発表日時:2026年12月09日 13時\r\n\n\r\n石垣島北、\r\r\n射撃、12月14日0800-2400、\r\r\n24-49.3N 124-10.2Eを中心とする半径5海里の\r\r\n円内。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262379&LANG=JP"
     },
     {
       "id": "NAVTEX-262374",
