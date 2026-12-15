@@ -50,6 +50,30 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-14-us-000355",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Millius",
+    "shipNumber": "DDG-69",
+    "shipType": "destroyer",
+    "position": {
+      "area": "横須賀",
+      "lat": 35.2833,
+      "lon": 139.6667,
+      "approximate": true
+    },
+    "activity": "米駆逐艦ミリウスが305日間の長期任務を終え横須賀に帰港。中東でエピック・フューリー作戦に参加していた",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39559/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-14T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-14T00:00:00Z"
+  },
+  {
     "id": "2026-12-13-jp-000352",
     "recordType": "individual",
     "country": "JP",
@@ -340,6 +364,30 @@
     "observedAt": "2026-12-10T00:00:00Z"
   },
   {
+    "id": "2026-12-10-jp-000356",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "たかなみ",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "関東南方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "護衛艦たかなみが関東南方海域で米空母ジョージ・ワシントンおよびミサイル駆逐艦ハワードと日米共同訓練を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39530/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-14T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
+  },
+  {
     "id": "2026-12-10-us-000335",
     "recordType": "individual",
     "country": "US",
@@ -410,6 +458,54 @@
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "2026-12-10-us-000357",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "関東南方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米空母ジョージ・ワシントンが護衛艦たかなみおよびミサイル駆逐艦ハワードと関東南方海域で日米共同訓練に参加",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39530/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-14T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
+  },
+  {
+    "id": "2026-12-10-us-000358",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "Howard",
+    "shipNumber": "DDG-83",
+    "shipType": "destroyer",
+    "position": {
+      "area": "関東南方海域",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ミサイル駆逐艦ハワードが護衛艦たかなみおよび米空母ジョージ・ワシントンと関東南方海域で日米共同訓練に参加",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39530/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-14T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
   },
   {
     "id": "2026-12-10-us-000333",
@@ -993,8 +1089,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-06T21:21:33.999228+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
     "observedAt": "2026-12-04T00:00:00Z"
   },
   {
@@ -1355,8 +1451,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
@@ -1380,7 +1476,7 @@
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": null
   },
   {
@@ -1403,8 +1499,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-30T00:00:00Z"
   },
   {
@@ -2212,7 +2308,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-19T00:00:00Z"
   },
   {
@@ -2284,7 +2380,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T10:34:00+09:00"
   },
   {
@@ -5032,7 +5128,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-25T21:21:24.772650+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-22T00:00:00Z"
   },
   {
@@ -5295,8 +5391,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T09:00:00Z"
   },
   {
@@ -5319,8 +5415,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-21T21:21:50.593702+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T09:00:00Z"
   },
   {
@@ -5514,7 +5610,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-20T21:21:33.338248+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T00:00:00Z"
   },
   {
@@ -5564,200 +5660,6 @@
     "anomalyLevel": "alert",
     "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-18T00:00:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000029",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "Theodore Roosevelt",
-    "shipNumber": "CVN-71",
-    "shipType": "carrier",
-    "position": {
-      "area": "Yokosuka, Japan",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "USS Theodore Roosevelt打撃群がYokosuka海軍施設に入港。Keen Sword 27演習への参加を予定。定期メンテナンスと補給を実施。",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/16/carrier-uss-theodore-roosevelt-arrives-in-japan-ahead-of-keen-sword-exercise"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-16T21:21:12.070205+00:00",
-    "anomalyLevel": "critical",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q4(演習期間超過) + F-B(演習後の非撤収)",
-    "observedAt": "2026-10-16T09:20:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000030",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "Chosin",
-    "shipNumber": "CG-65",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Yokosuka, Japan",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "Theodore Roosevelt CSGに同行する巡洋艦",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/16/carrier-uss-theodore-roosevelt-arrives-in-japan-ahead-of-keen-sword-exercise"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-16T21:21:12.070205+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-16T09:20:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000031",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "Decatur",
-    "shipNumber": "DDG-73",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Yokosuka, Japan",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "Theodore Roosevelt CSGに同行する駆逐艦",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/16/carrier-uss-theodore-roosevelt-arrives-in-japan-ahead-of-keen-sword-exercise"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-16T21:21:12.070205+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-16T09:20:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000033",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Theodore Roosevelt",
-    "shipNumber": "CVN-71",
-    "shipType": "carrier",
-    "position": {
-      "area": "Yokosuka, Japan",
-      "lat": 35.28,
-      "lon": 139.6569,
-      "approximate": true
-    },
-    "activity": "USNI Newsによると、原子力空母セオドア・ルーズベルト(CVN-71)は10月16日に横須賀海軍施設に入港。4年ぶりの前方展開ではない空母の寄港。",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/16/usni-news-western-pacific-pulse-oct-16-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-16T09:00:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000034",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Chosin",
-    "shipNumber": "CG-65",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Yokosuka, Japan",
-      "lat": 35.28,
-      "lon": 139.6569,
-      "approximate": true
-    },
-    "activity": "セオドア・ルーズベルト打撃群に含まれるミサイル巡洋艦チョーシン(CG-65)が横須賀に入港",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/16/usni-news-western-pacific-pulse-oct-16-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-16T09:00:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000035",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Decatur",
-    "shipNumber": "DDG-73",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Yokosuka, Japan",
-      "lat": 35.28,
-      "lon": 139.6569,
-      "approximate": true
-    },
-    "activity": "セオドア・ルーズベルト打撃群に含まれるミサイル駆逐艦ディケーター(DDG-73)が横須賀に入港",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/16/usni-news-western-pacific-pulse-oct-16-2026"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-16T09:00:00Z"
-  },
-  {
-    "id": "2026-10-16-us-000043",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "Theodore Roosevelt",
-    "shipNumber": "CVN-71",
-    "shipType": "carrier",
-    "position": {
-      "area": "横須賀港",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "米国海軍の原子力空母セオドア・ルーズベルトが横須賀港に入港",
-    "source": {
-      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
-      "url": "https://funeco.jp/news/news-34472/"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-16T09:00:00Z"
-  },
-  {
-    "id": "2026-10-16-kp-000024",
-    "recordType": "aggregate",
-    "country": "KP",
-    "shipName": null,
-    "shipNumber": null,
-    "shipType": "submarine",
-    "position": {
-      "area": "Sea of Japan",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "北朝鮮のミサイル管理部が2種類の潜水艦発射戦略巡航ミサイルのテストを実施。テスト発射は約3年ぶり。",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/10/15/north-korea-tests-first-submarine-launched-cruise-missile-in-nearly-3-years"
-    },
-    "confidence": "confirmed",
-    "lastCheckedAt": "2026-10-16T21:21:12.070205+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
-    "count": 2,
-    "periodStart": null,
-    "periodEnd": null
   },
   {
     "id": "-au-000062",
@@ -7063,8 +6965,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
