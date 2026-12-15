@@ -1,5 +1,503 @@
 [
   {
+    "id": "auto-105209",
+    "headline": {
+      "ja": "中国北西部の地震、死者62人・負傷140人超に",
+      "en": "Earthquake kills 62, injures over 140 in China's northwest"
+    },
+    "summary": {
+      "ja": "中国甘粛省を襲った地震による死者は62人、負傷者は140人を超えた。氷点下の寒さが被災地の苦境を深めている。",
+      "en": "An earthquake in China's Gansu province has killed 62 people and injured more than 140, with freezing temperatures deepening the plight of affected residents."
+    },
+    "category": "disaster",
+    "country": "中国",
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "occurredAt": "2026-12-13T21:13:00+00:00",
+    "updatedAt": "2026-12-15T09:18:09+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
+        "publishedAt": "2026-12-15T03:10:00+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ySGVDeTA2eXdnVFkyZWhmVzhRbGlSQnV2Y0tPc0NpRXBLOEZzNGlVQUsyWkhLd0drVWo0Z0JwbkpGSVJ1bUpOeFBINWpoeUM1OFhKMHVDY0tPVDNVRFYtYlhlOXhrcGV5cVRTVEZkSEw5bC1pRkNyS3JLT1k?oc=5",
+        "publishedAt": "2026-12-13T22:23:15+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tTEYxY0FBZjRnQWhBMm5TMExWaGpSbzVOclJSNHJZMWhYM25RSndHdnB2Vnk2SHUtYlN5dTUzaE9GMTBtN1VLZXpsLWxrSFZTZlRyUDQzWnF3bllYVFJwTEtkWWxEODdvUzhXbHFHTVRpbEFxUTlWZHBTVUU?oc=5",
+        "publishedAt": "2026-12-14T00:59:00+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3h3NnF2UzJZSUhFY09jOWppSXFRZGpmYjZROEhnOHljX09haEdyel95TW54eldDT3RienNMTEp2bWpjMUlHQW5uX0Q1eUotTUxRSmlzSmIxa0d3TXRldTA4c2xmN3dQQk5Tblcza2RtMDJCcm5abTBubXdsUkdKZ1I5aE9yUF80eHZSUGhTOWdabV9WWFl1ZW5DOFRFVWpadzNnLWt6NkR6LU9Jdnc?oc=5",
+        "publishedAt": "2026-12-14T02:02:22+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SeWF3eGZLYU5aQzNfQVhad2xyakluVWhHeTNNV20xekJGVllKdE1mZ0dXcFVJMDhFTVJJU3RXZ3p1d0dpLU1HMXhZSlNnemJrck5GRWlfRE9mdkxxSGxaYzZZY2lHeldkSTNhbkdmeVJRMXhjendZQ1dHWTA?oc=5",
+        "publishedAt": "2026-12-14T02:28:15+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+        "publishedAt": "2026-12-14T03:02:15+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+        "publishedAt": "2026-12-14T03:03:00+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wRmctWjh0UXgtY3BkTGNHNVQ2OUVHdzlHMW1mTVhMRUJKSTZyeVpmbzkxc0xFT1lvUDRWMV9Da3pTWU5tRjg5UExtcTlhU2l6LW5jMHJPQ0cyc3ItWnJpY1JQbFl5dEhEVkhLMGZDM1N6bVN2Yzk4dTZRZzg?oc=5",
+        "publishedAt": "2026-12-14T03:25:17+00:00"
+      },
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWS1DRTRLTUh0b0lEbEItRk9uV012NlpHOEJDTVBWRU1iQVpfeVo1elVaNEVuS29iLW9JeVRDU2ZvUl9Cejh5MmNsYnFlTC1VRkduMjh3OHh0M2xVRU10RVlNWXN3STk1eWdtSlZDTF9hemRmU0VvaWNmTlNoOG5nbUllMDZINlZJNHc?oc=5",
+        "publishedAt": "2026-12-14T04:32:38+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMl9yYXZWcmdPc0gtMmlPZGhlOXhKY0lxSXVEaGtfVkFwQm1MY3h5anFvQlJTVGExUkQ2THdiZlkyYWdUNnFDODBUWGdGbWNYVThSOVZPcXhTTmZad0RLcnhZNjdObjF2S0hvVFViOEV0eDVIMUM4eGVpT3V0SnNfbVFtaXVVNk9pbHYwS0N1aldUVlhLaldKek5vOTBfOEdlMmVwYl8zdmoycGZQbDdRZDZEMA?oc=5",
+        "publishedAt": "2026-12-14T04:33:51+00:00"
+      }
+    ],
+    "reportCount": 13,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "china_gansu_earthquake_2026-12-14",
+    "severity": 4,
+    "tags": [
+      "地震",
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-104830",
+    "headline": {
+      "ja": "露軍、ウクライナの橋と変電所を攻撃と発表",
+      "en": "Russia says it struck major Dnieper bridge and power substations in Ukraine"
+    },
+    "summary": {
+      "ja": "ロシア国営タス通信は、ドニエプル川にかかる主要橋梁や変電所が夜間のロシア軍攻撃の標的になったと報じた。",
+      "en": "Russian state media TASS reported that a major bridge across the Dnieper River and power substations were targets of overnight Russian strikes."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-15T07:02:23+00:00",
+    "updatedAt": "2026-12-15T07:02:23+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zbG5PLWVrQTVna05mcXhEOEpjTnJyVnV4dmhIOVhwcW5BMkNwMmttaXlqRUxsZGxIZVc4VnNqTEl4NmFGR2VJ0gFMQVVfeXFMUGVZUUJ2VFVPZzRfR09kcm9DSlo3MWUwbE54YmZscW1vY2FkZHVtS2hsb2N1bEhoNXVGRks2NjR6Z2xCUGNyTG1Ncmx0ZQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zbG5PLWVrQTVna05mcXhEOEpjTnJyVnV4dmhIOVhwcW5BMkNwMmttaXlqRUxsZGxIZVc4VnNqTEl4NmFGR2VJ0gFMQVVfeXFMUGVZUUJ2VFVPZzRfR09kcm9DSlo3MWUwbE54YmZscW1vY2FkZHVtS2hsb2N1bEhoNXVGRks2NjR6Z2xCUGNyTG1Ncmx0ZQ?oc=5",
+        "publishedAt": "2026-12-15T07:02:23+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_dnieper_bridge_power_substations_russian_strike_2026-12-14",
+    "severity": 4,
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-105197",
+    "headline": {
+      "ja": "プーチン氏のウクライナ侵攻正当化、G20で強い反発",
+      "en": "Putin's defense of Ukraine war gets heavy pushback at G20"
+    },
+    "summary": {
+      "ja": "プーチン大統領はG20で、ウクライナ指導部の正当性を疑問視し2022年の侵攻を自決権擁護だと主張したが、各国から強い反発を受けた。",
+      "en": "Russian President Vladimir Putin challenged the legitimacy of Ukraine's leadership and cast the 2022 invasion as a defense of self-determination at the G20, drawing heavy pushback."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-15T05:29:00+00:00",
+    "updatedAt": "2026-12-15T05:29:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
+        "publishedAt": "2026-12-15T05:29:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_putin_g20_ukraine_war_defense_pushback_2026-12-15",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-104865",
+    "headline": {
+      "ja": "コロンビア、キューバ・ニカラグアと断交",
+      "en": "Colombia severs diplomatic ties with Cuba, Nicaragua"
+    },
+    "summary": {
+      "ja": "コロンビア大統領は、キューバおよびニカラグアとの外交関係を断絶したと表明した。",
+      "en": "Colombia's president announced that the country has severed diplomatic ties with Cuba and Nicaragua."
+    },
+    "category": "conflict",
+    "country": "コロンビア",
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "occurredAt": "2026-12-14T12:00:00+00:00",
+    "updatedAt": "2026-12-15T04:58:13+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fcmFsUGNGWnc1bnhfRldxLWZLUHlpNVFmeG1qNlpxY281ekF3NHdKV3lsUGFLN3IyeWlyN2xjZE94REtQ0gFKQVVfeXFMT1AtRkhmb0NXbXVFbnlnSWZneTN5WmtMbDRURGVKeVplYTBWTmFRSDNLc0hFYmRzTVJicGtTR3NpcmpNNUhFQ2RmX0E?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fcmFsUGNGWnc1bnhfRldxLWZLUHlpNVFmeG1qNlpxY281ekF3NHdKV3lsUGFLN3IyeWlyN2xjZE94REtQ0gFKQVVfeXFMT1AtRkhmb0NXbXVFbnlnSWZneTN5WmtMbDRURGVKeVplYTBWTmFRSDNLc0hFYmRzTVJicGtTR3NpcmpNNUhFQ2RmX0E?oc=5",
+        "publishedAt": "2026-12-15T04:58:13+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "colombia_severs_ties_cuba_nicaragua_2026-12-14",
+    "tags": [
+      "外交断絶"
+    ]
+  },
+  {
+    "id": "auto-103292",
+    "headline": {
+      "ja": "インド炭鉱爆発、40人閉じ込めの恐れ 2人死亡",
+      "en": "Forty Indian Coal Miners Feared Trapped After Mine Explosion"
+    },
+    "summary": {
+      "ja": "インド西ベンガル州の炭鉱で日曜夜に爆発があり、作業員40人が閉じ込められた恐れがあるとして救助活動が続いている。地元メディアは2人の死亡を報じている。",
+      "en": "Rescue operations are under way after an explosion at a coal mine in West Bengal, India on Sunday evening, with fears that 40 miners are trapped; local media report two deaths."
+    },
+    "category": "disaster",
+    "country": "インド",
+    "lat": 23.2283,
+    "lon": 88.1938,
+    "occurredAt": "2026-12-13T12:00:00+00:00",
+    "updatedAt": "2026-12-15T04:34:41+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+        "publishedAt": "2026-12-14T02:15:28+00:00"
+      },
+      {
+        "name": "インド 政府広報PIB(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UQXlTQXVsekdESHpocjFsVnktaS14aGp6Q01IMnZ2YktYNkwxUGwzSHc2a24yNEJLVGxHNnUzT1hkNXRicDdNZmdHMF94M3NyU1NzbTR3QnpmT25sSHR3c3U1c0hVZHBFYThjc04yT09wdzRiOUVlNVlmZGY?oc=5",
+        "publishedAt": "2026-12-13T20:49:00+00:00"
+      },
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNW1PSHhVVHlCMTdaZ1hPbUtjQkF4eEQ5X0c5Smk4WVN2bzJoTndlcVNHeHVUWGlLTkJsM2dBejI5Qm5la2ZfV1NxNWNUdmxSY1VJMWY1dUYzajR2Q3h4STYxNTF0NEVXU0ZXRlVqam1Qelhvc05NLWNjUTdTX21qeHJzWnJGel95SVZmVTFMWkRGQQ?oc=5",
+        "publishedAt": "2026-12-15T04:34:41+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "india_west_bengal_coal_mine_explosion_2026-12-14",
+    "severity": 4,
+    "tags": [
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-105208",
+    "headline": {
+      "ja": "トルコ、露製ミサイル手放しF-35復帰の約束取り付け",
+      "en": "Turkey offloads Russian missiles, winning F-35 pledge from Trump"
+    },
+    "summary": {
+      "ja": "トルコはロシア製S-400ミサイルを手放すことで合意し、トランプ氏からF-35戦闘機計画への復帰の確約を得た。",
+      "en": "Turkey agreed to offload its Russian S-400 missiles, securing a pledge from Trump to be reinstated in the F-35 program."
+    },
+    "category": "conflict",
+    "country": "トルコ",
+    "lat": 39.9199,
+    "lon": 32.8543,
+    "occurredAt": "2026-12-15T03:23:00+00:00",
+    "updatedAt": "2026-12-15T03:23:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/",
+        "publishedAt": "2026-12-15T03:23:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "turkey_russian_s400_missiles_f35_trump_pledge_2026-12-15",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-104381",
+    "headline": {
+      "ja": "有志連合、フーシ派のリヤド向け弾道ミサイルを迎撃と発表",
+      "en": "Coalition says it intercepted Houthi ballistic missile aimed at Riyadh"
+    },
+    "summary": {
+      "ja": "サウジ主導の有志連合は、フーシ派がリヤドに向けて発射した弾道ミサイルを防空システムで迎撃・破壊したと発表した。",
+      "en": "The Saudi-led coalition said its air defenses intercepted and destroyed a ballistic missile fired by Houthi forces toward Riyadh."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-14T12:00:00+00:00",
+    "updatedAt": "2026-12-15T01:54:55+00:00",
+    "source": {
+      "name": "サウジアラビア 国営SPA通信(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoUzBDdmNGaEJXVm9zVU1JN3pFVFA4cXphYkFidlFDaEQwMDNNb3FQQ1pOTTRQYXpoaHN4ZzZ3U0ZIaXN0YWVoR01n?oc=5"
+    },
+    "sources": [
+      {
+        "name": "サウジアラビア 国営SPA通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoUzBDdmNGaEJXVm9zVU1JN3pFVFA4cXphYkFidlFDaEQwMDNNb3FQQ1pOTTRQYXpoaHN4ZzZ3U0ZIaXN0YWVoR01n?oc=5",
+        "publishedAt": "2026-12-15T01:54:55+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cU02aTNmU2U5SjVPNjdLS2RmSVBLdVVISkhXSWhJOHFVcFR1MXEwbHBxTWtqRzdIMXhOeG9xeERXLVBMdDh2clA0M1VxbnpQYm1tV2U3Q3NiMUlKelNSS1h0NWlKWlZaNDlyWmNEZU1FbXpqNWN5STVsRl8?oc=5",
+        "publishedAt": "2026-12-14T14:45:16+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_riyadh_houthi_missile_intercept_2026-12-14",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-104850",
+    "headline": {
+      "ja": "イラン、米の海上封鎖突破へ措置開始と報道",
+      "en": "Iran begins steps to break through US naval blockade, official says"
+    },
+    "summary": {
+      "ja": "ロシア国営タス通信は、イランが米国による海上封鎖の突破に向けた措置を開始したとする治安当局者の発言を報じた。",
+      "en": "Russian state media TASS reported a senior security official's claim that Iran has begun steps to break through a US naval blockade."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-14T21:03:40+00:00",
+    "updatedAt": "2026-12-14T21:03:40+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oV0pseXZySE1uU2NUNmRBekxXMVlXMFZkbGJHcDgxR1pmNEJkTFp4dnZnYnRLSUd4a0Q4VW5mbEcxYXlo0gFKQVVfeXFMTnJtQy1PdUduVTNyTlV1cEVIdTE5bVA5RW81d1EtSlNhVF9idXhjbFVoczJFVWxDS25OLXVOVHR2TnJTSVU4TW1vZ2c?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oV0pseXZySE1uU2NUNmRBekxXMVlXMFZkbGJHcDgxR1pmNEJkTFp4dnZnYnRLSUd4a0Q4VW5mbEcxYXlo0gFKQVVfeXFMTnJtQy1PdUduVTNyTlV1cEVIdTE5bVA5RW81d1EtSlNhVF9idXhjbFVoczJFVWxDS25OLXVOVHR2TnJTSVU4TW1vZ2c?oc=5",
+        "publishedAt": "2026-12-14T21:03:40+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_us_naval_blockade_breakthrough_claim_2026-12-14",
+    "tags": [
+      "空海封鎖"
+    ]
+  },
+  {
+    "id": "auto-103895",
+    "headline": {
+      "ja": "イラン海軍、ホルムズ海峡で5隻目のタンカー出火と発表",
+      "en": "Iran navy says 5th tanker catches fire in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イラン陸軍海軍部隊は、違反タンカーがホルムズ海峡東部で機雷に触れて出火したと発表した。同様の事案は5件目だとしている。",
+      "en": "Iran's army navy force said a fifth 'violating' oil tanker caught fire after hitting a naval mine in the eastern Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-14T12:00:00+00:00",
+    "updatedAt": "2026-12-14T16:48:50+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86349946/Fifth-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86349946/Fifth-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+        "publishedAt": "2026-12-14T16:48:50+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWFM0Q0JRQllEQlRfOE85b1lGSTF0eVYxVTU3SjEwYkVQVmJ1bU1LdWJPWGh1UFYyVmw3ZDFyYk9YYnFySE9rUUg5YlIwWEtpZWFtTlpGNDBaZHBWTEp0NmNKc19Rbk5sSnppTzlYZFJTenl3ZWR2UlktT19lVVh0M0VWOFh3bmlTSHZvX0pjOEpiQmpuVmVDQU0xREJIalA0QmM0SEd6YkpqZ1JQVTU5TVlhMU1lRzlQRG9FYjdTaw?oc=5",
+        "publishedAt": "2026-12-12T17:55:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JOF96SUJLeXJUMnNhTXdta1pHbWduVnVaaFhDRHN4UkJXQks1WThIOUtOQ19UY2k4WDJRSjNxbmVmZVIz0gFKQVVfeXFMTTlwUmd6dVExZjRyU29wbF82R3A3WXdXc2VzNVZyN3JmcC1aUzB4SS1PWngwSmtiN1BFYWJ6b0I5RWNsVmItS2laQkE?oc=5",
+        "publishedAt": "2026-12-13T09:50:52+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSWhNdzdWd3QxcHdwTnc2MVJZaElEalVjaWZtX0FnVVpGU20tRmxDYlNUYlpYUWo0YTVkSTI3TENCMVJjdEI2dlRpa3VTVU9NSmsyX1NjejhPUi00OXB0RzRwQ3liZm5XOG1YMi01ZFk1Tlg1ME94OUhhNHNnYW0xNGNERWtTZEszWW9GcTg3TVRfQkVLUGE0MXB0dEJhNjZHRTJacUFSVmJ5UlhoVXUydkp5SmRrOVd2aGZqVjFRLUR2QQ?oc=5",
+        "publishedAt": "2026-12-13T14:15:00+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdm4xZGJLdkxSOXBJa3N4akJENFp3bDQ5ZFZSWjY1REtMLUxMYVh6SWt4YWFsVmZYZzJ6QnhDVnN2WXc4U09SaUlDVFRrblJBY3dqZmJhbGdEU3dIMDdtWGRhdDctMDNZVGY2ekFxS3N4eHByZGRGUlNXUGhnV0lfR2txNzFOZVRrSVFza0lUcXhobEZ6UWkxTzRTOHFtZ3RHZnFGNzh1b3lfRm00dDhRMk5vMWRITVNuUm1RaHdxTzVwRVUxd0Rv?oc=5",
+        "publishedAt": "2026-12-13T16:09:23+00:00"
+      },
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of",
+        "publishedAt": "2026-12-13T17:37:45+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kV0hYWkZvTGphc2lMZ2hxMGNsSUY3dlM5M0JNX3k3aWEwMG5ZcTNIczdjbHBfS0pRRVdHckZUTDY1bGQ3aU5xTWlpU1UxdUFteW15UXRHQ3pzUndjNVZKelhBNmZiNExJdGtLSFB0emhYd3NfajFnN0tNcFo?oc=5",
+        "publishedAt": "2026-12-13T18:14:30+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXptTlQ1ZDlvbGtnTzR2a1htSm1SM2FTQ3d0MW5rQXRydEdVNTQxcXlaWHR4dE5PVHprbXNOQ0tJN2NQOFZQRUhIUnlCcnZPdlVwVXRvRmY4LTJfcVpQUTNUb0liSklQYTJMTlJfZG8waDBYeVRKRkd5UHlhOGF3aGxrb1RjQWx0aG1TU1RHWW0tUkNYOGVHSGY2V0NIbUZSdmMzbmpQUkFTV0xnOHg4Vzc1OExwZTg?oc=5",
+        "publishedAt": "2026-12-13T20:15:47+00:00"
+      }
+    ],
+    "reportCount": 8,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_tankers_mine_explosion_2026-12-13",
+    "severity": 4,
+    "tags": [
+      "要衝海域",
+      "エネルギー",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-104611",
+    "headline": {
+      "ja": "有志連合、フーシ派のドローン攻撃を阻止と発表",
+      "en": "Saudi-led coalition says it foiled Houthi drone attack"
+    },
+    "summary": {
+      "ja": "サウジ主導の有志連合は、フーシ派によるドローン攻撃を阻止したと発表した。",
+      "en": "The Saudi-led coalition said it had foiled a drone attack by Houthi forces."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-14T12:00:00+00:00",
+    "updatedAt": "2026-12-14T15:40:05+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkFDNzZxLTF0dVFLYVpIOEk4bWs1dU56b1F4SE9jdUF5VlN5NWttZlFWMFhWS1lyUG9sODVIeDNZWlRDaTJxM25qbURaekpTbmo4TTBEUVZHbV9ydmRtWjBPV21rTlVRNjdkaU9QNkRfUVNCUDdDbWh6bUtuWVFLX29BNGcxY19EaUpaSm5kck5MYnlySFluUTFLNzgxdXpFWk11RldiV3RpeXg4a3F6LTAxdnNGamR0M2JaOWtUX0dTSmZs?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkFDNzZxLTF0dVFLYVpIOEk4bWs1dU56b1F4SE9jdUF5VlN5NWttZlFWMFhWS1lyUG9sODVIeDNZWlRDaTJxM25qbURaekpTbmo4TTBEUVZHbV9ydmRtWjBPV21rTlVRNjdkaU9QNkRfUVNCUDdDbWh6bUtuWVFLX29BNGcxY19EaUpaSm5kck5MYnlySFluUTFLNzgxdXpFWk11RldiV3RpeXg4a3F6LTAxdnNGamR0M2JaOWtUX0dTSmZs?oc=5",
+        "publishedAt": "2026-12-14T15:40:05+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_houthi_saudi_coalition_drone_attack_foiled_2026-12-14",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-103871",
+    "headline": {
+      "ja": "国連安保理、ウクライナへの攻撃激化を報告",
+      "en": "UN Security Council briefed on intensifying attacks on Ukraine"
+    },
+    "summary": {
+      "ja": "国連安保理は、ロシアによるドローン攻撃や民間人への攻撃が激化し、死傷者と被害が拡大しているとの最新報告を受けた。",
+      "en": "The UN Security Council received briefings on intensifying Russian drone attacks and strikes on civilians in Ukraine, with growing casualties and damage."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-14T12:00:00+00:00",
+    "updatedAt": "2026-12-14T12:00:00+00:00",
+    "source": {
+      "name": "国連(UN News)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168998"
+    },
+    "sources": [
+      {
+        "name": "国連(UN News)",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+        "publishedAt": "2026-12-14T12:00:00+00:00"
+      },
+      {
+        "name": "国連(UN News)",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+        "publishedAt": "2026-12-14T12:00:00+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_un_human_rights_report_casualties_highest_since_2022_2026-12-14",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-103773",
     "headline": {
       "ja": "イラン革命防衛隊、クウェートの米軍無人機通信拠点破壊と発表",
@@ -66,87 +564,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "japan_boj_tankan_survey_highest_since_1991_2026-12-14"
-  },
-  {
-    "id": "auto-103804",
-    "headline": {
-      "ja": "中国甘粛省の地震、2026年最悪の死者数に",
-      "en": "China's deadliest earthquake of 2026 kills dozens in Gansu province"
-    },
-    "summary": {
-      "ja": "中国甘粛省で月曜朝にマグニチュード5.8の地震が発生し、少なくとも39人が死亡した。2026年に中国で発生した地震として最も死者が多い。",
-      "en": "A magnitude 5.8 earthquake struck Gansu province on Monday morning, killing at least 39 people, making it China's deadliest earthquake of 2026."
-    },
-    "category": "disaster",
-    "country": "中国",
-    "lat": 35.7746,
-    "lon": 104.4033,
-    "occurredAt": "2026-12-13T21:13:00+00:00",
-    "updatedAt": "2026-12-14T05:22:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
-    },
-    "sources": [
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
-        "publishedAt": "2026-12-14T05:22:00+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ySGVDeTA2eXdnVFkyZWhmVzhRbGlSQnV2Y0tPc0NpRXBLOEZzNGlVQUsyWkhLd0drVWo0Z0JwbkpGSVJ1bUpOeFBINWpoeUM1OFhKMHVDY0tPVDNVRFYtYlhlOXhrcGV5cVRTVEZkSEw5bC1pRkNyS3JLT1k?oc=5",
-        "publishedAt": "2026-12-13T22:23:15+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tTEYxY0FBZjRnQWhBMm5TMExWaGpSbzVOclJSNHJZMWhYM25RSndHdnB2Vnk2SHUtYlN5dTUzaE9GMTBtN1VLZXpsLWxrSFZTZlRyUDQzWnF3bllYVFJwTEtkWWxEODdvUzhXbHFHTVRpbEFxUTlWZHBTVUU?oc=5",
-        "publishedAt": "2026-12-14T00:59:00+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3h3NnF2UzJZSUhFY09jOWppSXFRZGpmYjZROEhnOHljX09haEdyel95TW54eldDT3RienNMTEp2bWpjMUlHQW5uX0Q1eUotTUxRSmlzSmIxa0d3TXRldTA4c2xmN3dQQk5Tblcza2RtMDJCcm5abTBubXdsUkdKZ1I5aE9yUF80eHZSUGhTOWdabV9WWFl1ZW5DOFRFVWpadzNnLWt6NkR6LU9Jdnc?oc=5",
-        "publishedAt": "2026-12-14T02:02:22+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SeWF3eGZLYU5aQzNfQVhad2xyakluVWhHeTNNV20xekJGVllKdE1mZ0dXcFVJMDhFTVJJU3RXZ3p1d0dpLU1HMXhZSlNnemJrck5GRWlfRE9mdkxxSGxaYzZZY2lHeldkSTNhbkdmeVJRMXhjendZQ1dHWTA?oc=5",
-        "publishedAt": "2026-12-14T02:28:15+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-        "publishedAt": "2026-12-14T03:02:15+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wRmctWjh0UXgtY3BkTGNHNVQ2OUVHdzlHMW1mTVhMRUJKSTZyeVpmbzkxc0xFT1lvUDRWMV9Da3pTWU5tRjg5UExtcTlhU2l6LW5jMHJPQ0cyc3ItWnJpY1JQbFl5dEhEVkhLMGZDM1N6bVN2Yzk4dTZRZzg?oc=5",
-        "publishedAt": "2026-12-14T03:25:17+00:00"
-      },
-      {
-        "name": "UAE 国営WAM通信(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWS1DRTRLTUh0b0lEbEItRk9uV012NlpHOEJDTVBWRU1iQVpfeVo1elVaNEVuS29iLW9JeVRDU2ZvUl9Cejh5MmNsYnFlTC1VRkduMjh3OHh0M2xVRU10RVlNWXN3STk1eWdtSlZDTF9hemRmU0VvaWNmTlNoOG5nbUllMDZINlZJNHc?oc=5",
-        "publishedAt": "2026-12-14T04:32:38+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMl9yYXZWcmdPc0gtMmlPZGhlOXhKY0lxSXVEaGtfVkFwQm1MY3h5anFvQlJTVGExUkQ2THdiZlkyYWdUNnFDODBUWGdGbWNYVThSOVZPcXhTTmZad0RLcnhZNjdObjF2S0hvVFViOEV0eDVIMUM4eGVpT3V0SnNfbVFtaXVVNk9pbHYwS0N1aldUVlhLaldKek5vOTBfOEdlMmVwYl8zdmoycGZQbDdRZDZEMA?oc=5",
-        "publishedAt": "2026-12-14T04:33:51+00:00"
-      },
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6606193?source=rss",
-        "publishedAt": "2026-12-14T04:39:41+00:00"
-      }
-    ],
-    "reportCount": 10,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_gansu_earthquake_2026-12-14",
-    "severity": 4,
-    "tags": [
-      "地震"
-    ]
   },
   {
     "id": "auto-103796",
@@ -483,47 +900,6 @@
     "eventKey": "us_china_chip_export_curbs_trade_chief_statement_2026-12-14",
     "tags": [
       "貿易・関税"
-    ]
-  },
-  {
-    "id": "auto-103292",
-    "headline": {
-      "ja": "インド炭鉱爆発、40人閉じ込めの恐れ 2人死亡",
-      "en": "Forty Indian Coal Miners Feared Trapped After Mine Explosion"
-    },
-    "summary": {
-      "ja": "インド西ベンガル州の炭鉱で日曜夜に爆発があり、作業員40人が閉じ込められた恐れがあるとして救助活動が続いている。地元メディアは2人の死亡を報じている。",
-      "en": "Rescue operations are under way after an explosion at a coal mine in West Bengal, India on Sunday evening, with fears that 40 miners are trapped; local media report two deaths."
-    },
-    "category": "disaster",
-    "country": "インド",
-    "lat": 23.2283,
-    "lon": 88.1938,
-    "occurredAt": "2026-12-13T12:00:00+00:00",
-    "updatedAt": "2026-12-14T02:15:28+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-        "publishedAt": "2026-12-14T02:15:28+00:00"
-      },
-      {
-        "name": "インド 政府広報PIB(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UQXlTQXVsekdESHpocjFsVnktaS14aGp6Q01IMnZ2YktYNkwxUGwzSHc2a24yNEJLVGxHNnUzT1hkNXRicDdNZmdHMF94M3NyU1NzbTR3QnpmT25sSHR3c3U1c0hVZHBFYThjc04yT09wdzRiOUVlNVlmZGY?oc=5",
-        "publishedAt": "2026-12-13T20:49:00+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "india_west_bengal_coal_mine_explosion_2026-12-14",
-    "severity": 4,
-    "tags": [
-      "事故"
     ]
   },
   {
@@ -1070,74 +1446,6 @@
     "severity": 4,
     "tags": [
       "銃撃・地上攻撃"
-    ]
-  },
-  {
-    "id": "auto-102909",
-    "headline": {
-      "ja": "イラン革命防衛隊、ホルムズ海峡でタンカー2隻が機雷で爆発と発表",
-      "en": "Iran's IRGC says 2 more oilers exploded in Hormuz Strait after hitting mines"
-    },
-    "summary": {
-      "ja": "イラン革命防衛隊は、ホルムズ海峡で『違反』タンカー2隻が機雷に接触して爆発したと発表した。",
-      "en": "Iran's IRGC said two more \"violating\" oil tankers exploded in the Strait of Hormuz after hitting mines."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-12T17:55:00+00:00",
-    "updatedAt": "2026-12-13T20:15:47+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kV0hYWkZvTGphc2lMZ2hxMGNsSUY3dlM5M0JNX3k3aWEwMG5ZcTNIczdjbHBfS0pRRVdHckZUTDY1bGQ3aU5xTWlpU1UxdUFteW15UXRHQ3pzUndjNVZKelhBNmZiNExJdGtLSFB0emhYd3NfajFnN0tNcFo?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kV0hYWkZvTGphc2lMZ2hxMGNsSUY3dlM5M0JNX3k3aWEwMG5ZcTNIczdjbHBfS0pRRVdHckZUTDY1bGQ3aU5xTWlpU1UxdUFteW15UXRHQ3pzUndjNVZKelhBNmZiNExJdGtLSFB0emhYd3NfajFnN0tNcFo?oc=5",
-        "publishedAt": "2026-12-13T18:14:30+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWFM0Q0JRQllEQlRfOE85b1lGSTF0eVYxVTU3SjEwYkVQVmJ1bU1LdWJPWGh1UFYyVmw3ZDFyYk9YYnFySE9rUUg5YlIwWEtpZWFtTlpGNDBaZHBWTEp0NmNKc19Rbk5sSnppTzlYZFJTenl3ZWR2UlktT19lVVh0M0VWOFh3bmlTSHZvX0pjOEpiQmpuVmVDQU0xREJIalA0QmM0SEd6YkpqZ1JQVTU5TVlhMU1lRzlQRG9FYjdTaw?oc=5",
-        "publishedAt": "2026-12-12T17:55:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JOF96SUJLeXJUMnNhTXdta1pHbWduVnVaaFhDRHN4UkJXQks1WThIOUtOQ19UY2k4WDJRSjNxbmVmZVIz0gFKQVVfeXFMTTlwUmd6dVExZjRyU29wbF82R3A3WXdXc2VzNVZyN3JmcC1aUzB4SS1PWngwSmtiN1BFYWJ6b0I5RWNsVmItS2laQkE?oc=5",
-        "publishedAt": "2026-12-13T09:50:52+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSWhNdzdWd3QxcHdwTnc2MVJZaElEalVjaWZtX0FnVVpGU20tRmxDYlNUYlpYUWo0YTVkSTI3TENCMVJjdEI2dlRpa3VTVU9NSmsyX1NjejhPUi00OXB0RzRwQ3liZm5XOG1YMi01ZFk1Tlg1ME94OUhhNHNnYW0xNGNERWtTZEszWW9GcTg3TVRfQkVLUGE0MXB0dEJhNjZHRTJacUFSVmJ5UlhoVXUydkp5SmRrOVd2aGZqVjFRLUR2QQ?oc=5",
-        "publishedAt": "2026-12-13T14:15:00+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdm4xZGJLdkxSOXBJa3N4akJENFp3bDQ5ZFZSWjY1REtMLUxMYVh6SWt4YWFsVmZYZzJ6QnhDVnN2WXc4U09SaUlDVFRrblJBY3dqZmJhbGdEU3dIMDdtWGRhdDctMDNZVGY2ekFxS3N4eHByZGRGUlNXUGhnV0lfR2txNzFOZVRrSVFza0lUcXhobEZ6UWkxTzRTOHFtZ3RHZnFGNzh1b3lfRm00dDhRMk5vMWRITVNuUm1RaHdxTzVwRVUxd0Rv?oc=5",
-        "publishedAt": "2026-12-13T16:09:23+00:00"
-      },
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of",
-        "publishedAt": "2026-12-13T17:37:45+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXptTlQ1ZDlvbGtnTzR2a1htSm1SM2FTQ3d0MW5rQXRydEdVNTQxcXlaWHR4dE5PVHprbXNOQ0tJN2NQOFZQRUhIUnlCcnZPdlVwVXRvRmY4LTJfcVpQUTNUb0liSklQYTJMTlJfZG8waDBYeVRKRkd5UHlhOGF3aGxrb1RjQWx0aG1TU1RHWW0tUkNYOGVHSGY2V0NIbUZSdmMzbmpQUkFTV0xnOHg4Vzc1OExwZTg?oc=5",
-        "publishedAt": "2026-12-13T20:15:47+00:00"
-      }
-    ],
-    "reportCount": 7,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_tankers_mine_explosion_2026-12-13",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他",
-      "エネルギー",
-      "要衝海域"
     ]
   },
   {
@@ -6888,182 +7196,5 @@
     "tags": [
       "サイバー・通信"
     ]
-  },
-  {
-    "id": "auto-95219",
-    "headline": {
-      "ja": "イラン軍がカタール企業のLNG船を攻撃",
-      "en": "Iranian attack on Qatari LNG tanker"
-    },
-    "summary": {
-      "ja": "UAEの外務省が、イラン軍によるカタール企業の液化ガス輸送船への敵対的攻撃をを非難声明を発表。",
-      "en": "UAE Ministry of Foreign Affairs condemns Iranian hostile attack targeting Qatari gas transport company's LNG tanker."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-08T16:07:02+00:00",
-    "updatedAt": "2026-12-08T16:07:02+00:00",
-    "source": {
-      "name": "UAE 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00V2d2MExTX1FJbENIdzNic0FVY3pQdWtOc1J2VkdfdWR6NExsZzA3ejBzeFA4OWFaN2ZHdDFucE9oX3RaMVVKOW10UF9XcFhBOGxkUzFpOXNISHdtQWJtYkNuRDNtQWI3bFJMYg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "UAE 外務省(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00V2d2MExTX1FJbENIdzNic0FVY3pQdWtOc1J2VkdfdWR6NExsZzA3ejBzeFA4OWFaN2ZHdDFucE9oX3RaMVVKOW10UF9XcFhBOGxkUzFpOXNISHdtQWJtYkNuRDNtQWI3bFJMYg?oc=5",
-        "publishedAt": "2026-12-08T16:07:02+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_attack_qatar_lng_tanker_2026-12-08",
-    "tags": [
-      "エネルギー",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-94947",
-    "headline": {
-      "ja": "イラン南部への米イスラエルミサイル攻撃",
-      "en": "US-Israeli missile attacks in southern Iran"
-    },
-    "summary": {
-      "ja": "イランのミナブ・ラメルド地域への米イスラエル軍によるミサイル攻撃で、現地の学校の生徒らが被害を受けたとイラン国営通信が報道。",
-      "en": "Iranian state media reports US-Israeli missile attacks on Minab and Lamerd in southern Iran, with schoolchildren among the casualties."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-08T14:21:30+00:00",
-    "updatedAt": "2026-12-08T14:21:30+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86344803/UNICEF-condemns-martyrdom-of-Iranian-schoolchildren-in-Minab"
-    },
-    "sources": [
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86344803/UNICEF-condemns-martyrdom-of-Iranian-schoolchildren-in-Minab",
-        "publishedAt": "2026-12-08T14:21:30+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_minab_lamerd_us_israel_missile_2026-12-08",
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-96175",
-    "headline": {
-      "ja": "ゼレンスキー大統領が米国のミサイル供給不足を指摘",
-      "en": "Zelensky points out US missile supply shortage since September"
-    },
-    "summary": {
-      "ja": "ウクライナのゼレンスキー大統領が、米国が9月以降、ウクライナへの防空ミサイル供給を行っていないと指摘した。",
-      "en": "Ukrainian President Zelensky pointed out that the US has not supplied air defense missiles to Ukraine since September."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-08T13:02:15+00:00",
-    "updatedAt": "2026-12-08T13:02:15+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Ud2pxdXpfOHRPcTZSbVU1MktZRkZGc0tNeEROZERSdWlMR0pkaVN2ZDRITjQ0OVpFeUJoc0JZUG1IVXF00gFKQVVfeXFMTk5oampjbV9yU25zYzg0elNnUmJBWG4ycHEzM0RYWVk1X3J0T0ZkUlZJSXJQaVROSTFQQUprZWd4WGl4V0tQdnBfRWc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Ud2pxdXpfOHRPcTZSbVU1MktZRkZGc0tNeEROZERSdWlMR0pkaVN2ZDRITjQ0OVpFeUJoc0JZUG1IVXF00gFKQVVfeXFMTk5oampjbV9yU25zYzg0elNnUmJBWG4ycHEzM0RYWVk1X3J0T0ZkUlZJSXJQaVROSTFQQUprZWd4WGl4V0tQdnBfRWc?oc=5",
-        "publishedAt": "2026-12-08T13:02:15+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_usa_missile_supply_complaint_2026-12-09",
-    "tags": [
-      "攻撃・ミサイル",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-95651",
-    "headline": {
-      "ja": "ウクライナの子どもたちが「過去最悪の冬」に直面、UNICEF警告",
-      "en": "Drone strikes force children underground as Ukraine enters 'deadliest winter'"
-    },
-    "summary": {
-      "ja": "国連児童基金(UNICEF)は、ロシアの全面侵攻以来最悪となる冬に直面するウクライナの子どもたちに対し、ドローン攻撃と電力インフラ破壊による大規模停電が影響していると警告した。",
-      "en": "UNICEF warned that Ukrainian children are facing their deadliest winter due to intensifying drone strikes and power outages."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-08T12:00:00+00:00",
-    "updatedAt": "2026-12-08T12:00:00+00:00",
-    "source": {
-      "name": "国連(UN News)",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
-    },
-    "sources": [
-      {
-        "name": "国連(UN News)",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-        "publishedAt": "2026-12-08T12:00:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "ukraine_humanitarian_crisis_winter_2026",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-94344",
-    "headline": {
-      "ja": "米国、ウクライナへの支援停止を検討",
-      "en": "US reportedly prepares to halt support for Ukraine"
-    },
-    "summary": {
-      "ja": "複数の米国メディアが、米政府がウクライナへの全面的な支援を停止し、欧州から数千人の軍隊を撤退させることを検討していると報じた。",
-      "en": "Multiple U.S. media outlets report that the U.S. government is considering halting all support to Ukraine and withdrawing thousands of troops from Europe."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-08T04:27:17+00:00",
-    "updatedAt": "2026-12-08T04:27:17+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByNnROR2hCMnJzckFLc19OakVYS211RjA4YmhLS1hMdTltcTFaN2F4RFhYaXJNTGFJSVoxY2lkTlExcklG0gFKQVVfeXFMUHdXODh4VjRYbHExdjgzUmFqVDFpNy03anJmTXBzNjlJXzlHdVo5VzQ3ZElYRGl2bkk1TGItUHVBVE5pVzdEV2hwN3c?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByNnROR2hCMnJzckFLc19OakVYS211RjA4YmhLS1hMdTltcTFaN2F4RFhYaXJNTGFJSVoxY2lkTlExcklG0gFKQVVfeXFMUHdXODh4VjRYbHExdjgzUmFqVDFpNy03anJmTXBzNjlJXzlHdVo5VzQ3ZElYRGl2bkk1TGItUHVBVE5pVzdEV2hwN3c?oc=5",
-        "publishedAt": "2026-12-08T04:27:17+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_ukraine_support_halt_2026-12"
   }
 ]
