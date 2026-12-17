@@ -1,5 +1,76 @@
 [
   {
+    "id": "auto-108960",
+    "headline": {
+      "ja": "ナイジェリア、送電網崩壊で全国的停電",
+      "en": "Nigeria hit by nationwide blackout after power grid collapse"
+    },
+    "summary": {
+      "ja": "ナイジェリアで送電網が崩壊し、全国規模の停電が発生した。同国の電力セクターが抱える構造的な課題が改めて浮き彫りになっている。",
+      "en": "Nigeria suffered a nationwide blackout after its power grid collapsed, highlighting long-standing structural problems in the country's electricity sector, the BBC reported."
+    },
+    "category": "disaster",
+    "country": "ナイジェリア",
+    "lat": 9.0579,
+    "lon": 7.4951,
+    "occurredAt": "2026-12-17T08:13:32+00:00",
+    "updatedAt": "2026-12-17T08:13:32+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-17T08:13:32+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "nigeria_nationwide_blackout_grid_collapse_2026-12-17",
+    "tags": [
+      "インフラ被害",
+      "事故"
+    ]
+  },
+  {
+    "id": "auto-108702",
+    "headline": {
+      "ja": "ホルムズ海峡でタンカー攻撃拡大との報道",
+      "en": "Reports: Iran expands tanker attacks in Strait of Hormuz"
+    },
+    "summary": {
+      "ja": "イランがホルムズ海峡やオマーン湾でタンカーへの攻撃を拡大させているとの報道があり、乗員不明の事例も伝えられている。フーシ派によるサウジ施設への攻撃も続いているという。",
+      "en": "Unconfirmed reports citing Hindustan Times and WSJ-based sources say Iran has expanded attacks on tankers in the Strait of Hormuz and Gulf of Oman, with some crew unaccounted for, while Houthi attacks on Saudi infrastructure reportedly continue."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-17T04:58:00+00:00",
+    "updatedAt": "2026-12-17T04:58:00+00:00",
+    "source": {
+      "name": "Grok War Sign調査(X経由・未確認)",
+      "url": "https://x.com/HormuzWatch/status/2133426617779421520"
+    },
+    "sources": [
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/HormuzWatch/status/2133426617779421520",
+        "publishedAt": "2026-12-17T04:58:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "iran_hormuz_tanker_attacks_expand_report_2026-12-17",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-108630",
     "headline": {
       "ja": "サウジ、フーシ派の弾道ミサイル2発を迎撃と発表",
@@ -114,6 +185,11 @@
         "publishedAt": "2026-12-16T19:07:04+00:00"
       },
       {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MT0xrRE9aeFpKWDNDZWVmZVROR3c0MXVKVjRRSDg2V3ZvQkp5UkdPV2hwdEFMcldyeVNFUmdSQ19nLUs10gFKQVVfeXFMUG1OZXVEb0dnWkl3R1VYOXZsWXNRQ1lSbW5jdS1ZVXFSaWRtN2ttdWRTRGpJalQ1X0FlRGNKZ2ItZkhyb214ZVJfa3c?oc=5",
+        "publishedAt": "2026-12-16T22:08:25+00:00"
+      },
+      {
         "name": "Grok War Sign調査(X経由・未確認)",
         "url": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
         "publishedAt": "2026-12-16T22:14:39+00:00"
@@ -124,7 +200,7 @@
         "publishedAt": "2026-12-17T01:00:52+00:00"
       }
     ],
-    "reportCount": 7,
+    "reportCount": 8,
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_golan_un_peacekeepers_killed_2026-12-16",
@@ -148,7 +224,7 @@
     "country": "サウジアラビア",
     "lat": 24.6877,
     "lon": 46.7219,
-    "occurredAt": "2026-12-16T22:58:58+00:00",
+    "occurredAt": "2026-12-16T20:18:07+00:00",
     "updatedAt": "2026-12-17T00:00:00+00:00",
     "source": {
       "name": "Al Jazeera All",
@@ -161,12 +237,17 @@
         "publishedAt": "2026-12-17T00:00:00+00:00"
       },
       {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFFvbWNHRjFUY0RPcHRPWkc5R2lzdEltWFFJUHp1V3MxQU1ZLUl5UE5pRmdDQkNGY19BZ21aZHprTllBUTNybUNvcUJ3amtEdFJDZ1RudV9NeDJpcXBBOG96NUVSdHg4Q3hoVmxQdFpsQ2toamlfdWJfQzVPVE1oSmxRYzNNS0owNzNoTVR2c0F5OTI3ZlM3Zk9LU1FyM3Q3cmhEYXJ1TnRORVBqcWZrMWFWdWM1NG5zQ1otUV9Gc0Vyd250RFA1Rngxc0V4OXdmRFE?oc=5",
+        "publishedAt": "2026-12-16T20:18:07+00:00"
+      },
+      {
         "name": "ロシア タス通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iUmJTdjlwMjBSelNMblJSLXdCdXlPc25CMGN1WmVQZ3pDSnlCdlpFNGVFalN5VGZRTjA2MlByOG0tT2ZY0gFKQVVfeXFMT2xDUDVHSjJUTWlMUG53SWJ2NlZweTRVMnFlMjlyZFJHMFpNMGZadzVvWW5ETVpJQVJOejdWRXhLM1VhZTc2VUtyY1E?oc=5",
         "publishedAt": "2026-12-16T22:58:58+00:00"
       }
     ],
-    "reportCount": 2,
+    "reportCount": 3,
     "reliability": "medium",
     "auto": true,
     "eventKey": "houthi_saudi_power_plant_attack_outage_2026-12-16",
@@ -212,14 +293,50 @@
     ]
   },
   {
-    "id": "auto-108483",
+    "id": "auto-108825",
     "headline": {
-      "ja": "米大使館、サウジ等で安全警告発出との投稿があったという情報",
-      "en": "Post says US embassy issued security warning for Saudi Arabia, Kuwait, Bahrain"
+      "ja": "露、ザポロジエ原発敷地内の訓練センターへの攻撃をIAEAに通報",
+      "en": "Zaporizhzhia nuclear plant reports attack on training center to IAEA"
     },
     "summary": {
-      "ja": "米大使館のアカウントで、フーシ派とイランによる米関連施設への攻撃激化を警告し、警戒強化を呼びかける投稿があったという情報があった。",
-      "en": "A post from a US embassy account reportedly warned of rising Houthi and Iranian threats to US-linked assets and urged increased caution."
+      "ja": "ザポロジエ原発は、ウクライナ軍による敷地内訓練センターへの攻撃があったとIAEAに通報したと、露側が発表した。",
+      "en": "The Russian-controlled operator of the Zaporizhzhia nuclear power plant told the IAEA that Ukrainian forces attacked a training center on the plant's premises, according to Russian state media."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 47.5161,
+    "lon": 35.3691,
+    "occurredAt": "2026-12-16T19:59:56+00:00",
+    "updatedAt": "2026-12-16T19:59:56+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQUxyTVFTUHlIV242aHJiTUh2dGxBeUFibUEyMExQekFwZVl6d2duX1ZfOUhaTjhxNmdXTjBybFZnNENWbFZaOG1KRTPSAVJBVV95cUxQTnExZVZ6dnZjV1RaNTFTYzh2czZ5R1E5QkpiRFkxTEhmT2NRZktGZWtiTmhlMGhjMERBR18yM205cUh4V2pBVURhT18tR2xxRGp3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQUxyTVFTUHlIV242aHJiTUh2dGxBeUFibUEyMExQekFwZVl6d2duX1ZfOUhaTjhxNmdXTjBybFZnNENWbFZaOG1KRTPSAVJBVV95cUxQTnExZVZ6dnZjV1RaNTFTYzh2czZ5R1E5QkpiRFkxTEhmT2NRZktGZWtiTmhlMGhjMERBR18yM205cUh4V2pBVURhT18tR2xxRGp3?oc=5",
+        "publishedAt": "2026-12-16T19:59:56+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "zaporizhzhia_npp_training_center_attack_iaea_notification_2026-12-16",
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-108701",
+    "headline": {
+      "ja": "米大使館、中東米国人に警戒呼びかけの投稿あり",
+      "en": "US Embassy account posts security alert for Americans in Middle East amid Iran, Houthi threat"
+    },
+    "summary": {
+      "ja": "在サウジ米大使館のアカウントで、イランとフーシ派による攻撃の脅威が高まっているとして、中東の米国人に警戒を呼びかけ、空域閉鎖や渡航中断の可能性を警告する投稿があったとされる。",
+      "en": "A post from the US Embassy in Saudi Arabia's account reportedly warned Americans in the Middle East of a heightened threat from Iran and Houthi attacks, citing possible airspace closures and travel disruptions."
     },
     "category": "conflict",
     "country": "サウジアラビア",
@@ -229,20 +346,25 @@
     "updatedAt": "2026-12-16T19:10:00+00:00",
     "source": {
       "name": "Grok War Sign調査(X経由・未確認)",
-      "url": "https://x.com/USAinKSA/status/2133278697608142945"
+      "url": "https://x.com/USAinKSA/status/2133283400953790671"
     },
     "sources": [
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/USAinKSA/status/2133283400953790671",
+        "publishedAt": "2026-12-16T19:10:00+00:00"
+      },
       {
         "name": "Grok War Sign調査(X経由・未確認)",
         "url": "https://x.com/USAinKSA/status/2133278697608142945",
         "publishedAt": "2026-12-16T19:10:00+00:00"
       }
     ],
-    "reportCount": 1,
+    "reportCount": 2,
     "reliability": "unconfirmed",
     "auto": true,
     "eventKey": "us_embassy_gulf_security_warning_houthi_iran_2026-12-16",
-    "pushScore": 7
+    "pushScore": 16
   },
   {
     "id": "auto-108082",
@@ -7269,124 +7391,5 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "yemen_taiz_blockade_2026-12"
-  },
-  {
-    "id": "auto-101572",
-    "headline": {
-      "ja": "米国、日本の防衛費増額計画を評価 さらなる努力要請",
-      "en": "US 'Encouraged' by Japan Defense Spending Plan, but Says More Work Ahead"
-    },
-    "summary": {
-      "ja": "米国は日本の防衛費増額計画を前向きに評価したが、2031年までにGDP比3.5%という目標には届かないとして、さらなる取り組みを求めた。",
-      "en": "The United States said it was encouraged by Japan's defense spending plan but noted the plan falls short of a key demand to raise core defense spending to 3.5% of GDP by 2031."
-    },
-    "category": "conflict",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-11T08:34:00+00:00",
-    "updatedAt": "2026-12-12T09:08:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/"
-    },
-    "sources": [
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
-        "publishedAt": "2026-12-12T09:08:00+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
-        "publishedAt": "2026-12-11T08:34:00+00:00"
-      },
-      {
-        "name": "UAE 国営WAM通信(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0oxWW9pRjZ1aERza2xCSzh4R0gtcm9RY2ZMN2tTQmxxLURGSHd5QkFMeGp0VnZ4WkFoNFlqTnE4VERqWFlCVW03SFVZclU1Q2QzUEk4Z1ZoaGZHY281WlFPRV9UOVpLNFoySVRiRm8xX0NTa3puZnE5UnlBWlNiVmZKWmZKMzFaTDRFb181SQ?oc=5",
-        "publishedAt": "2026-12-12T06:27:38+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "japan_defense_spending_five_year_plan_2026-12"
-  },
-  {
-    "id": "auto-101558",
-    "headline": {
-      "ja": "行方不明の小型機、海底で機体発見 海保",
-      "en": "Coast Guard Finds Wreckage of Missing Light Aircraft on Seabed"
-    },
-    "summary": {
-      "ja": "海上保安庁は、行方不明になっていた小型機の機体を海底で発見したと発表した。",
-      "en": "The Japan Coast Guard said it found the wreckage of the missing light aircraft on the seabed."
-    },
-    "category": "disaster",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-11T02:56:30+00:00",
-    "updatedAt": "2026-12-12T09:01:03+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(主要)",
-      "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(主要)",
-        "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
-        "publishedAt": "2026-12-12T09:01:03+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDB4bUE2UzRTdk5yQXl2TC1BSElnMTlNaGlFeDlFZG4tYnNpYU90bmJ5cWdHVWthOHVUT3VNbXlyWXpvYTAyQTRZLTdXNjhueE9yLXRlRHlIeldad2FWZDBHbjJmekxuRnFvdlVvTUdLakRzalozd0loM1dUZkhyVWV2NmctcG1IVXN6Ug?oc=5",
-        "publishedAt": "2026-12-11T02:56:30+00:00"
-      },
-      {
-        "name": "Yahoo!ニュース トピックス(主要)",
-        "url": "https://news.yahoo.co.jp/pickup/6605944?source=rss",
-        "publishedAt": "2026-12-12T03:29:01+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "japan_aircraft_missing_training_2026-12-11"
-  },
-  {
-    "id": "auto-101649",
-    "headline": {
-      "ja": "ロシア、ベルゴロド州攻撃で民間人3人死亡と発表",
-      "en": "Russia says Ukrainian attacks kill three civilians in Belgorod"
-    },
-    "summary": {
-      "ja": "ロシア政府は、ウクライナ軍による攻撃でベルゴロド州の民間人3人が死亡し18人が負傷したと発表した。",
-      "en": "The Russian government said Ukrainian attacks killed three civilians and injured 18 people in the Belgorod region."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 50.6034,
-    "lon": 36.5809,
-    "occurredAt": "2026-12-12T09:00:11+00:00",
-    "updatedAt": "2026-12-12T09:00:11+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TSTlZNXFVOGE5WUg2SW5IRW5sNUNvUEZlZ2haVTR1cURyd0pCTWhlZjVteWRZZkREcjBCYVNFY1hzUEw0TkhCMNIBTkFVX3lxTFBLQUdLTFZSWGVRYUhwclJmZ0puOEFhZzROaXhySHNFWWVBUHpKU20wOTVKWlE3cTBQWFNEQ2FGSWJkU05qZzVNSHdfNnFTUQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TSTlZNXFVOGE5WUg2SW5IRW5sNUNvUEZlZ2haVTR1cURyd0pCTWhlZjVteWRZZkREcjBCYVNFY1hzUEw0TkhCMNIBTkFVX3lxTFBLQUdLTFZSWGVRYUhwclJmZ0puOEFhZzROaXhySHNFWWVBUHpKU20wOTVKWlE3cTBQWFNEQ2FGSWJkU05qZzVNSHdfNnFTUQ?oc=5",
-        "publishedAt": "2026-12-12T09:00:11+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_belgorod_region_ukrainian_attack_2026-12-11",
-    "tags": [
-      "攻撃・その他"
-    ]
   }
 ]
