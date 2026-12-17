@@ -52,6 +52,30 @@
     "periodEnd": "2026-12-15T00:00:00Z"
   },
   {
+    "id": "2026-12-15-jp-000383",
+    "recordType": "individual",
+    "country": "JP",
+    "unitName": "EP-3",
+    "unitNumber": "9175号機",
+    "aircraftType": "reconnaissance",
+    "position": {
+      "area": "岩国航空基地",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "海上自衛隊第81航空隊所属の電子情報収集機EP-3(9175号機)が飛行後に右主翼付け根のリベット鋲頭部を紛失。機体部品の一部を紛失したことを発表。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39594/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-17T21:21:30.902713+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-15"
+  },
+  {
     "id": "2026-12-09-tw-000334",
     "recordType": "aggregate",
     "country": "TW",
