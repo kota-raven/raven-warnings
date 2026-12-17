@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T02:14:38.516Z",
+  "generatedAt": "2026-12-17T09:37:55.043Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 187,
+  "count": 188,
   "warnings": [
     {
       "id": "NAVAREA11-260553",
@@ -336,6 +336,18 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265009",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "漂流物等",
+      "number": "5009",
+      "title": "南太平洋、ポリネシア、遺棄船漂流",
+      "publishedAt": "2026-12-17T12:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5009   発表日時:2026年12月17日 12時\r\n\n\r\n★ 南太平洋、ポリネシア、\r\r\n遺棄船漂流、12月17日0100Z、16-56.66S 150-35.60W。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265009&LANG=JP"
     },
     {
       "id": "JAPANNW-265008",
@@ -2022,18 +2034,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264913&LANG=JP"
     },
     {
-      "id": "JAPANNW-264911",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "4911",
-      "title": "北太平洋東部、海底線作業",
-      "publishedAt": "2026-12-10T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-4911   発表日時:2026年12月10日 08時\r\n\n\r\n★ 北太平洋東部、\r\r\nC/S IT INTEGRITYによる海底線作業、12月16日まで、\r\r\n31-57.00N 117-21.35W 32-16.35N 117-08.70W\r\r\nを結ぶ線上付近。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264911&LANG=JP"
-    },
-    {
       "id": "JAPANNW-264910",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -3434,16 +3434,40 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
-      "id": "NAVTEX-262427",
+      "id": "NAVTEX-262430",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
       "category": "航路標識",
-      "number": "2427",
-      "title": "対馬棹埼灯台復旧",
-      "publishedAt": "2026-12-16T21:00:00+09:00",
+      "number": "2430",
+      "title": "東京湾、第２海堡灯台消灯",
+      "publishedAt": "2026-12-17T17:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-2427    発表日時:2026年12月16日 21時\r\n\n\r\n対馬棹埼灯台復旧。\r\r\n(2141削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262427&LANG=JP"
+      "rawText": "番号:26-2430    発表日時:2026年12月17日 17時\r\n\n\r\n東京湾、\r\r\n第2海堡灯台(35-18.7N 139-44.5E、\r\r\n灯台表第1巻、2016)消灯。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262430&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262429",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2429",
+      "title": "紀伊水道南、射撃",
+      "publishedAt": "2026-12-17T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2429    発表日時:2026年12月17日 13時\r\n\n\r\n紀伊水道南、\r\r\n射撃、12月22日(予備23日)1000-2400、\r\r\n33-29.6N 134-48.8Eを中心とする半径5海里\r\r\nの円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262429&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262428",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2428",
+      "title": "隠岐諸島西、射撃",
+      "publishedAt": "2026-12-17T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2428    発表日時:2026年12月17日 13時\r\n\n\r\n隠岐諸島西、\r\r\n射撃、12月22日(予備23日)0730-2400、\r\r\n36-10.2N 132-38.9Eを中心とする半径5海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262428&LANG=JP"
     },
     {
       "id": "NAVTEX-262426",
@@ -3456,18 +3480,6 @@
       "geometry": null,
       "rawText": "番号:26-2426    発表日時:2026年12月16日 17時\r\n\n\r\n秋田船川港、船川区、\r\r\n荒天のため対象船舶に対し錨泊自粛の勧告、解除発表までの間、\r\r\n詳細は秋田船川港長に問い合わせられたい。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262426&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262425",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2425",
-      "title": "佐多岬西、射撃終了",
-      "publishedAt": "2026-12-16T17:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2425    発表日時:2026年12月16日 17時\r\n\n\r\n佐多岬西、\r\r\n射撃終了。\r\r\n(2396削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262425&LANG=JP"
     },
     {
       "id": "NAVTEX-262424",
