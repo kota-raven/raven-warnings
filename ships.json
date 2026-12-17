@@ -50,6 +50,78 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2026-12-15-br-000367",
+    "recordType": "individual",
+    "country": "BR",
+    "shipName": "Oiapoque",
+    "shipNumber": "G350",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "デヴォンポート、イギリス",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ブラジル海軍がイギリス海軍から取得したドック型輸送揚陸艦オイアポケがデヴォンポート海軍基地で就役式典を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39590/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-15T00:00:00Z"
+  },
+  {
+    "id": "2026-12-15-in-000366",
+    "recordType": "individual",
+    "country": "IN",
+    "shipName": "DSC A21",
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "ムンバイ",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "インド海軍の国産潜水作業支援艇DSC A21がムンバイで就役式典を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39547/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-15T00:00:00Z"
+  },
+  {
+    "id": "2026-12-15-ru-000368",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Aldar Tsidenzapov",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "与那国島と西表島の間、東シナ海",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ロシア海軍フリゲート「アルダー・ツィデンジャポフ」が与那国島と西表島の間を北東進し東シナ海へ進出。掃海艇「ひらしま」が警戒監視",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39565/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-15T00:00:00Z"
+  },
+  {
     "id": "2026-12-14-gb-000365",
     "recordType": "individual",
     "country": "GB",
@@ -117,6 +189,30 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-15T21:21:08.638367+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-14T00:00:00Z"
+  },
+  {
+    "id": "2026-12-14-us-000376",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Zumwalt",
+    "shipNumber": "DDG-1000",
+    "shipType": "destroyer",
+    "position": {
+      "area": "中米沖、太平洋側",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "ズムウォルト級駆逐艦USS Zumwalt(DDG-1000)がパナマ運河を通過し太平洋に進出。3年間の艦の近代化改修を終了",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-14T00:00:00Z"
@@ -218,6 +314,110 @@
     "observedAt": "2026-12-13T20:36:00Z"
   },
   {
+    "id": "2026-12-13-ca-000373",
+    "recordType": "aggregate",
+    "country": "CA",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "スービック湾、ルソン沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国とフィリピン海軍がSama Sama海事訓練活動を完了。米国、フィリピン、日本、カナダ、イギリス、フランスの多国籍艦艇がスービック湾とルソン沖で活動に参加",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-11-30T00:00:00Z",
+    "periodEnd": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "2026-12-13-fr-000375",
+    "recordType": "aggregate",
+    "country": "FR",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "スービック湾、ルソン沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国とフィリピン海軍がSama Sama海事訓練活動を完了。米国、フィリピン、日本、カナダ、イギリス、フランスの多国籍艦艇がスービック湾とルソン沖で活動に参加",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-11-30T00:00:00Z",
+    "periodEnd": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "2026-12-13-gb-000374",
+    "recordType": "aggregate",
+    "country": "GB",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "スービック湾、ルソン沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国とフィリピン海軍がSama Sama海事訓練活動を完了。米国、フィリピン、日本、カナダ、イギリス、フランスの多国籍艦艇がスービック湾とルソン沖で活動に参加",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-11-30T00:00:00Z",
+    "periodEnd": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "2026-12-13-jp-000372",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "スービック湾、ルソン沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国とフィリピン海軍がSama Sama海事訓練活動を完了。米国、フィリピン、日本、カナダ、イギリス、フランスの多国籍艦艇がスービック湾とルソン沖で活動に参加",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-11-30T00:00:00Z",
+    "periodEnd": "2026-12-13T00:00:00Z"
+  },
+  {
     "id": "2026-12-13-jp-000352",
     "recordType": "individual",
     "country": "JP",
@@ -240,6 +440,58 @@
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "2026-12-13-ph-000371",
+    "recordType": "aggregate",
+    "country": "PH",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "スービック湾、ルソン沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国とフィリピン海軍がSama Sama海事訓練活動を完了。米国、フィリピン、日本、カナダ、イギリス、フランスの多国籍艦艇がスービック湾とルソン沖で活動に参加",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-11-30T00:00:00Z",
+    "periodEnd": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "2026-12-13-us-000370",
+    "recordType": "aggregate",
+    "country": "US",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "スービック湾、ルソン沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米国とフィリピン海軍がSama Sama海事訓練活動を完了。米国、フィリピン、日本、カナダ、イギリス、フランスの多国籍艦艇がスービック湾とルソン沖で活動に参加",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2026-11-30T00:00:00Z",
+    "periodEnd": "2026-12-13T00:00:00Z"
   },
   {
     "id": "2026-12-13-us-000354",
@@ -266,6 +518,30 @@
     "count": null,
     "periodStart": "2026-12-01T00:00:00Z",
     "periodEnd": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "2026-12-13-us-000369",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS John Finn",
+    "shipNumber": "DDG-113",
+    "shipType": "destroyer",
+    "position": {
+      "area": "横須賀",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米駆逐艦USS John Finn(DDG-113)が337日間の長期任務を終えて横須賀に帰港。作戦名エピック・フューリーに参加",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39559/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-16T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-13T00:00:00Z"
   },
   {
     "id": "2026-12-12-us-000353",
@@ -1449,8 +1725,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-04T05:09:56+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-02T00:00:00Z"
   },
   {
@@ -1644,7 +1920,7 @@
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比13.33倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": null
   },
   {
@@ -2476,7 +2752,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比13.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-19T00:00:00Z"
   },
   {
@@ -2548,7 +2824,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比13.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T10:34:00+09:00"
   },
   {
@@ -5296,7 +5572,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-25T21:21:24.772650+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比13.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-22T00:00:00Z"
   },
   {
@@ -5778,7 +6054,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-20T21:21:33.338248+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比13.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-19T00:00:00Z"
   },
   {
