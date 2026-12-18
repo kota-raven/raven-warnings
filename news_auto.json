@@ -1,38 +1,244 @@
 [
   {
-    "id": "auto-112019",
+    "id": "auto-112399",
     "headline": {
-      "ja": "露系Telegram、ウクライナ軍のルガンスク攻撃主張",
-      "en": "Pro-Russian Telegram channel claims Ukrainian drone strikes on Luhansk"
+      "ja": "ウクライナがクリミア大橋を再び攻撃、露は迎撃主張",
+      "en": "Ukraine strikes Kerch Bridge again; Russia claims to intercept 341 drones"
     },
     "summary": {
-      "ja": "親ロシア系Telegramアカウント「rybar」で、ウクライナ軍のドローンがラッシュアワーのルガンスクの民間施設を攻撃したという投稿があった。前日にもドローン攻撃があったとしている。",
-      "en": "A pro-Russian Telegram channel posted that Ukrainian drones struck civilian facilities in Luhansk during rush hour, also referencing drone strikes the previous day."
+      "ja": "ウクライナ軍がロシアとクリミアを結ぶケルチ橋を攻撃した。ロシア側は一夜で341機のウクライナ製ドローンを迎撃したと発表した。",
+      "en": "Ukraine struck the Kerch Bridge connecting Russia and Crimea again, while Russia said its air defenses intercepted 341 Ukrainian drones overnight."
     },
     "category": "conflict",
     "country": "ウクライナ",
-    "lat": 48.5681,
-    "lon": 39.3055,
-    "occurredAt": "2026-12-18T08:47:13+00:00",
-    "updatedAt": "2026-12-18T08:47:13+00:00",
+    "lat": 45.3567,
+    "lon": 36.4754,
+    "occurredAt": "2026-12-18T06:47:26+00:00",
+    "updatedAt": "2026-12-18T10:34:43+00:00",
     "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85426"
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
     },
     "sources": [
       {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+        "publishedAt": "2026-12-18T10:34:43+00:00"
+      },
+      {
         "name": "Telegram @rybar(親ロシア・東側)",
-        "url": "https://t.me/rybar/85426",
-        "publishedAt": "2026-12-18T08:47:13+00:00"
+        "url": "https://t.me/rybar/85424",
+        "publishedAt": "2026-12-18T06:47:26+00:00"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T08:07:32+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43cTRsZzZONUtmSjJpZlVlS2dZMmVRWmdPYUdfQVJjcFRfQWNJVlhtZ1dVdXZjSkNLTFNCRk1DeFZaNGdNN2RqUm82Y2fSAVJBVV95cUxPSGJxUWxEaFlXR3VPcDdKQXdIUS10N2lPZUdPZEdpTDJGcDFVbzZtQzZMRlI5aWlKV2NRazBRTHJ5eE5PcGI5QkR4bkNWUjZxbUV3?oc=5",
+        "publishedAt": "2026-12-18T08:53:53+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Kay10bG91QjhNeWNMd3VxUWp5MlU1Wjh4eExFUV95ODhtcVlGLXVvcUVPcWdKQl9lbXJWbkVaSHdkMl9mdURWeUZjQU9vbDdjZDNhRTNR?oc=5",
+        "publishedAt": "2026-12-18T09:27:22+00:00"
+      }
+    ],
+    "reportCount": 5,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "ukraine_crimea_bridge_strike_2026-12-18",
+    "severity": 4,
+    "tags": [
+      "インフラ被害",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-112436",
+    "headline": {
+      "ja": "イスラエル軍、レバノン南部3地域を空爆 停戦違反と報道",
+      "en": "Israel launches airstrikes on three areas in southern Lebanon amid ceasefire violations"
+    },
+    "summary": {
+      "ja": "イスラエル軍がレバノン南部の3地域を空爆したと報じられた。現地では停戦違反の継続と受け止められている。",
+      "en": "Israeli forces carried out airstrikes on three areas in southern Lebanon, reported as the latest in a series of ceasefire violations."
+    },
+    "category": "conflict",
+    "country": "レバノン",
+    "lat": 33.8933,
+    "lon": 35.5016,
+    "occurredAt": "2026-12-18T09:57:32+00:00",
+    "updatedAt": "2026-12-18T09:57:32+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN05RMVlXM0FPRm9fYWZYdlBZTFdyT1YxcUlyVEZoYTc0Y00xMVR2SmkzRHlqSlVpWFdpNnhncGVrY3lBS3l1eEdFa01HSW5PRDhOd1o4MGR4dnVNaWZyWlVKdlIyUHlkMUZfVHZtVWpZT1dQUmM0bGk1VTlyZFdVR2RleER5NUxfUmdEQkJ0MFpzb0luUWpTbmlZZjgwYlVyTzB3R3RKbFd3UnFOY2hNT3RPaUVQM0k5VEg3QVNLVnpwNGZoR2ZN?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN05RMVlXM0FPRm9fYWZYdlBZTFdyT1YxcUlyVEZoYTc0Y00xMVR2SmkzRHlqSlVpWFdpNnhncGVrY3lBS3l1eEdFa01HSW5PRDhOd1o4MGR4dnVNaWZyWlVKdlIyUHlkMUZfVHZtVWpZT1dQUmM0bGk1VTlyZFdVR2RleER5NUxfUmdEQkJ0MFpzb0luUWpTbmlZZjgwYlVyTzB3R3RKbFd3UnFOY2hNT3RPaUVQM0k5VEg3QVNLVnpwNGZoR2ZN?oc=5",
+        "publishedAt": "2026-12-18T09:57:32+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_lebanon_airstrikes_ceasefire_violation_2026-12-18",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-112375",
+    "headline": {
+      "ja": "X投稿、露大統領がNATO国境で演習560件超と発表",
+      "en": "X post: Putin orders NATO-border military buildup, 560+ drills planned for 2027"
+    },
+    "summary": {
+      "ja": "X投稿で、露大統領がNATO国境付近の軍事インフラ整備を命じ、2027年に560件超の演習実施へと発表したとされる。露白合同演習も含むという。",
+      "en": "A social media post claims Russian President Putin ordered military infrastructure preparations near NATO borders and announced over 560 exercises for 2027, including a joint drill with Belarus."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-18T09:47:00+00:00",
+    "updatedAt": "2026-12-18T09:47:00+00:00",
+    "source": {
+      "name": "Grok War Sign調査(X経由・未確認)",
+      "url": "https://x.com/Maks_NAFO_FELLA/status/2133861706329710850"
+    },
+    "sources": [
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/Maks_NAFO_FELLA/status/2133861706329710850",
+        "publishedAt": "2026-12-18T09:47:00+00:00"
       }
     ],
     "reportCount": 1,
     "reliability": "unconfirmed",
     "auto": true,
-    "eventKey": "ukraine_luhansk_drone_strikes_civilian_2026-12-18",
+    "eventKey": "russia_nato_border_military_infrastructure_2027_claim_2026-12-18",
+    "pushScore": 7
+  },
+  {
+    "id": "auto-112345",
+    "headline": {
+      "ja": "インド炭鉱爆発、死者42人に 安全対策の不備露呈",
+      "en": "India mine blast death toll rises to 42, exposing safety lapses"
+    },
+    "summary": {
+      "ja": "インド東部の炭鉱で起きた爆発から6日が経過し、死者数は42人に増加した。安全管理の不備が指摘されている。",
+      "en": "Six days after a coal mine explosion in eastern India, the death toll has climbed to 42, raising concerns over safety failures."
+    },
+    "category": "disaster",
+    "country": "インド",
+    "lat": 28.6214,
+    "lon": 77.2148,
+    "occurredAt": "2026-12-12T12:00:00+00:00",
+    "updatedAt": "2026-12-18T09:45:03+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+        "publishedAt": "2026-12-18T09:45:03+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "india_eastern_coal_mine_explosion_2026-12-12",
+    "severity": 4
+  },
+  {
+    "id": "auto-112574",
+    "headline": {
+      "ja": "露系ザポロジエ州当局、原発攻撃支援停止を西側に要求",
+      "en": "Russian-installed Zaporizhzhia authorities call on West to stop supporting attacks on nuclear plant"
+    },
+    "summary": {
+      "ja": "ロシアが実効支配するウクライナ・ザポロジエ州の当局が、原発への攻撃を支援しないよう西側諸国に求めたと発表した。",
+      "en": "Authorities in the Russian-occupied Zaporizhzhia region said they called on Western countries to stop supporting attacks on the nuclear power plant."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 47.5161,
+    "lon": 35.3691,
+    "occurredAt": "2026-12-18T09:43:49+00:00",
+    "updatedAt": "2026-12-18T09:43:49+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56bmRqNmJOcUlsMkRKaHBjT3N5TEEwM044RVZ4ZnFaODFtcEswelF6TjNhZDZ0NjZVbDRwNHZhcHc2RGtPSGtJ0gFMQVVfeXFMUGhOUnZsSFl3TXFSNVotSHlyV25haWtrWUEwSmNDTTVoQ21vQ1JYUnoxbVdXQURzanJ0NWVKc3lOWGFiNk1VVUg5QjY1Rg?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56bmRqNmJOcUlsMkRKaHBjT3N5TEEwM044RVZ4ZnFaODFtcEswelF6TjNhZDZ0NjZVbDRwNHZhcHc2RGtPSGtJ0gFMQVVfeXFMUGhOUnZsSFl3TXFSNVotSHlyV25haWtrWUEwSmNDTTVoQ21vQ1JYUnoxbVdXQURzanJ0NWVKc3lOWGFiNk1VVUg5QjY1Rg?oc=5",
+        "publishedAt": "2026-12-18T09:43:49+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "zaporizhzhia_npp_attack_support_appeal_2026-12-18",
     "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-111848",
+    "headline": {
+      "ja": "ボンダイ襲撃事件、対テロ資源増強でも防げなかったと反ユダヤ主義調査委が結論",
+      "en": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says"
+    },
+    "summary": {
+      "ja": "豪州の反ユダヤ主義に関する王立委員会は、昨年12月にユダヤ教の祭りで15人が殺害されたボンダイ襲撃事件について、対テロ対策の資源を増やしても防げなかったとの結論を示した。",
+      "en": "Australia's royal commission into antisemitism found that additional counter-terrorism resources could not have prevented the Bondi attack, in which two gunmen killed 15 people at a Jewish festival last December."
+    },
+    "category": "conflict",
+    "country": "オーストラリア",
+    "lat": -33.8943,
+    "lon": 151.2644,
+    "occurredAt": "2026-12-18T02:33:30+00:00",
+    "updatedAt": "2026-12-18T09:31:08+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T05:18:13+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iTnpwbE9TSE5oLXczUnRCcl96NnlNdGFuanZ6QVBOUHk0NGtaZkdUZGZmU3RXak9TaWhvcnpUNVo4THAxWnN1UGpfblp6T0dyRVZTTWF4Q3dxbFg4NUt0b1EtajBxcXlIMk1mTTI4LWlYUzlodWFiVy1fc3o?oc=5",
+        "publishedAt": "2026-12-18T02:33:30+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUnRQbEM3RHc1Y2tlYUVCNUtFYlVNc1pxdkZzdFlNWUFlUVZrTWs5ejNMZ2dMeXltSGNRZ0dfMTJnUkZjWGsxczN6U2ZKNXBkS3JMVFVXcm9lcXFUMjNQZkJvUk5wMFJ1by04bC13cy1oM1BwcTlrQi0wTzRQS0phclFyYWVEZzIzdVRwMVl0TUVWZ1FLcTdrakJ3RnpaUHVKVGhCd0NiUklmZjlWWklwRHA4dm9CU3g1a0tveVlVcWJjR3VTYXNRQQ?oc=5",
+        "publishedAt": "2026-12-18T09:31:08+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "australia_bondi_attack_antisemitism_inquiry_findings_2026-12-18",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
     ]
   },
   {
@@ -50,7 +256,7 @@
     "lat": 23.133,
     "lon": -82.383,
     "occurredAt": "2026-12-16T03:52:59+00:00",
-    "updatedAt": "2026-12-18T08:46:19+00:00",
+    "updatedAt": "2026-12-18T09:19:17+00:00",
     "source": {
       "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMndJeHRiZDFBQ3NtVFdYakE3eUg2aWZwS2llODlWLWdxb2g3a3pGVUdsVUwzQ1FTVktlMjVsbkVwVXE5NVBRd1RkLW0yYml2aS0zT240V2hIUlVmY1dIalJuZFNOdlVMUW5USU1RTUNwTUtDZm0tRTd4MndxVGVtUXhUbEFiTjZoeUE0N1FRdWkyY2lrcGpqODZqb0xLRnV4Vlo1amFZMkJJbnI2YzFnUVlQXzZ6NW5pZEM0TU9odTJRWktLc2VOcFd4eTVpNUZuNVViWTc0bl9DY0E?oc=5"
@@ -107,7 +313,7 @@
         "publishedAt": "2026-12-16T19:46:20+00:00"
       }
     ],
-    "reportCount": 54,
+    "reportCount": 58,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_cuba_invasion_threat_guantanamo_buildup_2026-12-17",
@@ -115,11 +321,89 @@
     "tags": [
       "キューバクライシス2026",
       "最後通牒",
-      "攻撃・その他",
       "制裁",
-      "エネルギー"
+      "エネルギー",
+      "軍事支援"
     ],
     "pushScore": 7
+  },
+  {
+    "id": "auto-112019",
+    "headline": {
+      "ja": "露系Telegram、ウクライナ軍のルガンスク攻撃主張",
+      "en": "Pro-Russian Telegram channel claims Ukrainian drone strikes on Luhansk"
+    },
+    "summary": {
+      "ja": "親ロシア系Telegramアカウント「rybar」で、ウクライナ軍のドローンがラッシュアワーのルガンスクの民間施設を攻撃したという投稿があった。前日にもドローン攻撃があったとしている。",
+      "en": "A pro-Russian Telegram channel posted that Ukrainian drones struck civilian facilities in Luhansk during rush hour, also referencing drone strikes the previous day."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 48.5681,
+    "lon": 39.3055,
+    "occurredAt": "2026-12-18T08:47:13+00:00",
+    "updatedAt": "2026-12-18T08:47:13+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85426"
+    },
+    "sources": [
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85426",
+        "publishedAt": "2026-12-18T08:47:13+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_luhansk_drone_strikes_civilian_2026-12-18",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-110172",
+    "headline": {
+      "ja": "カタール、ガザ燃料危機緩和へ助成金",
+      "en": "Qatar grant aims to ease Gaza's fuel crisis"
+    },
+    "summary": {
+      "ja": "カタールは、深刻なエネルギー不足で医療にも影響が出ているガザの燃料危機を緩和するため、270万リットル分の燃料資金を拠出する。",
+      "en": "Qatar will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages that are affecting medical care."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-16T23:34:58+00:00",
+    "updatedAt": "2026-12-18T08:20:02+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+        "publishedAt": "2026-12-17T18:17:15+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM09NbUk5N2RGanJIZHpKb01USG1sOFB1ZVMwNklfQlB2ZzI5dGRuc2hmcUpSRGM1eHdCSXh1d3pucVctRjRJWkF4b2R0WnVkYlJlaUJzd3VZODZ6Z09KX0VrWDNfNi00TEtvQ1QzaS1sR0cxTV93YTA4M0V4YktfdTY0QmpqWllfdXdEQlJiOHFfcGhJTVUtT1NWX3VJTXhfZVRXN3kyb2hfUUlRZmxmai1pT3V5djhfT29yelRSYVA1dw?oc=5",
+        "publishedAt": "2026-12-16T23:34:58+00:00"
+      },
+      {
+        "name": "パレスチナ WAFA通信(公式)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoZmsxTFllWE9LeFI1U3B3NEVhOEcwM1lqMm9PY1lDalJwdU5KQU1oLVdqWTNOTkU1ZDEyMXp3LVFtc3NNNXU5RjNkMGJSXzlUdHNsdk9mWQ?oc=5",
+        "publishedAt": "2026-12-18T08:20:02+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "gaza_fuel_shortage_health_facilities_power_loss_2026-12-16"
   },
   {
     "id": "auto-112010",
@@ -168,46 +452,42 @@
     ]
   },
   {
-    "id": "auto-112008",
+    "id": "auto-112133",
     "headline": {
-      "ja": "ウクライナがクリミア大橋攻撃、露系当局者が通行停止発表",
-      "en": "Ukraine strikes bridge to Crimea, Russian-installed official says"
+      "ja": "ペルー地滑り、死者19人に 不明者15人",
+      "en": "Peru landslide death toll climbs to 19, 15 missing"
     },
     "summary": {
-      "ja": "BBCによると、ウクライナがロシアとクリミアを結ぶ橋を攻撃し、露が任命したクリミア首長は橋の通行を停止したと述べた。被害の程度は不明で、救急隊が現場に対応している。",
-      "en": "According to the BBC, Ukraine struck a bridge linking Russia and Crimea; the Moscow-installed head of Crimea said traffic was suspended. The extent of damage is unclear and emergency services are responding."
+      "ja": "ペルーの地滑りによる死者数が19人に増加し、15人が行方不明となっていると報じられた。",
+      "en": "The death toll from a landslide in Peru has risen to 19, with 15 people reported missing."
     },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 45.3567,
-    "lon": 36.4754,
-    "occurredAt": "2026-12-18T06:47:26+00:00",
-    "updatedAt": "2026-12-18T08:07:32+00:00",
+    "category": "disaster",
+    "country": "ペルー",
+    "lat": -12.0432,
+    "lon": -77.0282,
+    "occurredAt": "2026-12-17T15:21:45+00:00",
+    "updatedAt": "2026-12-18T08:03:27+00:00",
     "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZYXJPQ0pqUWpxVW5kMXNlV3RGMUl3UUtzTThhQm9ReElObDBBeDhIR0lnck5aLXlvYVJTYUxXVC1JenBMakNHMm5Zc03SAVJBVV95cUxNNDFLWGZBZGZ6RklaTkJHUEE4YjJMVjNsV0JtR01JNDRkNDFmMmU4bXBPRmVNMldIbVlEM0J3aUtwZXlkR2NEOUN3Q215dTJnVWVR?oc=5"
     },
     "sources": [
       {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T08:07:32+00:00"
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZYXJPQ0pqUWpxVW5kMXNlV3RGMUl3UUtzTThhQm9ReElObDBBeDhIR0lnck5aLXlvYVJTYUxXVC1JenBMakNHMm5Zc03SAVJBVV95cUxNNDFLWGZBZGZ6RklaTkJHUEE4YjJMVjNsV0JtR01JNDRkNDFmMmU4bXBPRmVNMldIbVlEM0J3aUtwZXlkR2NEOUN3Q215dTJnVWVR?oc=5",
+        "publishedAt": "2026-12-18T08:03:27+00:00"
       },
       {
-        "name": "Telegram @rybar(親ロシア・東側)",
-        "url": "https://t.me/rybar/85424",
-        "publishedAt": "2026-12-18T06:47:26+00:00"
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iVHotR1pNUmprcjRDZFFJdUdBeGNGSE5BWDNKWGFQNjVIWGJ5cU5VYk1rZmE5WFhLRTJzSENTRXc2dGFjeVN4eXlIblpsdlFLSTU4M3U0NWVNMElFYTV0ZVgwaWZTWW1vNGFsTFgzUzhnMHJISGRzQm5JZzI?oc=5",
+        "publishedAt": "2026-12-17T15:21:45+00:00"
       }
     ],
     "reportCount": 2,
     "reliability": "medium",
     "auto": true,
-    "eventKey": "ukraine_crimea_bridge_strike_2026-12-18",
-    "severity": 4,
-    "tags": [
-      "インフラ被害",
-      "攻撃・その他"
-    ]
+    "eventKey": "peru_landslide_death_toll_2026-12-17",
+    "severity": 4
   },
   {
     "id": "auto-112012",
@@ -985,42 +1265,6 @@
     "eventKey": "china_proposed_anti_japan_alliance_declaration_rejected_2026-12-18"
   },
   {
-    "id": "auto-111848",
-    "headline": {
-      "ja": "ボンダイ襲撃事件、対テロ資源増強でも防げなかったと反ユダヤ主義調査委が結論",
-      "en": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says"
-    },
-    "summary": {
-      "ja": "豪州の反ユダヤ主義に関する王立委員会は、昨年12月にユダヤ教の祭りで15人が殺害されたボンダイ襲撃事件について、対テロ対策の資源を増やしても防げなかったとの結論を示した。",
-      "en": "Australia's royal commission into antisemitism found that additional counter-terrorism resources could not have prevented the Bondi attack, in which two gunmen killed 15 people at a Jewish festival last December."
-    },
-    "category": "conflict",
-    "country": "オーストラリア",
-    "lat": -33.8943,
-    "lon": 151.2644,
-    "occurredAt": "2026-12-18T05:18:13+00:00",
-    "updatedAt": "2026-12-18T05:18:13+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-    },
-    "sources": [
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T05:18:13+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "australia_bondi_attack_antisemitism_inquiry_findings_2026-12-18",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
     "id": "auto-111943",
     "headline": {
       "ja": "本田航空、ゴンドラ落下で3人死亡の事故を謝罪",
@@ -1178,6 +1422,42 @@
     "eventKey": "yemen_alhudaydah_power_station_saudi_strike_2026-12-18",
     "tags": [
       "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-112482",
+    "headline": {
+      "ja": "米軍、カリブ海で麻薬船と疑われる船を攻撃 3人死亡",
+      "en": "US military strike against alleged drug vessel in Caribbean kills 3"
+    },
+    "summary": {
+      "ja": "米軍がカリブ海で麻薬密輸の疑いがある船を攻撃し、3人が死亡した。この種の攻撃は3週間で4回目とされる。",
+      "en": "The US military carried out a strike against an alleged drug-smuggling vessel in the Caribbean, killing three people, reportedly the fourth such strike in three weeks."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-18T03:51:13+00:00",
+    "updatedAt": "2026-12-18T03:51:13+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybHUtVkZKNDVJWWk4NVc1eGUtUnhfRTlLNU9meU13UkJDT2t0dDdYbWNLemY1U1hQZHdzVm1LbDhkSEpGVzBIZGhJMVhzSmJqU19IS3M5SEQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybHUtVkZKNDVJWWk4NVc1eGUtUnhfRTlLNU9meU13UkJDT2t0dDdYbWNLemY1U1hQZHdzVm1LbDhkSEpGVzBIZGhJMVhzSmJqU19IS3M5SEQ?oc=5",
+        "publishedAt": "2026-12-18T03:51:13+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_military_strike_drug_boat_caribbean_3killed_2026-12-18",
+    "severity": 4,
+    "tags": [
       "攻撃・その他"
     ]
   },
@@ -1568,43 +1848,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "israel_uae_negev_forum_revival_agreement_2026-12-17"
-  },
-  {
-    "id": "auto-110172",
-    "headline": {
-      "ja": "カタール、ガザ燃料危機緩和へ助成金",
-      "en": "Qatar grant aims to ease Gaza's fuel crisis"
-    },
-    "summary": {
-      "ja": "カタールは、深刻なエネルギー不足で医療にも影響が出ているガザの燃料危機を緩和するため、270万リットル分の燃料資金を拠出する。",
-      "en": "Qatar will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages that are affecting medical care."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.7834,
-    "lon": 35.2339,
-    "occurredAt": "2026-12-16T23:34:58+00:00",
-    "updatedAt": "2026-12-17T18:17:15+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-        "publishedAt": "2026-12-17T18:17:15+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM09NbUk5N2RGanJIZHpKb01USG1sOFB1ZVMwNklfQlB2ZzI5dGRuc2hmcUpSRGM1eHdCSXh1d3pucVctRjRJWkF4b2R0WnVkYlJlaUJzd3VZODZ6Z09KX0VrWDNfNi00TEtvQ1QzaS1sR0cxTV93YTA4M0V4YktfdTY0QmpqWllfdXdEQlJiOHFfcGhJTVUtT1NWX3VJTXhfZVRXN3kyb2hfUUlRZmxmai1pT3V5djhfT29yelRSYVA1dw?oc=5",
-        "publishedAt": "2026-12-16T23:34:58+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "gaza_fuel_shortage_health_facilities_power_loss_2026-12-16"
   },
   {
     "id": "auto-111939",
@@ -2301,6 +2544,42 @@
     "tags": [
       "インフラ被害",
       "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-112376",
+    "headline": {
+      "ja": "X投稿、ルカシェンコ氏がOreshnik発射を警告と主張",
+      "en": "X post: Lukashenko warns he would launch Oreshnik missile if NATO attacks"
+    },
+    "summary": {
+      "ja": "X投稿で、ベラルーシのルカシェンコ大統領が、NATOの攻撃時にOreshnikミサイルを自ら発射すると警告し、70万人動員能力を主張したという。",
+      "en": "A social media post claims Belarusian President Lukashenko warned he would personally launch an Oreshnik missile if NATO attacked Russia or Belarus, and claimed mobilization capacity of 700,000 troops."
+    },
+    "category": "conflict",
+    "country": "ベラルーシ",
+    "lat": 53.9002,
+    "lon": 27.5665,
+    "occurredAt": "2026-12-17T16:10:00+00:00",
+    "updatedAt": "2026-12-17T16:10:00+00:00",
+    "source": {
+      "name": "Grok War Sign調査(X経由・未確認)",
+      "url": "https://x.com/Globalsurv/status/2133595614466252878"
+    },
+    "sources": [
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/Globalsurv/status/2133595614466252878",
+        "publishedAt": "2026-12-17T16:10:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "belarus_lukashenko_oreshnik_missile_threat_mobilization_claim_2026-12-17",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -7091,245 +7370,5 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "lavrov_mar_a_lago_reception_us_officials_2026-12-15"
-  },
-  {
-    "id": "auto-105205",
-    "headline": {
-      "ja": "高市首相、EUの措置が同盟国の貿易に与える影響に懸念",
-      "en": "PM Takaichi raises concerns over EU measures' potential effect on allied trade"
-    },
-    "summary": {
-      "ja": "高市早苗首相は、EUが中国からの安価な製品に対抗するために検討している措置が、日本などの輸出にも影響し得るとして懸念を示した。",
-      "en": "Prime Minister Takaichi expressed concern that EU measures aimed at helping European manufacturers compete against cheap Chinese products could also affect Japanese exports."
-    },
-    "category": "economy",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-15T03:40:00+00:00",
-    "updatedAt": "2026-12-15T03:40:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/"
-    },
-    "sources": [
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/",
-        "publishedAt": "2026-12-15T03:40:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "japan_takaichi_eu_industrial_policy_concern_2026-12-15",
-    "tags": [
-      "貿易・関税"
-    ]
-  },
-  {
-    "id": "auto-104381",
-    "headline": {
-      "ja": "有志連合、フーシ派のリヤド向け弾道ミサイルを迎撃と発表",
-      "en": "Coalition says it intercepted Houthi ballistic missile aimed at Riyadh"
-    },
-    "summary": {
-      "ja": "サウジ主導の有志連合は、フーシ派がリヤドに向けて発射した弾道ミサイルを防空システムで迎撃・破壊したと発表した。",
-      "en": "The Saudi-led coalition said its air defenses intercepted and destroyed a ballistic missile fired by Houthi forces toward Riyadh."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-14T12:00:00+00:00",
-    "updatedAt": "2026-12-15T01:54:55+00:00",
-    "source": {
-      "name": "サウジアラビア 国営SPA通信(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoUzBDdmNGaEJXVm9zVU1JN3pFVFA4cXphYkFidlFDaEQwMDNNb3FQQ1pOTTRQYXpoaHN4ZzZ3U0ZIaXN0YWVoR01n?oc=5"
-    },
-    "sources": [
-      {
-        "name": "サウジアラビア 国営SPA通信(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoUzBDdmNGaEJXVm9zVU1JN3pFVFA4cXphYkFidlFDaEQwMDNNb3FQQ1pOTTRQYXpoaHN4ZzZ3U0ZIaXN0YWVoR01n?oc=5",
-        "publishedAt": "2026-12-15T01:54:55+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cU02aTNmU2U5SjVPNjdLS2RmSVBLdVVISkhXSWhJOHFVcFR1MXEwbHBxTWtqRzdIMXhOeG9xeERXLVBMdDh2clA0M1VxbnpQYm1tV2U3Q3NiMUlKelNSS1h0NWlKWlZaNDlyWmNEZU1FbXpqNWN5STVsRl8?oc=5",
-        "publishedAt": "2026-12-14T14:45:16+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_riyadh_houthi_missile_intercept_2026-12-14",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-105177",
-    "headline": {
-      "ja": "トランプ氏、高市首相に予定外の執務室案内 『特別な関係』強調",
-      "en": "Trump gives PM Takaichi unplanned Oval Office tour, emphasizing 'special relationship'"
-    },
-    "summary": {
-      "ja": "トランプ米大統領が高市早苗首相に予定になかった大統領執務室の案内をしたことが分かった。同行筋は両国の『特別な関係』を強調したとしている。",
-      "en": "It emerged that President Trump gave Japanese Prime Minister Takaichi an unplanned tour of the Oval Office, with sources accompanying her emphasizing the 'special relationship' between the two countries."
-    },
-    "category": "conflict",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-15T01:47:00+00:00",
-    "updatedAt": "2026-12-15T01:47:00+00:00",
-    "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026121500388&g=pol&m=rss"
-    },
-    "sources": [
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026121500388&g=pol&m=rss",
-        "publishedAt": "2026-12-15T01:47:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "trump_takaichi_oval_office_tour_2026-12-15"
-  },
-  {
-    "id": "auto-104867",
-    "headline": {
-      "ja": "ウクライナ軍、ドネツク人民共和国の集落を24時間に6回攻撃と発表 民間人1人負傷",
-      "en": "Ukrainian forces attack DPR settlements six times in 24 hours, wounding one civilian, Russia says"
-    },
-    "summary": {
-      "ja": "ロシア国営メディアは、ウクライナ軍が24時間でドネツク人民共和国(DPR)の複数の集落を6回攻撃し、民間人1人が負傷したと発表したと報じた。",
-      "en": "Russian state media reported a claim that Ukrainian forces attacked settlements in the Russian-controlled Donetsk region six times in 24 hours, wounding one civilian."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-15T01:25:40+00:00",
-    "updatedAt": "2026-12-15T01:25:40+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QeWxzcnVLVFY4aVdJS1lKeDJOZ3o5dV9PaDN6LWgzelQ0RjRiMmpGcmI0MF9PMUFIck5yano5bXNfQUs1NXlwZNIBTkFVX3lxTFBKNDVIN0lCX3B2R0VDTEZDa2F2YXdUZllpYjlqNk9vTTFBS2FzZ0tqalByVTA4d2cyN2ZuU1BLVzluSEdQVlZjb3NVN3A3dw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QeWxzcnVLVFY4aVdJS1lKeDJOZ3o5dV9PaDN6LWgzelQ0RjRiMmpGcmI0MF9PMUFIck5yano5bXNfQUs1NXlwZNIBTkFVX3lxTFBKNDVIN0lCX3B2R0VDTEZDa2F2YXdUZllpYjlqNk9vTTFBS2FzZ0tqalByVTA4d2cyN2ZuU1BLVzluSEdQVlZjb3NVN3A3dw?oc=5",
-        "publishedAt": "2026-12-15T01:25:40+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "ukraine_dpr_settlements_attack_six_times_2026-12-15",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-105154",
-    "headline": {
-      "ja": "高市首相、G20で習近平主席と握手",
-      "en": "PM Takaichi shakes hands with China's Xi at G20"
-    },
-    "summary": {
-      "ja": "G20サミットの場で、高市早苗首相と中国の習近平国家主席が握手を交わした。",
-      "en": "Japanese Prime Minister Takaichi and Chinese President Xi Jinping shook hands at the G20 summit."
-    },
-    "category": "conflict",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-15T00:00:48+00:00",
-    "updatedAt": "2026-12-15T00:00:48+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国際)",
-      "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
-        "publishedAt": "2026-12-15T00:00:48+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "japan_china_takaichi_xi_handshake_g20_2026-12-15"
-  },
-  {
-    "id": "auto-104841",
-    "headline": {
-      "ja": "ベトナム、米国製防衛装備を記録的規模で購入へ=トランプ氏",
-      "en": "Vietnam to make record purchases of US defense equipment, Trump says"
-    },
-    "summary": {
-      "ja": "ロシア国営メディアは、トランプ米大統領の発言として、ベトナムが米国製防衛装備を記録的な規模で購入する予定だと報じた。",
-      "en": "Russian state media reported Trump's remarks that Vietnam will make record purchases of US defense equipment."
-    },
-    "category": "conflict",
-    "country": "ベトナム",
-    "lat": 21.0245,
-    "lon": 105.8412,
-    "occurredAt": "2026-12-14T23:47:54+00:00",
-    "updatedAt": "2026-12-14T23:47:54+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uMllXSm5tMUllSW9VQ3B2QTQ2QVlOdVl6eWN1bThpeE16OHBoZHg5MVQ3eXBRZ2JhdENxMVpiS2V1QXc50gFKQVVfeXFMTVhuckhEdGJhbm4yWjhha1pfb0EyRVRNUEFnX2xKZTFMU01rZjRKUWlvdzFuZzVPQkdaM1lzOGZxX3lhUFNDX1pPTVE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uMllXSm5tMUllSW9VQ3B2QTQ2QVlOdVl6eWN1bThpeE16OHBoZHg5MVQ3eXBRZ2JhdENxMVpiS2V1QXc50gFKQVVfeXFMTVhuckhEdGJhbm4yWjhha1pfb0EyRVRNUEFnX2xKZTFMU01rZjRKUWlvdzFuZzVPQkdaM1lzOGZxX3lhUFNDX1pPTVE?oc=5",
-        "publishedAt": "2026-12-14T23:47:54+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "vietnam_us_defense_equipment_record_purchase_2026-12-14"
-  },
-  {
-    "id": "auto-104847",
-    "headline": {
-      "ja": "独首相、ロシアとの中立地でのウクライナ和平協議に『西側は用意』",
-      "en": "German chancellor says West ready for Ukraine peace talks with Russia on neutral ground"
-    },
-    "summary": {
-      "ja": "ロシア国営メディアは、ドイツのメルツ首相が、西側諸国はロシアとの中立的な場でのウクライナ和平協議に応じる用意があると述べたと報じた。",
-      "en": "Russian state media reported that German Chancellor Merz said the West is ready for Ukraine peace talks with Russia held on neutral ground."
-    },
-    "category": "conflict",
-    "country": "ドイツ",
-    "lat": 52.5244,
-    "lon": 13.4105,
-    "occurredAt": "2026-12-14T23:00:38+00:00",
-    "updatedAt": "2026-12-14T23:00:38+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLNXp0U0ZxaXNUYmhYVG5xTEtmMG4tdjF1SExQc2trREFxU0JxaTEwZXdCT21na0lYN2gxY3BhV2VQYVkz0gFKQVVfeXFMTkQzM1VmUVF4QTlxbTN4VGpLR1FqNG1rNjlTS3NWVVJwX2JHY2RoTWt6dzFWTXBxbG11cVVRT0pleV80RWNFbExoWGc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLNXp0U0ZxaXNUYmhYVG5xTEtmMG4tdjF1SExQc2trREFxU0JxaTEwZXdCT21na0lYN2gxY3BhV2VQYVkz0gFKQVVfeXFMTkQzM1VmUVF4QTlxbTN4VGpLR1FqNG1rNjlTS3NWVVJwX2JHY2RoTWt6dzFWTXBxbG11cVVRT0pleV80RWNFbExoWGc?oc=5",
-        "publishedAt": "2026-12-14T23:00:38+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "germany_west_ukraine_peace_talks_neutral_ground_2026-12-14"
   }
 ]
