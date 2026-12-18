@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T19:41:08.320Z",
+  "generatedAt": "2026-12-18T23:34:17.548Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 198,
+  "count": 201,
   "warnings": [
     {
       "id": "NAVAREA11-260556",
@@ -476,6 +476,156 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265050",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5050",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            69.4,
+            21.533333333333335
+          ],
+          [
+            69.4,
+            21.283333333333335
+          ],
+          [
+            69.1,
+            21.283333333333335
+          ],
+          [
+            68.93333333333334,
+            21.533333333333335
+          ]
+        ]
+      },
+      "rawText": "番号:26-5050   発表日時:2026年12月19日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、12月21日、23日0330Z-0830Z、\r\r\n21-32N 069-24E 21-17N 069-24E\r\r\n21-17N 069-06E 21-32N 068-56Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265050&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265049",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "5049",
+      "title": "インド西岸、海底管作業",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5049   発表日時:2026年12月19日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V SEAMEC PRINCESS、M/V SEAMEC II及び\r\r\nM/V SEAMEC IIIによる海底管作業、9年2月1日まで、\r\r\n20-21.93N 071-18.12E 20-27.62N 072-27.79E\r\r\n20-00.87N 072-27.20E 20-01.97N 071-19.79E\r\r\nで囲まれる海面。\r\r\n(5006削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265049&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265048",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "5048",
+      "title": "インド西岸、海底管作業",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5048   発表日時:2026年12月19日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V ORION LAXMI、M/V LTB 300、\r\r\nM/V BRITOIL 81、M/V BRITOIL 71、\r\r\nM/V FUGRO MAPPERによる海底管作業、9年1月17日まで、\r\r\n20-27.62N 072-27.79E 20-00.87N 072-27.20E\r\r\n20-01.97N 071-19.79E 20-21.93N 071-18.12E\r\r\nで囲まれる海面。\r\r\n(5005削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265048&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265047",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "5047",
+      "title": "インド西岸、海底管作業",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            71.21666666666667,
+            20.466666666666665
+          ],
+          [
+            72.5,
+            20.45
+          ],
+          [
+            72.45,
+            20
+          ],
+          [
+            71.23333333333333,
+            20.016666666666666
+          ]
+        ]
+      },
+      "rawText": "番号:26-5047   発表日時:2026年12月19日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V SEAMAC GLORIOUS、M/V TAG 13、\r\r\nM/V LTS 3000、M/V AESEN MAGELLAN 2及び\r\r\nM/V VALLIANZ PREMIERによる海底管作業、9年1月16日まで、\r\r\n20-28N 071-13E 20-27N 072-30E \r\r\n20-00N 072-27E 20-01N 071-14Eで囲まれる海面。\r\r\n(5022削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265047&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265046",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5046",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            72.91666666666667,
+            15.883333333333333
+          ],
+          [
+            73.23333333333333,
+            15.866666666666667
+          ],
+          [
+            73.45,
+            15.433333333333334
+          ],
+          [
+            73.1,
+            15.433333333333334
+          ]
+        ]
+      },
+      "rawText": "番号:26-5046   発表日時:2026年12月19日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、12月23日0230Z-31日1000Z、\r\r\n15-53N 072-55E 15-52N 073-14E\r\r\n15-26N 073-27E 15-26N 073-06Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265046&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265045",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海洋施設",
+      "number": "5045",
+      "title": "インド東岸、掘削作業",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          85.25,
+          18.15
+        ]
+      },
+      "rawText": "番号:26-5045   発表日時:2026年12月19日 08時\r\n\n\r\n★ インド東岸、\r\r\nPLATINUM EXPLORERによる掘削作業、9年2月3日1830Zまで、\r\r\n18-09N 085-15E付近。\r\r\n(4543削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265045&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265044",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5044",
+      "title": "インド東岸、実験用飛しょう体打上げに伴う危険区域設定",
+      "publishedAt": "2026-12-19T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5044   発表日時:2026年12月19日 08時\r\n\n\r\nインド東岸、\r\r\n実験用飛しょう体打上げに伴う危険区域設定、\r\r\n12月23日、24日毎日0330Z-0730Z、\r\r\n20-47.48N 087-01.77E 20-16.58N 086-49.12E\r\r\n19-00.40N 087-18.83E 19-20.70N 088-12.30E\r\r\n20-35.22N 087-38.15E 20-49.18N 087-06.25E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265044&LANG=JP"
     },
     {
       "id": "JAPANNW-265043",
@@ -1142,38 +1292,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265023&LANG=JP"
     },
     {
-      "id": "JAPANNW-265022",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "5022",
-      "title": "インド西岸、海底管作業",
-      "publishedAt": "2026-12-18T08:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            71.21666666666667,
-            20.466666666666665
-          ],
-          [
-            72.5,
-            20.45
-          ],
-          [
-            72.45,
-            20
-          ],
-          [
-            71.23333333333333,
-            20.016666666666666
-          ]
-        ]
-      },
-      "rawText": "番号:26-5022   発表日時:2026年12月18日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V SEAMAC GLORIOUS、M/V TAG 13、\r\r\nM/V LTS 3000及びM/V AESEN MAGELLAN 2による\r\r\n海底管作業、9年1月16日まで、20-28N 071-13E\r\r\n20-27N 072-30E 20-00N 072-27E\r\r\n20-01N 071-14Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265022&LANG=JP"
-    },
-    {
       "id": "JAPANNW-265021",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -1538,30 +1656,6 @@
       "geometry": null,
       "rawText": "番号:26-5007   発表日時:2026年12月17日 08時\r\n\n\r\n★ ペルシア海湾、\r\r\nM/V CONSTRUCTORによる水中作業、当分の間、\r\r\n26-36.57N 051-53.58E 26-36.97N 051-56.67E\r\r\n26-36.69N 051-53.50Eで囲まれる海面。\r\r\n(4065削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265007&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265006",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "5006",
-      "title": "インド西岸、海底管作業",
-      "publishedAt": "2026-12-17T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5006   発表日時:2026年12月17日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V FUGRO MAPPER、SEAMEC PRINCESS、\r\r\nSEAMEC II及びSEAMEC IIIによる海底管作業、9年2月1日まで、\r\r\n20-21.93N 071-18.12E 20-27.62N 072-27.79E\r\r\n20-00.87N 072-27.20E 20-01.97N 071-19.79E\r\r\nで囲まれる海面。\r\r\n(4886削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265006&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265005",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "5005",
-      "title": "インド西岸、海底管作業",
-      "publishedAt": "2026-12-17T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5005   発表日時:2026年12月17日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V ORION LAXMI、LTB 300、BRITOIL 81、\r\r\nBRITOIL 71による海底管作業、9年1月17日まで、\r\r\n20-27.62N 072-27.79E 20-00.87N 072-27.20E\r\r\n20-01.97N 071-19.79E 20-21.93N 071-18.12E\r\r\nで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265005&LANG=JP"
     },
     {
       "id": "JAPANNW-265003",
@@ -3460,24 +3554,6 @@
       },
       "rawText": "番号:26-4552   発表日時:2026年11月17日 13時\r\n\n\r\n★ 南太平洋、トンガ南、\r\r\nHYDROPAC 3366/26によれば、22-51S 176-26Wで\r\r\n海底火山活動の報告あり。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264552&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264543",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海洋施設",
-      "number": "4543",
-      "title": "インド東岸、掘削作業",
-      "publishedAt": "2026-11-17T02:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          86.35,
-          19.516666666666666
-        ]
-      },
-      "rawText": "番号:26-4543   発表日時:2026年11月17日 02時\r\n\n\r\n★ インド東岸、\r\r\nPLATINUM EXPLORERによる掘削作業、12月28日1830Zまで、\r\r\n19-31N 086-21E付近。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264543&LANG=JP"
     },
     {
       "id": "JAPANNW-264530",
