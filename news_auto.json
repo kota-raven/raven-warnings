@@ -1,5 +1,163 @@
 [
   {
+    "id": "auto-112019",
+    "headline": {
+      "ja": "露系Telegram、ウクライナ軍のルガンスク攻撃主張",
+      "en": "Pro-Russian Telegram channel claims Ukrainian drone strikes on Luhansk"
+    },
+    "summary": {
+      "ja": "親ロシア系Telegramアカウント「rybar」で、ウクライナ軍のドローンがラッシュアワーのルガンスクの民間施設を攻撃したという投稿があった。前日にもドローン攻撃があったとしている。",
+      "en": "A pro-Russian Telegram channel posted that Ukrainian drones struck civilian facilities in Luhansk during rush hour, also referencing drone strikes the previous day."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 48.5681,
+    "lon": 39.3055,
+    "occurredAt": "2026-12-18T08:47:13+00:00",
+    "updatedAt": "2026-12-18T08:47:13+00:00",
+    "source": {
+      "name": "Telegram @rybar(親ロシア・東側)",
+      "url": "https://t.me/rybar/85426"
+    },
+    "sources": [
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85426",
+        "publishedAt": "2026-12-18T08:47:13+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "ukraine_luhansk_drone_strikes_civilian_2026-12-18",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-112008",
+    "headline": {
+      "ja": "ウクライナがクリミア大橋攻撃、露系当局者が通行停止発表",
+      "en": "Ukraine strikes bridge to Crimea, Russian-installed official says"
+    },
+    "summary": {
+      "ja": "BBCによると、ウクライナがロシアとクリミアを結ぶ橋を攻撃し、露が任命したクリミア首長は橋の通行を停止したと述べた。被害の程度は不明で、救急隊が現場に対応している。",
+      "en": "According to the BBC, Ukraine struck a bridge linking Russia and Crimea; the Moscow-installed head of Crimea said traffic was suspended. The extent of damage is unclear and emergency services are responding."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 45.3567,
+    "lon": 36.4754,
+    "occurredAt": "2026-12-18T08:07:32+00:00",
+    "updatedAt": "2026-12-18T08:07:32+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T08:07:32+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_crimea_bridge_strike_2026-12-18",
+    "severity": 4,
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-107448",
+    "headline": {
+      "ja": "安保3文書原案、米拡大抑止の実効性強化を明記",
+      "en": "Japan's revised security docs to stress US extended deterrence"
+    },
+    "summary": {
+      "ja": "日本政府が改定を進める安保関連3文書の原案に、米国の拡大抑止の実効性強化が盛り込まれ、非核三原則の扱いが焦点となる中、18日にも閣議決定される見通しだと報じられた。",
+      "en": "Japanese media reported that the draft of Japan's revised national security documents includes strengthening the effectiveness of US extended deterrence, with cabinet approval possible as early as December 18 amid debate over the three non-nuclear principles."
+    },
+    "category": "conflict",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-15T10:56:00+00:00",
+    "updatedAt": "2026-12-18T07:29:30+00:00",
+    "source": {
+      "name": "時事通信 ランキング",
+      "url": "https://www.jiji.com/jc/article?k=2026121601160&g=pol&m=rss"
+    },
+    "sources": [
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121601160&g=pol&m=rss",
+        "publishedAt": "2026-12-16T13:06:00+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121501223&g=pol&m=rss",
+        "publishedAt": "2026-12-15T10:56:00+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026121700415&g=pol&m=rss",
+        "publishedAt": "2026-12-17T02:25:00+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
+        "publishedAt": "2026-12-17T05:42:00+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVGR0T3NjRlRlbmhYSFZnSFpTT0cxY2VHb0pjTy1QMTRIbEMtdkc5ZkVnUG1qSDlqUXI3VDdYZWFja2lQQ3Bodk5GODA4Q1VXMnVEM3BfSFJsMk1PcUt5cUtKSzgxN1B0aVRYMzVOcXpJd0YwY3ptNG1ra1c?oc=5",
+        "publishedAt": "2026-12-18T07:29:30+00:00"
+      }
+    ],
+    "reportCount": 5,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "japan_security_documents_review_approach_2026-12-15"
+  },
+  {
+    "id": "auto-111711",
+    "headline": {
+      "ja": "ポーランドのOrlen社、サイバー攻撃受けたとの投稿",
+      "en": "X post: Cyberattack reportedly hit Poland's Orlen refinery"
+    },
+    "summary": {
+      "ja": "Xのアカウントで、ポーランドのエネルギー大手Orlenがサイバー攻撃を受け製油所がITシステムから遮断、給油所の決済にも影響が出たとの投稿があった。他国の関連施設も停止したという。",
+      "en": "An X post claims Polish energy firm Orlen suffered a cyberattack that isolated refinery IT systems and disrupted payments at gas stations, with related facilities abroad also reportedly going offline."
+    },
+    "category": "cyber",
+    "country": "ポーランド",
+    "lat": 52.2298,
+    "lon": 21.0118,
+    "occurredAt": "2026-12-18T04:51:00+00:00",
+    "updatedAt": "2026-12-18T04:51:00+00:00",
+    "source": {
+      "name": "Grok War Sign調査(X経由・未確認)",
+      "url": "https://x.com/In4mationOverld/status/2133787286512808306"
+    },
+    "sources": [
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/In4mationOverld/status/2133787286512808306",
+        "publishedAt": "2026-12-18T04:51:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "poland_orlen_cyberattack_refinery_2026-12-18",
+    "pushScore": 9
+  },
+  {
     "id": "auto-111522",
     "headline": {
       "ja": "フーシ派、サウジ軍がアルフダイダ州の発電所を攻撃と発表",
@@ -107,7 +265,7 @@
         "publishedAt": "2026-12-16T23:06:21+00:00"
       }
     ],
-    "reportCount": 15,
+    "reportCount": 16,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_cuba_invasion_threat_guantanamo_buildup_2026-12-17",
@@ -371,6 +529,88 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "gaza_fuel_shortage_health_facilities_power_loss_2026-12-16"
+  },
+  {
+    "id": "auto-107862",
+    "headline": {
+      "ja": "国連、ゴラン高原の砲撃でネパール人隊員4人死亡と発表",
+      "en": "UN says Israeli shelling in Golan Heights killed four Nepalese peacekeepers"
+    },
+    "summary": {
+      "ja": "国連は、イスラエルとシリアの境界にある非武装地帯ゴラン高原の陣地がイスラエル軍の砲撃を受け、ネパール人の平和維持部隊員4人が死亡したと発表した。",
+      "en": "The UN says a position in the demilitarized Golan Heights zone between Israel and Syria was struck by Israeli military fire, killing four Nepalese peacekeepers."
+    },
+    "category": "conflict",
+    "country": "シリア",
+    "lat": 33.5102,
+    "lon": 36.2913,
+    "occurredAt": "2026-12-16T12:00:00+00:00",
+    "updatedAt": "2026-12-17T18:15:31+00:00",
+    "source": {
+      "name": "国連(UN News)",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
+    },
+    "sources": [
+      {
+        "name": "国連(UN News)",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+        "publishedAt": "2026-12-16T12:00:00+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1ZscFhUREFjOGd3cnU1d3JhYjh5a1N4TWFFLUE0azZUTTdJLVR6d08xQ3FCbk04N0REaGNJTVVCX0pyRlZKQjlxVTRZaFlnVENQa0xxUG9XN1pLb3BYc1J3WFNVQWJXa24tNTZZLU43RXJtVDFGakNXYzhhRTlFNXBiSm5NaWl6TktVdXAxZEV3Z0VfWHdKcnJuMFZ5Umxyd3FybmNlQzFfU3FJbHRFTFJUX0Y4YmhG?oc=5",
+        "publishedAt": "2026-12-16T16:59:25+00:00"
+      },
+      {
+        "name": "ネパール 外務省(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PQkd1c3BnejNra0VlN25BTlZRTXBxdm8wQjcwMDNyRS02SjYyYzc4WVZtQS1RWXlpZEZZdDZEYk9Yb0JQLXVQaVBtaEJnb1RCOUt3RWxyZTJLSC1ob2s5c1pZNF9qVEFoaUYxOVk1ZkhoQWx2Rzlv?oc=5",
+        "publishedAt": "2026-12-16T17:24:21+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd1htOG1WTDFDdWZ1OXRtWXpjalBpNGVJbnVid3hRZ3B2RVpOckViTU9SYWRSWk5POXhOUEdZNmtOMjV0OC1pMFM1eVVJS0Ntdzd4WGNOWEN3ZjZDOVVYa0VLcU1KZ05QcV9GQUlqdloyR2QydHFYSS1uSjk0REdHWndtRFJsMGRFczlsZENjVWFMWmN5aTVwMzV3WHh4VDVPZGJTeEhpMkdsbFpQTDRhTzI1Rml1bnBXT29WMGxKanlkVVZRN2hv?oc=5",
+        "publishedAt": "2026-12-16T18:12:18+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNclZyYjJCZnc1d2JSVDJoTlJvRHhOdk0xOGcyb3dZOEVnVmpjU011c0RGd1VUZmlsXzJoeGltRnBkaG5QN1ZyYmVKODR4WUptYWFJUjlacHJqVC1UZGZXcTNDQlZFcHFPd3pRZWRWQjhzM1I1WWhtdG5wR1BmNWVKeU9zcXZ5LW5rNWg2a05oMDY2eWdOeDFHWXQyTloya3VkaWFoU1FjbmhuQmZKakxwWmh5OURpR0dCeVdZMGJlVmJhQmlPUDMyZXptQjdkSFNoSE5GMUh1a3g5ZHF1MEE?oc=5",
+        "publishedAt": "2026-12-16T18:26:04+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1ktXzlFaEQ0dlNpN0dCeGprUlB3SXMwX2ZfZ3ppUjhVdkFfNk1TM2tiNUNEZFNQNWxDOE9vYVczakpkWXBhUTdkdnFPLXh1Z0J1Xzh0SGJkQVhGcmE4UVdUby1nZkJySW1jMnQyaVdhTEp1dy13c0xYLUp5aC1KOTNFSVZwcU1YRDFwanpWU0MtQno2S3JXYlNBQWJFVlpYR3dISkR0LTVJOXpHM2dkeFo1Nm1kU0Vlc3A0N0lnVW12SmtQUHo3SjJ0S1lhdzB2bFRCaDVITmY1VHNLYXFBWnk4R09zanBYV21n?oc=5",
+        "publishedAt": "2026-12-16T18:48:20+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2ZVl5amVZY0tidWRpRmgwT0gzb3ZPa2VZNG52dGZFaVlacHBtNmlrOC14clQ3b1NzMTRQSmtoV05IUW5L0gFKQVVfeXFMTWZ1c0k2TmE0ZGxMdWRPT0Qxalp2TnpGbU91c0RaMV9BRG55NWJQcm9yOXRDRllBd1hINTJLX3FxbFVGektKaTVKWFE?oc=5",
+        "publishedAt": "2026-12-16T19:07:04+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MT0xrRE9aeFpKWDNDZWVmZVROR3c0MXVKVjRRSDg2V3ZvQkp5UkdPV2hwdEFMcldyeVNFUmdSQ19nLUs10gFKQVVfeXFMUG1OZXVEb0dnWkl3R1VYOXZsWXNRQ1lSbW5jdS1ZVXFSaWRtN2ttdWRTRGpJalQ1X0FlRGNKZ2ItZkhyb214ZVJfa3c?oc=5",
+        "publishedAt": "2026-12-16T22:08:25+00:00"
+      },
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
+        "publishedAt": "2026-12-16T22:14:39+00:00"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-17T01:00:52+00:00"
+      }
+    ],
+    "reportCount": 18,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "israel_golan_un_peacekeepers_killed_2026-12-16",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "砲撃"
+    ]
   },
   {
     "id": "auto-110174",
@@ -1003,88 +1243,6 @@
     "eventKey": "golan_undof_mandate_extension_2026-12-17"
   },
   {
-    "id": "auto-107862",
-    "headline": {
-      "ja": "国連、ゴラン高原の砲撃でネパール人隊員4人死亡と発表",
-      "en": "UN says Israeli shelling in Golan Heights killed four Nepalese peacekeepers"
-    },
-    "summary": {
-      "ja": "国連は、イスラエルとシリアの境界にある非武装地帯ゴラン高原の陣地がイスラエル軍の砲撃を受け、ネパール人の平和維持部隊員4人が死亡したと発表した。",
-      "en": "The UN says a position in the demilitarized Golan Heights zone between Israel and Syria was struck by Israeli military fire, killing four Nepalese peacekeepers."
-    },
-    "category": "conflict",
-    "country": "シリア",
-    "lat": 33.5102,
-    "lon": 36.2913,
-    "occurredAt": "2026-12-16T12:00:00+00:00",
-    "updatedAt": "2026-12-17T15:45:22+00:00",
-    "source": {
-      "name": "国連(UN News)",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
-    },
-    "sources": [
-      {
-        "name": "国連(UN News)",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-        "publishedAt": "2026-12-16T12:00:00+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1ZscFhUREFjOGd3cnU1d3JhYjh5a1N4TWFFLUE0azZUTTdJLVR6d08xQ3FCbk04N0REaGNJTVVCX0pyRlZKQjlxVTRZaFlnVENQa0xxUG9XN1pLb3BYc1J3WFNVQWJXa24tNTZZLU43RXJtVDFGakNXYzhhRTlFNXBiSm5NaWl6TktVdXAxZEV3Z0VfWHdKcnJuMFZ5Umxyd3FybmNlQzFfU3FJbHRFTFJUX0Y4YmhG?oc=5",
-        "publishedAt": "2026-12-16T16:59:25+00:00"
-      },
-      {
-        "name": "ネパール 外務省(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PQkd1c3BnejNra0VlN25BTlZRTXBxdm8wQjcwMDNyRS02SjYyYzc4WVZtQS1RWXlpZEZZdDZEYk9Yb0JQLXVQaVBtaEJnb1RCOUt3RWxyZTJLSC1ob2s5c1pZNF9qVEFoaUYxOVk1ZkhoQWx2Rzlv?oc=5",
-        "publishedAt": "2026-12-16T17:24:21+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd1htOG1WTDFDdWZ1OXRtWXpjalBpNGVJbnVid3hRZ3B2RVpOckViTU9SYWRSWk5POXhOUEdZNmtOMjV0OC1pMFM1eVVJS0Ntdzd4WGNOWEN3ZjZDOVVYa0VLcU1KZ05QcV9GQUlqdloyR2QydHFYSS1uSjk0REdHWndtRFJsMGRFczlsZENjVWFMWmN5aTVwMzV3WHh4VDVPZGJTeEhpMkdsbFpQTDRhTzI1Rml1bnBXT29WMGxKanlkVVZRN2hv?oc=5",
-        "publishedAt": "2026-12-16T18:12:18+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNclZyYjJCZnc1d2JSVDJoTlJvRHhOdk0xOGcyb3dZOEVnVmpjU011c0RGd1VUZmlsXzJoeGltRnBkaG5QN1ZyYmVKODR4WUptYWFJUjlacHJqVC1UZGZXcTNDQlZFcHFPd3pRZWRWQjhzM1I1WWhtdG5wR1BmNWVKeU9zcXZ5LW5rNWg2a05oMDY2eWdOeDFHWXQyTloya3VkaWFoU1FjbmhuQmZKakxwWmh5OURpR0dCeVdZMGJlVmJhQmlPUDMyZXptQjdkSFNoSE5GMUh1a3g5ZHF1MEE?oc=5",
-        "publishedAt": "2026-12-16T18:26:04+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1ktXzlFaEQ0dlNpN0dCeGprUlB3SXMwX2ZfZ3ppUjhVdkFfNk1TM2tiNUNEZFNQNWxDOE9vYVczakpkWXBhUTdkdnFPLXh1Z0J1Xzh0SGJkQVhGcmE4UVdUby1nZkJySW1jMnQyaVdhTEp1dy13c0xYLUp5aC1KOTNFSVZwcU1YRDFwanpWU0MtQno2S3JXYlNBQWJFVlpYR3dISkR0LTVJOXpHM2dkeFo1Nm1kU0Vlc3A0N0lnVW12SmtQUHo3SjJ0S1lhdzB2bFRCaDVITmY1VHNLYXFBWnk4R09zanBYV21n?oc=5",
-        "publishedAt": "2026-12-16T18:48:20+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2ZVl5amVZY0tidWRpRmgwT0gzb3ZPa2VZNG52dGZFaVlacHBtNmlrOC14clQ3b1NzMTRQSmtoV05IUW5L0gFKQVVfeXFMTWZ1c0k2TmE0ZGxMdWRPT0Qxalp2TnpGbU91c0RaMV9BRG55NWJQcm9yOXRDRllBd1hINTJLX3FxbFVGektKaTVKWFE?oc=5",
-        "publishedAt": "2026-12-16T19:07:04+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MT0xrRE9aeFpKWDNDZWVmZVROR3c0MXVKVjRRSDg2V3ZvQkp5UkdPV2hwdEFMcldyeVNFUmdSQ19nLUs10gFKQVVfeXFMUG1OZXVEb0dnWkl3R1VYOXZsWXNRQ1lSbW5jdS1ZVXFSaWRtN2ttdWRTRGpJalQ1X0FlRGNKZ2ItZkhyb214ZVJfa3c?oc=5",
-        "publishedAt": "2026-12-16T22:08:25+00:00"
-      },
-      {
-        "name": "Grok War Sign調査(X経由・未確認)",
-        "url": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
-        "publishedAt": "2026-12-16T22:14:39+00:00"
-      },
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-17T01:00:52+00:00"
-      }
-    ],
-    "reportCount": 17,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "israel_golan_un_peacekeepers_killed_2026-12-16",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "砲撃"
-    ]
-  },
-  {
     "id": "auto-110120",
     "headline": {
       "ja": "独軍、ラインメタル社に10億ドル超の砲弾を発注",
@@ -1531,7 +1689,7 @@
     "country": "イエメン",
     "lat": 15.3545,
     "lon": 44.2065,
-    "occurredAt": "2026-12-17T10:20:38+00:00",
+    "occurredAt": "2026-12-17T12:00:00+00:00",
     "updatedAt": "2026-12-17T12:00:00+00:00",
     "source": {
       "name": "国連(UN News)",
@@ -1542,21 +1700,12 @@
         "name": "国連(UN News)",
         "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
         "publishedAt": "2026-12-17T12:00:00+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-        "publishedAt": "2026-12-17T10:20:38+00:00"
       }
     ],
-    "reportCount": 2,
+    "reportCount": 1,
     "reliability": "high",
     "auto": true,
-    "eventKey": "yemen_taiz_houthi_government_forces_clash_2026-12-17",
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
+    "eventKey": "yemen_taiz_un_humanitarian_catastrophe_warning_2026-12-17"
   },
   {
     "id": "auto-109845",
@@ -1738,6 +1887,42 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "ukraine_eu_membership_negotiation_next_step_2026-12-16"
+  },
+  {
+    "id": "auto-109274",
+    "headline": {
+      "ja": "イエメン、ターイズでフーシ派と政府軍衝突 市民に影響",
+      "en": "Yemeni forces clash with Houthis in Taiz as missiles downed over Saudi Arabia"
+    },
+    "summary": {
+      "ja": "イエメンのターイズで政府軍とフーシ派の衝突が激化し、特に子どもなど市民への被害が拡大している。サウジアラビア上空ではミサイルが迎撃されたとも報じられた。",
+      "en": "Fighting between Yemeni government forces and Houthi fighters has escalated in Taiz, with civilians - especially children - bearing the brunt; missiles were also reportedly intercepted over Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 13.5795,
+    "lon": 44.0209,
+    "occurredAt": "2026-12-17T10:20:38+00:00",
+    "updatedAt": "2026-12-17T10:20:38+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+        "publishedAt": "2026-12-17T10:20:38+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_taiz_houthi_government_forces_clash_2026-12-17",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
   },
   {
     "id": "auto-110041",
@@ -2013,53 +2198,6 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "maduro_trial_immunity_hearing_2026-12-17"
-  },
-  {
-    "id": "auto-107448",
-    "headline": {
-      "ja": "安保3文書原案、米拡大抑止の実効性強化を明記",
-      "en": "Japan's revised security docs to stress US extended deterrence"
-    },
-    "summary": {
-      "ja": "日本政府が改定を進める安保関連3文書の原案に、米国の拡大抑止の実効性強化が盛り込まれ、非核三原則の扱いが焦点となる中、18日にも閣議決定される見通しだと報じられた。",
-      "en": "Japanese media reported that the draft of Japan's revised national security documents includes strengthening the effectiveness of US extended deterrence, with cabinet approval possible as early as December 18 amid debate over the three non-nuclear principles."
-    },
-    "category": "conflict",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-15T10:56:00+00:00",
-    "updatedAt": "2026-12-17T05:42:00+00:00",
-    "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026121601160&g=pol&m=rss"
-    },
-    "sources": [
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026121601160&g=pol&m=rss",
-        "publishedAt": "2026-12-16T13:06:00+00:00"
-      },
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026121501223&g=pol&m=rss",
-        "publishedAt": "2026-12-15T10:56:00+00:00"
-      },
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026121700415&g=pol&m=rss",
-        "publishedAt": "2026-12-17T02:25:00+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
-        "publishedAt": "2026-12-17T05:42:00+00:00"
-      }
-    ],
-    "reportCount": 4,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "japan_security_documents_review_approach_2026-12-15"
   },
   {
     "id": "auto-108855",
@@ -5813,7 +5951,7 @@
     "country": "イラン",
     "lat": 35.6944,
     "lon": 51.4215,
-    "occurredAt": "2026-12-14T21:07:08+00:00",
+    "occurredAt": "2026-12-14T20:21:28+00:00",
     "updatedAt": "2026-12-14T21:07:08+00:00",
     "source": {
       "name": "ロシア タス通信(国営)(Google News経由)",
@@ -5824,41 +5962,14 @@
         "name": "ロシア タス通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfUHF0cXB4WGxyVjRYWk9hRGc1ZFhFUmhjUmFDRUZLeUpfNW9LbnlwWG91UmNid1htRkJjTG5vZE9UdnpS0gFKQVVfeXFMTUJlSmlqdDRDUnRGa1FTUHBHOUl3cHVZcTFGU3NGYU85a3BHWHJNOEIxSEF5RG5uYzJYbVQweXlucFBHTjNwcndUaGc?oc=5",
         "publishedAt": "2026-12-14T21:07:08+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_us_negotiator_decision_call_2026-12-14"
-  },
-  {
-    "id": "auto-104926",
-    "headline": {
-      "ja": "イラン高官、米国に対し『7項目の条件』の文書受諾を要求",
-      "en": "Iran demands US accept its seven conditions in writing, senior official says"
-    },
-    "summary": {
-      "ja": "ロシア国営メディアは、イランの治安担当高官が、対話に向けて米国に7項目の条件を文書で受け入れるよう求めたと報じた。",
-      "en": "Russian state media reported that a senior Iranian security official demanded the US accept Iran's seven conditions in writing."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-14T20:21:28+00:00",
-    "updatedAt": "2026-12-14T20:21:28+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QOXlRNWdBd1k2bFlWTk12U1VLRmszdDQ0aFpSSUxaNmt2eVZmNFlBc1MyTndPQkNGVjlMeEl5X2o5V1Zz0gFKQVVfeXFMT3c1S0dLZHVYem5tZ0gzQlpJNldVRnF1MEM4RGtJR0dUTEpTZDY4MjVIc3R5NjhRVFhvNHZpNTgyd0hNUnp1Q3I4b0E?oc=5"
-    },
-    "sources": [
+      },
       {
         "name": "ロシア タス通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QOXlRNWdBd1k2bFlWTk12U1VLRmszdDQ0aFpSSUxaNmt2eVZmNFlBc1MyTndPQkNGVjlMeEl5X2o5V1Zz0gFKQVVfeXFMT3c1S0dLZHVYem5tZ0gzQlpJNldVRnF1MEM4RGtJR0dUTEpTZDY4MjVIc3R5NjhRVFhvNHZpNTgyd0hNUnp1Q3I4b0E?oc=5",
         "publishedAt": "2026-12-14T20:21:28+00:00"
       }
     ],
-    "reportCount": 1,
+    "reportCount": 2,
     "reliability": "medium",
     "auto": true,
     "eventKey": "iran_seven_conditions_us_written_acceptance_demand_2026-12-14"
@@ -7292,117 +7403,5 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "un_envoy_calls_humanitarian_truce_sudan_2026-12-13"
-  },
-  {
-    "id": "auto-103124",
-    "headline": {
-      "ja": "ガザ各地でイスラエル軍の銃撃、子供含む5人死亡",
-      "en": "Israeli fire kills 5 Palestinians, including child, injures 7 across Gaza despite ceasefire"
-    },
-    "summary": {
-      "ja": "停戦下にもかかわらず、ガザ地区各地でイスラエル軍の銃撃により子供を含む5人が死亡、7人が負傷した。",
-      "en": "Israeli fire killed five Palestinians, including a child, and injured seven others across Gaza despite a ceasefire."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.5016,
-    "lon": 34.4667,
-    "occurredAt": "2026-12-13T20:19:32+00:00",
-    "updatedAt": "2026-12-13T20:19:32+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEtTUkE4NUFlVGFiZTFERUc4TU5QZ1BfbVItelpmRFZTc2dub0wwYzBVMy1aUzFEZkNEMWNaVWt4TjJ4ZzRyQ1BMbVJ2T1QzTXZnTWJzcXFQYm9UTkdJWk5yamZjZC1HMTBzXzB1a2xvV1dZQm9nWTl0MGlwWl8wRWFzSDRvNlU2eUpxS2locXRKd1FDRzBDYVE0ak1icUMtSEhoWXJkQ28wMER1ajhmbF9oc2xxUlZzNE9GeFZ4dlFtcFhFc2lxZU1RVVRZak0?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEtTUkE4NUFlVGFiZTFERUc4TU5QZ1BfbVItelpmRFZTc2dub0wwYzBVMy1aUzFEZkNEMWNaVWt4TjJ4ZzRyQ1BMbVJ2T1QzTXZnTWJzcXFQYm9UTkdJWk5yamZjZC1HMTBzXzB1a2xvV1dZQm9nWTl0MGlwWl8wRWFzSDRvNlU2eUpxS2locXRKd1FDRzBDYVE0ak1icUMtSEhoWXJkQ28wMER1ajhmbF9oc2xxUlZzNE9GeFZ4dlFtcFhFc2lxZU1RVVRZak0?oc=5",
-        "publishedAt": "2026-12-13T20:19:32+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "gaza_israeli_fire_five_killed_including_child_2026-12-13",
-    "severity": 4,
-    "tags": [
-      "銃撃・地上攻撃"
-    ]
-  },
-  {
-    "id": "auto-102896",
-    "headline": {
-      "ja": "イラン革命防衛隊、米軍MQ-1無人機21機目撃墜と発表",
-      "en": "IRGC says it shoots down 21st US MQ-1 drone south of Qeshm Island"
-    },
-    "summary": {
-      "ja": "イラン革命防衛隊は、ケシム島南方で米軍のMQ-1無人機を撃墜したと発表した。これで撃墜数は21機目になるという。",
-      "en": "Iran's IRGC said it shot down another US MQ-1 drone over waters south of Qeshm Island, the 21st such drone."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-13T19:17:14+00:00",
-    "updatedAt": "2026-12-13T20:12:20+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86348989/IRGC-says-it-shoots-down-21st-US-MQ-1-drone-south-of-Qeshm-Island"
-    },
-    "sources": [
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86348989/IRGC-says-it-shoots-down-21st-US-MQ-1-drone-south-of-Qeshm-Island",
-        "publishedAt": "2026-12-13T19:17:14+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2tZREV1MU1uaEhfbVIzcDY4WWcxNXhQN3F5VTIwZ3UwcVlqQVVPWURmSVZPS0ZxaW1mbDVYOFJBTENfeHlIYUlSNWpfbXJkakZ3eHY5MXZlb3ZfNGFfYnNXbHdhVTFrNGZINDN6NnBoLVd1SDUyUUhFdFZZRHZQOGd1eFRaRnRfUndLTkU3ZTJlUW1kN09zanhfTE1DN01oTmc?oc=5",
-        "publishedAt": "2026-12-13T20:12:20+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "iran_irgc_downs_21st_us_mq1_drone_2026-12-13",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-103174",
-    "headline": {
-      "ja": "ナブルス近郊で入植者による襲撃、子供負傷",
-      "en": "Child Injured in Settler Attack on Palestinian Family Near Nablus"
-    },
-    "summary": {
-      "ja": "パレスチナ公式のWAFA通信によると、西岸ナブルス近郊でイスラエル人入植者がパレスチナ人家族を襲撃し、子供1人が負傷した。",
-      "en": "According to WAFA, a Palestinian child was injured when Israeli settlers attacked a Palestinian family near Nablus in the West Bank."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 32.2211,
-    "lon": 35.2544,
-    "occurredAt": "2026-12-13T19:42:14+00:00",
-    "updatedAt": "2026-12-13T19:42:14+00:00",
-    "source": {
-      "name": "パレスチナ WAFA通信(公式)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ES0wyU29EX1diLVNwUVhMSmJONjl2ak1OekZjS2FsUzNPdmlSVVNKSDlxaGxKZHZoRGJPeWdJalBkVTVPaEhvTkdvVFFLREVFbXFlUWg2UQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "パレスチナ WAFA通信(公式)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ES0wyU29EX1diLVNwUVhMSmJONjl2ak1OekZjS2FsUzNPdmlSVVNKSDlxaGxKZHZoRGJPeWdJalBkVTVPaEhvTkdvVFFLREVFbXFlUWg2UQ?oc=5",
-        "publishedAt": "2026-12-13T19:42:14+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "west_bank_nablus_settler_attack_child_injured_2026-12-13",
-    "tags": [
-      "攻撃・その他"
-    ]
   }
 ]
