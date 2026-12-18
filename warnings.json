@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T01:24:23.122Z",
+  "generatedAt": "2026-12-18T08:01:43.936Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 187,
+  "count": 192,
   "warnings": [
     {
       "id": "NAVAREA11-260554",
@@ -3548,6 +3548,132 @@
       },
       "rawText": "番号:26-0181   発表日時:2026年01月16日 20時\r\n\n\r\n東シナ海、\r\r\n海洋プラットフォームの架台らしきものあり、29-19N 125-30E付近。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262436",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2436",
+      "title": "石狩湾、射撃",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2436    発表日時:2026年12月18日 13時\r\n\n\r\n石狩湾、\r\r\n射撃、12月23日(予備24日)0900-1600、\r\r\n43-28.3N 140-54.0Eを中心とする半径5海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262436&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262435",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2435",
+      "title": "巨済島南東（Ｄ−９９）、射撃",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128.72416666666666,
+            34.68444444444444
+          ],
+          [
+            128.84194444444447,
+            34.76833333333333
+          ],
+          [
+            128.89388888888888,
+            34.778888888888886
+          ],
+          [
+            129.05583333333334,
+            34.56305555555555
+          ],
+          [
+            128.71972222222223,
+            34.15361111111111
+          ],
+          [
+            128.58722222222224,
+            34.336666666666666
+          ]
+        ]
+      },
+      "rawText": "番号:26-2435    発表日時:2026年12月18日 13時\r\n\n\r\n朝鮮半島南岸、巨済島南東、\r\r\n射撃、12月21日、22日毎日0800-1800、\r\r\n23日、24日毎日1300-1500、\r\r\n34-41-04N 128-43-27E\r\r\n34-46-06N 128-50-31E\r\r\n34-46-44N 128-53-38E\r\r\n34-33-47N 129-03-21E\r\r\n34-09-13N 128-43-11E\r\r\n34-20-12N 128-35-14Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262435&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262434",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2434",
+      "title": "巨済島南西（Ｄ−７２）、射撃",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128,
+            34.16138888888889
+          ],
+          [
+            128.19083333333333,
+            34.30027777777777
+          ],
+          [
+            128.58333333333334,
+            34.3
+          ],
+          [
+            128.58722222222224,
+            34.336666666666666
+          ],
+          [
+            128.71972222222223,
+            34.15361111111111
+          ],
+          [
+            128.58333333333334,
+            34
+          ],
+          [
+            128,
+            34
+          ]
+        ]
+      },
+      "rawText": "番号:26-2434    発表日時:2026年12月18日 13時\r\n\n\r\n朝鮮半島南岸、巨済島南西、\r\r\n射撃、12月21日、23日、24日毎日0900-1600、\r\r\n22日毎日0900-2100、\r\r\n34-09-41N 128-00-00E\r\r\n34-18-01N 128-11-27E\r\r\n34-18-00N 128-35-00E\r\r\n34-20-12N 128-35-14E\r\r\n34-09-13N 128-43-11E\r\r\n34-00-00N 128-35-00E\r\r\n34-00-00N 128-00-00Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262434&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262433",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2433",
+      "title": "五島列島東、射撃",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          129.35,
+          32.81666666666667
+        ]
+      },
+      "rawText": "番号:26-2433    発表日時:2026年12月18日 13時\r\n\n\r\n五島列島東、\r\r\n射撃、12月23日(予備25日)0830-2400、\r\r\n32-49N 129-21Eを中心とする半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262433&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262432",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2432",
+      "title": "石垣島北、射撃",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2432    発表日時:2026年12月18日 13時\r\n\n\r\n石垣島北、\r\r\n射撃、12月23日(予備24日)0800-2400、\r\r\n24-49.3N 124-10.2Eを中心とする半径5海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262432&LANG=JP"
     },
     {
       "id": "NAVTEX-262431",
