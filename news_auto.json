@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-110531",
+    "headline": {
+      "ja": "米国務省、セキュリティ懸念で一部システム停止と投稿",
+      "en": "Post claims US State Dept took systems offline over security concern"
+    },
+    "summary": {
+      "ja": "Xの投稿で、米国務省が2026年12月17日、潜在的なセキュリティインシデントを理由に一部システムをオフラインにしたとされる。大使館支払いツール侵害事案に続くものという。",
+      "en": "A social media post claims the US State Department took some systems offline on Dec 17, 2026 over a potential security incident, following last week's embassy payment tool breach; no major disruption has been confirmed."
+    },
+    "category": "cyber",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-17T12:00:00+00:00",
+    "updatedAt": "2026-12-17T22:12:00+00:00",
+    "source": {
+      "name": "Grok War Sign調査(X経由・未確認)",
+      "url": "https://x.com/AndrewCurran_/status/2133686829715210648"
+    },
+    "sources": [
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/AndrewCurran_/status/2133686829715210648",
+        "publishedAt": "2026-12-17T22:12:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "unconfirmed",
+    "auto": true,
+    "eventKey": "us_state_department_cyber_incident_system_offline_2026-12-17",
+    "pushScore": 6
+  },
+  {
     "id": "auto-110246",
     "headline": {
       "ja": "ラトニック商務長官、エヌビディア密輸問題で辞任要求 聴聞会で反論",
@@ -1207,6 +1240,42 @@
     "eventKey": "justsystems_just_myshop_data_leak_2026-12-17",
     "tags": [
       "情報流出"
+    ]
+  },
+  {
+    "id": "auto-110691",
+    "headline": {
+      "ja": "露国防省、ウクライナが原発周辺を月31回攻撃と発表",
+      "en": "Russian MoD claims Ukraine attacked Zaporizhzhia plant area 31 times last month"
+    },
+    "summary": {
+      "ja": "露国防省は、ウクライナ軍がこの1カ月でザポロジエ原発とエネルゴダル周辺を31回攻撃したと発表した。独立した裏付けはない。",
+      "en": "Russia's Defense Ministry claimed Ukrainian forces attacked the area around the Zaporizhzhia nuclear plant and Energodar 31 times over the past month; the claim has not been independently verified."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 47.4905,
+    "lon": 34.662,
+    "occurredAt": "2026-12-17T13:12:14+00:00",
+    "updatedAt": "2026-12-17T13:12:14+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrYnFPdEhxQ1hlWmc5Y3VfcXBvR3owcWRHUC16RWRNWEJFWmJHRGhMOUNhdVBQaUVPVnN4c3ppelpHMUxrR1N1MNIBTkFVX3lxTE82RUtwQWpPZXhJcjdHNEFNY0FCXzV5NkdDRWJGUDd3aThrMFI2UjdCcGs5cGJRTXRFWlhpMFY4Tmx5Wi03M1AtS0lQSUZLdw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrYnFPdEhxQ1hlWmc5Y3VfcXBvR3owcWRHUC16RWRNWEJFWmJHRGhMOUNhdVBQaUVPVnN4c3ppelpHMUxrR1N1MNIBTkFVX3lxTE82RUtwQWpPZXhJcjdHNEFNY0FCXzV5NkdDRWJGUDd3aThrMFI2UjdCcGs5cGJRTXRFWlhpMFY4Tmx5Wi03M1AtS0lQSUZLdw?oc=5",
+        "publishedAt": "2026-12-17T13:12:14+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_claims_ukraine_zaporizhzhia_plant_attacks_monthly_2026-12-17",
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
     ]
   },
   {
@@ -7282,69 +7351,5 @@
     "tags": [
       "銃撃・地上攻撃"
     ]
-  },
-  {
-    "id": "auto-103172",
-    "headline": {
-      "ja": "イスラエル、西岸とエルサレムに入植住宅2810戸建設計画",
-      "en": "Israel Advances Plans for 2,688 Settlement Units in West Bank, 122 in Jerusalem"
-    },
-    "summary": {
-      "ja": "パレスチナ公式のWAFA通信によると、イスラエル政府は西岸地区に2688戸、エルサレムに122戸の入植住宅建設計画を進めているという。",
-      "en": "According to the Palestinian official news agency WAFA, the Israeli government is advancing plans to build 2,688 settlement housing units in the West Bank and 122 in Jerusalem."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.7834,
-    "lon": 35.2339,
-    "occurredAt": "2026-12-13T16:40:41+00:00",
-    "updatedAt": "2026-12-13T16:40:41+00:00",
-    "source": {
-      "name": "パレスチナ WAFA通信(公式)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfMGkyd2xlZmtrUUlMQ29WUEM4RVNKZERlaUVDMG0tb0Q1VzZ4ZUhyS1kyMF9hLVhBaTVMREtlZUttUnV6VTlkX3NGdzBnZUNfazRPU3F6UQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "パレスチナ WAFA通信(公式)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfMGkyd2xlZmtrUUlMQ29WUEM4RVNKZERlaUVDMG0tb0Q1VzZ4ZUhyS1kyMF9hLVhBaTVMREtlZUttUnV6VTlkX3NGdzBnZUNfazRPU3F6UQ?oc=5",
-        "publishedAt": "2026-12-13T16:40:41+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_west_bank_jerusalem_settlement_expansion_2688_units_2026-12-13"
-  },
-  {
-    "id": "auto-102869",
-    "headline": {
-      "ja": "イスラエル外相、過激入植者は『テロリスト』と発言",
-      "en": "Israel FM Lapid says violent West Bank settlers are 'terrorists'"
-    },
-    "summary": {
-      "ja": "イスラエルのラピド外相は、暴力的な入植者を『テロリスト』だと述べる一方、アパルトヘイトや虐殺の主張を否定した。",
-      "en": "Israeli Foreign Minister Lapid said violent West Bank settlers are 'terrorists,' while denying allegations of apartheid and genocide."
-    },
-    "category": "conflict",
-    "country": "イスラエル",
-    "lat": 31.769,
-    "lon": 35.2163,
-    "occurredAt": "2026-12-13T16:39:22+00:00",
-    "updatedAt": "2026-12-13T16:39:22+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-        "publishedAt": "2026-12-13T16:39:22+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "israel_fm_lapid_settlers_terrorists_comment_2026-12-13"
   }
 ]
