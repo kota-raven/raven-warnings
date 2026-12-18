@@ -196,5 +196,49 @@
       "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-18-04",
+    "headline": {
+      "ja": "日銀、政策金利を1.5%に引き上げ 1年で3回の利上げは37年ぶり",
+      "en": "Bank of Japan raises policy rate to 1.5%, third hike this year for first time in 37 years"
+    },
+    "summary": {
+      "ja": "事実: 日本銀行は12月18日の金融政策決定会合で、政策金利を0.25%引き上げ、1.25%程度から1.5%程度とすることを賛成多数で決定した。植田和男総裁は記者会見で、為替相場の動向を「非常に重要な要因の一つだ」と述べ、円安が物価に与える影響を注視する姿勢を示した。NHKによれば、1年のうちに3回の利上げを行うのはバブル期の1989年以来37年ぶりで、植田総裁にとっては就任以降7回目の利上げとなる。[信頼性: 高](NHK・共同通信・東京新聞など複数メディアが一致して報道)",
+      "en": "Fact: The Bank of Japan's policy board voted by majority on Dec 18 to raise its policy rate by 0.25 percentage points, from around 1.25% to around 1.5%. Governor Kazuo Ueda told a press conference that exchange-rate trends were 'one very important factor,' signaling continued attention to how a weak yen affects prices. NHK reported this is the first time in 37 years (since the bubble era of 1989) that the BOJ has raised rates three times in a single year, and Ueda's seventh hike since taking office. [Reliability: High — consistently reported by NHK, Kyodo, Tokyo Shimbun and other outlets]"
+    },
+    "category": "economy",
+    "country": "日本",
+    "lat": 36.2048,
+    "lon": 138.2529,
+    "occurredAt": "2026-12-18T03:00:00+00:00",
+    "source": {
+      "name": "NHK / 共同通信",
+      "url": "https://news.yahoo.co.jp/articles/3a84ddd6cf9c5152b4559bba8f8c9c277aea9edd"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-18-05",
+    "headline": {
+      "ja": "ジブチ沖でタンカーが攻撃を受け沈没、乗組員が行方不明 フーシ派の関与が疑われる",
+      "en": "Tanker sinks after attack off Djibouti, crew members missing; Houthi involvement suspected"
+    },
+    "summary": {
+      "ja": "事実: 英海事当局(UKMTO)は12月16日、ジブチ北東沖約33海里の地点でタンカーが正体不明の飛翔体による攻撃を受けたと発表した。船体は大きく損傷して炎上し沈没したと複数メディアが報じている。乗組員23人のうち、近くを航行していたヨットの乗員らにより19人が救助されたが、4人が行方不明と報じられている(一部報道では行方不明者を7人とするなど、報道により人数に差がある)。ジブチ大統領府の発表によれば船名はドミニカ船籍の「Lilac」とされるが、UKMTOは船名を公表していない。推測: 攻撃の実行主体は本稿時点で名乗り出ておらず、UKMTOも特定していないが、民間情報会社はAFP通信に対しフーシ派による犯行の可能性が高いとの見方を示している。フーシ派による商船への確証された攻撃は8月24日以来途絶えていた。[信頼性: 中](攻撃・沈没・救助の事実関係は複数メディアとUKMTO発表で一致しているが、実行主体の特定および行方不明者数は情報源により差異があり確定していない)",
+      "en": "Fact: The UK Maritime Trade Operations (UKMTO) said on Dec 16 that a tanker was struck by an unidentified projectile about 33 nautical miles northeast of Djibouti. Multiple outlets reported the vessel suffered major damage, caught fire and sank. Of 23 crew aboard, 19 were rescued by a passing yacht whose crew witnessed the attack, while 4 remain missing (some reports put the number missing as high as 7, so figures vary by outlet). Djibouti's presidency identified the vessel as the Dominica-flagged tanker Lilac, though UKMTO did not name it. Speculation: No group has claimed responsibility and UKMTO has not attributed the attack, but a private intelligence firm told AFP the Houthis were likely responsible. This would be the first confirmed Houthi attack on a merchant vessel since August 24. [Reliability: Medium — the attack, sinking and rescue are consistent across UKMTO and multiple outlets, but the attacker's identity and the exact number missing remain unconfirmed and vary by source]"
+    },
+    "category": "conflict",
+    "country": "ジブチ",
+    "region": "アデン湾(ジブチ沖)",
+    "lat": 12.0,
+    "lon": 43.8,
+    "occurredAt": "2026-12-16T13:37:00+00:00",
+    "source": {
+      "name": "UKMTO / gCaptain",
+      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+    },
+    "reliability": "medium",
+    "severity": 3
   }
 ]
