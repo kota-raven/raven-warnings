@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T21:07:01.803Z",
+  "generatedAt": "2026-12-18T01:24:23.122Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 185,
+  "count": 187,
   "warnings": [
     {
       "id": "NAVAREA11-260554",
@@ -454,6 +454,92 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
     },
     {
+      "id": "JAPANNW-265022",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "5022",
+      "title": "インド西岸、海底管作業",
+      "publishedAt": "2026-12-18T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            71.21666666666667,
+            20.466666666666665
+          ],
+          [
+            72.5,
+            20.45
+          ],
+          [
+            72.45,
+            20
+          ],
+          [
+            71.23333333333333,
+            20.016666666666666
+          ]
+        ]
+      },
+      "rawText": "番号:26-5022   発表日時:2026年12月18日 08時\r\n\n\r\n★ インド西岸、\r\r\nM/V SEAMAC GLORIOUS、M/V TAG 13、\r\r\nM/V LTS 3000及びM/V AESEN MAGELLAN 2による\r\r\n海底管作業、9年1月16日まで、20-28N 071-13E\r\r\n20-27N 072-30E 20-00N 072-27E\r\r\n20-01N 071-14Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265022&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265021",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5021",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2026-12-18T08:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          75,
+          10.833333333333334
+        ]
+      },
+      "rawText": "番号:26-5021   発表日時:2026年12月18日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、12月21日-24日、29日-31日毎日0230Z-0800Z、\r\r\n10-20N 10-50N 075-00E 075-35Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265021&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265020",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5020",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2026-12-18T08:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          72.88333333333334,
+          14.883333333333333
+        ]
+      },
+      "rawText": "番号:26-5020   発表日時:2026年12月18日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、12月20日1130Z-23日1330Z、14-33N 14-53N\r\r\n072-53E 073-08Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265020&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265019",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5019",
+      "title": "インド東岸、射撃",
+      "publishedAt": "2026-12-18T08:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          80.76666666666667,
+          12.983333333333333
+        ]
+      },
+      "rawText": "番号:26-5019   発表日時:2026年12月18日 08時\r\n\n\r\n★ インド東岸、\r\r\n射撃、12月21日-24日、28日-31日毎日0130Z-1130Z、\r\r\n12-49N 12-59N 080-46E 081-26Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265019&LANG=JP"
+    },
+    {
       "id": "JAPANNW-265018",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -872,30 +958,6 @@
       },
       "rawText": "番号:26-5002   発表日時:2026年12月17日 08時\r\n\n\r\n★ ニュージーランド東、\r\r\n宇宙ゴミ落下、12月20日2345Z-9年1月3日0615Z、\r\r\n(1)39-30S 176-54W 40-06S 170-42W\r\r\n   41-18S 170-54W 40-42S 177-12W、\r\r\n(2)40-48S 163-00W 41-00S 158-15W\r\r\n   42-00S 158-18W 41-48S 163-06W、\r\r\nで囲まれる各海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265002&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265001",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "5001",
-      "title": "北太平洋東部、海底線作業終了",
-      "publishedAt": "2026-12-17T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5001   発表日時:2026年12月17日 08時\r\n\n\r\n★ 北太平洋東部、\r\r\nM/V GRACEによる海底線作業終了。\r\r\n(4871削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265001&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264999",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "4999",
-      "title": "北太平洋東部、宇宙ゴミ落下に関する情報削除",
-      "publishedAt": "2026-12-17T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-4999   発表日時:2026年12月17日 08時\r\n\n\r\n★ 北太平洋東部、\r\r\n宇宙ゴミ落下に関する情報削除。\r\r\n(4977削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264999&LANG=JP"
     },
     {
       "id": "JAPANNW-264997",
@@ -1434,18 +1496,6 @@
       },
       "rawText": "番号:26-4978   発表日時:2026年12月15日 08時\r\n\n\r\n★ 南太平洋東部、\r\r\n宇宙ゴミ落下、\r\r\n12月19日1822Z-2300Z、20日2232Z-翌日0310Z、21日\r\r\n2217Z-翌日0255Z、22日2203Z-翌日0241Z、23日2149Z-\r\r\n翌日0227Z、24日2134Z-翌日0212Z、25日2120Z-\r\r\n翌日0158Z、27-59S 122-44W\r\r\n27-09S 120-43W 38-21S 115-04W\r\r\n49-09S 107-22W 59-09S 095-34W\r\r\n59-58S 099-05W 44-34S 114-13Wで囲まれる海面。\r\r\n(4965削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264978&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264975",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "漂流物等",
-      "number": "4975",
-      "title": "オマーン湾、火災船漂流",
-      "publishedAt": "2026-12-15T05:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-4975   発表日時:2026年12月15日 05時\r\n\n\r\n★ オマーン湾、\r\r\n火災船(ACERS)漂流、12月14日、\r\r\n25-51.0N 056-34.2E。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264975&LANG=JP"
     },
     {
       "id": "JAPANNW-264973",
@@ -3498,6 +3548,18 @@
       },
       "rawText": "番号:26-0181   発表日時:2026年01月16日 20時\r\n\n\r\n東シナ海、\r\r\n海洋プラットフォームの架台らしきものあり、29-19N 125-30E付近。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262431",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "航路標識",
+      "number": "2431",
+      "title": "沖縄島南西、ＡＩＳによる情報提供業務一時休止",
+      "publishedAt": "2026-12-18T09:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2431    発表日時:2026年12月18日 09時\r\n\n\r\n沖縄島南西、\r\r\n喜屋武埼AIS送受信所(26-04.8N\r\r\n127-40.2E)を使用した情報提供業務一時休止。\r\r\n12月18日0900-1700。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262431&LANG=JP"
     },
     {
       "id": "NAVTEX-262430",
