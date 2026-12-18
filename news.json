@@ -152,5 +152,49 @@
       "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-18-02",
+    "headline": {
+      "ja": "イスラエル軍の砲撃がシリア南部の国連施設に着弾、ネパール人平和維持要員2人死亡",
+      "en": "Israeli artillery hits UN facility in southern Syria, killing 2 Nepalese peacekeepers"
+    },
+    "summary": {
+      "ja": "イスラエル軍は12月16日、シリア南部クネイトラ県(ゴラン高原緩衝地帯)の国連兵力引き離し監視隊(UNDOF)の拠点に砲撃を加え、ネパール人平和維持要員が死亡した。事実: 国連は当初、死者2人・負傷者12人と発表し、グテーレス事務総長も2人の死亡を確認した。イスラエル軍は、旅団隷下の予備役砲兵部隊が発射した砲弾が標的から逸れてUNDOF拠点に命中したとして「誤射」と説明し、調査を命じたと発表した。推測: 一部報道(アルジャジーラ等、国連筋引用)では、負傷者のうち後に2人が死亡し死者計4人になったとも伝えられているが、死者数は報道により2人〜4人の幅があり、本稿時点で確定した数字ではない。シリア政府は「危険なエスカレーション」と非難し、ネパール政府も抗議した。",
+      "en": "The Israeli military shelled a UN Disengagement Observer Force (UNDOF) post in Quneitra province, southern Syria (the Golan Heights buffer zone), on December 16, killing Nepalese peacekeepers. Fact: The UN initially reported 2 dead and 12 wounded, and UN Secretary-General Guterres confirmed 2 deaths. Israel's military called it an accidental strike, saying a shell fired by a reserve artillery battery deviated from its intended target and hit the UN post, and ordered an investigation. Speculation: Some reports (e.g. Al Jazeera, citing UN sources) say 2 more of the wounded later died, putting the toll at 4, but the death toll is not yet confirmed and varies (2 to 4) by source. Syria condemned the strike as a dangerous escalation, and Nepal's government also protested."
+    },
+    "category": "conflict",
+    "country": "シリア",
+    "region": "クネイトラ県(ゴラン高原緩衝地帯)",
+    "lat": 33.1263,
+    "lon": 35.8244,
+    "occurredAt": "2026-12-16T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    },
+    "reliability": "high",
+    "severity": 3
+  },
+  {
+    "id": "2026-12-18-03",
+    "headline": {
+      "ja": "北朝鮮、黄海方面へ弾道ミサイル発射 核戦力増強方針発表の翌日",
+      "en": "North Korea fires ballistic missile toward Yellow Sea, a day after vowing to bolster nuclear posture"
+    },
+    "summary": {
+      "ja": "韓国軍合同参謀本部は12月16日、北朝鮮が黄海(西海)方面へ短距離弾道ミサイル少なくとも1発を発射したと発表した。事実: 発射は、北朝鮮が核戦力増強方針を表明した発表の翌日に行われた。2026年におけるミサイル発射は今回で20回目前後とされる(集計機関により回数表記に差異あり)。詳細な発射数・着弾状況については韓国国防部から続報は確認されていない。",
+      "en": "South Korea's Joint Chiefs of Staff said on December 16 that North Korea fired at least one short-range ballistic missile toward the Yellow Sea (West Sea). Fact: The launch came a day after North Korea announced plans to bolster its nuclear posture. This is roughly the 20th round of North Korean missile launches in 2026 (tallies vary by source). South Korea's defense ministry has not given further detail on the number of missiles or where they landed."
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 40.3399,
+    "lon": 127.5101,
+    "occurredAt": "2026-12-16T00:00:00+00:00",
+    "source": {
+      "name": "Stars and Stripes / South Korea JCS",
+      "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html"
+    },
+    "reliability": "high"
   }
 ]
