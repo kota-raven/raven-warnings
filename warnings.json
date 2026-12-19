@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T15:50:08.356Z",
+  "generatedAt": "2026-12-19T19:44:38.765Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 201,
+  "count": 193,
   "warnings": [
     {
       "id": "NAVAREA11-260556",
@@ -662,18 +662,6 @@
       "geometry": null,
       "rawText": "番号:26-5044   発表日時:2026年12月19日 08時\r\n\n\r\nインド東岸、\r\r\n実験用飛しょう体打上げに伴う危険区域設定、\r\r\n12月23日、24日毎日0330Z-0730Z、\r\r\n20-47.48N 087-01.77E 20-16.58N 086-49.12E\r\r\n19-00.40N 087-18.83E 19-20.70N 088-12.30E\r\r\n20-35.22N 087-38.15E 20-49.18N 087-06.25E\r\r\nで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265044&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265043",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "自然現象",
-      "number": "5043",
-      "title": "北海道東方沖、地震発生",
-      "publishedAt": "2026-12-18T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5043   発表日時:2026年12月18日 21時\r\n\n\r\n地震発生情報、\r\r\n根室地方中部、網走地方、釧路地方中南部、根室地方北部、根室地方南部、\r\r\n12月18日2154、震度5弱以上(最大震度5強)の地震発生、\r\r\n危険な漂流物、水深変化、港湾施設又は航路標識破損の\r\r\nおそれあり。船舶は注意されたい。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265043&LANG=JP"
     },
     {
       "id": "JAPANNW-265042",
@@ -2458,38 +2446,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264942&LANG=JP"
     },
     {
-      "id": "JAPANNW-264928",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "4928",
-      "title": "沖縄島東、射撃",
-      "publishedAt": "2026-12-11T20:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            129.16444444444446,
-            27.10388888888889
-          ],
-          [
-            130.99777777777777,
-            27.10388888888889
-          ],
-          [
-            130.99777777777777,
-            26.170833333333334
-          ],
-          [
-            128.33138888888888,
-            26.38722222222222
-          ]
-        ]
-      },
-      "rawText": "番号:26-4928   発表日時:2026年12月11日 20時\r\n\n\r\n沖縄島東、\r\r\n射撃、12月16日-18日(予備19日)毎日0600-2000、\r\r\n27-06-14N 129-09-52E 27-06-14N 130-59-52E\r\r\n26-10-15N 130-59-52E 26-23-14N 128-19-53E\r\r\nで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264928&LANG=JP"
-    },
-    {
       "id": "JAPANNW-264913",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -3908,42 +3864,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262442&LANG=JP"
     },
     {
-      "id": "NAVTEX-262441",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "自然現象",
-      "number": "2441",
-      "title": "北海道東方沖、地震発生",
-      "publishedAt": "2026-12-18T22:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2441    発表日時:2026年12月18日 22時\r\n\n\r\n地震発生情報、\r\r\n根室地方中部、網走地方、釧路地方中南部、根室地方北部、\r\r\n根室地方南部、\r\r\n12月18日2154、震度5弱以上(最大震度5強)の地震発生\r\r\n、危険な漂流物、水深変化、港湾施設又は航路標識破損の\r\r\nおそれあり。船舶は注意されたい。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262441&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262439",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2439",
-      "title": "東京湾、第２海堡灯台消灯、仮灯設置",
-      "publishedAt": "2026-12-18T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2439    発表日時:2026年12月18日 21時\r\n\n\r\n東京湾、\r\r\n第2海堡灯台(35-18.7N 139-44.5E、\r\r\n灯台表第1巻、2016)消灯、仮灯設置、単閃白光5秒に1閃、\r\r\n3海里。\r\r\n(2430削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262439&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262438",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "制限禁止",
-      "number": "2438",
-      "title": "秋田船川港、船川区、荒天に伴う錨泊自粛の勧告解除",
-      "publishedAt": "2026-12-18T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2438    発表日時:2026年12月18日 21時\r\n\n\r\n秋田船川港、船川区、\r\r\n錨泊自粛解除。\r\r\n(2426削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262438&LANG=JP"
-    },
-    {
       "id": "NAVTEX-262436",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -4184,118 +4104,6 @@
       "geometry": null,
       "rawText": "番号:26-2405    発表日時:2026年12月11日 18時\r\n\n\r\n宮古島付近、\r\r\n長山水路第2号灯標(24-46.7N 125-11.6E\r\r\n灯台表第1巻、7186.22)消灯。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262405&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262402",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2402",
-      "title": "巨済島南東（Ｄ−９９）、射撃",
-      "publishedAt": "2026-12-11T13:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            128.72416666666666,
-            34.68444444444444
-          ],
-          [
-            128.84194444444447,
-            34.76833333333333
-          ],
-          [
-            128.89388888888888,
-            34.778888888888886
-          ],
-          [
-            129.05583333333334,
-            34.56305555555555
-          ],
-          [
-            128.71972222222223,
-            34.15361111111111
-          ],
-          [
-            128.58722222222224,
-            34.336666666666666
-          ]
-        ]
-      },
-      "rawText": "番号:26-2402    発表日時:2026年12月11日 13時\r\n\n\r\n朝鮮半島南岸、巨済島南東、\r\r\n射撃、12月14日、17日毎日0800-1800、\r\r\n18日、19日毎日1400-1600、\r\r\n34-41-04N 128-43-27E\r\r\n34-46-06N 128-50-31E\r\r\n34-46-44N 128-53-38E\r\r\n34-33-47N 129-03-21E\r\r\n34-09-13N 128-43-11E\r\r\n34-20-12N 128-35-14Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262402&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262398",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2398",
-      "title": "都井岬東北東、射撃",
-      "publishedAt": "2026-12-11T13:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            132.63083333333333,
-            32.02861111111111
-          ],
-          [
-            132.99749999999997,
-            32.15361111111111
-          ],
-          [
-            132.99749999999997,
-            31.803611111111113
-          ],
-          [
-            133.49749999999997,
-            32.036944444444444
-          ],
-          [
-            133.49749999999997,
-            31.703611111111112
-          ],
-          [
-            132.63083333333333,
-            31.303611111111113
-          ]
-        ]
-      },
-      "rawText": "番号:26-2398    発表日時:2026年12月11日 13時\r\n\n\r\n都井岬東北東、\r\r\n射撃、12月16日-18日(予備19日)\r\r\n毎日0600-1800、\r\r\n32-01-43N 132-37-51E\r\r\n32-09-13N 132-59-51E\r\r\n31-48-13N 132-59-51E\r\r\n32-02-13N 133-29-51E\r\r\n31-42-13N 133-29-51E\r\r\n31-18-13N 132-37-51Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262398&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262397",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2397",
-      "title": "沖縄島東、射撃",
-      "publishedAt": "2026-12-11T13:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            129.16444444444446,
-            27.10388888888889
-          ],
-          [
-            130.99777777777777,
-            27.10388888888889
-          ],
-          [
-            130.99777777777777,
-            26.170833333333334
-          ],
-          [
-            128.33138888888888,
-            26.38722222222222
-          ]
-        ]
-      },
-      "rawText": "番号:26-2397    発表日時:2026年12月11日 13時\r\n\n\r\n沖縄島東、\r\r\n射撃、12月16日-18日(予備19日)\r\r\n毎日0600-2000、\r\r\n27-06-14N 129-09-52E\r\r\n27-06-14N 130-59-52E\r\r\n26-10-15N 130-59-52E\r\r\n26-23-14N 128-19-53Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262397&LANG=JP"
     },
     {
       "id": "NAVTEX-262382",
