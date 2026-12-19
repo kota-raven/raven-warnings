@@ -1,5 +1,87 @@
 [
   {
+    "id": "auto-114894",
+    "headline": {
+      "ja": "イラン海軍、ホルムズ海峡で2隻目の違反タンカー出火と発表",
+      "en": "Iran's navy says second violating tanker catches fire in Hormuz"
+    },
+    "summary": {
+      "ja": "イラン海軍は、制限区域に違反進入した2隻目のタンカーがホルムズ海峡で機雷に接触し出火したと発表した。",
+      "en": "Iran's navy said a second tanker that violated a restricted area caught fire after striking a naval mine in the Strait of Hormuz."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-17T10:17:40+00:00",
+    "updatedAt": "2026-12-19T07:28:49+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86353764/Second-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86353764/Second-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+        "publishedAt": "2026-12-19T07:28:49+00:00"
+      },
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86352563/Tanker-catches-fire-after-hitting-naval-mine-east-of-Strait-of",
+        "publishedAt": "2026-12-17T10:17:40+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_tanker_mine_strikes_2026-12-17",
+    "tags": [
+      "要衝海域"
+    ]
+  },
+  {
+    "id": "auto-113771",
+    "headline": {
+      "ja": "千島列島沖でM7.1地震、ロシアが津波警報発令",
+      "en": "Russia issues tsunami alert after magnitude 7.1 earthquake off Kuril Islands"
+    },
+    "summary": {
+      "ja": "ロシア沖の千島列島付近でマグニチュード7.1の地震が発生し、ロシア当局が津波警報を発令した。",
+      "en": "A magnitude 7.1 earthquake struck off Russia's Kuril Islands, prompting Russian authorities to issue a tsunami alert."
+    },
+    "category": "disaster",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-18T12:00:00+00:00",
+    "updatedAt": "2026-12-19T05:51:09+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2EwXzRjdmRZcnlRSjMwd2RYQUdqWVE1VTZaWlZrMDROZlBZZDJ4d2phTDhUcEg2MkZ3aWZib0l6YVN3Q0N2Y2F1eFctYWhqTmc1NUtmN1VVRjZrU0M4ckVrcEs4R2x4a2hNMWVHX3kydEZSMXV5dzBadjdjb0lmQ1pBNXVsVTdsS0x1UXVRMVJyam1DYzNqTGN2UW1kblJteGpfZmhOSlFlejV4eFZ0VEcyU0VIaUk?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2EwXzRjdmRZcnlRSjMwd2RYQUdqWVE1VTZaWlZrMDROZlBZZDJ4d2phTDhUcEg2MkZ3aWZib0l6YVN3Q0N2Y2F1eFctYWhqTmc1NUtmN1VVRjZrU0M4ckVrcEs4R2x4a2hNMWVHX3kydEZSMXV5dzBadjdjb0lmQ1pBNXVsVTdsS0x1UXVRMVJyam1DYzNqTGN2UW1kblJteGpfZmhOSlFlejV4eFZ0VEcyU0VIaUk?oc=5",
+        "publishedAt": "2026-12-18T14:58:16+00:00"
+      },
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTdzRHg5b2ZMWUJsRHhnMGdvbnNjZXdfdVptWnB6OE5ia2xqNmJDWmcwbFZ1Uk9OXzd2eWFUM3RGbTdaenI4WFlBVC1jSWNYeWdBd01zY2pKTmhRYVp5SWU1TldtTFVsNG9vVzlJZmY5MkJIdjdRZUhWZkR2R2U4MmZNTE1OdWdsdnYzRXB2dU13dw?oc=5",
+        "publishedAt": "2026-12-19T05:51:09+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_kuril_islands_earthquake_m7_1_tsunami_alert_2026-12-18",
+    "severity": 4,
+    "tags": [
+      "地震",
+      "津波"
+    ]
+  },
+  {
     "id": "auto-113166",
     "headline": {
       "ja": "北海道で震度5強、気象庁が1週間の地震注意呼びかけ",
@@ -223,6 +305,42 @@
       "キューバクライシス2026",
       "エネルギー",
       "事故"
+    ]
+  },
+  {
+    "id": "auto-114613",
+    "headline": {
+      "ja": "メキシコ沖チアパス沿岸でM5.0の地震",
+      "en": "M5.0 earthquake hits off Chiapas coast, Mexico"
+    },
+    "summary": {
+      "ja": "新華社によると、メキシコ南部チアパス州沖合でマグニチュード5.0の地震が発生した(独地球科学研究センターGFZの観測)。",
+      "en": "Xinhua reported a magnitude 5.0 earthquake off the coast of Chiapas, Mexico, based on data from Germany's GFZ."
+    },
+    "category": "disaster",
+    "country": "メキシコ",
+    "lat": 16.2721,
+    "lon": -92.7191,
+    "occurredAt": "2026-12-18T22:22:00+00:00",
+    "updatedAt": "2026-12-18T22:22:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV210M24wWTFRQ1RNVUs2X210b19QVDZCVmg2MnlHWkRhZzlqcnpNUGw3S2lJSUdQVEdjeHNXZ2lOREZRMkxEaHhlWkZqQmZLQ2tiTGZjQ2xQVGN0WWM4dklneGUzSVd4RTVfbmpIWHBJVExHTlp2a1VIUU5ZaTZXRGpNWVhJVk1vRkExS05n?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV210M24wWTFRQ1RNVUs2X210b19QVDZCVmg2MnlHWkRhZzlqcnpNUGw3S2lJSUdQVEdjeHNXZ2lOREZRMkxEaHhlWkZqQmZLQ2tiTGZjQ2xQVGN0WWM4dklneGUzSVd4RTVfbmpIWHBJVExHTlp2a1VIUU5ZaTZXRGpNWVhJVk1vRkExS05n?oc=5",
+        "publishedAt": "2026-12-18T22:22:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "mexico_chiapas_earthquake_m5_2026-12-18",
+    "pushScore": 5,
+    "tags": [
+      "地震"
     ]
   },
   {
@@ -1673,43 +1791,6 @@
     "eventKey": "rheinmetall_us_warship_shipyard_2026-12-18"
   },
   {
-    "id": "auto-113771",
-    "headline": {
-      "ja": "千島列島沖でM7.1地震、ロシアが津波警報発令",
-      "en": "Russia issues tsunami alert after magnitude 7.1 earthquake off Kuril Islands"
-    },
-    "summary": {
-      "ja": "ロシア沖の千島列島付近でマグニチュード7.1の地震が発生し、ロシア当局が津波警報を発令した。",
-      "en": "A magnitude 7.1 earthquake struck off Russia's Kuril Islands, prompting Russian authorities to issue a tsunami alert."
-    },
-    "category": "disaster",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-18T12:00:00+00:00",
-    "updatedAt": "2026-12-18T14:58:16+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2EwXzRjdmRZcnlRSjMwd2RYQUdqWVE1VTZaWlZrMDROZlBZZDJ4d2phTDhUcEg2MkZ3aWZib0l6YVN3Q0N2Y2F1eFctYWhqTmc1NUtmN1VVRjZrU0M4ckVrcEs4R2x4a2hNMWVHX3kydEZSMXV5dzBadjdjb0lmQ1pBNXVsVTdsS0x1UXVRMVJyam1DYzNqTGN2UW1kblJteGpfZmhOSlFlejV4eFZ0VEcyU0VIaUk?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2EwXzRjdmRZcnlRSjMwd2RYQUdqWVE1VTZaWlZrMDROZlBZZDJ4d2phTDhUcEg2MkZ3aWZib0l6YVN3Q0N2Y2F1eFctYWhqTmc1NUtmN1VVRjZrU0M4ckVrcEs4R2x4a2hNMWVHX3kydEZSMXV5dzBadjdjb0lmQ1pBNXVsVTdsS0x1UXVRMVJyam1DYzNqTGN2UW1kblJteGpfZmhOSlFlejV4eFZ0VEcyU0VIaUk?oc=5",
-        "publishedAt": "2026-12-18T14:58:16+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_kuril_islands_earthquake_m7_1_tsunami_alert_2026-12-18",
-    "severity": 4,
-    "tags": [
-      "地震",
-      "津波"
-    ]
-  },
-  {
     "id": "auto-112399",
     "headline": {
       "ja": "ウクライナがクリミア大橋を再び攻撃、露は迎撃主張",
@@ -2557,6 +2638,39 @@
     "tags": [
       "事故"
     ]
+  },
+  {
+    "id": "auto-111814",
+    "headline": {
+      "ja": "インドの炭鉱爆発、死者42人に増加",
+      "en": "India coal mine explosion death toll rises to 42"
+    },
+    "summary": {
+      "ja": "インドの炭鉱で起きた爆発による死者数が42人に増えた。坑内の一酸化炭素濃度は許容値の40倍を超えていたという。",
+      "en": "The death toll from a coal mine explosion in India has risen to 42, with carbon monoxide levels in parts of the mine exceeding 40 times the permissible limit."
+    },
+    "category": "disaster",
+    "country": "インド",
+    "lat": 28.6214,
+    "lon": 77.2148,
+    "occurredAt": "2026-12-18T06:40:21+00:00",
+    "updatedAt": "2026-12-18T06:40:21+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+        "publishedAt": "2026-12-18T06:40:21+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "india_coal_mine_explosion_2026-12-18",
+    "severity": 4
   },
   {
     "id": "auto-111815",
@@ -7383,112 +7497,5 @@
     "tags": [
       "事故"
     ]
-  },
-  {
-    "id": "auto-106506",
-    "headline": {
-      "ja": "日銀、31年ぶり高水準の金利へ 週内に利上げ決定の見通し",
-      "en": "Bank of Japan set to raise rates to 31-year high"
-    },
-    "summary": {
-      "ja": "インフレの高止まりと円安を背景に、日本銀行が今週の会合で政策金利を1.5%に引き上げる可能性が高いとみられており、実現すれば31年ぶりの高水準となる。",
-      "en": "With inflation elevated and the yen weak, the Bank of Japan is widely expected to raise its policy rate to 1.5% at its upcoming meeting, a 31-year high."
-    },
-    "category": "economy",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-16T04:56:00+00:00",
-    "updatedAt": "2026-12-16T04:56:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/"
-    },
-    "sources": [
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/",
-        "publishedAt": "2026-12-16T04:56:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "japan_boj_rate_hike_31year_high_2026-12-16",
-    "tags": [
-      "金融政策"
-    ]
-  },
-  {
-    "id": "auto-106498",
-    "headline": {
-      "ja": "ハイチの対ギャング作戦でサルバドル兵3人死亡、国連が懸念表明",
-      "en": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive"
-    },
-    "summary": {
-      "ja": "ハイチのポルトープランス西部カルフールで続く対ギャング掃討作戦で、エルサルバドル兵3人が死亡した。国連は死者数の多さに懸念を示している。",
-      "en": "Three Salvadoran soldiers were killed in an ongoing anti-gang offensive in Carrefour, west of Port-au-Prince, Haiti. The UN has expressed concern over the high death toll."
-    },
-    "category": "conflict",
-    "country": "ハイチ",
-    "lat": 18.5333,
-    "lon": -72.4,
-    "occurredAt": "2026-12-16T04:49:01+00:00",
-    "updatedAt": "2026-12-16T04:49:01+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-        "publishedAt": "2026-12-16T04:49:01+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "haiti_salvadoran_soldiers_killed_anti_gang_offensive_2026-12-16",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-106495",
-    "headline": {
-      "ja": "ロシアの対ウクライナ戦争向け兵士勧誘、米AI大手が阻止したと発表",
-      "en": "Tech firms say they busted recruitment network for Russia's war in Ukraine"
-    },
-    "summary": {
-      "ja": "アンソロピック、オープンAI、メタは、ロシアの対ウクライナ戦争のため外国人を勧誘していたネットワークが自社サービスを悪用していたとして、これを摘発したと発表した。",
-      "en": "Anthropic, OpenAI and Meta said they disrupted a network that used their AI services to recruit foreign nationals for Russia's war effort in Ukraine."
-    },
-    "category": "cyber",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-16T03:24:12+00:00",
-    "updatedAt": "2026-12-16T04:21:37+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-        "publishedAt": "2026-12-16T04:21:37+00:00"
-      },
-      {
-        "name": "Impress Watch",
-        "url": "https://www.watch.impress.co.jp/docs/news/2165209.html",
-        "publishedAt": "2026-12-16T03:24:12+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_fake_recruitment_ai_platforms_countermeasure_2026-12-15"
   }
 ]
