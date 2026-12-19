@@ -14,7 +14,7 @@
     "lat": 43.0687,
     "lon": 141.8578,
     "occurredAt": "2026-12-18T12:00:00+00:00",
-    "updatedAt": "2026-12-18T23:02:00+00:00",
+    "updatedAt": "2026-12-19T03:26:00+00:00",
     "source": {
       "name": "時事通信 ランキング",
       "url": "https://www.jiji.com/jc/article?k=2026121900025&g=soc&m=rss"
@@ -24,6 +24,11 @@
         "name": "時事通信 ランキング",
         "url": "https://www.jiji.com/jc/article?k=2026121900025&g=soc&m=rss",
         "publishedAt": "2026-12-18T15:45:00+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ja1FwUkxNMWFxR0wzb21paWNBM3kyb2ZnTl9tM2pnOGxldjh1a1ZlcnphdjF1QTRTQS1hSGFJODRJOTFvRGVwOE1MaDRZcDZHUmQtVzNqMGdqLTZxNDcxVmZqYXAtNmtEYzNMNkZ3UEduR2hveTZjcklCLWw?oc=5",
+        "publishedAt": "2026-12-18T13:03:45+00:00"
       },
       {
         "name": "時事通信 ランキング",
@@ -61,14 +66,15 @@
         "publishedAt": "2026-12-18T23:02:00+00:00"
       }
     ],
-    "reportCount": 8,
+    "reportCount": 9,
     "reliability": "high",
     "auto": true,
     "eventKey": "japan_hokkaido_betsukai_earthquake_m5_2026-12-18",
     "severity": 4,
     "tags": [
       "地震"
-    ]
+    ],
+    "pushScore": 5
   },
   {
     "id": "auto-114009",
@@ -1488,14 +1494,19 @@
         "name": "トルコ アナドル通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1g3YkQta3h4ZnNrMTZpWEVXcmp5eV9fN3RIYktjMnA4cXd2SUpCODcyMHk5RkVKVGZ0Qi0yOWpHQTNmYTZfTGJjSk94aEJHWEVFVFVsOVFMb3B6b21vdGZtZXNqZk5OM2VUYWp4Vk1vN0U5STVBczg3TFREWGIzS0pRQVBEX29GQTdERmFYeUpqQmdoTGhveV9FV2lKUU1V?oc=5",
         "publishedAt": "2026-12-18T17:08:42+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WUkE4M3FjbEstcllxZDhnblhJdTVMSmJ2cEg2N21RMGk1SWU5SkF2R2VoOUtzRWU5SFZaSWtuYzVkZ1ItaXNKc2lWR3hrZEpiYnBwQ1E4Q1pWYlBZblFyZHNUOVprV1JtZGFKeXRRV1M4N0dudHd1VUV5Mjc?oc=5",
+        "publishedAt": "2026-12-18T15:09:15+00:00"
       }
     ],
-    "reportCount": 1,
+    "reportCount": 2,
     "reliability": "medium",
     "auto": true,
     "eventKey": "colombia_bogota_grenade_attack_2026-12-18",
     "tags": [
-      "攻撃・その他"
+      "爆発物・自爆攻撃"
     ]
   },
   {
