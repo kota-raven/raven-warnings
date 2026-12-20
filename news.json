@@ -1,115 +1,5 @@
 [
   {
-    "id": "2026-12-18-01",
-    "headline": {
-      "ja": "米商務長官、Nvidia半導体対中流出問題で上院公聴会証言",
-      "en": "US Commerce Secretary Lutnick grilled in Senate hearing over Nvidia chip diversion to China"
-    },
-    "summary": {
-      "ja": "米商務長官ハワード・ラトニック氏は12月17日、上院銀行委員会の公聴会で、Nvidia製AI半導体がシンガポール拠点企業「メガスピード」を通じて中国に流出したとされる問題について与野党双方の議員から追及を受けた。同氏はエヌビディアCEOジェンセン・ファン氏の関与は否定しつつ調査の必要性は認め、メガスピード幹部アリス・ファン氏は近く起訴される見通しと述べた。商務省は半導体を中国持ち込み時に無効化するソフトウェアの搭載を義務付ける新規則を準備中とした。",
-      "en": "US Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Dec 17, facing bipartisan criticism over allegations that Nvidia AI chips were diverted to China via Singapore-based Megaspeed. He denied Nvidia CEO Jensen Huang was involved while acknowledging scrutiny was warranted, said Megaspeed executive Alice Huang is expected to be indicted soon, and said Commerce is drafting a rule requiring kill-switch software for chips taken to China."
-    },
-    "category": "economy",
-    "country": "米国",
-    "region": "ワシントンDC",
-    "lat": 38.9072,
-    "lon": -77.0369,
-    "occurredAt": "2026-12-17T00:00:00+00:00",
-    "source": {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-18-02",
-    "headline": {
-      "ja": "イスラエル軍の砲撃がシリア南部の国連施設に着弾、ネパール人平和維持要員2人死亡",
-      "en": "Israeli artillery hits UN facility in southern Syria, killing 2 Nepalese peacekeepers"
-    },
-    "summary": {
-      "ja": "イスラエル軍は12月16日、シリア南部クネイトラ県(ゴラン高原緩衝地帯)の国連兵力引き離し監視隊(UNDOF)の拠点に砲撃を加え、ネパール人平和維持要員が死亡した。事実: 国連は当初、死者2人・負傷者12人と発表し、グテーレス事務総長も2人の死亡を確認した。イスラエル軍は、旅団隷下の予備役砲兵部隊が発射した砲弾が標的から逸れてUNDOF拠点に命中したとして「誤射」と説明し、調査を命じたと発表した。推測: 一部報道(アルジャジーラ等、国連筋引用)では、負傷者のうち後に2人が死亡し死者計4人になったとも伝えられているが、死者数は報道により2人〜4人の幅があり、本稿時点で確定した数字ではない。シリア政府は「危険なエスカレーション」と非難し、ネパール政府も抗議した。",
-      "en": "The Israeli military shelled a UN Disengagement Observer Force (UNDOF) post in Quneitra province, southern Syria (the Golan Heights buffer zone), on December 16, killing Nepalese peacekeepers. Fact: The UN initially reported 2 dead and 12 wounded, and UN Secretary-General Guterres confirmed 2 deaths. Israel's military called it an accidental strike, saying a shell fired by a reserve artillery battery deviated from its intended target and hit the UN post, and ordered an investigation. Speculation: Some reports (e.g. Al Jazeera, citing UN sources) say 2 more of the wounded later died, putting the toll at 4, but the death toll is not yet confirmed and varies (2 to 4) by source. Syria condemned the strike as a dangerous escalation, and Nepal's government also protested."
-    },
-    "category": "conflict",
-    "country": "シリア",
-    "region": "クネイトラ県(ゴラン高原緩衝地帯)",
-    "lat": 33.1263,
-    "lon": 35.8244,
-    "occurredAt": "2026-12-16T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-    },
-    "reliability": "high",
-    "severity": 3
-  },
-  {
-    "id": "2026-12-18-03",
-    "headline": {
-      "ja": "北朝鮮、黄海方面へ弾道ミサイル発射 核戦力増強方針発表の翌日",
-      "en": "North Korea fires ballistic missile toward Yellow Sea, a day after vowing to bolster nuclear posture"
-    },
-    "summary": {
-      "ja": "韓国軍合同参謀本部は12月16日、北朝鮮が黄海(西海)方面へ短距離弾道ミサイル少なくとも1発を発射したと発表した。事実: 発射は、北朝鮮が核戦力増強方針を表明した発表の翌日に行われた。2026年におけるミサイル発射は今回で20回目前後とされる(集計機関により回数表記に差異あり)。詳細な発射数・着弾状況については韓国国防部から続報は確認されていない。",
-      "en": "South Korea's Joint Chiefs of Staff said on December 16 that North Korea fired at least one short-range ballistic missile toward the Yellow Sea (West Sea). Fact: The launch came a day after North Korea announced plans to bolster its nuclear posture. This is roughly the 20th round of North Korean missile launches in 2026 (tallies vary by source). South Korea's defense ministry has not given further detail on the number of missiles or where they landed."
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 40.3399,
-    "lon": 127.5101,
-    "occurredAt": "2026-12-16T00:00:00+00:00",
-    "source": {
-      "name": "Stars and Stripes / South Korea JCS",
-      "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-18-04",
-    "headline": {
-      "ja": "日銀、政策金利を1.5%に引き上げ 1年で3回の利上げは37年ぶり",
-      "en": "Bank of Japan raises policy rate to 1.5%, third hike this year for first time in 37 years"
-    },
-    "summary": {
-      "ja": "事実: 日本銀行は12月18日の金融政策決定会合で、政策金利を0.25%引き上げ、1.25%程度から1.5%程度とすることを賛成多数で決定した。植田和男総裁は記者会見で、為替相場の動向を「非常に重要な要因の一つだ」と述べ、円安が物価に与える影響を注視する姿勢を示した。NHKによれば、1年のうちに3回の利上げを行うのはバブル期の1989年以来37年ぶりで、植田総裁にとっては就任以降7回目の利上げとなる。[信頼性: 高](NHK・共同通信・東京新聞など複数メディアが一致して報道)",
-      "en": "Fact: The Bank of Japan's policy board voted by majority on Dec 18 to raise its policy rate by 0.25 percentage points, from around 1.25% to around 1.5%. Governor Kazuo Ueda told a press conference that exchange-rate trends were 'one very important factor,' signaling continued attention to how a weak yen affects prices. NHK reported this is the first time in 37 years (since the bubble era of 1989) that the BOJ has raised rates three times in a single year, and Ueda's seventh hike since taking office. [Reliability: High — consistently reported by NHK, Kyodo, Tokyo Shimbun and other outlets]"
-    },
-    "category": "economy",
-    "country": "日本",
-    "lat": 36.2048,
-    "lon": 138.2529,
-    "occurredAt": "2026-12-18T03:00:00+00:00",
-    "source": {
-      "name": "NHK / 共同通信",
-      "url": "https://news.yahoo.co.jp/articles/3a84ddd6cf9c5152b4559bba8f8c9c277aea9edd"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-18-05",
-    "headline": {
-      "ja": "ジブチ沖でタンカーが攻撃を受け沈没、乗組員が行方不明 フーシ派の関与が疑われる",
-      "en": "Tanker sinks after attack off Djibouti, crew members missing; Houthi involvement suspected"
-    },
-    "summary": {
-      "ja": "事実: 英海事当局(UKMTO)は12月16日、ジブチ北東沖約33海里の地点でタンカーが正体不明の飛翔体による攻撃を受けたと発表した。船体は大きく損傷して炎上し沈没したと複数メディアが報じている。乗組員23人のうち、近くを航行していたヨットの乗員らにより19人が救助されたが、4人が行方不明と報じられている(一部報道では行方不明者を7人とするなど、報道により人数に差がある)。ジブチ大統領府の発表によれば船名はドミニカ船籍の「Lilac」とされるが、UKMTOは船名を公表していない。推測: 攻撃の実行主体は本稿時点で名乗り出ておらず、UKMTOも特定していないが、民間情報会社はAFP通信に対しフーシ派による犯行の可能性が高いとの見方を示している。フーシ派による商船への確証された攻撃は8月24日以来途絶えていた。[信頼性: 中](攻撃・沈没・救助の事実関係は複数メディアとUKMTO発表で一致しているが、実行主体の特定および行方不明者数は情報源により差異があり確定していない)",
-      "en": "Fact: The UK Maritime Trade Operations (UKMTO) said on Dec 16 that a tanker was struck by an unidentified projectile about 33 nautical miles northeast of Djibouti. Multiple outlets reported the vessel suffered major damage, caught fire and sank. Of 23 crew aboard, 19 were rescued by a passing yacht whose crew witnessed the attack, while 4 remain missing (some reports put the number missing as high as 7, so figures vary by outlet). Djibouti's presidency identified the vessel as the Dominica-flagged tanker Lilac, though UKMTO did not name it. Speculation: No group has claimed responsibility and UKMTO has not attributed the attack, but a private intelligence firm told AFP the Houthis were likely responsible. This would be the first confirmed Houthi attack on a merchant vessel since August 24. [Reliability: Medium — the attack, sinking and rescue are consistent across UKMTO and multiple outlets, but the attacker's identity and the exact number missing remain unconfirmed and vary by source]"
-    },
-    "category": "conflict",
-    "country": "ジブチ",
-    "region": "アデン湾(ジブチ沖)",
-    "lat": 12.0,
-    "lon": 43.8,
-    "occurredAt": "2026-12-16T13:37:00+00:00",
-    "source": {
-      "name": "UKMTO / gCaptain",
-      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
-    },
-    "reliability": "medium",
-    "severity": 3
-  },
-  {
     "id": "2026-12-19-01",
     "headline": {
       "ja": "イランがホルムズ海峡でタンカー攻撃を強化、2月の開戦以来最多の一日",
@@ -558,5 +448,71 @@
       "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026"
     },
     "reliability": "medium"
+  },
+  {
+    "id": "2026-12-21-01",
+    "headline": {
+      "ja": "エクアドルでエルニーニョ豪雨による洪水・土砂災害が継続、死者63人に",
+      "en": "Ecuador floods: El Nino-driven rains leave 63 dead as disaster continues"
+    },
+    "summary": {
+      "ja": "エルニーニョに伴う記録的豪雨で、エクアドル各地(特にマナビ州沿岸部)で洪水・土砂災害が8月以降続いている。防災当局によると12月13日時点の死者は少なくとも63人、被災者は22万人超に上り、ノボア大統領は復旧資金として最大9億8000万ドル規模の融資枠を活用できる90日間の国家非常事態を宣言した。12月19日の報道では、新たな豪雨でさらに死者が出て約10人規模の行方不明者が出ていると伝えられているが、具体的な人数は報道により幅があり確定していない。[信頼性: 高]",
+      "en": "Record El Nino-driven rains have caused flooding and landslides across Ecuador, especially along the Manabi coast, since August. Authorities reported at least 63 deaths and over 220,000 affected as of Dec 13, and President Noboa declared a 90-day state of emergency enabling up to $980 million in financing. A Dec 19 report said fresh rains caused more deaths and left roughly a dozen people missing, though exact figures vary between sources and remain unconfirmed. [Reliability: High]"
+    },
+    "category": "disaster",
+    "country": "エクアドル",
+    "region": "マナビ州",
+    "lat": -1.0546,
+    "lon": -80.4549,
+    "occurredAt": "2026-12-19T00:00:00+00:00",
+    "source": {
+      "name": "France 24 / Watchers.news",
+      "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-21-02",
+    "headline": {
+      "ja": "ロシア国防省、ウクライナとの「クリスマス休戦」(12月24〜26日)実施を確認",
+      "en": "Russia's Defence Ministry confirms Dec 24-26 'Christmas ceasefire' with Ukraine"
+    },
+    "summary": {
+      "ja": "ロシア国防省は、トランプ米大統領の仲介で合意された祝日休戦の一環として、モスクワ時間12月24日午前0時1分から26日午前0時1分までの休戦を実施すると確認した。これは既に合意されている新年・ロシア正教クリスマス(1月6〜8日)の休戦に追加されるもの。ゼレンスキー大統領側も休戦提案を支持する意向を示したと報じられている。ただし休戦の正確な時間帯や、カトリック・ウクライナ暦クリスマス(12月25日)を基準とするか等の細部については報道間で食い違いがあり、恒久的な停戦ではなく一時的な戦闘休止にとどまる。[信頼性: 高]",
+      "en": "Russia's Defence Ministry confirmed a Dec 24-26 holiday ceasefire with Ukraine, part of a Trump-brokered set of truces that also cover New Year and Orthodox Christmas (Jan 6-8). Ukrainian President Zelenskyy's side has indicated support for the holiday truce proposals. However, reports differ on the exact time window and whether it aligns with Catholic/Ukrainian Christmas (Dec 25), and the pause is described as temporary rather than a lasting ceasefire. [Reliability: High]"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "",
+    "lat": 48.3794,
+    "lon": 31.1656,
+    "occurredAt": "2026-12-14T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-21-03",
+    "headline": {
+      "ja": "米国務省、イラン産石油・石化製品取引に関与した企業・個人を新たに制裁",
+      "en": "US State Department sanctions firms and individuals over Iranian oil trade"
+    },
+    "summary": {
+      "ja": "米国務省は12月18日、イラン産石油・石化製品の取引に関与したとして、通関業者・船舶代理店・船舶管理会社2社・個人3人に加え、さらに企業8社・個人1人を制裁対象に指定したと発表した。対象にはインド・パキスタン・トルコの事業体が含まれるという。これは8月開始の「経済的追放作戦」の一環で、12月8日には米財務省も別途、イラン産原油輸送に関わったとして企業21社・個人11人とタンカー2隻を制裁しており、制裁の対象拡大が続いている。イラン側は制裁が市民の健康・生活を脅かすと反発している。[信頼性: 高]",
+      "en": "The US State Department on Dec 18 sanctioned a customs broker, a shipping agent, two vessel management firms and three individuals, plus eight more companies and one individual, for facilitating trade in Iranian petroleum and petrochemical products, including entities in India, Pakistan and Turkey. This follows a Dec 8 Treasury action sanctioning 21 companies, 11 individuals and two tankers over Iranian oil shipments, under the 'Operation Economic Outcast' campaign launched in August. Iran's government says the sanctions endanger civilians' health and livelihoods. [Reliability: High]"
+    },
+    "category": "economy",
+    "country": "イラン",
+    "region": "",
+    "lat": 32.4279,
+    "lon": 53.688,
+    "occurredAt": "2026-12-18T00:00:00+00:00",
+    "source": {
+      "name": "GV Wire (State Dept発表報道)",
+      "url": "https://gvwire.com/2026/12/18/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade/"
+    },
+    "reliability": "high"
   }
 ]
