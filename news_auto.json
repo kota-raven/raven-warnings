@@ -1,5 +1,390 @@
 [
   {
+    "id": "auto-117926",
+    "headline": {
+      "ja": "スーダンでドローン攻撃、民間人13人死亡と人権団体",
+      "en": "Drone attack in Sudan kills 13 civilians, rights group says"
+    },
+    "summary": {
+      "ja": "人権団体Emergency Lawyersは、スーダン・ニャラの避難民キャンプのサッカー場へのドローン攻撃で民間人13人が死亡したとして、スーダン軍の関与を指摘した。",
+      "en": "Rights group Emergency Lawyers said a drone attack on a football field at a displacement camp in Nyala, Sudan, killed 13 civilians, blaming Sudan's army."
+    },
+    "category": "conflict",
+    "country": "スーダン",
+    "lat": 12.0489,
+    "lon": 24.8807,
+    "occurredAt": "2026-12-20T12:33:11+00:00",
+    "updatedAt": "2026-12-20T12:33:11+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+        "publishedAt": "2026-12-20T12:33:11+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "sudan_nyala_displacement_camp_drone_attack_2026-12-20",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-117895",
+    "headline": {
+      "ja": "露、ウクライナ軍のルガンスク州攻撃で死傷者と発表",
+      "en": "Russia says Ukrainian attack kills one, injures four in Luhansk region"
+    },
+    "summary": {
+      "ja": "ロシア国営タス通信によると、ロシア側はウクライナ軍によるルガンスク州(LPR)への攻撃で1人が死亡、4人が負傷したと発表した。",
+      "en": "Russia's TASS news agency reported that Russian-backed authorities said a Ukrainian attack on the Luhansk region (LPR) killed one person and injured four others."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 48.5681,
+    "lon": 39.3055,
+    "occurredAt": "2026-12-20T12:17:49+00:00",
+    "updatedAt": "2026-12-20T12:17:49+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zSHZscHpZMUdjME1sVEk3MGVZMUxVWk5fdTZEYjdHNzFQd0xWdUhvQ25rN1M5d3FjSHRIZC1zb1ktUTVRR3pIMU4teEvSAVJBVV95cUxOeXRtVl9NUllxbnN1Y2tnWGU2MG5lTVdNNlY0RFBJWkk5d0FCVm5Bd0ZzOUd0NzE3RWJRWGd1S1NXbkdQSWl6ei1udGVkaU5DRUpB?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zSHZscHpZMUdjME1sVEk3MGVZMUxVWk5fdTZEYjdHNzFQd0xWdUhvQ25rN1M5d3FjSHRIZC1zb1ktUTVRR3pIMU4teEvSAVJBVV95cUxOeXRtVl9NUllxbnN1Y2tnWGU2MG5lTVdNNlY0RFBJWkk5d0FCVm5Bd0ZzOUd0NzE3RWJRWGd1S1NXbkdQSWl6ei1udGVkaU5DRUpB?oc=5",
+        "publishedAt": "2026-12-20T12:17:49+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "lpr_ukrainian_attack_casualties_2026-12-20",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-117894",
+    "headline": {
+      "ja": "フーシ派、サウジ・ジッダのガス施設にドローン攻撃と報道",
+      "en": "Houthis launch drone attack on gas company in Saudi city of Jeddah"
+    },
+    "summary": {
+      "ja": "ロシア国営タス通信は、イエメンのフーシ派がサウジアラビア・ジッダのガス会社施設にドローン攻撃を行ったと報じた。",
+      "en": "Russia's state-run TASS reported that Yemen's Houthi forces carried out a drone attack on a gas company facility in the Saudi city of Jeddah."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 21.4901,
+    "lon": 39.1862,
+    "occurredAt": "2026-12-20T12:00:00+00:00",
+    "updatedAt": "2026-12-20T11:47:48+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1YY1hSTDlhMmg1RmdEVlE2TTU0UXhmcEpsLWNJYklVZmtQRi1RNEEzNUpja3c2Sm43TjdXY0NWeTZST0h10gFKQVVfeXFMUHJyWk9EYzNxd3BtZXFXRnIzSHprdFE3NmgzQUZMQjVHWkNzb3FKUllrQmtwbFZ2UlBhX01EOVlVQW9MUFJ0emx1Z3c?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1YY1hSTDlhMmg1RmdEVlE2TTU0UXhmcEpsLWNJYklVZmtQRi1RNEEzNUpja3c2Sm43TjdXY0NWeTZST0h10gFKQVVfeXFMUHJyWk9EYzNxd3BtZXFXRnIzSHprdFE3NmgzQUZMQjVHWkNzb3FKUllrQmtwbFZ2UlBhX01EOVlVQW9MUFJ0emx1Z3c?oc=5",
+        "publishedAt": "2026-12-20T11:47:48+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSMHNhV2VSSldIOEE4endvV2QyTGVtb1FkbW1MWG9TSS0xY1BEWmZ1NUFkbFNLb2w0dklKRGVsZ21FS211c3ljWkdkTjd0N1FuWWRMZmFpN1d5S3diWVRFQ1ZoSGlvcFhFbVhJM2NsNmh1eDB2anRzV1B5UmE?oc=5",
+        "publishedAt": "2026-12-20T08:37:00+00:00"
+      },
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/whispersofwars/status/2134589784995860512",
+        "publishedAt": "2026-12-20T10:00:38+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_jeddah_houthi_gas_facility_drone_attack_2026-12-20",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃",
+      "エネルギー"
+    ]
+  },
+  {
+    "id": "auto-117823",
+    "headline": {
+      "ja": "テヘラン西方の車爆発、被害者の身元は不明と報道",
+      "en": "Victims unidentified in Tehran car explosions, media say"
+    },
+    "summary": {
+      "ja": "イラン国営メフル通信によると、テヘラン西方で起きた車2台の爆発について、被害者の身元は依然として不明だという。",
+      "en": "Iran's Mehr news agency reported that the identities of victims in the car explosions west of Tehran remain unknown."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2026-12-20T12:00:00+00:00",
+    "updatedAt": "2026-12-20T11:43:15+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pdXZsS0RqckdnUHFNSFR0UmdqR1ZFSHBQNEpabnVfZ2dWTnpfamktUWJPVERKTFdDRHdnRGN3OWwwVVZLZ1BBeFZuX0ZGMVk3WmRqRjNhNEljdmpVSUxoR3A1MFBURUZtaXlpUkd0d1gxbnBwZWJpRzVwdkQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pdXZsS0RqckdnUHFNSFR0UmdqR1ZFSHBQNEpabnVfZ2dWTnpfamktUWJPVERKTFdDRHdnRGN3OWwwVVZLZ1BBeFZuX0ZGMVk3WmRqRjNhNEljdmpVSUxoR3A1MFBURUZtaXlpUkd0d1gxbnBwZWJpRzVwdkQ?oc=5",
+        "publishedAt": "2026-12-20T11:43:15+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wbWw4TU10MGVLREpaOHlKRG1ONm45V2VSUm5Lb0hGV0t4emh1UzRNVnFoaTRmdDVrQ2xROVRoY3dZV1VSTGFPbGt2Yl9qbHl2NzZNZnFfTnhhZzQtLUZnZTlDcmRMV3c5MGg4ZTNlZVlNc3hTRDdKTnhxTXA?oc=5",
+        "publishedAt": "2026-12-20T11:17:45+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_tehran_car_explosions_2026-12-20",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-117038",
+    "headline": {
+      "ja": "トルコ東部ヴァン県でM5.7地震、映像公開",
+      "en": "M5.7 earthquake hits Turkiye's Van province, footage released"
+    },
+    "summary": {
+      "ja": "トルコ東部ヴァン県で日曜朝にマグニチュード5.7の地震が発生し、その瞬間を捉えた監視カメラ映像が公開された。",
+      "en": "A magnitude 5.7 earthquake struck Turkiye's Van province on Sunday morning, and surveillance footage capturing the moment was released."
+    },
+    "category": "disaster",
+    "country": "トルコ",
+    "lat": 38.4946,
+    "lon": 43.3832,
+    "occurredAt": "2026-12-19T21:50:00+00:00",
+    "updatedAt": "2026-12-20T10:49:00+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+        "publishedAt": "2026-12-20T03:32:09+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHgzMzU3cnczZE05UzNPc0tVeHU2OUFnTkhNR1puNGh0RXRaNGpXb0N0ZGRPaFVlcG5EMUg4VkFMWDZGZ3lnX0lwZ1Nnckh6bDdvVm9IQlNvcktXejg5UHBKdGFSaDVyY3VUSWJpdzUwUWQ1MzBwczJzSVU4V0E0dzVYS1Rodw?oc=5",
+        "publishedAt": "2026-12-19T21:50:00+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUZZNFpVMHZpcWZKalNOYnlFS21pUkhBazVOWkdzNzlHNTNNYkl4Y09ZdmlyS0FJYW51bDhpVUFHM3gyTG5nWGdwRGx3M05jVVBUYTU3bVZ1V0RWRGV5V2hEaTBEREx0MkJLbUM1cUVlcmNaNTBJUEtmSjRyWWRQMTlWSmNfQQ?oc=5",
+        "publishedAt": "2026-12-19T22:00:30+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlcxc1R1MnZzUWxyX2RrR2lYaFF5N1VPTE1oOXpqdVdDV3A1ZnRTTmxWbmcxVmNtWDRpYW5BNTZ6STE5ZXh0TG5lNDJWTXllS1BCeGVBOGhGZXpFbV9LakQ0NjZWUk02TTVuNnZENmdIZGJKN1otNTNVaUZPUnNWQ2l1VG1YZw?oc=5",
+        "publishedAt": "2026-12-19T22:50:15+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2x1VS1VVmwydm9Kd0JwaEJFQWhaNlRKQUhKRG5aUGNVZ09ZaTd2SnV1VDgyZlBNS29JU2I2V2R3dUxZWXo3bEdEOHZuazc1MDFkSmVRNTFNeWVYMkU3RDFSaUdYcXl2S0l4UHE5aXVKV1hHYzhidE1ZN0hXU2FsdHNicWdWUkRvbktiUGwzMGdBMWFaaEk0ZGkyVzJ2T0lZWl9wc0ZVOXI5RDVEbkdGeHI5NTVQSVI0Zkl0b2pmSQ?oc=5",
+        "publishedAt": "2026-12-20T03:39:20+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWk0NHV1SERZRkU3dUxwMmNJQVItanlJSUxpZEZycFpjMjVsN1pyOXNtQXhQNFNwczJQajUxeC1BWk45Mi03djZCUmY1X3hzZ3AtZF9LY2IxeTdzRWk1djZMUnhWUl9FQVdnOW5MWjRmQUt1MmxzaGJyeHIzQkRYTHB3SlhfUQ?oc=5",
+        "publishedAt": "2026-12-20T10:49:00+00:00"
+      }
+    ],
+    "reportCount": 6,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "turkiye_ercis_earthquake_2026-12-19",
+    "tags": [
+      "地震"
+    ],
+    "pushScore": 5
+  },
+  {
+    "id": "auto-117223",
+    "headline": {
+      "ja": "クリミア大橋、200機超の無人機・ミサイルで攻撃と露メディア",
+      "en": "Crimean Bridge attacked by over 200 drones and missiles, Russian media say"
+    },
+    "summary": {
+      "ja": "ロシアのメディアは、ロシアとクリミアを結ぶクリミア大橋(ケルチ橋)が200機を超える無人機とミサイルで攻撃を受けたと報じた。",
+      "en": "Russian media reported that the Crimean (Kerch) Bridge connecting Russia and Crimea was attacked by more than 200 drones and missiles."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 45.3567,
+    "lon": 36.4754,
+    "occurredAt": "2026-12-20T06:05:00+00:00",
+    "updatedAt": "2026-12-20T10:40:33+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NT3VJUUpBSkZKcm1PQVhZbUtmWGJNelUyWXRTamxMS1A3QXBrQmlONFNzY3A0TjU5STRaMXA2NGQ3dEdoajEtRlkzZTMwbHNZMk5UbDdTc1ZMQVg1cVVNdXdPeHdBRUp3UldyQ2JkbHRsT2dWcHNVUnBLZVY?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NT3VJUUpBSkZKcm1PQVhZbUtmWGJNelUyWXRTamxMS1A3QXBrQmlONFNzY3A0TjU5STRaMXA2NGQ3dEdoajEtRlkzZTMwbHNZMk5UbDdTc1ZMQVg1cVVNdXdPeHdBRUp3UldyQ2JkbHRsT2dWcHNVUnBLZVY?oc=5",
+        "publishedAt": "2026-12-20T06:05:00+00:00"
+      },
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85467",
+        "publishedAt": "2026-12-20T10:40:33+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_crimea_bridge_strike_2026-12-20",
+    "severity": 4,
+    "pushScore": 9,
+    "tags": [
+      "攻撃・ミサイル",
+      "インフラ被害",
+      "ドローン攻撃",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-117792",
+    "headline": {
+      "ja": "キューバ大統領、米の軍事介入なら『地獄』と警告",
+      "en": "Cuba warns US of 'hell on earth' as Trump weighs military options"
+    },
+    "summary": {
+      "ja": "キューバのディアスカネル大統領は、トランプ米大統領が軍事的選択肢と追加制裁を検討する中、米国が攻撃すれば地獄のような事態になると警告した。",
+      "en": "Cuban President Diaz-Canel warned that any US attack would bring 'hell on earth' as Trump reportedly weighs military options and fresh sanctions against Cuba."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-18T20:11:00+00:00",
+    "updatedAt": "2026-12-20T09:25:14+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEpnMC03b3VfcDVlRTNjV01DY0NDb01TdG5VUlljZnZTbEpzMjFPVG1rMFYwWWlrNVhqX2VmLW1QMEQ1dml3cGpUYnQwamZHUWFWejRnR21LN25xVGJvWlR5UDhHV2E3Wlc4bU1yWFZWWGVab1hEMzkzeFo0S0RvTzZQOFprUUh0anhHYi1qRlhLYjNmaE1HX0tfaHB2ZGlpLUJCUW52R1lZOGl1ZV9VejEyVC1GajFyYmtqdFYxd9IBzAFBVV95cUxPMldvUWhxS0c2bUY4VjlYZVhPQlhDb3lFcXNLSEpEWWlVNkJlNHltbmg0TVVxQlZjNVdubHlpblFidU8wSXFkOXlKNDBTUnpvQWJJRExJczFuQ19iNnpZckJEcXBvTGNETGxmTk9pM2pJVGVTRnhwZ04wTDBlanZpZ1ZnMS1vOUJ0em1OM3Z6UzBhOEpsRUNEX2wzTVByYWNhOGc1ekJXLVlRU2duYkxBX20tT0lnR3BqT0ROVmNrSHhLU3dOMVBoejVZMF8?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEpnMC03b3VfcDVlRTNjV01DY0NDb01TdG5VUlljZnZTbEpzMjFPVG1rMFYwWWlrNVhqX2VmLW1QMEQ1dml3cGpUYnQwamZHUWFWejRnR21LN25xVGJvWlR5UDhHV2E3Wlc4bU1yWFZWWGVab1hEMzkzeFo0S0RvTzZQOFprUUh0anhHYi1qRlhLYjNmaE1HX0tfaHB2ZGlpLUJCUW52R1lZOGl1ZV9VejEyVC1GajFyYmtqdFYxd9IBzAFBVV95cUxPMldvUWhxS0c2bUY4VjlYZVhPQlhDb3lFcXNLSEpEWWlVNkJlNHltbmg0TVVxQlZjNVdubHlpblFidU8wSXFkOXlKNDBTUnpvQWJJRExJczFuQ19iNnpZckJEcXBvTGNETGxmTk9pM2pJVGVTRnhwZ04wTDBlanZpZ1ZnMS1vOUJ0em1OM3Z6UzBhOEpsRUNEX2wzTVByYWNhOGc1ekJXLVlRU2duYkxBX20tT0lnR3BqT0ROVmNrSHhLU3dOMVBoejVZMF8?oc=5",
+        "publishedAt": "2026-12-20T09:25:14+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeW11Ylhqc0JwT3lMZWI0dXFCSkxkQjNLdm9vY1RNY1RPMGhLYXJac0RFY2FfWkxuUjVaNDNQWkJWN0NoX2xjNzdtNVJtdXdOQUlGUzRqVm1EX0x6LUFqdHdpZ1pBMThrRXQzdFZ6UkhPcThfQkZYVW5NUWhwR0NUVDhaNkc4a0YzVF9Bc0J4VEdFcjVON084d1VacEp3dw?oc=5",
+        "publishedAt": "2026-12-18T20:11:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTVfai1MOHE5aXVUOGQ4YklzYmlIamFuR2FPVDRWZm16V0E1MG1pY1V5YmFfRy1NazVMUTM4N3FnUXRwS0ZnTmdjTE5Penl6aDY2QnBidVJMOXJ5dHBFajZkZloydzA3akFDWXBWQy1iZnMxZTZPVTQyUzFWa25tM2MyczY3VGctd0RJRVVlOU93QUNjOG0wMzJuSlFqckJ6MGZBVmJzdXBjNlVEanE0emhvbUxUeEUt0gG4AUFVX3lxTE9hQUZuT3YtRjV1UDZGSlNCY0hOSjNPVEVTNmRaV1YzWEF0N3hZaUNQRW9fM1FHTGdWQnY2MWluYW5WbGw2UHpGX0xPX0NpVEc5bUdrMWRNaEpKSVRCTUJ5NkQtNWJlaWhNQ2IzUm5na0RFeFVRRDBqUUlYQnpMRkhUb1VRVVdkNjBlaVF4REFQUFMtYWxBY0dDRk93WWh3SE8zVXh3eXJiRWU1WjNKZDk5WndGQU0wYnE?oc=5",
+        "publishedAt": "2026-12-19T13:10:23+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmlSS0p0QmpJakRPemZ5NFlEVFN5RXhON3BUcXl4dWpMLVY4aW5MWTdObzJpYUQxT1UxbjJsY2ZZMTBlSVluT3ViWHVSYWFRWkh5T0FtZWpUSzBEa25zdENnRzZJWVhjMmJVMzIwYkpqdTJLZTBZd2ZDMjhZc1pkVnhyZjZTWkxldmI5anlMOUlWSDJoc3JJREYzQlBLTVEzRDh6VjByV0NTSUhuZ0xCMDh5TkM1aEJweElwd21feGpxdHlVdDBtbWltRUkwQ0d6QzVuY9IB2gFBVV95cUxOSG1PbXBxWjNQRVhheGlQb2Q4TEVVV1A2eDZOZE9VbG04TDhzRjQtQ3AyOE83MERDTzZTeHBudEZHR1VJUWlQMXZ0d2dPU2RoOGVoMU5MR2tILV9xWnUzWVU1YVZINzJickt5ZFlWaXV2NkxPRk9GU0tvUkFpeXcxeUVlZ2J5eXdmc3hBYmk3czJjXzNVcXBIcjZDa1FmTWJ5d2Z6REo4dnpSeXpjY2NwQmZ5allJQTN2QUQ0WmQycVc5MWRjT1o1OTNPOENUUTBNSmNXWWxnejJKdw?oc=5",
+        "publishedAt": "2026-12-19T19:18:48+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1pXdlFUak93eGxReE5maVItQjlydHlKNG9Nb0FjOXpWR3huYmgyT2lfQVpqNGEtLWNLeWxneGRrSWFBT05uQmZxYTVOZWdSaUpEMDV1RWc0dUlwMWxLY3JlMVJXdmdDMXBPQUd1TnRrQ0JScU5pSmtHQk1VWUREMHFfNlRfQ2JnbWpldjFvck9nMFNuMUxia1lhZW1qam5uYnA3MDhXNmZvUEwzMVhkYVhmdWhVT0tZTy1wZFA3QlZUa1E?oc=5",
+        "publishedAt": "2026-12-19T19:22:54+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFJkRTd5RUp4dk90TU1rTkdwQURpWlF5cUUyQUJwZTI3bVN4YjZPUVpMcVBQT09DN2pFOUZ5MFpURGxYV1AwQjlxUW5ndW9oZXBNQU8xb2EwQm9VdFhJMm94c3oxRkRweDBnUDhZR1hqVGJZZ2s1bTVxaWk4eENQb2tOc3dxWlQyZDhRU1BTTXRfdzlnR3RVUlR0ZURDN0oxbjkxdDhFQkVVOG01U0VlOHhGT1NtTHhnSnkzUlpOUHrSAb4BQVVfeXFMUHU3NDFNZjN5ODNBbnVnUEg0Q21IVk1YbFhnMm9YOXpyRzFVaUdWQktxYllqUU9OenJzZnYyRTkxN2hpeW5jZ0RNMnhlZllXOF82SU03dmdjVDhFbEJzTGNVSk9DWGlJck9IaEFPRkZzNVY0SGdJT1RXZ2t2MVduRDhqYW1fSlg2RTRNUVFrb3NOUzZwY1JVSm1iY2NrVFAtZU9aeDM2N2ZHTVEwZ2ZMZ0oyWDNOOTNQaTc5VXVGdw?oc=5",
+        "publishedAt": "2026-12-19T20:03:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU1MxRzJWUEhhVTdqd0ZaTmRoUDhrRVlUcHh6bnFKRVRmcEUzUlg3OUdsNDN1dDd2aXRyRWoteE80UnYwcnRydDhZZmdZR21sOWgwZHdISHhRaG4xcE1ILVlKdjdJcU1fVVFmNmJLWGJxNXRwenRVYXJUOGxrSVZ0cFRNcTFZd3hNdGdjX1FyQkdKMjRPc0hqRFg2SWcwWFpBcEtKZVhSNVFPRjFzbEtRdkNxemVzYTlxSk5WUGprMFRjekx5ODNSMndyOWhlMjM5SHVzSVlQamxRNjJPbkt5dHhpYzZ6NG1pV0HSAe8BQVVfeXFMUEdIM3dyVnAyM2oxS2VreDc4dDNOZkd0dV9RbzBucW1SczlDSExWSUcyVTFlSF83QmwxN25xU2lOM3hqclQ2UzhldFNncXVYNlgwMEJjdks2MjdsS055RVFPNlcxZWlhdVJvbmFmajY1M19oWmN4c1p6ZXV4ZGRlUC1UQTRaY1pmZDAzTmwwTlZuZ2p5bHJGd3lnZVFiQ1dDNlZtWjZ5Mm1zMTRXeTNuLU1GdzdwdjUtOEl2UW9sQ2NXM1d4a29rYjNsQWFmM2g2dzFaQnZVeEdfeFFOLXhUN3cwXy1TOEtvRVhoY1BieEk?oc=5",
+        "publishedAt": "2026-12-19T20:35:50+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkgwMktrYWNFY1phdWFzbGRLNWZ5OG1ReFNueEdjSmVZX1ZtYzhScFBMaHc3QXJoc29BMmJyMEtPczZROVkzYUFfdE9oN3VobnYxU1hadjl3cDFqVGhaR0tqcDZhajlPay1KdnFPZE53VGMyMzJZbkQtQlktTUFGZWFKREpPN0VuS2I4REFHMVJjMFBGN3RkVU90VGlWNy1qT0U5X3dhYlpVWXNRZXRhYQ?oc=5",
+        "publishedAt": "2026-12-19T20:40:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
+        "publishedAt": "2026-12-19T20:59:12+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUQ5TXdJT2pSTXc2V0JBRGdVOUJXVkI5d29GTjFwWE16UVRaZEVFYmhRNlBCVDdnRlFvREFEVG4zZ1VRSjlOT2JQMTd1aXRNZkZEVndCSFdvYXVyaGlPYnVjbHlCM3FrR0dISWctalBZTmFiRWF6b2NzdHdSZ1ZWVU5MYzNTRXduRXdQTjFRSWJpY2tWeXpHanV5bVVwRnZ3ZEJvNkZfZ2dNRTBfb3hGYUhjVHpmaDlfVkZj?oc=5",
+        "publishedAt": "2026-12-19T21:08:06+00:00"
+      }
+    ],
+    "reportCount": 35,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "cuba_diaz_canel_warns_us_invasion_hell_on_earth_2026-12-19",
+    "severity": 4,
+    "pushScore": 6,
+    "tags": [
+      "最後通牒",
+      "キューバクライシス2026",
+      "攻撃・その他",
+      "攻撃・ミサイル"
+    ]
+  },
+  {
+    "id": "auto-117454",
+    "headline": {
+      "ja": "ガザへのイスラエル軍攻撃でパレスチナ人3人死亡",
+      "en": "3 Palestinians killed in Israeli attacks on Gaza"
+    },
+    "summary": {
+      "ja": "アナドル通信によると、イスラエル軍によるガザへの攻撃でパレスチナ人3人が死亡し、1人が負傷した。",
+      "en": "According to Anadolu Agency, Israeli attacks on Gaza killed three Palestinians and injured one."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-20T08:06:57+00:00",
+    "updatedAt": "2026-12-20T08:06:57+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV3FENHdKQ29FOXExMmkxd3BWUHpZTm1ROW80cUtHSXFHNkRpZlVXNUhidHRkeEdIcDRsVUJRNkpLNEIxN0JXbUdqb0J4SkZpNWMzTjhNRDNwc0hCS1RBTW8yNWJkQmJyMy0zMEtCeGxrbWgxU2RWUzRCcXhSdjFxUmpNSGJXbDBVRHlvaEJlUkJldnlnTTlCOVZ2eW1vN0Ji?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV3FENHdKQ29FOXExMmkxd3BWUHpZTm1ROW80cUtHSXFHNkRpZlVXNUhidHRkeEdIcDRsVUJRNkpLNEIxN0JXbUdqb0J4SkZpNWMzTjhNRDNwc0hCS1RBTW8yNWJkQmJyMy0zMEtCeGxrbWgxU2RWUzRCcXhSdjFxUmpNSGJXbDBVRHlvaEJlUkJldnlnTTlCOVZ2eW1vN0Ji?oc=5",
+        "publishedAt": "2026-12-20T08:06:57+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "gaza_israeli_attacks_3_killed_2026-12-20",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-117287",
     "headline": {
       "ja": "米、セルビア爆発工場の爆発は露の関与と確信 NYT報道",
@@ -245,89 +630,6 @@
     ]
   },
   {
-    "id": "auto-116726",
-    "headline": {
-      "ja": "キューバ、米に反論し軍事侵攻には抵抗すると警告",
-      "en": "Cuba responds to US, warns it will resist a military invasion"
-    },
-    "summary": {
-      "ja": "キューバ政府は米国に反論し、軍事侵攻があれば抵抗すると警告した。",
-      "en": "Cuba responded to the United States and warned that it would resist any military invasion."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-18T20:11:00+00:00",
-    "updatedAt": "2026-12-20T06:26:17+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa19YUmcySmZQME9zdFBVY01GanlfcENRcXdRcWUtdVdxQW1yRHZ3RjhtQUN5enZJUWVKSFFLdHc2QnFOV0E0NFo5VU1hc1liaW9GdU5SaVZIRFg0YTZ0M25pM01RVkNWcUJFalZfaWlZYVQyWFRwVlFSRk82d0hrN0pvM0l3ZXJWT184UVdOcC1YTTJQLXBudE5fcGVXVVBKajNHOHNsNVZIQk9YMTdNbEVOckVhcEZWa1RJ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa19YUmcySmZQME9zdFBVY01GanlfcENRcXdRcWUtdVdxQW1yRHZ3RjhtQUN5enZJUWVKSFFLdHc2QnFOV0E0NFo5VU1hc1liaW9GdU5SaVZIRFg0YTZ0M25pM01RVkNWcUJFalZfaWlZYVQyWFRwVlFSRk82d0hrN0pvM0l3ZXJWT184UVdOcC1YTTJQLXBudE5fcGVXVVBKajNHOHNsNVZIQk9YMTdNbEVOckVhcEZWa1RJ?oc=5",
-        "publishedAt": "2026-12-20T00:05:22+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeW11Ylhqc0JwT3lMZWI0dXFCSkxkQjNLdm9vY1RNY1RPMGhLYXJac0RFY2FfWkxuUjVaNDNQWkJWN0NoX2xjNzdtNVJtdXdOQUlGUzRqVm1EX0x6LUFqdHdpZ1pBMThrRXQzdFZ6UkhPcThfQkZYVW5NUWhwR0NUVDhaNkc4a0YzVF9Bc0J4VEdFcjVON084d1VacEp3dw?oc=5",
-        "publishedAt": "2026-12-18T20:11:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTVfai1MOHE5aXVUOGQ4YklzYmlIamFuR2FPVDRWZm16V0E1MG1pY1V5YmFfRy1NazVMUTM4N3FnUXRwS0ZnTmdjTE5Penl6aDY2QnBidVJMOXJ5dHBFajZkZloydzA3akFDWXBWQy1iZnMxZTZPVTQyUzFWa25tM2MyczY3VGctd0RJRVVlOU93QUNjOG0wMzJuSlFqckJ6MGZBVmJzdXBjNlVEanE0emhvbUxUeEUt0gG4AUFVX3lxTE9hQUZuT3YtRjV1UDZGSlNCY0hOSjNPVEVTNmRaV1YzWEF0N3hZaUNQRW9fM1FHTGdWQnY2MWluYW5WbGw2UHpGX0xPX0NpVEc5bUdrMWRNaEpKSVRCTUJ5NkQtNWJlaWhNQ2IzUm5na0RFeFVRRDBqUUlYQnpMRkhUb1VRVVdkNjBlaVF4REFQUFMtYWxBY0dDRk93WWh3SE8zVXh3eXJiRWU1WjNKZDk5WndGQU0wYnE?oc=5",
-        "publishedAt": "2026-12-19T13:10:23+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmlSS0p0QmpJakRPemZ5NFlEVFN5RXhON3BUcXl4dWpMLVY4aW5MWTdObzJpYUQxT1UxbjJsY2ZZMTBlSVluT3ViWHVSYWFRWkh5T0FtZWpUSzBEa25zdENnRzZJWVhjMmJVMzIwYkpqdTJLZTBZd2ZDMjhZc1pkVnhyZjZTWkxldmI5anlMOUlWSDJoc3JJREYzQlBLTVEzRDh6VjByV0NTSUhuZ0xCMDh5TkM1aEJweElwd21feGpxdHlVdDBtbWltRUkwQ0d6QzVuY9IB2gFBVV95cUxOSG1PbXBxWjNQRVhheGlQb2Q4TEVVV1A2eDZOZE9VbG04TDhzRjQtQ3AyOE83MERDTzZTeHBudEZHR1VJUWlQMXZ0d2dPU2RoOGVoMU5MR2tILV9xWnUzWVU1YVZINzJickt5ZFlWaXV2NkxPRk9GU0tvUkFpeXcxeUVlZ2J5eXdmc3hBYmk3czJjXzNVcXBIcjZDa1FmTWJ5d2Z6REo4dnpSeXpjY2NwQmZ5allJQTN2QUQ0WmQycVc5MWRjT1o1OTNPOENUUTBNSmNXWWxnejJKdw?oc=5",
-        "publishedAt": "2026-12-19T19:18:48+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1pXdlFUak93eGxReE5maVItQjlydHlKNG9Nb0FjOXpWR3huYmgyT2lfQVpqNGEtLWNLeWxneGRrSWFBT05uQmZxYTVOZWdSaUpEMDV1RWc0dUlwMWxLY3JlMVJXdmdDMXBPQUd1TnRrQ0JScU5pSmtHQk1VWUREMHFfNlRfQ2JnbWpldjFvck9nMFNuMUxia1lhZW1qam5uYnA3MDhXNmZvUEwzMVhkYVhmdWhVT0tZTy1wZFA3QlZUa1E?oc=5",
-        "publishedAt": "2026-12-19T19:22:54+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFJkRTd5RUp4dk90TU1rTkdwQURpWlF5cUUyQUJwZTI3bVN4YjZPUVpMcVBQT09DN2pFOUZ5MFpURGxYV1AwQjlxUW5ndW9oZXBNQU8xb2EwQm9VdFhJMm94c3oxRkRweDBnUDhZR1hqVGJZZ2s1bTVxaWk4eENQb2tOc3dxWlQyZDhRU1BTTXRfdzlnR3RVUlR0ZURDN0oxbjkxdDhFQkVVOG01U0VlOHhGT1NtTHhnSnkzUlpOUHrSAb4BQVVfeXFMUHU3NDFNZjN5ODNBbnVnUEg0Q21IVk1YbFhnMm9YOXpyRzFVaUdWQktxYllqUU9OenJzZnYyRTkxN2hpeW5jZ0RNMnhlZllXOF82SU03dmdjVDhFbEJzTGNVSk9DWGlJck9IaEFPRkZzNVY0SGdJT1RXZ2t2MVduRDhqYW1fSlg2RTRNUVFrb3NOUzZwY1JVSm1iY2NrVFAtZU9aeDM2N2ZHTVEwZ2ZMZ0oyWDNOOTNQaTc5VXVGdw?oc=5",
-        "publishedAt": "2026-12-19T20:03:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU1MxRzJWUEhhVTdqd0ZaTmRoUDhrRVlUcHh6bnFKRVRmcEUzUlg3OUdsNDN1dDd2aXRyRWoteE80UnYwcnRydDhZZmdZR21sOWgwZHdISHhRaG4xcE1ILVlKdjdJcU1fVVFmNmJLWGJxNXRwenRVYXJUOGxrSVZ0cFRNcTFZd3hNdGdjX1FyQkdKMjRPc0hqRFg2SWcwWFpBcEtKZVhSNVFPRjFzbEtRdkNxemVzYTlxSk5WUGprMFRjekx5ODNSMndyOWhlMjM5SHVzSVlQamxRNjJPbkt5dHhpYzZ6NG1pV0HSAe8BQVVfeXFMUEdIM3dyVnAyM2oxS2VreDc4dDNOZkd0dV9RbzBucW1SczlDSExWSUcyVTFlSF83QmwxN25xU2lOM3hqclQ2UzhldFNncXVYNlgwMEJjdks2MjdsS055RVFPNlcxZWlhdVJvbmFmajY1M19oWmN4c1p6ZXV4ZGRlUC1UQTRaY1pmZDAzTmwwTlZuZ2p5bHJGd3lnZVFiQ1dDNlZtWjZ5Mm1zMTRXeTNuLU1GdzdwdjUtOEl2UW9sQ2NXM1d4a29rYjNsQWFmM2g2dzFaQnZVeEdfeFFOLXhUN3cwXy1TOEtvRVhoY1BieEk?oc=5",
-        "publishedAt": "2026-12-19T20:35:50+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkgwMktrYWNFY1phdWFzbGRLNWZ5OG1ReFNueEdjSmVZX1ZtYzhScFBMaHc3QXJoc29BMmJyMEtPczZROVkzYUFfdE9oN3VobnYxU1hadjl3cDFqVGhaR0tqcDZhajlPay1KdnFPZE53VGMyMzJZbkQtQlktTUFGZWFKREpPN0VuS2I4REFHMVJjMFBGN3RkVU90VGlWNy1qT0U5X3dhYlpVWXNRZXRhYQ?oc=5",
-        "publishedAt": "2026-12-19T20:40:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
-        "publishedAt": "2026-12-19T20:59:12+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUQ5TXdJT2pSTXc2V0JBRGdVOUJXVkI5d29GTjFwWE16UVRaZEVFYmhRNlBCVDdnRlFvREFEVG4zZ1VRSjlOT2JQMTd1aXRNZkZEVndCSFdvYXVyaGlPYnVjbHlCM3FrR0dISWctalBZTmFiRWF6b2NzdHdSZ1ZWVU5MYzNTRXduRXdQTjFRSWJpY2tWeXpHanV5bVVwRnZ3ZEJvNkZfZ2dNRTBfb3hGYUhjVHpmaDlfVkZj?oc=5",
-        "publishedAt": "2026-12-19T21:08:06+00:00"
-      }
-    ],
-    "reportCount": 32,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "cuba_diaz_canel_warns_us_invasion_hell_on_earth_2026-12-19",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "キューバクライシス2026",
-      "攻撃・その他"
-    ]
-  },
-  {
     "id": "auto-117259",
     "headline": {
       "ja": "ガザ、デイルアルバラ空爆でパレスチナ人2人死亡とWAFA",
@@ -434,46 +736,6 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_ben_gvir_knocked_down_protest_telaviv_2026-12-20"
-  },
-  {
-    "id": "auto-117223",
-    "headline": {
-      "ja": "クリミア大橋、200機超の無人機・ミサイルで攻撃と露メディア",
-      "en": "Crimean Bridge attacked by over 200 drones and missiles, Russian media say"
-    },
-    "summary": {
-      "ja": "ロシアのメディアは、ロシアとクリミアを結ぶクリミア大橋(ケルチ橋)が200機を超える無人機とミサイルで攻撃を受けたと報じた。",
-      "en": "Russian media reported that the Crimean (Kerch) Bridge connecting Russia and Crimea was attacked by more than 200 drones and missiles."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 45.3567,
-    "lon": 36.4754,
-    "occurredAt": "2026-12-20T06:05:00+00:00",
-    "updatedAt": "2026-12-20T06:05:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NT3VJUUpBSkZKcm1PQVhZbUtmWGJNelUyWXRTamxMS1A3QXBrQmlONFNzY3A0TjU5STRaMXA2NGQ3dEdoajEtRlkzZTMwbHNZMk5UbDdTc1ZMQVg1cVVNdXdPeHdBRUp3UldyQ2JkbHRsT2dWcHNVUnBLZVY?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NT3VJUUpBSkZKcm1PQVhZbUtmWGJNelUyWXRTamxMS1A3QXBrQmlONFNzY3A0TjU5STRaMXA2NGQ3dEdoajEtRlkzZTMwbHNZMk5UbDdTc1ZMQVg1cVVNdXdPeHdBRUp3UldyQ2JkbHRsT2dWcHNVUnBLZVY?oc=5",
-        "publishedAt": "2026-12-20T06:05:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "ukraine_crimea_bridge_strike_2026-12-20",
-    "severity": 4,
-    "pushScore": 9,
-    "tags": [
-      "攻撃・ミサイル",
-      "インフラ被害",
-      "ドローン攻撃",
-      "ミサイル攻撃"
-    ]
   },
   {
     "id": "auto-117221",
@@ -866,62 +1128,6 @@
     "eventKey": "pushilin_warns_kaliningrad_blockade_war_nuclear_2026-12-20"
   },
   {
-    "id": "auto-117038",
-    "headline": {
-      "ja": "トルコ東部ヴァン県でM5.7地震、映像公開",
-      "en": "M5.7 earthquake hits Turkiye's Van province, footage released"
-    },
-    "summary": {
-      "ja": "トルコ東部ヴァン県で日曜朝にマグニチュード5.7の地震が発生し、その瞬間を捉えた監視カメラ映像が公開された。",
-      "en": "A magnitude 5.7 earthquake struck Turkiye's Van province on Sunday morning, and surveillance footage capturing the moment was released."
-    },
-    "category": "disaster",
-    "country": "トルコ",
-    "lat": 38.4946,
-    "lon": 43.3832,
-    "occurredAt": "2026-12-19T21:50:00+00:00",
-    "updatedAt": "2026-12-20T03:39:20+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-        "publishedAt": "2026-12-20T03:32:09+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHgzMzU3cnczZE05UzNPc0tVeHU2OUFnTkhNR1puNGh0RXRaNGpXb0N0ZGRPaFVlcG5EMUg4VkFMWDZGZ3lnX0lwZ1Nnckh6bDdvVm9IQlNvcktXejg5UHBKdGFSaDVyY3VUSWJpdzUwUWQ1MzBwczJzSVU4V0E0dzVYS1Rodw?oc=5",
-        "publishedAt": "2026-12-19T21:50:00+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUZZNFpVMHZpcWZKalNOYnlFS21pUkhBazVOWkdzNzlHNTNNYkl4Y09ZdmlyS0FJYW51bDhpVUFHM3gyTG5nWGdwRGx3M05jVVBUYTU3bVZ1V0RWRGV5V2hEaTBEREx0MkJLbUM1cUVlcmNaNTBJUEtmSjRyWWRQMTlWSmNfQQ?oc=5",
-        "publishedAt": "2026-12-19T22:00:30+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlcxc1R1MnZzUWxyX2RrR2lYaFF5N1VPTE1oOXpqdVdDV3A1ZnRTTmxWbmcxVmNtWDRpYW5BNTZ6STE5ZXh0TG5lNDJWTXllS1BCeGVBOGhGZXpFbV9LakQ0NjZWUk02TTVuNnZENmdIZGJKN1otNTNVaUZPUnNWQ2l1VG1YZw?oc=5",
-        "publishedAt": "2026-12-19T22:50:15+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2x1VS1VVmwydm9Kd0JwaEJFQWhaNlRKQUhKRG5aUGNVZ09ZaTd2SnV1VDgyZlBNS29JU2I2V2R3dUxZWXo3bEdEOHZuazc1MDFkSmVRNTFNeWVYMkU3RDFSaUdYcXl2S0l4UHE5aXVKV1hHYzhidE1ZN0hXU2FsdHNicWdWUkRvbktiUGwzMGdBMWFaaEk0ZGkyVzJ2T0lZWl9wc0ZVOXI5RDVEbkdGeHI5NTVQSVI0Zkl0b2pmSQ?oc=5",
-        "publishedAt": "2026-12-20T03:39:20+00:00"
-      }
-    ],
-    "reportCount": 5,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "turkiye_ercis_earthquake_2026-12-19",
-    "tags": [
-      "地震"
-    ],
-    "pushScore": 5
-  },
-  {
     "id": "auto-117084",
     "headline": {
       "ja": "カナダ・アルバータ州政府システムにサイバー攻撃、35万人に影響の恐れ",
@@ -1021,41 +1227,47 @@
     ]
   },
   {
-    "id": "auto-116883",
+    "id": "auto-113634",
     "headline": {
-      "ja": "シリア、国連安保理のイスラエル軍による平和維持部隊攻撃非難を歓迎",
-      "en": "Syria welcomes UN Security Council condemnation of Israeli attack on peacekeepers"
+      "ja": "イラン政府、イスラエル軍によるシリア国連平和維持部隊攻撃を非難",
+      "en": "Iran condemns Israeli attack on UN peacekeepers in Syria"
     },
     "summary": {
-      "ja": "シリアは、イスラエル軍による国連平和維持部隊への攻撃を非難した国連安保理の声明を歓迎すると表明した。",
-      "en": "Syria said it welcomes the UN Security Council's condemnation of an Israeli attack on UN peacekeeping forces."
+      "ja": "イラン外務省は、イスラエル軍がシリアで国連平和維持部隊を攻撃したとして、これを非難する声明を発表した。",
+      "en": "Iran's Foreign Ministry issued a statement condemning what it said was an Israeli military attack on UN peacekeeping forces in Syria."
     },
     "category": "conflict",
     "country": "シリア",
     "lat": 33.5102,
     "lon": 36.2913,
-    "occurredAt": "2026-12-19T09:00:30+00:00",
+    "occurredAt": "2026-12-18T19:47:24+00:00",
     "updatedAt": "2026-12-20T02:15:46+00:00",
     "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekJfNW9RRWNzSnNlbTBYbnYxRUZEODY1dVlLYWtKNFhQQXF5ZzkwdE9Fd05zVEVFY0tFaUlab3lrdElRaW55RUZlWlpORXJaS1YtYkdXRDBMWVJrZVNZcHVNSjVQcmlpN0hLRF9tOFV1RFBJcTR0SmpRRDJpWlNmVFdZM21jNlhaTDdpbDZxUm9sSGs1VExweGdCWWZBM1hDaGRfZURzY1lMN1A4U2lTUUp4V0FwV3IwMHRR?oc=5"
+      "name": "イラン 外務省(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHbHRIWlkyZUtIUnd1bmhCSFpwQnduTG1FcnNTNk5BMUY1N2dGVjY4Ry05LXIyTnJ2NGFtUHZnZjRwZVA3dnZOb0pGdkhuUExaeXc?oc=5"
     },
     "sources": [
       {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekJfNW9RRWNzSnNlbTBYbnYxRUZEODY1dVlLYWtKNFhQQXF5ZzkwdE9Fd05zVEVFY0tFaUlab3lrdElRaW55RUZlWlpORXJaS1YtYkdXRDBMWVJrZVNZcHVNSjVQcmlpN0hLRF9tOFV1RFBJcTR0SmpRRDJpWlNmVFdZM21jNlhaTDdpbDZxUm9sSGs1VExweGdCWWZBM1hDaGRfZURzY1lMN1A4U2lTUUp4V0FwV3IwMHRR?oc=5",
-        "publishedAt": "2026-12-20T02:15:46+00:00"
+        "name": "イラン 外務省(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHbHRIWlkyZUtIUnd1bmhCSFpwQnduTG1FcnNTNk5BMUY1N2dGVjY4Ry05LXIyTnJ2NGFtUHZnZjRwZVA3dnZOb0pGdkhuUExaeXc?oc=5",
+        "publishedAt": "2026-12-18T19:47:24+00:00"
       },
       {
         "name": "中国 新華社(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ecy1KZDQ0MmVBMVZCelI1blp2X0JqUFBhMkRVYVlCb3Z5SWlfYzNDSUtrOV91SjdGSlNiOFJpYlkybFhGeUc1MVRyT2paQWNLR09BUDZmSUNRV2x4RFNCN0o0ZGliQUpjR3V6aDZFTHRLTHQ5bURLTU8yZzE?oc=5",
         "publishedAt": "2026-12-19T09:00:30+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekJfNW9RRWNzSnNlbTBYbnYxRUZEODY1dVlLYWtKNFhQQXF5ZzkwdE9Fd05zVEVFY0tFaUlab3lrdElRaW55RUZlWlpORXJaS1YtYkdXRDBMWVJrZVNZcHVNSjVQcmlpN0hLRF9tOFV1RFBJcTR0SmpRRDJpWlNmVFdZM21jNlhaTDdpbDZxUm9sSGs1VExweGdCWWZBM1hDaGRfZURzY1lMN1A4U2lTUUp4V0FwV3IwMHRR?oc=5",
+        "publishedAt": "2026-12-20T02:15:46+00:00"
       }
     ],
-    "reportCount": 2,
-    "reliability": "medium",
+    "reportCount": 3,
+    "reliability": "high",
     "auto": true,
     "eventKey": "un_security_council_condemns_israel_attack_peacekeepers_2026-12-20",
+    "severity": 4,
     "tags": [
       "攻撃・その他"
     ]
@@ -2310,6 +2522,11 @@
         "publishedAt": "2026-12-19T17:52:15+00:00"
       },
       {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHFsazRkVGE0ZnRLZFhDMXJIU3RmU2tuZ1U4TnRHQ2hHbVVLOE4xSm1BRFNIQllTUXZNQV9odnFCQkpCeGt0Q3BmbmtaTlZUS2dWVkRPSUF5U3ZLSTRtOWNpTXhDRmVXWkhKM3FISlR0Q1JybEdGWE5yUVJwdDBVdTQ2YVAzbFItUkJuSDF2cktuT2J3dms3RXlKcm13alBmUEtic2REbFA1QldaZDg1TkRESlhmUzdPVFp3YVJsdGdzTXNCUkJZ?oc=5",
+        "publishedAt": "2026-12-18T19:56:51+00:00"
+      },
+      {
         "name": "Grok War Sign調査(X経由・未確認)",
         "url": "https://x.com/Intel_Sky/status/2134226426182205666",
         "publishedAt": "2026-12-19T09:56:00+00:00"
@@ -2330,14 +2547,15 @@
         "publishedAt": "2026-12-19T17:15:32+00:00"
       }
     ],
-    "reportCount": 5,
+    "reportCount": 6,
     "reliability": "medium",
     "auto": true,
     "eventKey": "iran_hormuz_tanker_mine_strikes_2026-12-19",
     "severity": 4,
     "tags": [
       "エネルギー",
-      "攻撃・その他"
+      "攻撃・その他",
+      "要衝海域"
     ],
     "pushScore": 11
   },
@@ -7651,177 +7869,5 @@
     "reliability": "medium",
     "auto": true,
     "eventKey": "israel_lieberman_board_of_peace_meeting_2026-12-18"
-  },
-  {
-    "id": "auto-111976",
-    "headline": {
-      "ja": "パキスタン、バローチ反体制派へのインド・アフガニスタン支援を主張 その根拠を分析",
-      "en": "What's behind Pakistan's claim of Indian, Afghan support for Baloch rebels?"
-    },
-    "summary": {
-      "ja": "パキスタンは、バローチ族の反体制派に対してインドとアフガニスタンが支援を行っていると主張しているが、その証拠については疑問が残ると分析されている。",
-      "en": "Pakistan has pointed to foreign interference in claiming that India and Afghanistan support Baloch rebels, though questions remain over the evidence behind its claims, according to an analysis."
-    },
-    "category": "conflict",
-    "country": "パキスタン",
-    "lat": 33.7215,
-    "lon": 73.0433,
-    "occurredAt": "2026-12-18T07:20:47+00:00",
-    "updatedAt": "2026-12-18T07:20:47+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-        "publishedAt": "2026-12-18T07:20:47+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "pakistan_baloch_rebels_india_afghanistan_support_claim_2026-12-18"
-  },
-  {
-    "id": "auto-111856",
-    "headline": {
-      "ja": "イラン外相、米国との真剣な交渉は行われていないと発言",
-      "en": "No serious negotiations underway between Iran and US: Araghchi"
-    },
-    "summary": {
-      "ja": "イランのアラグチ外相は、米国との間で真剣な交渉は現在行われていないと述べ、仲介者を通じたメッセージのやり取りは続いているが、米国がイランの要求を受け入れるのを待っていると説明した。",
-      "en": "Iranian Foreign Minister Abbas Araghchi said there is currently no serious negotiating process between Iran and the United States, noting that messages continue to be exchanged through intermediaries, while Tehran awaits Washington's acceptance of Iran's demands."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-18T07:18:30+00:00",
-    "updatedAt": "2026-12-18T07:18:30+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86352977/No-serious-negotiations-underway-between-Iran-and-US-Araghchi"
-    },
-    "sources": [
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86352977/No-serious-negotiations-underway-between-Iran-and-US-Araghchi",
-        "publishedAt": "2026-12-18T07:18:30+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_us_no_serious_negotiations_araghchi_2026-12-18"
-  },
-  {
-    "id": "auto-116566",
-    "headline": {
-      "ja": "米、キューバ指導部に年内の退陣要求 従わねば侵攻と警告",
-      "en": "US presses Cuban leaders to leave by year's end or face invasion"
-    },
-    "summary": {
-      "ja": "米国はキューバの指導者らに対し、年内に退陣しなければ侵攻に直面すると圧力をかけていると報じられた。",
-      "en": "The US is reportedly pressuring Cuban leaders to step down by the end of the year or face a military invasion."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-18T07:11:29+00:00",
-    "updatedAt": "2026-12-18T07:11:29+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aN0RnU0ZHZFczQzBjVHRTb0tQMDl3czRXdjhhblNxY3AtT0x2YmRra2xYQ0RQemRRRF8zcm91b0w0MVFtMnNLUzN1V3BBaG9DWFJhbHdFVQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aN0RnU0ZHZFczQzBjVHRTb0tQMDl3czRXdjhhblNxY3AtT0x2YmRra2xYQ0RQemRRRF8zcm91b0w0MVFtMnNLUzN1V3BBaG9DWFJhbHdFVQ?oc=5",
-        "publishedAt": "2026-12-18T07:11:29+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_cuba_ultimatum_leave_by_year_end_2026-12-18",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "キューバクライシス2026",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-111832",
-    "headline": {
-      "ja": "南アフリカとキューバが協力関係を更新、ンジマンデ氏は米の封鎖終了を要求",
-      "en": "South Africa and Cuba renew cooperation as Nzimande calls for end to US blockade"
-    },
-    "summary": {
-      "ja": "南アフリカとキューバは協力関係を更新し、南アフリカのンジマンデ氏は米国によるキューバへの封鎖の終了を求めた。",
-      "en": "South Africa and Cuba renewed their cooperation, with South African official Nzimande calling for an end to the US blockade of Cuba."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-18T06:54:07+00:00",
-    "updatedAt": "2026-12-18T06:54:07+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXdDdW1scGhDa1c4WDJqQmd2QlNXT1Jub0JhZmg5YVNQd0haNS1qZWJ5ckhiWmZfcko0bnY1SHVaOHdQblB1REpjR3VvX0dtWGhzSndqOTlfeDlDWVI4S3drbHVUS1g3Vk15T1NuNHNNNHVxZ3NDaGJWeG14ZXdRR0hCWG1XRDJJUFVxUWp5MGo3RDJQTXhsYlFtU252dlVnTV9peHU2enpOMGM?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXdDdW1scGhDa1c4WDJqQmd2QlNXT1Jub0JhZmg5YVNQd0haNS1qZWJ5ckhiWmZfcko0bnY1SHVaOHdQblB1REpjR3VvX0dtWGhzSndqOTlfeDlDWVI4S3drbHVUS1g3Vk15T1NuNHNNNHVxZ3NDaGJWeG14ZXdRR0hCWG1XRDJJUFVxUWp5MGo3RDJQTXhsYlFtU252dlVnTV9peHU2enpOMGM?oc=5",
-        "publishedAt": "2026-12-18T06:54:07+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "southafrica_cuba_cooperation_renewal_blockade_criticism_2026-12-18",
-    "tags": [
-      "キューバクライシス2026"
-    ]
-  },
-  {
-    "id": "auto-111863",
-    "headline": {
-      "ja": "韓国で倉庫のラック崩壊、2人死亡",
-      "en": "2 dead after warehouse rack collapse in South Korea"
-    },
-    "summary": {
-      "ja": "韓国で倉庫のラックが崩壊する事故があり、2人が死亡したと報じられた。",
-      "en": "Two people died after a storage rack collapsed at a warehouse in South Korea, according to a report."
-    },
-    "category": "disaster",
-    "country": "韓国",
-    "lat": 37.566,
-    "lon": 126.9784,
-    "occurredAt": "2026-12-18T06:50:00+00:00",
-    "updatedAt": "2026-12-18T06:50:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcHRhLThpM3haR0VocF9pbGtOWGlrSXNyR3R5eGZnMFYzTjROcnVyUHAzRFllYkYtRjFBczVHcnl6SU1QVjdHZy1rZXVNSF9oYXhEN2FTVkpLejdzWUNyT0VTZV96eGh5NW02WXdEZHlkbnl5ZU9KWF9RbHQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcHRhLThpM3haR0VocF9pbGtOWGlrSXNyR3R5eGZnMFYzTjROcnVyUHAzRFllYkYtRjFBczVHcnl6SU1QVjdHZy1rZXVNSF9oYXhEN2FTVkpLejdzWUNyT0VTZV96eGh5NW02WXdEZHlkbnl5ZU9KWF9RbHQ?oc=5",
-        "publishedAt": "2026-12-18T06:50:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "southkorea_warehouse_rack_collapse_2dead_2026-12-18",
-    "tags": [
-      "事故"
-    ]
   }
 ]
