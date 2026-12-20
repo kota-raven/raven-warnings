@@ -50,6 +50,30 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2027-01-15-in-000410",
+    "recordType": "individual",
+    "country": "IN",
+    "shipName": "サクシャム",
+    "shipNumber": null,
+    "shipType": "coast_guard",
+    "position": {
+      "area": "横浜",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "インド沿岸警備隊の巡視船サクシャムが1月12日から15日まで横浜に寄港予定、海上保安庁と合同訓練を実施予定",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39607/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
+  },
+  {
     "id": "2027-01-15-in-000387",
     "recordType": "individual",
     "country": "IN",
@@ -72,6 +96,126 @@
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": null
+  },
+  {
+    "id": "2026-12-20-jp-000404",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "しらせ",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "南極・昭和基地沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "砕氷艦しらせが昭和基地沖約16kmに到達、第68次南極地域観測隊の第一便が到着",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39972/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-20T00:00:00Z"
+  },
+  {
+    "id": "2026-12-20-jp-000406",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "はるさめ",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "沖縄南方",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "護衛艦はるさめが米輸送揚陸艦アンカレッジ、駆逐艦ハワードと日米共同訓練を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39629/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-20T00:00:00Z"
+  },
+  {
+    "id": "2026-12-20-jp-000409",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "ながら",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "高知沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "護衛艦ながらが巡視船なにわ、うらど、みなべと高知沖で共同訓練を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39609/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-20T00:00:00Z"
+  },
+  {
+    "id": "2026-12-20-us-000407",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "アンカレッジ",
+    "shipNumber": null,
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "沖縄南方",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米輸送揚陸艦アンカレッジが護衛艦はるさめ、駆逐艦ハワードと日米共同訓練を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39629/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-20T00:00:00Z"
+  },
+  {
+    "id": "2026-12-20-us-000408",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "ハワード",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "沖縄南方",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米駆逐艦ハワードが護衛艦はるさめ、輸送揚陸艦アンカレッジと日米共同訓練を実施",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39629/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-20T00:00:00Z"
   },
   {
     "id": "2026-12-18-br-000390",
@@ -141,6 +285,30 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-18T21:21:13.479971+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "2026-12-18-us-000405",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "ランシング",
+    "shipNumber": "EPF-16",
+    "shipType": "transport",
+    "position": {
+      "area": "メキシコ湾",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "米スピアヘッド級遠征高速輸送艦ランシング(EPF-16)がメキシコ湾で受領公試を完了",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39651/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-18T00:00:00Z"
@@ -237,6 +405,30 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-18T21:21:13.479971+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "2026-12-18-us-000403",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "ヒギンズ",
+    "shipNumber": "DDG-76",
+    "shipType": "destroyer",
+    "position": {
+      "area": "横須賀基地",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "米駆逐艦ヒギンズ(DDG-76)が316日間の長期任務を終え、エピック・フューリー作戦参加後に横須賀に帰港",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39638/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-20T21:21:01.784275+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-18T00:00:00Z"
@@ -1937,8 +2129,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-05T00:00:00Z"
   },
   {
@@ -1961,8 +2153,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-05T00:00:00Z"
   },
   {
@@ -1985,8 +2177,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-05T21:21:10.169186+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-05T00:00:00Z"
   },
   {
@@ -2009,8 +2201,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-07T21:20:55+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-05T00:00:00Z"
   },
   {
@@ -2496,7 +2688,7 @@
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
     "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
+    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍)",
     "observedAt": null
   },
   {
@@ -3328,7 +3520,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-19T00:00:00Z"
   },
   {
@@ -3400,7 +3592,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T10:34:00+09:00"
   },
   {
@@ -6148,7 +6340,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-25T21:21:24.772650+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-22T00:00:00Z"
   },
   {
