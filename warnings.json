@@ -1,19 +1,31 @@
 {
-  "generatedAt": "2026-12-20T23:23:00.365Z",
+  "generatedAt": "2026-12-21T05:17:11.824Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 194,
+  "count": 196,
   "warnings": [
     {
-      "id": "NAVAREA11-260558",
+      "id": "NAVAREA11-260561",
       "type": "NAVAREA11",
       "typeLabel": "NAVAREA XI",
       "category": "漂流物等",
-      "number": "0558",
-      "title": "アラフラ海、半没木材漂流",
-      "publishedAt": "2026-12-20T14:00:00+09:00",
+      "number": "0561",
+      "title": "アラフラ海、木材漂流",
+      "publishedAt": "2026-12-21T09:00:00+09:00",
       "geometry": null,
-      "rawText": "NO.26-0558    発表日時:2026年12月20日 14時\r\n\n\r\nARAFURA SEA.\r\r\nPARTIALLY SUBMERGED LOG, 10 METRE LONG,\r\r\nADRIFT IN 09-16.94S 135-50.03E AT\r\r\n200421Z DEC.\r\r\nCANCEL THIS MSG 230421Z DEC.",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260558&LANG=JP"
+      "rawText": "NO.26-0561    発表日時:2026年12月21日 09時\r\n\n\r\nARAFURA SEA.\r\r\nLOG, 7 METRE LONG, ADRIFT IN\r\r\n09-40.33S 136-07.00E AT 201628Z DEC.\r\r\nCANCEL THIS MSG 231628Z DEC.",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260561&LANG=JP"
+    },
+    {
+      "id": "NAVAREA11-260560",
+      "type": "NAVAREA11",
+      "typeLabel": "NAVAREA XI",
+      "category": "漂流物等",
+      "number": "0560",
+      "title": "アラフラ海、半没木材漂流",
+      "publishedAt": "2026-12-21T09:00:00+09:00",
+      "geometry": null,
+      "rawText": "NO.26-0560    発表日時:2026年12月21日 09時\r\n\n\r\nARAFURA SEA.\r\r\nPARTIALLY SUBMERGED LOG, 10 METRE LONG,\r\r\nADRIFT IN 09-31.75S 136-06.16E AT\r\r\n201622Z DEC.\r\r\nCANCEL 0558/26.\r\r\nCANCEL THIS MSG 231622Z DEC.",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260560&LANG=JP"
     },
     {
       "id": "NAVAREA11-260556",
@@ -3886,6 +3898,30 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262451",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2451",
+      "title": "隠岐諸島東、射撃",
+      "publishedAt": "2026-12-21T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2451    発表日時:2026年12月21日 13時\r\n\n\r\n隠岐諸島東、\r\r\n射撃、12月26日(予備27日)1200-2400、\r\r\n36-10.2N 133-44.8Eを中心とする半径5海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262451&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262450",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2450",
+      "title": "石垣島北、射撃中止",
+      "publishedAt": "2026-12-21T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2450    発表日時:2026年12月21日 13時\r\n\n\r\n石垣島北、\r\r\n射撃中止。\r\r\n(2423削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262450&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262449",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -4136,18 +4172,6 @@
       },
       "rawText": "番号:26-2424    発表日時:2026年12月16日 13時\r\n\n\r\n佐多岬西、\r\r\n射撃、12月21日、22日毎日0700-2400、\r\r\n31-01N 130-19Eを中心とする半径5海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262424&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262423",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2423",
-      "title": "石垣島北、射撃",
-      "publishedAt": "2026-12-16T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2423    発表日時:2026年12月16日 13時\r\n\n\r\n石垣島北、\r\r\n射撃、12月21日0800-2400、24-49.3N\r\r\n124-10.2Eを中心とする半径5海里の円内。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262423&LANG=JP"
     },
     {
       "id": "NAVTEX-262418",
