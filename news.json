@@ -556,5 +556,71 @@
       "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-21-06",
+    "headline": {
+      "ja": "スーダン国軍、RSF拠点都市ニャラの司令部を空爆",
+      "en": "Sudan's army bombs RSF paramilitary headquarters in Nyala"
+    },
+    "summary": {
+      "ja": "スーダン国軍は12月15日、南ダルフール州ニャラのRSF司令部を空爆したと報じられた。軍関係者によると少なくとも150人が死亡したというが、この数字は軍側発表のみに基づく。",
+      "en": "Sudan's army reportedly bombed an RSF paramilitary headquarters in Nyala, South Darfur, on December 15. A military source said at least 150 fighters were killed, though the figure is based solely on the army's account."
+    },
+    "category": "conflict",
+    "country": "スーダン",
+    "region": "南ダルフール州(ニャラ)",
+    "lat": 12.05,
+    "lon": 24.88,
+    "occurredAt": "2026-12-15T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-21-07",
+    "headline": {
+      "ja": "ECB(欧州中央銀行)、政策金利を0.25%引き上げ",
+      "en": "ECB raises key interest rates by 0.25 percentage points"
+    },
+    "summary": {
+      "ja": "ECBは12月17日の理事会で主要政策金利の0.25ポイント引き上げを決定した。エネルギー価格高止まりの波及を防ぐ狙いで、2026年のユーロ圏成長率は1.1%にとどまる見通しという。",
+      "en": "The ECB decided on December 17 to raise its key interest rates by 0.25 percentage points, aiming to keep elevated energy costs from spreading into broader prices. Eurozone growth for 2026 is projected at 1.1%."
+    },
+    "category": "economy",
+    "country": "ドイツ",
+    "region": "フランクフルト(ECB本部)",
+    "lat": 50.1109,
+    "lon": 8.6821,
+    "occurredAt": "2026-12-17T00:00:00+00:00",
+    "source": {
+      "name": "European Central Bank",
+      "url": "https://www.banque-france.fr/system/files/2026-12/ecb-press-release_2026-12-17_monetary-policy-statement.pdf"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-21-08",
+    "headline": {
+      "ja": "ペルー・ワンカベリカ州で地滑り、13人死亡",
+      "en": "Landslide in Peru's Huancavelica region kills at least 13"
+    },
+    "summary": {
+      "ja": "ペルー国家防災庁によると、12月16日に中部ワンカベリカ州でエルニーニョに伴う豪雨による地滑りが発生し、少なくとも13人が死亡、4人が行方不明になったという。",
+      "en": "According to Peru's civil defense agency, a landslide triggered by El Niño-linked heavy rain hit the Huancavelica region on December 16, killing at least 13 people and leaving 4 missing."
+    },
+    "category": "disaster",
+    "country": "ペルー",
+    "region": "ワンカベリカ州",
+    "lat": -12.7864,
+    "lon": -74.9756,
+    "occurredAt": "2026-12-16T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13"
+    },
+    "reliability": "high"
   }
 ]
