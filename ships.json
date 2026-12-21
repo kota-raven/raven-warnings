@@ -98,6 +98,78 @@
     "observedAt": null
   },
   {
+    "id": "2026-12-21-cn-000416",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "Liaoning",
+    "shipNumber": "CV-16",
+    "shipType": "carrier",
+    "position": {
+      "area": "Qingdao, China",
+      "lat": 36.07,
+      "lon": 120.33,
+      "approximate": true
+    },
+    "activity": "China Military official account posted that Liaoning Carrier Strike Group returned to home port Qingdao after record-long 2+ month combat-oriented training deployment without port calls. Operations conducted in South China Sea, Sulu Sea, and western Pacific.",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-21T00:00:00Z"
+  },
+  {
+    "id": "2026-12-21-us-000417",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Tripoli",
+    "shipNumber": "LHA-7",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "Sasebo, Japan",
+      "lat": 32.75,
+      "lon": 129.72,
+      "approximate": true
+    },
+    "activity": "USNI News Fleet and Marine Tracker reports USS Tripoli (LHA-7) in port at Sasebo, Japan as of December 21",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-21T00:00:00Z"
+  },
+  {
+    "id": "2026-12-21-us-000418",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "Yokosuka, Japan",
+      "lat": 35.26,
+      "lon": 139.65,
+      "approximate": true
+    },
+    "activity": "USNI News Fleet and Marine Tracker reports aircraft carrier USS George Washington (CVN-73) in port at Yokosuka, Japan as of December 21",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-21T00:00:00Z"
+  },
+  {
     "id": "2026-12-20-jp-000404",
     "recordType": "individual",
     "country": "JP",
@@ -218,6 +290,30 @@
     "observedAt": "2026-12-20T00:00:00Z"
   },
   {
+    "id": "2026-12-19-jp-000413",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "Shirase",
+    "shipNumber": "AGB-5003",
+    "shipType": "transport",
+    "position": {
+      "area": "Antarctica",
+      "lat": -69.0,
+      "lon": 39.6,
+      "approximate": true
+    },
+    "activity": "Japan Maritime Self-Defense Force icebreaker Shirase (AGB-5003) reached position approximately 16km northwest of Syowa Station. Helicopter transported first crew contingent of 68th Japanese Antarctic Research Expedition to base on December 19.",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39972/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-19T00:00:00Z"
+  },
+  {
     "id": "2026-12-18-br-000390",
     "recordType": "individual",
     "country": "BR",
@@ -237,6 +333,30 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-18T21:21:13.479971+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "2026-12-18-ca-000411",
+    "recordType": "individual",
+    "country": "CA",
+    "shipName": "Preserver",
+    "shipNumber": "521",
+    "shipType": "transport",
+    "position": {
+      "area": "North Vancouver",
+      "lat": 49.3,
+      "lon": -123.1,
+      "approximate": true
+    },
+    "activity": "Canadian Navy Protecteur-class replenishment ship Preserver (pennant 521) naming ceremony conducted, scheduled to launch December 23",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40086/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-18T00:00:00Z"
@@ -285,6 +405,78 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-18T21:21:13.479971+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "2026-12-18-us-000415",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Vermont",
+    "shipNumber": "SSN-792",
+    "shipType": "submarine",
+    "position": {
+      "area": "Sasebo, Japan",
+      "lat": 32.75,
+      "lon": 129.72,
+      "approximate": true
+    },
+    "activity": "US Navy Virginia-class nuclear attack submarine USS Vermont (SSN-792) entered and exited port at Sasebo, Japan on December 18",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39635/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "2026-12-18-us-000412",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Arkansas",
+    "shipNumber": "SSN-800",
+    "shipType": "submarine",
+    "position": {
+      "area": "United States",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "Huntington Ingalls Industries delivered Virginia-class nuclear attack submarine USS Arkansas to US Navy on December 18. This is the 27th ship of the class.",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40084/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-18T00:00:00Z"
+  },
+  {
+    "id": "2026-12-18-us-000414",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Higgins",
+    "shipNumber": "DDG-123",
+    "shipType": "destroyer",
+    "position": {
+      "area": "Yokosuka, Japan",
+      "lat": 35.26,
+      "lon": 139.65,
+      "approximate": true
+    },
+    "activity": "US Navy destroyer USS Higgins returned to Yokosuka, Japan after 316-day deployment. Participated in EPIC FURY operations in Middle East region.",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39638/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-21T21:21:26.760817+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-18T00:00:00Z"
@@ -1982,7 +2174,7 @@
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
     "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比16.0倍)",
+    "anomalyNote": "Q1(集結規模急増, 平時比4.0倍)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2079,8 +2271,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-06T21:21:33.999228+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-06T00:00:00Z"
   },
   {
@@ -2663,8 +2855,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "none",
-    "anomalyNote": null,
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍)",
     "observedAt": null
   },
   {
@@ -2687,8 +2879,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-19T21:21:34.587894+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
@@ -2761,8 +2953,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "none",
-    "anomalyNote": null,
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -2813,8 +3005,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -3520,7 +3712,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-22T21:21:16.687896Z",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-19T00:00:00Z"
   },
   {
@@ -3591,8 +3783,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-18T04:46:56+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比5.33倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-11-17T10:34:00+09:00"
   },
   {
@@ -4361,8 +4553,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-09T21:00:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q3(滞留期間14日超)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-09T00:00:00Z"
   },
   {
@@ -5929,8 +6121,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-27T21:21:45.280465+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q3(滞留期間14日超)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -5954,7 +6146,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-27T21:21:45.280465+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -5978,7 +6170,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-27T21:21:45.280465+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -6002,7 +6194,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-29T21:22:36.412462+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -7599,8 +7791,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "none",
-    "anomalyNote": null,
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍)",
     "observedAt": null
   },
   {
