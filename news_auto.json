@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-119048",
+    "headline": {
+      "ja": "ウクライナ軍、クリミア大橋を数日内に再び攻撃",
+      "en": "Ukraine strikes Crimean bridge for second time in days"
+    },
+    "summary": {
+      "ja": "ウクライナ軍が、ロシア支配下のクリミア半島とロシア本土を結ぶケルチ海峡の橋を数日のうちに2度目となる攻撃をしたと報じられた。同橋はロシアのクリミア支配の象徴とされる。",
+      "en": "Ukrainian forces reportedly struck the Kerch Strait bridge linking Russia to annexed Crimea for the second time in days; the bridge is seen as a symbol of Russian control over the peninsula."
+    },
+    "category": "conflict",
+    "country": "ロシア",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "occurredAt": "2026-12-21T00:24:00+00:00",
+    "updatedAt": "2026-12-21T00:24:00+00:00",
+    "source": {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/"
+    },
+    "sources": [
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
+        "publishedAt": "2026-12-21T00:24:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_crimea_bridge_strike_2026-12-21",
+    "severity": 4,
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-118755",
     "headline": {
       "ja": "露軍当局者、ウクライナが初の弾道ミサイルでモスクワ攻撃試みたと発表",
@@ -408,7 +445,7 @@
         "publishedAt": "2026-12-19T21:08:06+00:00"
       }
     ],
-    "reportCount": 44,
+    "reportCount": 45,
     "reliability": "high",
     "auto": true,
     "eventKey": "cuba_diaz_canel_warns_us_invasion_hell_on_earth_2026-12-19",
@@ -7990,39 +8027,6 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "gaza_fuel_shortage_health_facilities_power_loss_2026-12-16",
-    "severity": 4
-  },
-  {
-    "id": "auto-113410",
-    "headline": {
-      "ja": "ベルギー財務省へのサイバー攻撃、60万人分のデータ流出",
-      "en": "Data of 600,000 Belgians stolen in cyberattack on federal finance department"
-    },
-    "summary": {
-      "ja": "ベルギーの連邦財務省がサイバー攻撃を受け、60万人分の個人データが流出した。",
-      "en": "Belgium's federal finance department was hit by a cyberattack that stole the data of 600,000 Belgians."
-    },
-    "category": "cyber",
-    "country": "ベルギー",
-    "lat": 50.8505,
-    "lon": 4.3488,
-    "occurredAt": "2026-12-18T17:27:02+00:00",
-    "updatedAt": "2026-12-18T17:27:02+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWjdjMlVjLUVDWDJmX1NwNndnYVNfeVBUb1hEakl3b0RTN0xKVlJCdVJkbTdyUjFBcmIxdWhTdWVDbTdtRGgtWENHa0xmb0oyaG9BV3A2U2pPajQ5TTRaY0I1a1pzeUpnOFBoN0lsTTl5QVlvMlVhMUhWd3hmS0EyU3pObXhaRVZJVTRsZllfUHgzaVJpamVJSnhLQTR3UGNBbnNQZ0xGSjRVMkZuaTJYRmhCdlJOcnM?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWjdjMlVjLUVDWDJmX1NwNndnYVNfeVBUb1hEakl3b0RTN0xKVlJCdVJkbTdyUjFBcmIxdWhTdWVDbTdtRGgtWENHa0xmb0oyaG9BV3A2U2pPajQ5TTRaY0I1a1pzeUpnOFBoN0lsTTl5QVlvMlVhMUhWd3hmS0EyU3pObXhaRVZJVTRsZllfUHgzaVJpamVJSnhLQTR3UGNBbnNQZ0xGSjRVMkZuaTJYRmhCdlJOcnM?oc=5",
-        "publishedAt": "2026-12-18T17:27:02+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "belgium_finance_department_cyberattack_600k_data_2026-12-18",
     "severity": 4
   }
 ]
