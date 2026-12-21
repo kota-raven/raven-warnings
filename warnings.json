@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:56:01.370Z",
+  "generatedAt": "2026-12-21T22:30:50.705Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
   "count": 200,
   "warnings": [
@@ -500,6 +500,18 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265077",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "5077",
+      "title": "インド西岸、海底管作業",
+      "publishedAt": "2026-12-22T02:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5077   発表日時:2026年12月22日 02時\r\n\n\r\n★ インド西岸、\r\r\nM/V VALLIANZ PEGASUSによる海底管作業、\r\r\n9年1月19日1830Zまで、\r\r\n20-28.83N 071-13.96E 20-27.49N 072-30.63E\r\r\n20-00.35N 072-27.73E 20-01.00N 071-14.34E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265077&LANG=JP"
     },
     {
       "id": "JAPANNW-265076",
@@ -2416,24 +2428,6 @@
       },
       "rawText": "番号:26-4967   発表日時:2026年12月13日 20時\r\n\n\r\n★ インド洋、\r\r\n宇宙ゴミ落下、12月18日-9年1月16日毎日0255Z-0411Z、\r\r\n13-16S 091-31E 13-37S 093-12E\r\r\n38-26S 087-07E 38-02S 085-01Eで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264967&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264960",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "4960",
-      "title": "インド西岸、射撃",
-      "publishedAt": "2026-12-12T08:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          72.45,
-          20.666666666666668
-        ]
-      },
-      "rawText": "番号:26-4960   発表日時:2026年12月12日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、12月14日、18日、21日毎日0230Z-1130Z、\r\r\n20-26N 20-40N 072-27E 072-40Eの各線で囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264960&LANG=JP"
     },
     {
       "id": "JAPANNW-264887",
