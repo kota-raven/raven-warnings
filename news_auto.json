@@ -14,7 +14,7 @@
     "lat": 33.3406,
     "lon": 44.4009,
     "occurredAt": "2026-12-22T07:36:38+00:00",
-    "updatedAt": "2026-12-22T12:12:33+00:00",
+    "updatedAt": "2026-12-22T16:35:18+00:00",
     "source": {
       "name": "Al Jazeera All",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
@@ -44,9 +44,24 @@
         "name": "中国 新華社(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mNnRDaXRucUQ1S0xlSjBESHlCdjRHV3BibERpVm0zWDhoVzVMVjM1Q1hDVTNUcmlyTTdxZzN6OUk0eldRYmZza3VoMGkwOXRYUW1WQ19UTWxYODcyM3NHdXBLMzJxcm1OTDdweEthNDJaQ2w2dkFnNXpxcWs?oc=5",
         "publishedAt": "2026-12-22T10:45:00+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+        "publishedAt": "2026-12-22T10:54:11+00:00"
+      },
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86356914/Tehran-condemns-US-attack-in-Iraq-that-killed-three-Iranians",
+        "publishedAt": "2026-12-22T13:52:28+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+        "publishedAt": "2026-12-22T16:35:18+00:00"
       }
     ],
-    "reportCount": 5,
+    "reportCount": 8,
     "reliability": "high",
     "auto": true,
     "eventKey": "iran_nationals_killed_drone_strike_south_iraq_2026-12-22",
@@ -54,7 +69,408 @@
     "tags": [
       "攻撃・ミサイル",
       "ドローン攻撃",
-      "政変・暗殺"
+      "政変・暗殺",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-123898",
+    "headline": {
+      "ja": "トランプ氏、キューバ侵攻に言及 民主党は政権不信表明",
+      "en": "Trump floats invasion of Cuba, Democrats warn administration 'cannot be trusted'"
+    },
+    "summary": {
+      "ja": "トランプ大統領はキューバへの侵攻の可能性に言及した。民主党議員らは、政権の対応は『信頼できない』と警告している。",
+      "en": "President Trump has raised the possibility of invading Cuba, prompting Democratic lawmakers to warn that the administration's handling of the matter cannot be trusted."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-21T20:08:37+00:00",
+    "updatedAt": "2026-12-22T15:38:00+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXRzWWE5eUlSeElBU3VRaVZfMTBYQ3ZJU1I3dzVkTVAteUF2akdrRjhJS0hWTzUxc1lTWGtJV01WR2RlZTVTdTgtVkZjU2VrZHZBM2luOHgxUGlSSHFtVHJza2tHS0x0ZWwzZmFQYVNtNE00V2xYbEREcTJKNnoyc3RuMnZhSjJUUzFCU0xuQ0NLY0hlZ2ZETlQ1NWhLb3k3SWoyWnpGeE8ydw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXRzWWE5eUlSeElBU3VRaVZfMTBYQ3ZJU1I3dzVkTVAteUF2akdrRjhJS0hWTzUxc1lTWGtJV01WR2RlZTVTdTgtVkZjU2VrZHZBM2luOHgxUGlSSHFtVHJza2tHS0x0ZWwzZmFQYVNtNE00V2xYbEREcTJKNnoyc3RuMnZhSjJUUzFCU0xuQ0NLY0hlZ2ZETlQ1NWhLb3k3SWoyWnpGeE8ydw?oc=5",
+        "publishedAt": "2026-12-22T15:38:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSHk2aHlSOEZSWHdqSUstajcwYTFCVVlaRE9PV1J0TzlUNG5lcjhvNkpoZXdBYnI0LWludFEyUHV6YkN5UmQ5RmRnUXpjdUVZbXgyaU53cHpBcklTV05OZUFJWlVzUkY4cGdzSFp5R1RHZkx6QnI3YVlzcw?oc=5",
+        "publishedAt": "2026-12-21T20:08:37+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSW53N2kxZ01kQXF0OFFQVnFWNjZEMUFwWTN5X0YzUVRfQ3VrRWdKWTVJX3JmX0l2VFlNMDIzMmE5cERZOTJIdFpmanZ0TkwzNXhPWU1KUXlrNkV0eFdMT040dUVqMlYyRTJzTXZRT1lkLS1BekJZeHU5czhyUGFWRWNZTGd6a0pUS2F3bjlHM3NROEhHTVU4ZTJ2NzZET3VESWE3eC1GV3pCTDNaUDFNVDEyc1dFY21pS05Kb0cyYVV5SFVWMVczMlp5R09zTFhpcEFZSkl5Yw?oc=5",
+        "publishedAt": "2026-12-22T00:24:36+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQkpmcVVXM2owbHV0TVFKTXE3ZUtnd2xPdXZ1OEFJMXRFT3ZzYXVuYmdna3VPNmptOVBLVnRrVW5DS05LS1ZEcWV2Ri1UcS1UNGRHU2ZtbFBoTUNpYnpqa2RoR1IyTVBlMFNqXzRaVFF0d1pEdFlwZGUwa1ZGVEhVZWhvUXZhaFU0Z0V4NWhHS3lPTzJKMmNldVZ2cWxyNUVsSGh3SnZMVExXYmdrY0RVakZYN3k1azR3b2ZieE15dk9OSTRpQVdpdzZLRDR5U0FIYkhxejVHYTZJMi1uMEluZkd3?oc=5",
+        "publishedAt": "2026-12-22T06:20:58+00:00"
+      }
+    ],
+    "reportCount": 4,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_democrats_seek_block_funds_cuba_military_operation_2026-12-22",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123724",
+    "headline": {
+      "ja": "露ウクライナ、停戦前に橋への攻撃激化",
+      "en": "Russia, Ukraine intensify bridge strikes ahead of Christmas truce"
+    },
+    "summary": {
+      "ja": "ロシアとウクライナが、初のクリスマス停戦を控え橋への攻撃を激化させている。ウクライナは国産弾道ミサイルによる攻撃に初めて成功したとしている。",
+      "en": "Russia and Ukraine have stepped up attacks on bridges ahead of a planned Christmas ceasefire, as Ukraine says it carried out a successful strike with a domestically produced ballistic missile."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-22T15:18:27+00:00",
+    "updatedAt": "2026-12-22T15:18:27+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T15:18:27+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_ukraine_bridge_strikes_intensify_christmas_truce_2026-12-22",
+    "pushScore": 7,
+    "tags": [
+      "インフラ被害",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123331",
+    "headline": {
+      "ja": "キューバ大統領が侵攻警告、米議会はトランプ氏抑制模索",
+      "en": "Cuba's Diaz-Canel warns of US invasion as Congress seeks to limit Trump"
+    },
+    "summary": {
+      "ja": "キューバのディアスカネル大統領は米国による侵攻の可能性を警告した。一方、米議会では一部議員がトランプ大統領の軍事権限を制限しようとする動きが出ている。",
+      "en": "Cuban President Miguel Diaz-Canel has warned of a possible US invasion, as members of the US Congress seek to limit President Trump's military authority regarding Cuba."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-22T12:35:00+00:00",
+    "updatedAt": "2026-12-22T14:58:09+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNkVZaXV4aFptdkoyel81U0V0VmRlTGk5NmRSdVhxTWx0cnVET0NnMHZiUWhFR3JISi1XaTg4RUVZYmVYUm1jX0kxUEtBaTEzdENlM2l3S28yd0lUTjZ3TjRaWFVFaU9aRmVkcjU3akRHUVhpam1MUUh1YTB3R0NHLTE5ZHJyOWhpWkF0Z1Ryd0hxTFI0ei12T0pWeWJTaE1oYWt3Z2VEemxPeks2MHF3UlRmVktwNjVaZko1eWJzd2VIbDFaY213OUsxOGwwdTVNQ2pENlJGTjNQYVhnRW5OMw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNkVZaXV4aFptdkoyel81U0V0VmRlTGk5NmRSdVhxTWx0cnVET0NnMHZiUWhFR3JISi1XaTg4RUVZYmVYUm1jX0kxUEtBaTEzdENlM2l3S28yd0lUTjZ3TjRaWFVFaU9aRmVkcjU3akRHUVhpam1MUUh1YTB3R0NHLTE5ZHJyOWhpWkF0Z1Ryd0hxTFI0ei12T0pWeWJTaE1oYWt3Z2VEemxPeks2MHF3UlRmVktwNjVaZko1eWJzd2VIbDFaY213OUsxOGwwdTVNQ2pENlJGTjNQYVhnRW5OMw?oc=5",
+        "publishedAt": "2026-12-22T12:35:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXFTTFF0T1NkdkxlY3gyZlZGemx4cU1ERVE4c0JTX1ViNHlrMlEtd25OUXF3TnlHVUxpeVRwQXRZLXRvaFZjY2UwMi05MXI5YnZBVk9hbEI5MmJKSC0yRU1FWHNjSGtHSmRvbV9BYWZXd3NWZlFVRm14cFlENTRnTkxZVGZQV3k4V1MybUxmb0hqMUx1RXpBYkdxRXl4UmhyeURlQ3N0bjZjRmh1T05RdFpJZVVNRDRtQmcwcjhzNHNxSkt6OWRSVVBDM0dKWjZsVjh1dkhSSkFtYnJkR2ZpVzdPMmE4R0lM?oc=5",
+        "publishedAt": "2026-12-22T14:58:09+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "cuba_diaz_canel_warns_invasion_congress_limits_trump_2026-12-22",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-122574",
+    "headline": {
+      "ja": "米海兵隊、キューバ圧力作戦下でグアンタナモ湾へ訓練派遣 ABC報道",
+      "en": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba, ABC News reports"
+    },
+    "summary": {
+      "ja": "ABCニュースによると、米国はキューバへの圧力作戦の最中に、訓練のためグアンタナモ湾へ海兵隊を派遣する。",
+      "en": "According to ABC News, the US will send Marines to Guantanamo Bay for training exercises amid its pressure campaign against Cuba."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 19.9158,
+    "lon": -75.1439,
+    "occurredAt": "2026-12-22T02:06:43+00:00",
+    "updatedAt": "2026-12-22T14:53:00+00:00",
+    "source": {
+      "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhXc0ZhN1VGZXJxRVUzRkctVzV0SG9Ic01YS2pfZ2pfakxLMlhMWDNDc0xmMEVsSmctR1dIXzlqUkQtdmhmNEs2NjQ5anpsM0NIVFJmRDE0bHljU2hKQXRDTDVodFltNndBdk9VeWNJLWpUcG9RbTFweDc3VUUzcDg0YVFzaXN4aHh6LWpfN2dtT3PSAZgBQVVfeXFMT1BDOW8wdWdTVmdsZzhZNHJqeEdlaXBCdHpyS0tRMDVWcFI3eHhUWmZNcWdGZHFwMjZ0RzlzQVdxUVhtbWZPUE9TS01DeU1GWnlnbEVDVWE2QjNmeVpjd2ZSbW1XTVJKZll5UlFGbVdDTE9rdWJ2WjhBcHllbkRfWTV3TU9SOWpJX2dDaEZkZ1U1TjNFUktmYTQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhXc0ZhN1VGZXJxRVUzRkctVzV0SG9Ic01YS2pfZ2pfakxLMlhMWDNDc0xmMEVsSmctR1dIXzlqUkQtdmhmNEs2NjQ5anpsM0NIVFJmRDE0bHljU2hKQXRDTDVodFltNndBdk9VeWNJLWpUcG9RbTFweDc3VUUzcDg0YVFzaXN4aHh6LWpfN2dtT3PSAZgBQVVfeXFMT1BDOW8wdWdTVmdsZzhZNHJqeEdlaXBCdHpyS0tRMDVWcFI3eHhUWmZNcWdGZHFwMjZ0RzlzQVdxUVhtbWZPUE9TS01DeU1GWnlnbEVDVWE2QjNmeVpjd2ZSbW1XTVJKZll5UlFGbVdDTE9rdWJ2WjhBcHllbkRfWTV3TU9SOWpJX2dDaEZkZ1U1TjNFUktmYTQ?oc=5",
+        "publishedAt": "2026-12-22T07:30:00+00:00"
+      },
+      {
+        "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenYzNmN1Z3ZsRXRaS2htXzlGODl5a29oRmdkM1VsV0lQblNTQ1hLeXk2N0d0WXZwWm42WFFNbnJqNkJnUWQwNkJBeF9GeHRhRmdYOTEyNUtaa0paamc5SXNwV1RIT0V6dDJVVndqamlmWHRXbXRrYVpINWhsUjJFX19CNWRrMzJiMVpXNHo0bkljLUw2aEI2N01mcGJsbHJ2Z1hrUXV2dXdVXzcydE1DalFvN1FJOVVxUHc?oc=5",
+        "publishedAt": "2026-12-22T02:06:43+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHR4aV9rOXFHWV80VnBuRUJLaENlQ0VicEtzNzdVNVV5anBZYzg5UzIwOUpMa19fdDRuQmxtLTNPRHFrUzhIWHd4dW4wSkZ4TGExVnA0SUNCQi1oVjAyQmdndFJ5Z25IZzBqZk1KZ1FLUFp1TGQwWHFycGtKMlRzOVM5TGd6bFpLaWdlbWtEU1VVRWJIaWV2SEc4VUZ2d21FTVBkajJHMWFVdUQ3MnFEd1Y0UmVQcTBMSUdj0gG7AUFVX3lxTE9EdHhpX2s5cUdZXzRWcG5FQktoQ2VDRWJwS3M3N1U1VXlqcFljODlTMjA5SkxrX190NG5CbG0tM09EcWtTOEhYd3h1bjBKRnhMYTFWcDRJQ0JCLWhWMDJCZ2d0UnlnbkhnMGpmTUpnUUtQWnVMZDBYcXJwa0oyVHM5UzlMZ3psWktpZ2Vta0RTVVVFYkhpZXZIRzhVRnZ3bUVNUGRqMkcxYVV1RDcycUR3VjRSZVBxMExJR2M?oc=5",
+        "publishedAt": "2026-12-22T02:06:43+00:00"
+      },
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wSmZCOGNPMHJ6aXNTYk1DQVR1WlRuNDFtYjdzRmg1cjNfVF9BMGFUaWJWMFNKQ0V0RDRqMTM2Z1YxUGR5c3J1ajFQbmtzRUQ1dWl3bVEtRURIX2dBREFxbnFzYV9reHRvaTRZUUE2MmZlQjNYOTJOS3BZeGJhQWc?oc=5",
+        "publishedAt": "2026-12-22T06:41:58+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ?oc=5",
+        "publishedAt": "2026-12-22T06:42:28+00:00"
+      },
+      {
+        "name": "重点ワード: Caribbean (carrier OR amphibious OR \"naval deployment\" OR warships)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEltMjhrbFFxVDBIVzBwVDBDOTRUUWZ2dVI1V29rOWZpbjNXNnFobWhkZHZFSjBhSmgyV3NQMHJ2bm5qMUlVTE1udm8yRUtZdWNPRWlTYXBVQ1ZNVXRXa0E1WWlWbTQxaDNUbkRmbExVOEhTUmcyVnpVTE9BTGRnZW1KdnFKUVhBc3hIeHlSOXU2dnl2QmpyVEczcnZRR242Z3RFbWtCMXlnQ2VKUzlONzdLXzEwa1lqclJEVGN1U1PSAcYBQVVfeXFMUFhJWVFRVmNLT0RBcGlRc1ZIV2hLcHFxdVpUcy1qcWpzVDlEMDhyQTduYmltSjJRZDZaRjlabm15TnE2ZDk3ald0S0F3bzVJdjU4QnpjSkc2T2VkRjdJM19ldWtWUWJZb0RKSmc3VUtCaXh2UnJ5dU9DRlNNbk5Ebk5JemVEd1FEbXJvbTNwZTJVT18tVzJnU3ZTbUVDdWxIOFdMMmJhcWRHYTg0UHk4SnZoUjh0RUt1WjJmZjFoZWZfN0M2UmZ3?oc=5",
+        "publishedAt": "2026-12-22T08:59:46+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnN3enl6VWM4c3N3a05NNTZIUEtCWnRVaERDSC1FZzVYMHZXakVfbmZMU21QM2NrbERyNlZTRU9YMGtBLXFEWVVGT3lqLVRrazJZYWV2MDhaOU5GV1RFRFUweHdjMFlaTWcwZ0szdE9YeG8tMW9ibFoyVW1GUmFUX0ptQ2JPYXhZOGhkWlZMLU9tQWszN2tV?oc=5",
+        "publishedAt": "2026-12-22T14:53:00+00:00"
+      }
+    ],
+    "reportCount": 7,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_guantanamo_bay_military_drills_cuba_invasion_2026-12-22",
+    "tags": [
+      "キューバクライシス2026",
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123350",
+    "headline": {
+      "ja": "ガザ攻撃激化、アイゼンコット氏訪米前",
+      "en": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump"
+    },
+    "summary": {
+      "ja": "イスラエルの新首相アイゼンコット氏は、トランプ氏とのフロリダでの会談を前に、ガザへの攻撃停止を拒否しており、1日あたりの死者数が増加している。",
+      "en": "Israel's new Prime Minister Eisenkot has refused to halt attacks on Gaza ahead of talks with Trump in Florida, as the daily death toll rises."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-22T02:26:20+00:00",
+    "updatedAt": "2026-12-22T13:00:55+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+        "publishedAt": "2026-12-22T13:00:55+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+        "publishedAt": "2026-12-22T02:26:20+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+        "publishedAt": "2026-12-22T05:00:41+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_eisenkot_first_meeting_trump_2026-12-22",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123345",
+    "headline": {
+      "ja": "セルビア工場爆発、死者20人にロシア関与否定",
+      "en": "Serbia blast death toll rises to 20 as Russia denies involvement"
+    },
+    "summary": {
+      "ja": "セルビアの工場爆発による死者数が20人に増加した。ロシアの関与が取り沙汰されているが、ロシア政府はこれを強く否定している。",
+      "en": "The death toll from a blast in Serbia has risen to 20. Russia has strongly denied involvement, despite reports suggesting a possible link."
+    },
+    "category": "disaster",
+    "country": "セルビア",
+    "lat": 44.804,
+    "lon": 20.4651,
+    "occurredAt": "2026-12-19T21:09:00+00:00",
+    "updatedAt": "2026-12-22T12:57:35+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T12:57:35+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHhseDhUTUhxNDFtbVlqckxRWU51Q05oRVpMNkE0RlV2X3pxbmM2ZkRVNnpnUmVsRUR1bS1NcjdMTkhqQVI3UExJNFVqLTZla0RPQ3ZMb2VtUVhwT2htcDgyVDQxY2lUQkpQamhpWTRDNXFxWEhZMzBmRTA1djd1WHVIbV9jbzJzS2QxWHV1MDQxZzV6Ym4wYQ?oc=5",
+        "publishedAt": "2026-12-19T21:09:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+        "publishedAt": "2026-12-20T10:49:42+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zcWtRaVZhSWN1MW15eUpYUWtQNmdvSkQxZjdpU3FlY1V1V3hsRzc5ZEtESmljcUFDWTNobG90NXRwczU2bG8weWlWZkbSAVJBVV95cUxOS1dMU2s4SlNKWXB6dEJTTkROMHFqa2tMamo0NkEwam5DWjBkRjBWbmFtbFpmM2Zoc1lTYmliV2xHRUNaZ1B5VFU0d2p4WEVUaGpn?oc=5",
+        "publishedAt": "2026-12-21T02:53:47+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40blQwR2liVkNleHViZFJmV3VaSl9NcWtCXzRXemxFRTBEU1hTZFRBZjRkRlRXQk13V3kyYkpMSUNCRzhBT1pZRdIBTkFVX3lxTE9kZ2tpMk05Uk9WeDVsUzQxVWdjUUNGVjV6aU80QkZTb2p6VjhYWXA1RTZkU2NweS1BdHYwTGMxRVNLaDFyeFVlVHVkSVJQUQ?oc=5",
+        "publishedAt": "2026-12-21T13:16:42+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01aGQwZlV2T2g0UVNOQWVaMGx6ZENOWnZxSlZESU5zWW1wOV94dmhvaU1qd0E3TzMyWmo5VGJTQTh5SXdBLVlkREQtMzHSAVJBVV95cUxOcTUtYndSeGF6Z2FLZjh5SmwxUVd0SmJhNmpONlROMGtGNXppRnRKc21XUzhWbEJseS1ndHdLTW5LNi1weXh2RGt5RlJlMW9HVkpB?oc=5",
+        "publishedAt": "2026-12-21T14:51:24+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+        "publishedAt": "2026-12-21T17:08:05+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pMC1vU2FCeWZDd1A2aGJWR1NnelMyeVhka2M1SlR5TTZ5UUFHUHJORkNqallRcmk3WkhvdlptU3dWbHJj0gFKQVVfeXFMTjlyZUFCOFVwTnFkM1lOMXBVb0ppdzRNVFdXSkRGSUtMVUJjdmt2V3BSNEduWWdjUlVzUWc5SDRHNlAyMDRKa1hfM1E?oc=5",
+        "publishedAt": "2026-12-21T19:29:58+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTF9VVjZpZHJXSTA5UWI3cWo4a1BfeUhwQUFVcDdrVDA5WHh2aTdyZ09SSEtKVHAxbkxfNG9tMFNjLU9LdVFnT2x4aVpGeFVqRDdYaDF6ZFpJVTBIWFRzakg0VHJ5MjZESmxzYzZLUGR0NllYajI5UUZIdXl2QnVpYWlkdTdhLTMtYU9RbTdsMDFXMGh3LTV2UXV0NW5rZnVlc0xsbERGTHBqZEU4YmRwLTc0Ynkzb0JHLTYwQ3FWeEpyUdIBxwFBVV95cUxQSkZ6ODRoRGQ2d3pNMlNlMTk5WFlOdlN6SkNSSUI4dGlVVjZRYUZiRDZKR0w5TS1EUldxRzZ4MDlPYkoyRjQ5blBUdHk0UGdWSy10X0tRNTRiZHBqZXNGb05iSXIxNjhyTk9CR0Z5eVNIU254ckZDNTN1UVExUHhrU3VmRE02VFUyYUE2OGc5SHZZSXlyNnhRc1MyQXhfS0wtVWxkbkUxZ0lMaTF5aW5lSVAzT2FkWFJETHgwU2xFYnpTdUNUX2NV?oc=5",
+        "publishedAt": "2026-12-22T03:23:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13bzRKRnB5UU9FZDZWUGkybFpBWWlSanJSR1pJWnVkWHRhTXJpaGRKbjFod2RiZHRncW9VZ0FkeXRkaDAzck5RLdIBTkFVX3lxTE5HemJkSEQ3c29zYkVYbzUzNHhwd3ZiRU9WcjdJbU51cjFhR2w0cDgtWDdLS0pNU0MxLW1WVGdSVHdrQ0xMZUdZVUJkYnZidw?oc=5",
+        "publishedAt": "2026-12-22T03:30:03+00:00"
+      }
+    ],
+    "reportCount": 12,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "serbia_defense_plant_explosion_2026-12-19",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123335",
+    "headline": {
+      "ja": "キューバ、米侵攻に備え軍事態勢の映像公開",
+      "en": "Cuba releases video of military preparations against possible US invasion"
+    },
+    "summary": {
+      "ja": "キューバ政権は、米国による侵攻の可能性に備えた軍事態勢を撮影した映像を公開した。ベネズエラの事例になぞらえられている。",
+      "en": "Cuba's government has released a video showing its military preparations in response to the possibility of a US invasion, drawing comparisons to Venezuela."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-22T12:54:46+00:00",
+    "updatedAt": "2026-12-22T12:54:46+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRU01ZEU0MGtCQ2k1U21RR1pmbFN5Zi1BMHplUWJHYXRHQjA0S1NNNzhSSU1BZG14LUxHbHlGZlFlR1ItR2FqejJGOHc0ZVdWLUluWDVoYmUyWHNZbFljSUhyTm4yZW85NVNYSTkzSVQ5bTJlTmtwU0JPZDF5bFZuRjBadmN1OEx6UE1zYVZ6Yk90d0dVei0wT0hUZDdCbk9QSkUyMGIwa3o5YVVVRkE3d1JvUVdybmZRd2Y4RWRSRTdnelhIQjFXRFdpYjVoemFSUW5YcktYQWJDbFEzNk5GdXQyRGZ3TU1aOW13NUUwTTNkTEXSAfgBQVVfeXFMTmRlRGc3eTZGQ2IySXU0bWhRVDhwd3NhbGZMWFJZNGh5S2h2dENXdTNxS0FBelcyYks5dTVRM2tkWVVGN2NBUl92MVZkYzBDR2F3cXdnWlR0SlFBTUZfNmtGR2JMWDExTE5xY3NjemQ0cG9vYWUwQ0JaZllpV1h1QkRMOXhTM3RNSzB6TzhWQWdXZ3hzd0o2LXVSdklaVmpFa3VBS3hmTmg0VW05elU0cTMzSElMZFNQaGJ4dWtEQlBCWTU5YXN6eXhkSHR5LTFLNzNCU0s2T1c4cFJHM0dJQ3ZVaWc3X1dOQ3pvdThVc0NhLWpIc3pTX0k?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRU01ZEU0MGtCQ2k1U21RR1pmbFN5Zi1BMHplUWJHYXRHQjA0S1NNNzhSSU1BZG14LUxHbHlGZlFlR1ItR2FqejJGOHc0ZVdWLUluWDVoYmUyWHNZbFljSUhyTm4yZW85NVNYSTkzSVQ5bTJlTmtwU0JPZDF5bFZuRjBadmN1OEx6UE1zYVZ6Yk90d0dVei0wT0hUZDdCbk9QSkUyMGIwa3o5YVVVRkE3d1JvUVdybmZRd2Y4RWRSRTdnelhIQjFXRFdpYjVoemFSUW5YcktYQWJDbFEzNk5GdXQyRGZ3TU1aOW13NUUwTTNkTEXSAfgBQVVfeXFMTmRlRGc3eTZGQ2IySXU0bWhRVDhwd3NhbGZMWFJZNGh5S2h2dENXdTNxS0FBelcyYks5dTVRM2tkWVVGN2NBUl92MVZkYzBDR2F3cXdnWlR0SlFBTUZfNmtGR2JMWDExTE5xY3NjemQ0cG9vYWUwQ0JaZllpV1h1QkRMOXhTM3RNSzB6TzhWQWdXZ3hzd0o2LXVSdklaVmpFa3VBS3hmTmg0VW05elU0cTMzSElMZFNQaGJ4dWtEQlBCWTU5YXN6eXhkSHR5LTFLNzNCU0s2T1c4cFJHM0dJQ3ZVaWc3X1dOQ3pvdThVc0NhLWpIc3pTX0k?oc=5",
+        "publishedAt": "2026-12-22T12:54:46+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "cuba_publishes_military_preparedness_video_invasion_threat_2026-12-22",
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123407",
+    "headline": {
+      "ja": "ウクライナ、国産弾道ミサイルで初の攻撃成功と発表",
+      "en": "Ukraine claims first successful strike with domestically produced ballistic missile"
+    },
+    "summary": {
+      "ja": "ウクライナ政府は、自国製造の弾道ミサイルによる攻撃に初めて成功したと発表した。第三者による確認は得られていない。",
+      "en": "Ukraine's government has announced that it carried out its first successful strike using a domestically produced ballistic missile. The claim has not been independently verified."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-22T10:59:02+00:00",
+    "updatedAt": "2026-12-22T10:59:02+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXBNWFUxZWNpeHpoUXNpa2NOTkVEbVh5Yjc3Qk55a09yeDJkR2dsNExiUXQyeXZHSVNhc2ZrVEx4VDNxQzFoUEtWQXFRWHo0WVhsR3NmRW1EVVlYWHNrSkhET1ljLW9GelJKVk5GLUlzTUd3TUJfNjAyaWlkZUs1dDd6MUl5ZTVHMmxiSjNKSzRjeUQ4SDFQVFgwNTl3Q0RaeDh2T1FrWXg2bFlmaUFLaDNpM3RWcjladEE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXBNWFUxZWNpeHpoUXNpa2NOTkVEbVh5Yjc3Qk55a09yeDJkR2dsNExiUXQyeXZHSVNhc2ZrVEx4VDNxQzFoUEtWQXFRWHo0WVhsR3NmRW1EVVlYWHNrSkhET1ljLW9GelJKVk5GLUlzTUd3TUJfNjAyaWlkZUs1dDd6MUl5ZTVHMmxiSjNKSzRjeUQ4SDFQVFgwNTl3Q0RaeDh2T1FrWXg2bFlmaUFLaDNpM3RWcjladEE?oc=5",
+        "publishedAt": "2026-12-22T10:59:02+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_domestic_ballistic_missile_first_strike_claim_2026-12-22",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -179,64 +595,37 @@
     "pushScore": 7
   },
   {
-    "id": "auto-122574",
+    "id": "auto-122667",
     "headline": {
-      "ja": "米海兵隊、キューバ圧力作戦下でグアンタナモ湾へ訓練派遣 ABC報道",
-      "en": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba, ABC News reports"
+      "ja": "イスラエル軍、ガザ各地攻撃で10人死亡",
+      "en": "Israeli attacks kill 10 Palestinians across Gaza"
     },
     "summary": {
-      "ja": "ABCニュースによると、米国はキューバへの圧力作戦の最中に、訓練のためグアンタナモ湾へ海兵隊を派遣する。",
-      "en": "According to ABC News, the US will send Marines to Guantanamo Bay for training exercises amid its pressure campaign against Cuba."
+      "ja": "イスラエル軍によるガザ地区各地への攻撃により、新たに10人のパレスチナ人が死亡したと報じられた。",
+      "en": "Israeli attacks across the Gaza Strip have killed 10 Palestinians, according to reports."
     },
     "category": "conflict",
-    "country": "キューバ",
-    "lat": 19.9158,
-    "lon": -75.1439,
-    "occurredAt": "2026-12-22T02:06:43+00:00",
-    "updatedAt": "2026-12-22T08:59:46+00:00",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-22T08:26:15+00:00",
+    "updatedAt": "2026-12-22T08:26:15+00:00",
     "source": {
-      "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhXc0ZhN1VGZXJxRVUzRkctVzV0SG9Ic01YS2pfZ2pfakxLMlhMWDNDc0xmMEVsSmctR1dIXzlqUkQtdmhmNEs2NjQ5anpsM0NIVFJmRDE0bHljU2hKQXRDTDVodFltNndBdk9VeWNJLWpUcG9RbTFweDc3VUUzcDg0YVFzaXN4aHh6LWpfN2dtT3PSAZgBQVVfeXFMT1BDOW8wdWdTVmdsZzhZNHJqeEdlaXBCdHpyS0tRMDVWcFI3eHhUWmZNcWdGZHFwMjZ0RzlzQVdxUVhtbWZPUE9TS01DeU1GWnlnbEVDVWE2QjNmeVpjd2ZSbW1XTVJKZll5UlFGbVdDTE9rdWJ2WjhBcHllbkRfWTV3TU9SOWpJX2dDaEZkZ1U1TjNFUktmYTQ?oc=5"
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0FiTXpIOFQwcGMtWDZFaWFGQUR5UVh1UTJJX3FELWxQZnpDdEZkaEFOTVc0QjcwVTFQYXJjbWl6UGJtdXdudWlsMl9SNTVlUkxkM0lleHVFMnVHYXk4MldTVjNSdDNTdWxDUzd4ajdlSk9nVVA1Y3huWGhlVnFLYzRoUHBuWnh1QmdlZ2lZX09tMlUwWDNXZg?oc=5"
     },
     "sources": [
       {
-        "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhXc0ZhN1VGZXJxRVUzRkctVzV0SG9Ic01YS2pfZ2pfakxLMlhMWDNDc0xmMEVsSmctR1dIXzlqUkQtdmhmNEs2NjQ5anpsM0NIVFJmRDE0bHljU2hKQXRDTDVodFltNndBdk9VeWNJLWpUcG9RbTFweDc3VUUzcDg0YVFzaXN4aHh6LWpfN2dtT3PSAZgBQVVfeXFMT1BDOW8wdWdTVmdsZzhZNHJqeEdlaXBCdHpyS0tRMDVWcFI3eHhUWmZNcWdGZHFwMjZ0RzlzQVdxUVhtbWZPUE9TS01DeU1GWnlnbEVDVWE2QjNmeVpjd2ZSbW1XTVJKZll5UlFGbVdDTE9rdWJ2WjhBcHllbkRfWTV3TU9SOWpJX2dDaEZkZ1U1TjNFUktmYTQ?oc=5",
-        "publishedAt": "2026-12-22T07:30:00+00:00"
-      },
-      {
-        "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenYzNmN1Z3ZsRXRaS2htXzlGODl5a29oRmdkM1VsV0lQblNTQ1hLeXk2N0d0WXZwWm42WFFNbnJqNkJnUWQwNkJBeF9GeHRhRmdYOTEyNUtaa0paamc5SXNwV1RIT0V6dDJVVndqamlmWHRXbXRrYVpINWhsUjJFX19CNWRrMzJiMVpXNHo0bkljLUw2aEI2N01mcGJsbHJ2Z1hrUXV2dXdVXzcydE1DalFvN1FJOVVxUHc?oc=5",
-        "publishedAt": "2026-12-22T02:06:43+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHR4aV9rOXFHWV80VnBuRUJLaENlQ0VicEtzNzdVNVV5anBZYzg5UzIwOUpMa19fdDRuQmxtLTNPRHFrUzhIWHd4dW4wSkZ4TGExVnA0SUNCQi1oVjAyQmdndFJ5Z25IZzBqZk1KZ1FLUFp1TGQwWHFycGtKMlRzOVM5TGd6bFpLaWdlbWtEU1VVRWJIaWV2SEc4VUZ2d21FTVBkajJHMWFVdUQ3MnFEd1Y0UmVQcTBMSUdj0gG7AUFVX3lxTE9EdHhpX2s5cUdZXzRWcG5FQktoQ2VDRWJwS3M3N1U1VXlqcFljODlTMjA5SkxrX190NG5CbG0tM09EcWtTOEhYd3h1bjBKRnhMYTFWcDRJQ0JCLWhWMDJCZ2d0UnlnbkhnMGpmTUpnUUtQWnVMZDBYcXJwa0oyVHM5UzlMZ3psWktpZ2Vta0RTVVVFYkhpZXZIRzhVRnZ3bUVNUGRqMkcxYVV1RDcycUR3VjRSZVBxMExJR2M?oc=5",
-        "publishedAt": "2026-12-22T02:06:43+00:00"
-      },
-      {
-        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wSmZCOGNPMHJ6aXNTYk1DQVR1WlRuNDFtYjdzRmg1cjNfVF9BMGFUaWJWMFNKQ0V0RDRqMTM2Z1YxUGR5c3J1ajFQbmtzRUQ1dWl3bVEtRURIX2dBREFxbnFzYV9reHRvaTRZUUE2MmZlQjNYOTJOS3BZeGJhQWc?oc=5",
-        "publishedAt": "2026-12-22T06:41:58+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ?oc=5",
-        "publishedAt": "2026-12-22T06:42:28+00:00"
-      },
-      {
-        "name": "重点ワード: Caribbean (carrier OR amphibious OR \"naval deployment\" OR warships)",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEltMjhrbFFxVDBIVzBwVDBDOTRUUWZ2dVI1V29rOWZpbjNXNnFobWhkZHZFSjBhSmgyV3NQMHJ2bm5qMUlVTE1udm8yRUtZdWNPRWlTYXBVQ1ZNVXRXa0E1WWlWbTQxaDNUbkRmbExVOEhTUmcyVnpVTE9BTGRnZW1KdnFKUVhBc3hIeHlSOXU2dnl2QmpyVEczcnZRR242Z3RFbWtCMXlnQ2VKUzlONzdLXzEwa1lqclJEVGN1U1PSAcYBQVVfeXFMUFhJWVFRVmNLT0RBcGlRc1ZIV2hLcHFxdVpUcy1qcWpzVDlEMDhyQTduYmltSjJRZDZaRjlabm15TnE2ZDk3ald0S0F3bzVJdjU4QnpjSkc2T2VkRjdJM19ldWtWUWJZb0RKSmc3VUtCaXh2UnJ5dU9DRlNNbk5Ebk5JemVEd1FEbXJvbTNwZTJVT18tVzJnU3ZTbUVDdWxIOFdMMmJhcWRHYTg0UHk4SnZoUjh0RUt1WjJmZjFoZWZfN0M2UmZ3?oc=5",
-        "publishedAt": "2026-12-22T08:59:46+00:00"
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0FiTXpIOFQwcGMtWDZFaWFGQUR5UVh1UTJJX3FELWxQZnpDdEZkaEFOTVc0QjcwVTFQYXJjbWl6UGJtdXdudWlsMl9SNTVlUkxkM0lleHVFMnVHYXk4MldTVjNSdDNTdWxDUzd4ajdlSk9nVVA1Y3huWGhlVnFLYzRoUHBuWnh1QmdlZ2lZX09tMlUwWDNXZg?oc=5",
+        "publishedAt": "2026-12-22T08:26:15+00:00"
       }
     ],
-    "reportCount": 6,
-    "reliability": "high",
+    "reportCount": 1,
+    "reliability": "medium",
     "auto": true,
-    "eventKey": "us_guantanamo_bay_military_drills_cuba_invasion_2026-12-22",
+    "eventKey": "israel_gaza_attacks_kill_10_palestinians_2026-12-22",
     "tags": [
-      "キューバクライシス2026",
-      "攻撃・ミサイル",
       "攻撃・その他"
     ]
   },
@@ -553,51 +942,6 @@
     "auto": true,
     "eventKey": "china_satellite_weapon_test_sputnik_moment_2026-12-22",
     "severity": 4
-  },
-  {
-    "id": "auto-122483",
-    "headline": {
-      "ja": "米民主党、トランプ氏がキューバで『違法かつ不要な』軍事作戦を画策と非難",
-      "en": "Democrats accuse Trump of 'conspiring' to launch an 'illegal and unnecessary' military operation in Cuba"
-    },
-    "summary": {
-      "ja": "米民主党議員らは、トランプ氏がキューバで『違法かつ不要な』軍事作戦の実施を画策していると非難した。",
-      "en": "Democratic lawmakers accused Trump of 'conspiring' to launch an 'illegal and unnecessary' military operation in Cuba."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-21T20:08:37+00:00",
-    "updatedAt": "2026-12-22T06:20:58+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQkpmcVVXM2owbHV0TVFKTXE3ZUtnd2xPdXZ1OEFJMXRFT3ZzYXVuYmdna3VPNmptOVBLVnRrVW5DS05LS1ZEcWV2Ri1UcS1UNGRHU2ZtbFBoTUNpYnpqa2RoR1IyTVBlMFNqXzRaVFF0d1pEdFlwZGUwa1ZGVEhVZWhvUXZhaFU0Z0V4NWhHS3lPTzJKMmNldVZ2cWxyNUVsSGh3SnZMVExXYmdrY0RVakZYN3k1azR3b2ZieE15dk9OSTRpQVdpdzZLRDR5U0FIYkhxejVHYTZJMi1uMEluZkd3?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQkpmcVVXM2owbHV0TVFKTXE3ZUtnd2xPdXZ1OEFJMXRFT3ZzYXVuYmdna3VPNmptOVBLVnRrVW5DS05LS1ZEcWV2Ri1UcS1UNGRHU2ZtbFBoTUNpYnpqa2RoR1IyTVBlMFNqXzRaVFF0d1pEdFlwZGUwa1ZGVEhVZWhvUXZhaFU0Z0V4NWhHS3lPTzJKMmNldVZ2cWxyNUVsSGh3SnZMVExXYmdrY0RVakZYN3k1azR3b2ZieE15dk9OSTRpQVdpdzZLRDR5U0FIYkhxejVHYTZJMi1uMEluZkd3?oc=5",
-        "publishedAt": "2026-12-22T06:20:58+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSHk2aHlSOEZSWHdqSUstajcwYTFCVVlaRE9PV1J0TzlUNG5lcjhvNkpoZXdBYnI0LWludFEyUHV6YkN5UmQ5RmRnUXpjdUVZbXgyaU53cHpBcklTV05OZUFJWlVzUkY4cGdzSFp5R1RHZkx6QnI3YVlzcw?oc=5",
-        "publishedAt": "2026-12-21T20:08:37+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSW53N2kxZ01kQXF0OFFQVnFWNjZEMUFwWTN5X0YzUVRfQ3VrRWdKWTVJX3JmX0l2VFlNMDIzMmE5cERZOTJIdFpmanZ0TkwzNXhPWU1KUXlrNkV0eFdMT040dUVqMlYyRTJzTXZRT1lkLS1BekJZeHU5czhyUGFWRWNZTGd6a0pUS2F3bjlHM3NROEhHTVU4ZTJ2NzZET3VESWE3eC1GV3pCTDNaUDFNVDEyc1dFY21pS05Kb0cyYVV5SFVWMVczMlp5R09zTFhpcEFZSkl5Yw?oc=5",
-        "publishedAt": "2026-12-22T00:24:36+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_democrats_seek_block_funds_cuba_military_operation_2026-12-22",
-    "tags": [
-      "キューバクライシス2026"
-    ]
   },
   {
     "id": "auto-122466",
@@ -1335,43 +1679,6 @@
     ]
   },
   {
-    "id": "auto-122329",
-    "headline": {
-      "ja": "トランプ氏、フロリダでイスラエルのアイゼンコット新首相と会談へ",
-      "en": "Trump to meet Israel's Eisenkot in Florida: what to expect"
-    },
-    "summary": {
-      "ja": "トランプ米大統領は、フロリダでイスラエルのアイゼンコット新首相と会談する予定で、米国内の政治対立で緊張した関係修復が課題となる。",
-      "en": "US President Trump is set to meet Israel's new Prime Minister Eisenkot in Florida, with repairing a relationship strained by US political divisions as a key challenge."
-    },
-    "category": "conflict",
-    "country": "イスラエル",
-    "lat": 31.769,
-    "lon": 35.2163,
-    "occurredAt": "2026-12-22T02:26:20+00:00",
-    "updatedAt": "2026-12-22T05:00:41+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-        "publishedAt": "2026-12-22T05:00:41+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-        "publishedAt": "2026-12-22T02:26:20+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_eisenkot_first_meeting_trump_2026-12-22"
-  },
-  {
     "id": "auto-120761",
     "headline": {
       "ja": "米北西部で冬の嵐、数千戸停電 クリスマス旅行に影響",
@@ -1652,87 +1959,6 @@
     "eventKey": "us_cuba_military_op_post_maduro_capture_2026-12-21",
     "tags": [
       "キューバクライシス2026"
-    ]
-  },
-  {
-    "id": "auto-119535",
-    "headline": {
-      "ja": "セルビア工場爆発、ロシア関与の報道受け国際支援要請",
-      "en": "Serbia seeks international help investigating factory blast amid reports of Russian involvement"
-    },
-    "summary": {
-      "ja": "セルビアは、ロシアの関与が指摘される中、同国の工場爆発の原因究明のため国際的な支援を要請した。",
-      "en": "Serbia sought international assistance to investigate a factory explosion, amid reports suggesting possible Russian involvement."
-    },
-    "category": "disaster",
-    "country": "セルビア",
-    "lat": 44.804,
-    "lon": 20.4651,
-    "occurredAt": "2026-12-19T21:09:00+00:00",
-    "updatedAt": "2026-12-22T03:57:58+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-        "publishedAt": "2026-12-20T10:49:42+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHhseDhUTUhxNDFtbVlqckxRWU51Q05oRVpMNkE0RlV2X3pxbmM2ZkRVNnpnUmVsRUR1bS1NcjdMTkhqQVI3UExJNFVqLTZla0RPQ3ZMb2VtUVhwT2htcDgyVDQxY2lUQkpQamhpWTRDNXFxWEhZMzBmRTA1djd1WHVIbV9jbzJzS2QxWHV1MDQxZzV6Ym4wYQ?oc=5",
-        "publishedAt": "2026-12-19T21:09:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zcWtRaVZhSWN1MW15eUpYUWtQNmdvSkQxZjdpU3FlY1V1V3hsRzc5ZEtESmljcUFDWTNobG90NXRwczU2bG8weWlWZkbSAVJBVV95cUxOS1dMU2s4SlNKWXB6dEJTTkROMHFqa2tMamo0NkEwam5DWjBkRjBWbmFtbFpmM2Zoc1lTYmliV2xHRUNaZ1B5VFU0d2p4WEVUaGpn?oc=5",
-        "publishedAt": "2026-12-21T02:53:47+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40blQwR2liVkNleHViZFJmV3VaSl9NcWtCXzRXemxFRTBEU1hTZFRBZjRkRlRXQk13V3kyYkpMSUNCRzhBT1pZRdIBTkFVX3lxTE9kZ2tpMk05Uk9WeDVsUzQxVWdjUUNGVjV6aU80QkZTb2p6VjhYWXA1RTZkU2NweS1BdHYwTGMxRVNLaDFyeFVlVHVkSVJQUQ?oc=5",
-        "publishedAt": "2026-12-21T13:16:42+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01aGQwZlV2T2g0UVNOQWVaMGx6ZENOWnZxSlZESU5zWW1wOV94dmhvaU1qd0E3TzMyWmo5VGJTQTh5SXdBLVlkREQtMzHSAVJBVV95cUxOcTUtYndSeGF6Z2FLZjh5SmwxUVd0SmJhNmpONlROMGtGNXppRnRKc21XUzhWbEJseS1ndHdLTW5LNi1weXh2RGt5RlJlMW9HVkpB?oc=5",
-        "publishedAt": "2026-12-21T14:51:24+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-        "publishedAt": "2026-12-21T17:08:05+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pMC1vU2FCeWZDd1A2aGJWR1NnelMyeVhka2M1SlR5TTZ5UUFHUHJORkNqallRcmk3WkhvdlptU3dWbHJj0gFKQVVfeXFMTjlyZUFCOFVwTnFkM1lOMXBVb0ppdzRNVFdXSkRGSUtMVUJjdmt2V3BSNEduWWdjUlVzUWc5SDRHNlAyMDRKa1hfM1E?oc=5",
-        "publishedAt": "2026-12-21T19:29:58+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTF9VVjZpZHJXSTA5UWI3cWo4a1BfeUhwQUFVcDdrVDA5WHh2aTdyZ09SSEtKVHAxbkxfNG9tMFNjLU9LdVFnT2x4aVpGeFVqRDdYaDF6ZFpJVTBIWFRzakg0VHJ5MjZESmxzYzZLUGR0NllYajI5UUZIdXl2QnVpYWlkdTdhLTMtYU9RbTdsMDFXMGh3LTV2UXV0NW5rZnVlc0xsbERGTHBqZEU4YmRwLTc0Ynkzb0JHLTYwQ3FWeEpyUdIBxwFBVV95cUxQSkZ6ODRoRGQ2d3pNMlNlMTk5WFlOdlN6SkNSSUI4dGlVVjZRYUZiRDZKR0w5TS1EUldxRzZ4MDlPYkoyRjQ5blBUdHk0UGdWSy10X0tRNTRiZHBqZXNGb05iSXIxNjhyTk9CR0Z5eVNIU254ckZDNTN1UVExUHhrU3VmRE02VFUyYUE2OGc5SHZZSXlyNnhRc1MyQXhfS0wtVWxkbkUxZ0lMaTF5aW5lSVAzT2FkWFJETHgwU2xFYnpTdUNUX2NV?oc=5",
-        "publishedAt": "2026-12-22T03:23:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13bzRKRnB5UU9FZDZWUGkybFpBWWlSanJSR1pJWnVkWHRhTXJpaGRKbjFod2RiZHRncW9VZ0FkeXRkaDAzck5RLdIBTkFVX3lxTE5HemJkSEQ3c29zYkVYbzUzNHhwd3ZiRU9WcjdJbU51cjFhR2w0cDgtWDdLS0pNU0MxLW1WVGdSVHdrQ0xMZUdZVUJkYnZidw?oc=5",
-        "publishedAt": "2026-12-22T03:30:03+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZcWwta003VmI2X29hdTBXZXo1dEF0RXZraWU0Wjk1YmtLNVFseHl5STA2OE5VQ0QxWFAxSWNHeWpHclQtU1ZxOdIBTkFVX3lxTE01WEhHcGtKZG1EUHBQbGpCVGRiUk1FeV94QWpTRTNoN3BDaTROUmk5QUg4YU1UTGhaYWpmODdtV1E4Wk1FYUJ1U3pwaHFyUQ?oc=5",
-        "publishedAt": "2026-12-22T03:57:58+00:00"
-      }
-    ],
-    "reportCount": 10,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "serbia_defense_plant_explosion_2026-12-19",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
     ]
   },
   {
@@ -2903,6 +3129,41 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "us_state_dept_visa_restrictions_ccp_hemisphere_2026-12-21"
+  },
+  {
+    "id": "auto-123368",
+    "headline": {
+      "ja": "トルコ中部で5階建てビル倒壊",
+      "en": "Five-story building collapses in central Turkiye"
+    },
+    "summary": {
+      "ja": "トルコ中部で5階建てのビルが倒壊した。詳細な被害状況は不明。",
+      "en": "A five-story building has collapsed in central Turkiye. Details on casualties remain unclear."
+    },
+    "category": "disaster",
+    "country": "トルコ",
+    "lat": 39.9199,
+    "lon": 32.8543,
+    "occurredAt": "2026-12-21T21:41:00+00:00",
+    "updatedAt": "2026-12-21T21:41:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFVndWdYckRqN0xUWFlNeW9rbkUyLS00aWpUaFJBMUw5emxhb0phRmQzY0xZTWxLbGY4OU1WeldoYjBBT2xBM3ZwTUxmTEE4MlJhbDdVOWxLcWltak40ajFEX1JWeWM3SlNJZUpydmVwLUhkbC1UQzlvdGlBeTFsc2I2TW50QQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFVndWdYckRqN0xUWFlNeW9rbkUyLS00aWpUaFJBMUw5emxhb0phRmQzY0xZTWxLbGY4OU1WeldoYjBBT2xBM3ZwTUxmTEE4MlJhbDdVOWxLcWltak40ajFEX1JWeWM3SlNJZUpydmVwLUhkbC1UQzlvdGlBeTFsc2I2TW50QQ?oc=5",
+        "publishedAt": "2026-12-21T21:41:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "turkiye_central_building_collapse_2026-12-21",
+    "tags": [
+      "事故"
+    ]
   },
   {
     "id": "auto-123164",
@@ -8036,217 +8297,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "jd_vance_jeered_conservative_convention_iran_war_2026-12-20"
-  },
-  {
-    "id": "auto-117094",
-    "headline": {
-      "ja": "プシーリン氏『カリーニングラード封鎖なら核大国との戦争』と警告",
-      "en": "Pushilin warns West's attempts to block Kaliningrad could lead to war with nuclear power"
-    },
-    "summary": {
-      "ja": "ロシア側のプシーリン氏は、西側諸国がカリーニングラードを封鎖しようとすれば、核保有国との戦争に発展しかねないと警告した。",
-      "en": "Russian-aligned official Denis Pushilin warned that Western attempts to blockade Kaliningrad could result in war against a nuclear power."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 54.7064,
-    "lon": 20.511,
-    "occurredAt": "2026-12-20T04:02:42+00:00",
-    "updatedAt": "2026-12-20T04:02:42+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PbThJdks3THI0Y0tNVmhkTzlFUERzUUN2N1lVeXotMWNXRmVldC1VYkhGRUxZV2d0WW5JUWVhVkx3NThRWlpxctIBTkFVX3lxTE1WWTIyN3o0b0FNdU1IWk5Ub0lscVN4eld1VUtKTG0yaGpJUkFzaVg3aXgxa3ZOZkpIWXdYVmRYWnRMX2E0aEp3YmpwTnBXdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PbThJdks3THI0Y0tNVmhkTzlFUERzUUN2N1lVeXotMWNXRmVldC1VYkhGRUxZV2d0WW5JUWVhVkx3NThRWlpxctIBTkFVX3lxTE1WWTIyN3o0b0FNdU1IWk5Ub0lscVN4eld1VUtKTG0yaGpJUkFzaVg3aXgxa3ZOZkpIWXdYVmRYWnRMX2E0aEp3YmpwTnBXdw?oc=5",
-        "publishedAt": "2026-12-20T04:02:42+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "pushilin_warns_kaliningrad_blockade_war_nuclear_2026-12-20"
-  },
-  {
-    "id": "auto-117084",
-    "headline": {
-      "ja": "カナダ・アルバータ州政府システムにサイバー攻撃、35万人に影響の恐れ",
-      "en": "Cyberattack on Alberta government systems may affect 350,000 people, authorities say"
-    },
-    "summary": {
-      "ja": "カナダのアルバータ州政府のシステムがサイバー攻撃を受け、当局は最大35万人に影響が及ぶ恐れがあるとしている。",
-      "en": "A cyberattack on government systems in Canada's Alberta province may affect up to 350,000 people, authorities said."
-    },
-    "category": "cyber",
-    "country": "カナダ",
-    "lat": 52.0587,
-    "lon": -113.7866,
-    "occurredAt": "2026-12-20T03:33:49+00:00",
-    "updatedAt": "2026-12-20T03:33:49+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSEVpMGNBbWxzUHJzaWdQQVNtRHFOQ1ZkVjlaQnNLaUFvcWFWa2FxWUp0V3laMV80RUNOdDlMRHR6Y1JjeEpockFpa1F0eFdWa0RhWlR4MEhONnk2OGdjcGUzajlOSlh3MTBsMWU2aXV5SEVmU21aMmpRZUdEYzBUMW5mcDJvZmlRQ0Z5TXJoMGxsUXJMUVZud3BjQlFBOHUwemt1WllNWDN4ZVdjR3dwem9zblNaSHJoNmhlOFNGSkdTOXNucmFaXzhlV19Jdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSEVpMGNBbWxzUHJzaWdQQVNtRHFOQ1ZkVjlaQnNLaUFvcWFWa2FxWUp0V3laMV80RUNOdDlMRHR6Y1JjeEpockFpa1F0eFdWa0RhWlR4MEhONnk2OGdjcGUzajlOSlh3MTBsMWU2aXV5SEVmU21aMmpRZUdEYzBUMW5mcDJvZmlRQ0Z5TXJoMGxsUXJMUVZud3BjQlFBOHUwemt1WllNWDN4ZVdjR3dwem9zblNaSHJoNmhlOFNGSkdTOXNucmFaXzhlV19Jdw?oc=5",
-        "publishedAt": "2026-12-20T03:33:49+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "canada_alberta_government_cyberattack_2026-12-20"
-  },
-  {
-    "id": "auto-117039",
-    "headline": {
-      "ja": "ブラジル最高裁、ボルソナロ氏支持者らの刑を減刑",
-      "en": "Brazilian Supreme Court reduces sentences for dozens of Bolsonaro supporters"
-    },
-    "summary": {
-      "ja": "ブラジル最高裁判事は、2023年1月の議会占拠事件に関連する約100件について、ボルソナロ前大統領支持者らの刑罰を軽減した。",
-      "en": "A Brazilian Supreme Court justice reduced penalties in about 100 cases linked to the January 2023 storming of Brasília by supporters of former President Bolsonaro."
-    },
-    "category": "conflict",
-    "country": "ブラジル",
-    "lat": -15.7797,
-    "lon": -47.9297,
-    "occurredAt": "2026-12-20T03:14:20+00:00",
-    "updatedAt": "2026-12-20T03:14:20+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-        "publishedAt": "2026-12-20T03:14:20+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "brazil_supreme_court_reduces_bolsonaro_supporters_sentences_2026-12-20"
-  },
-  {
-    "id": "auto-117027",
-    "headline": {
-      "ja": "キューバ大統領、米介入は『違法』と警告",
-      "en": "Cuban president warns any US intervention would be illegal"
-    },
-    "summary": {
-      "ja": "キューバのディアスカネル大統領は、国家人民権力議会の会期閉会に際し、米国によるいかなる介入も違法であると警告した。",
-      "en": "At the closing of the National Assembly's session, Cuban President Díaz-Canel warned that any US intervention would be illegal."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-20T02:43:20+00:00",
-    "updatedAt": "2026-12-20T02:43:20+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWEx6YjBnWFljTUc4ZmQ4ZnN6UVNOa3g1Y0F0SFNla214YXNiQ0llLUdSeTF4bjRXbnJoSnIydk5SZUpzenk5SHk5enZZSGVvU3k1NEpiTHpjZlJTdW9wVTVOLVJmUy14S1h4Z3Y5QWZHUXo0SnlKYVBQcktreVBEVUtOUXdXUWxpUnh1ZXk0Z2llSU9lakVRVjJYNzhtVjRpVjlIenoyYVpPUWE4TThQVGRfbDFiM0xGWmp2RXp5TE5DWTFmaXlUOWloUm9oTm16bnpBTjdveTlxU1ZsNU5TVXRQakY?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWEx6YjBnWFljTUc4ZmQ4ZnN6UVNOa3g1Y0F0SFNla214YXNiQ0llLUdSeTF4bjRXbnJoSnIydk5SZUpzenk5SHk5enZZSGVvU3k1NEpiTHpjZlJTdW9wVTVOLVJmUy14S1h4Z3Y5QWZHUXo0SnlKYVBQcktreVBEVUtOUXdXUWxpUnh1ZXk0Z2llSU9lakVRVjJYNzhtVjRpVjlIenoyYVpPUWE4TThQVGRfbDFiM0xGWmp2RXp5TE5DWTFmaXlUOWloUm9oTm16bnpBTjdveTlxU1ZsNU5TVXRQakY?oc=5",
-        "publishedAt": "2026-12-20T02:43:20+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "cuba_diaz_canel_warns_us_intervention_illegal_2026-12-20",
-    "tags": [
-      "キューバクライシス2026"
-    ]
-  },
-  {
-    "id": "auto-113634",
-    "headline": {
-      "ja": "イラン政府、イスラエル軍によるシリア国連平和維持部隊攻撃を非難",
-      "en": "Iran condemns Israeli attack on UN peacekeepers in Syria"
-    },
-    "summary": {
-      "ja": "イラン外務省は、イスラエル軍がシリアで国連平和維持部隊を攻撃したとして、これを非難する声明を発表した。",
-      "en": "Iran's Foreign Ministry issued a statement condemning what it said was an Israeli military attack on UN peacekeeping forces in Syria."
-    },
-    "category": "conflict",
-    "country": "シリア",
-    "lat": 33.5102,
-    "lon": 36.2913,
-    "occurredAt": "2026-12-18T19:47:24+00:00",
-    "updatedAt": "2026-12-20T02:15:46+00:00",
-    "source": {
-      "name": "イラン 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHbHRIWlkyZUtIUnd1bmhCSFpwQnduTG1FcnNTNk5BMUY1N2dGVjY4Ry05LXIyTnJ2NGFtUHZnZjRwZVA3dnZOb0pGdkhuUExaeXc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "イラン 外務省(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHbHRIWlkyZUtIUnd1bmhCSFpwQnduTG1FcnNTNk5BMUY1N2dGVjY4Ry05LXIyTnJ2NGFtUHZnZjRwZVA3dnZOb0pGdkhuUExaeXc?oc=5",
-        "publishedAt": "2026-12-18T19:47:24+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ecy1KZDQ0MmVBMVZCelI1blp2X0JqUFBhMkRVYVlCb3Z5SWlfYzNDSUtrOV91SjdGSlNiOFJpYlkybFhGeUc1MVRyT2paQWNLR09BUDZmSUNRV2x4RFNCN0o0ZGliQUpjR3V6aDZFTHRLTHQ5bURLTU8yZzE?oc=5",
-        "publishedAt": "2026-12-19T09:00:30+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekJfNW9RRWNzSnNlbTBYbnYxRUZEODY1dVlLYWtKNFhQQXF5ZzkwdE9Fd05zVEVFY0tFaUlab3lrdElRaW55RUZlWlpORXJaS1YtYkdXRDBMWVJrZVNZcHVNSjVQcmlpN0hLRF9tOFV1RFBJcTR0SmpRRDJpWlNmVFdZM21jNlhaTDdpbDZxUm9sSGs1VExweGdCWWZBM1hDaGRfZURzY1lMN1A4U2lTUUp4V0FwV3IwMHRR?oc=5",
-        "publishedAt": "2026-12-20T02:15:46+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "un_security_council_condemns_israel_attack_peacekeepers_2026-12-20",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-116921",
-    "headline": {
-      "ja": "ブラジル、ルーラ氏のキューバ指導部へ避難先提供報道を否定",
-      "en": "Brazil denies Lula offered refuge to Cuban leaders amid US intervention fears"
-    },
-    "summary": {
-      "ja": "ブラジル政府は、ルーラ大統領が米国の軍事介入に備えてキューバ指導部に避難先を提供したとするスペイン紙の報道を否定した。",
-      "en": "Brazil's government denied a Spanish newspaper report that President Lula had offered refuge to Cuba's top leaders in case of a US military intervention."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-20T01:38:09+00:00",
-    "updatedAt": "2026-12-20T01:38:09+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOUnh6LVhfZDFpRC1SZ1QwbzljT05yLVhmdGUyM3NLX0tfTFcwYnh4RXpTcHY5MGJCYks0MWpvTHRsdWtMemhWQV9MazFWNTlhQ2RMZ25QVjlHX2pUUmU3SWsxLWpzLUhJVG1IT05RbDBwWEp4ZTFSZ0lGcHJaZDI4WkpHV2VocFNTbFR4c1lWV3gtR05Ud184Z3UtN3dnRDhUZ2ZIZlpJZU5SOUNOU2hGYnYwelFiaXZYR3BQMmlkM21MSWMxbWtDc1p2cVVCY1FTdlBZU0xxVTZRcmlQNDRZNW1Sd0h0Yi1HTUxLd21iTG9teTROUWE1aXpwWTVsWUtUbkFlZHdwSkt1aDVQMHVJZVI2V3p0RWpJb2twYVdXYk0yRG93RTFUU2pvdHR0RWtYUkpZV0l5MWxJcVVkS2ZPd0w1cE9saEprVE1r0gHmAkFVX3lxTE8teEUwZml3enlEcXltWGhVLVBlQ1FJZHpXbDFnVTBZNUM4ZDlfNjFyOVMtSlFaanBHN3NERnBNNDRFMndYeVpSWFd2Q1NGTnlUSjBJLXFQako0SkRHRjJ3Q090cUtBa2lrTk1WV2lhdmZVMDY1TlZuODM2c2U3VmhBM0luYmVBenA5X0FNTm9xcG1TeWw0QzJxaThLWHNxMzRpLWZvNW0xNjVPTUlVVzY3YVhrRGhPTnN5cTR5VjZla21MV2s5OEFsamtadUYyZTRHZk9LOHVpY3UwUi11NE9ONVlnQVMzM1RjX0hJb1JvNXduZlNLWXgwNklsNVRfV1BuX2JyZ0xrb2JWYXRUQTNabUFSeXh1QVQ5Z3d4SVNWbDVjdXY3R3JnZW93bHhtVTRNeEJJaXM3ZWg3YzJ3dnBJWWhFNHdlbXB5cklsTU9RclV3SmNvYkRDVTlETkF5U1NDYnFpdkE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOUnh6LVhfZDFpRC1SZ1QwbzljT05yLVhmdGUyM3NLX0tfTFcwYnh4RXpTcHY5MGJCYks0MWpvTHRsdWtMemhWQV9MazFWNTlhQ2RMZ25QVjlHX2pUUmU3SWsxLWpzLUhJVG1IT05RbDBwWEp4ZTFSZ0lGcHJaZDI4WkpHV2VocFNTbFR4c1lWV3gtR05Ud184Z3UtN3dnRDhUZ2ZIZlpJZU5SOUNOU2hGYnYwelFiaXZYR3BQMmlkM21MSWMxbWtDc1p2cVVCY1FTdlBZU0xxVTZRcmlQNDRZNW1Sd0h0Yi1HTUxLd21iTG9teTROUWE1aXpwWTVsWUtUbkFlZHdwSkt1aDVQMHVJZVI2V3p0RWpJb2twYVdXYk0yRG93RTFUU2pvdHR0RWtYUkpZV0l5MWxJcVVkS2ZPd0w1cE9saEprVE1r0gHmAkFVX3lxTE8teEUwZml3enlEcXltWGhVLVBlQ1FJZHpXbDFnVTBZNUM4ZDlfNjFyOVMtSlFaanBHN3NERnBNNDRFMndYeVpSWFd2Q1NGTnlUSjBJLXFQako0SkRHRjJ3Q090cUtBa2lrTk1WV2lhdmZVMDY1TlZuODM2c2U3VmhBM0luYmVBenA5X0FNTm9xcG1TeWw0QzJxaThLWHNxMzRpLWZvNW0xNjVPTUlVVzY3YVhrRGhPTnN5cTR5VjZla21MV2s5OEFsamtadUYyZTRHZk9LOHVpY3UwUi11NE9ONVlnQVMzM1RjX0hJb1JvNXduZlNLWXgwNklsNVRfV1BuX2JyZ0xrb2JWYXRUQTNabUFSeXh1QVQ5Z3d4SVNWbDVjdXY3R3JnZW93bHhtVTRNeEJJaXM3ZWg3YzJ3dnBJWWhFNHdlbXB5cklsTU9RclV3SmNvYkRDVTlETkF5U1NDYnFpdkE?oc=5",
-        "publishedAt": "2026-12-20T01:38:09+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "brazil_denies_lula_refuge_offer_cuba_leaders_2026-12-19",
-    "tags": [
-      "キューバクライシス2026"
-    ]
   }
 ]
