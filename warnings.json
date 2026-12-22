@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T11:21:53.265Z",
+  "generatedAt": "2026-12-22T19:10:09.078Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 196,
+  "count": 191,
   "warnings": [
     {
       "id": "NAVAREA11-260561",
@@ -26,30 +26,6 @@
       "geometry": null,
       "rawText": "NO.26-0560    発表日時:2026年12月21日 09時\r\n\n\r\nARAFURA SEA.\r\r\nPARTIALLY SUBMERGED LOG, 10 METRE LONG,\r\r\nADRIFT IN 09-31.75S 136-06.16E AT\r\r\n201622Z DEC.\r\r\nCANCEL 0558/26.\r\r\nCANCEL THIS MSG 231622Z DEC.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260560&LANG=JP"
-    },
-    {
-      "id": "NAVAREA11-260556",
-      "type": "NAVAREA11",
-      "typeLabel": "NAVAREA XI",
-      "category": "その他",
-      "number": "0556",
-      "title": "アラフラ海、宇宙ゴミ落下",
-      "publishedAt": "2026-12-18T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "NO.26-0556    発表日時:2026年12月18日 21時\r\n\n\r\nARAFURA SEA.\r\r\nSPACE DEBRIS. 211737Z TO 212337Z DEC. \r\r\nAREA BOUNDED BY\r\r\n09-54.12S 137-20.34E\r\r\n09-31.50S 137-57.72E\r\r\n13-22.32S 140-22.14E\r\r\n13-45.18S 139-44.46E\r\r\nCANCEL THIS MSG 220037Z DEC.",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260556&LANG=JP"
-    },
-    {
-      "id": "NAVAREA11-260555",
-      "type": "NAVAREA11",
-      "typeLabel": "NAVAREA XI",
-      "category": "その他",
-      "number": "0555",
-      "title": "南シナ海北部及びスールー海、宇宙ゴミ落下",
-      "publishedAt": "2026-12-18T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "NO.26-0555    発表日時:2026年12月18日 21時\r\n\n\r\nSOUTH CHINA SEA, NORTHERN PART AND SULU \r\r\nSEA.\r\r\nSPACE DEBRIS.\r\r\n202240Z TO 210440Z DEC. AREAS BOUNDED BY\r\r\nA. 12-05.4N 116-49.2E\r\r\n   12-57.6N 116-07.8E\r\r\n   13-18.0N 116-34.8E\r\r\n   12-26.4N 117-16.2E.\r\r\nB. 07-04.8N 120-44.4E\r\r\n   07-57.0N 120-03.6E\r\r\n   08-17.4N 120-30.6E\r\r\n   07-25.2N 121-10.8E.\r\r\nC. 07-05.4N 120-37.2E\r\r\n   07-57.6N 119-57.0E\r\r\n   08-24.0N 120-32.4E\r\r\n   07-31.8N 121-12.6E.\r\r\nCANCEL THIS MSG 210540Z DEC.",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260555&LANG=JP"
     },
     {
       "id": "NAVAREA11-260554",
@@ -502,6 +478,18 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
     },
     {
+      "id": "JAPANNW-265091",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "漂流物等",
+      "number": "5091",
+      "title": "ホルムズ海峡、火災船漂流",
+      "publishedAt": "2026-12-23T01:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5091   発表日時:2026年12月23日 01時\r\n\n\r\n★ ホルムズ海峡、\r\r\n火災船(MSV NOORE AL AHEMAD)漂流、12月22日、\r\r\n26-11.64N 056-07.16E。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265091&LANG=JP"
+    },
+    {
       "id": "JAPANNW-265090",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -604,18 +592,6 @@
       },
       "rawText": "番号:26-5084   発表日時:2026年12月22日 20時\r\n\n\r\n沖縄島東、\r\r\n爆撃、12月22日-9年1月10日毎日0600-2400、\r\r\n27-06-14N 129-09-52E 27-06-14N 130-59-52E\r\r\n26-10-15N 130-59-52E 26-19-30N 129-10-00E\r\r\nで囲まれる海面。\r\r\n(4986削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265084&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265083",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5083",
-      "title": "佐多岬西、射撃終了",
-      "publishedAt": "2026-12-22T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5083   発表日時:2026年12月22日 20時\r\n\n\r\n佐多岬西、\r\r\n射撃終了。\r\r\n(4992削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265083&LANG=JP"
     },
     {
       "id": "JAPANNW-265082",
@@ -1948,18 +1924,6 @@
       },
       "rawText": "番号:26-5016   発表日時:2026年12月17日 20時\r\n\n\r\n北太平洋、\r\r\n宇宙ゴミ落下、12月21日-23日、9年1月5日-8日毎日2032Z-2358Z、\r\r\n09-09N 153-46E 10-48N 156-18E\r\r\n14-04N 162-04E 16-07N 165-35E\r\r\n20-38N 174-31E 22-43N 179-15E\r\r\n24-51N 176-13W 25-53N 173-20W\r\r\n26-04N 171-02W 28-31N 161-14W\r\r\n30-33N 150-16W 29-23N 150-15W\r\r\n26-01N 153-49W 24-46N 154-54W\r\r\n25-24N 157-46W 24-54N 161-42W\r\r\n23-11N 168-32W 22-08N 173-08W\r\r\n20-12N 179-07W 19-21N 178-12E\r\r\n18-13N 174-58E 17-02N 170-17E\r\r\n15-11N 165-56E 11-55N 159-26E\r\r\n08-48N 154-06Eで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265016&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265012",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5012",
-      "title": "グアム島付近、危険な訓練",
-      "publishedAt": "2026-12-17T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5012   発表日時:2026年12月17日 20時\r\n\n\r\n★ グアム島付近、\r\r\n危険な訓練、12月22日、23日毎日0100Z-1300Z、\r\r\n(1)13-25.58N 145-09.86E、\r\r\n(2)13-42.00N 144-36.00E、\r\r\nを中心とする半径15海里の各円内。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265012&LANG=JP"
     },
     {
       "id": "JAPANNW-265007",
@@ -3492,6 +3456,50 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262461",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "航路標識",
+      "number": "2461",
+      "title": "紀伊水道、伊島灯台消灯、仮灯設置",
+      "publishedAt": "2026-12-22T21:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2461    発表日時:2026年12月22日 21時\r\n\n\r\n紀伊水道、\r\r\n伊島灯台(33-50.7N 134-48.9E、\r\r\n灯台表第1巻、3401、M5576)消灯、仮灯設置、\r\r\n単閃白光 10秒に1閃。\r\r\n(2442削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262461&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262460",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2460",
+      "title": "沖縄島東（ホテル・ホテル）、爆撃",
+      "publishedAt": "2026-12-22T21:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            129.16444444444446,
+            27.10388888888889
+          ],
+          [
+            130.99777777777777,
+            27.10388888888889
+          ],
+          [
+            130.99777777777777,
+            26.170833333333334
+          ],
+          [
+            129.16666666666666,
+            26.325
+          ]
+        ]
+      },
+      "rawText": "番号:26-2460    発表日時:2026年12月22日 21時\r\n\n\r\n沖縄島東、\r\r\n爆撃、12月22日-9年1月10日毎日0600-2400、\r\r\n27-06-14N 129-09-52E \r\r\n27-06-14N 130-59-52E\r\r\n26-10-15N 130-59-52E\r\r\n26-19-30N 129-10-00Eで囲まれる海面。\r\r\n(2418削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262460&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262459",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3526,30 +3534,6 @@
       "geometry": null,
       "rawText": "番号:26-2457    発表日時:2026年12月22日 17時\r\n\n\r\n猿山岬灯台復旧。\r\r\n(2445削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262457&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262456",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2456",
-      "title": "佐多岬西、射撃終了",
-      "publishedAt": "2026-12-22T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2456    発表日時:2026年12月22日 13時\r\n\n\r\n佐多岬西、\r\r\n射撃終了。\r\r\n(2424削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262456&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262455",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2455",
-      "title": "備讃瀬戸西口、讃岐三埼灯台復旧",
-      "publishedAt": "2026-12-21T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2455    発表日時:2026年12月21日 21時\r\n\n\r\n備讃瀬戸西口、\r\r\n讃岐三埼灯台復旧。\r\r\n(2449削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262455&LANG=JP"
     },
     {
       "id": "NAVTEX-262454",
@@ -3622,18 +3606,6 @@
       "geometry": null,
       "rawText": "番号:26-2443    発表日時:2026年12月19日 13時\r\n\n\r\n沖縄島西、\r\r\n射撃、12月24日0830-2400、26-43.5N\r\r\n127-28.3Eを中心とする半径5海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262443&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262442",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2442",
-      "title": "紀伊水道、伊島灯台消灯",
-      "publishedAt": "2026-12-18T22:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2442    発表日時:2026年12月18日 22時\r\n\n\r\n紀伊水道、\r\r\n伊島灯台(33-50.7N 134-48.9E、\r\r\n灯台表第1巻、3401、M5576)消灯。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262442&LANG=JP"
     },
     {
       "id": "NAVTEX-262436",
@@ -3760,38 +3732,6 @@
       "geometry": null,
       "rawText": "番号:26-2432    発表日時:2026年12月18日 13時\r\n\n\r\n石垣島北、\r\r\n射撃、12月23日(予備24日)0800-2400、\r\r\n24-49.3N 124-10.2Eを中心とする半径5海里の\r\r\n円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262432&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262418",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2418",
-      "title": "沖縄島東（ホテル・ホテル）、爆撃",
-      "publishedAt": "2026-12-15T13:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            129.16444444444446,
-            27.10388888888889
-          ],
-          [
-            130.99777777777777,
-            27.10388888888889
-          ],
-          [
-            130.99777777777777,
-            26.170833333333334
-          ],
-          [
-            129.16666666666666,
-            26.325
-          ]
-        ]
-      },
-      "rawText": "番号:26-2418    発表日時:2026年12月15日 13時\r\n\n\r\n沖縄島東、\r\r\n爆撃、12月15日-27日毎日0600-2400、\r\r\n27-06-14N 129-09-52E \r\r\n27-06-14N 130-59-52E\r\r\n26-10-15N 130-59-52E\r\r\n26-19-30N 129-10-00Eで囲まれる海面。\r\r\n(2374削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262418&LANG=JP"
     },
     {
       "id": "NAVTEX-262415",
