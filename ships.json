@@ -98,6 +98,80 @@
     "observedAt": null
   },
   {
+    "id": "2026-12-22-cn-000419",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "斉斉哈爾",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "奄美大島と横当島の間",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍ミサイル駆逐艦が、奄美大島と横当島の間を南西進し東シナ海へ向けて航行。護衛艦「はるさめ」等が警戒監視中。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40108/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-22T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-cn-000420",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "呼倫湖",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "奄美大島と横当島の間",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍高速戦闘支援艦が、奄美大島と横当島の間を南西進し東シナ海へ向けて航行。護衛艦「はるさめ」等が警戒監視中。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40108/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-22T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-21-cn-000421",
+    "recordType": "aggregate",
+    "country": "CN",
+    "shipName": "遼寧",
+    "shipNumber": null,
+    "shipType": "carrier",
+    "position": {
+      "area": "宮古海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "中国海軍空母「遼寧」を含む4隻の艦艇が、宮古海峡を北西進し東シナ海へ向けて航行。護衛艦「すずつき」等が警戒監視中。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40103/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-22T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 4,
+    "periodStart": "2026-12-21T00:00:00Z",
+    "periodEnd": "2026-12-21T23:59:59Z"
+  },
+  {
     "id": "2026-12-21-cn-000416",
     "recordType": "individual",
     "country": "CN",
@@ -2077,8 +2151,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-09T21:21:17.427608+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2101,8 +2175,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-09T21:21:17.427608+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2125,8 +2199,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-07T21:20:55+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2149,8 +2223,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-09T21:21:17.427608+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2173,8 +2247,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比4.0倍)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比4.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2197,8 +2271,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -2856,7 +2930,7 @@
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
     "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
     "observedAt": null
   },
   {
@@ -3006,7 +3080,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -5953,8 +6027,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-28T21:21:22.521184+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-10-28T00:00:00Z"
   },
   {
@@ -6146,7 +6220,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-27T21:21:45.280465+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -6170,7 +6244,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-27T21:21:45.280465+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -6194,7 +6268,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-29T21:22:36.412462+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
@@ -6339,8 +6413,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-23T19:35:00Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
@@ -7159,8 +7233,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-23T19:35:00Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "count": 3,
     "periodStart": null,
     "periodEnd": null
@@ -7573,8 +7647,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-23T19:35:00Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -7600,7 +7674,7 @@
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
     "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比24.0倍)",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
     "observedAt": null
   },
   {
