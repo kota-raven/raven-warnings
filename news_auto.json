@@ -1,74 +1,127 @@
 [
   {
-    "id": "auto-124862",
+    "id": "auto-123724",
     "headline": {
-      "ja": "ロシア、停戦前にキーウとザポリージャを攻撃",
-      "en": "Russia strikes Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+      "ja": "露ウクライナ、停戦前に橋への攻撃激化",
+      "en": "Russia, Ukraine intensify bridge strikes ahead of Christmas truce"
     },
     "summary": {
-      "ja": "ロシア軍の弾道ミサイル攻撃でキーウで1人が死亡し、ザポリージャへの攻撃で6人が負傷したと当局が発表した。クリスマス停戦を控えての攻撃という。",
-      "en": "Officials said one person was killed in a ballistic missile attack on Kyiv and six others were injured in strikes on Zaporizhzhia, ahead of a planned Christmas ceasefire."
+      "ja": "ロシアとウクライナが、初のクリスマス停戦を控え橋への攻撃を激化させている。ウクライナは国産弾道ミサイルによる攻撃に初めて成功したとしている。",
+      "en": "Russia and Ukraine have stepped up attacks on bridges ahead of a planned Christmas ceasefire, as Ukraine says it carried out a successful strike with a domestically produced ballistic missile."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-22T15:18:27+00:00",
+    "updatedAt": "2026-12-23T07:59:16+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T15:18:27+00:00"
+      },
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85523",
+        "publishedAt": "2026-12-23T06:04:30+00:00"
+      },
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85525",
+        "publishedAt": "2026-12-23T07:59:16+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_ukraine_bridge_strikes_intensify_christmas_truce_2026-12-22",
+    "pushScore": 7,
+    "tags": [
+      "インフラ被害",
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-125547",
+    "headline": {
+      "ja": "フーシ派メディア、サヌアの避難民キャンプ空爆と報道",
+      "en": "Houthi media report Saudi-led air strikes on displacement camps in Sanaa"
+    },
+    "summary": {
+      "ja": "フーシ派系メディアは、サウジ主導連合がイエメンの首都サヌアにある避難民キャンプを空爆したと報じた。",
+      "en": "Houthi-affiliated media reported that the Saudi-led coalition carried out air strikes on displacement camps in Sanaa, Yemen's capital."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.3545,
+    "lon": 44.2065,
+    "occurredAt": "2026-12-23T07:39:16+00:00",
+    "updatedAt": "2026-12-23T07:39:16+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNUFZaWGVuWk1Eb0VGQjdZVDRXeXRUVTVDaGxrenAwUTB6MnB6MVdDZmtWNy1aamdPLWVaal9YYVdyNW0zUkpCeVB4NGg5aUNQOURGQzlGQTZyNk9keWZ3MnVNcC1HOXBpcUJKd2Y2dFJhOHptV0d2Y001R1M?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNUFZaWGVuWk1Eb0VGQjdZVDRXeXRUVTVDaGxrenAwUTB6MnB6MVdDZmtWNy1aamdPLWVaal9YYVdyNW0zUkpCeVB4NGg5aUNQOURGQzlGQTZyNk9keWZ3MnVNcC1HOXBpcUJKd2Y2dFJhOHptV0d2Y001R1M?oc=5",
+        "publishedAt": "2026-12-23T07:39:16+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "yemen_sanaa_displacement_camps_airstrike_houthi_claim_2026-12-23",
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-125535",
+    "headline": {
+      "ja": "露軍の攻撃、停戦前夜のウクライナで10人超死亡",
+      "en": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+    },
+    "summary": {
+      "ja": "クリスマス停戦開始を控え、ロシア軍の攻撃でウクライナで少なくとも10人が死亡した。両者は停戦前に橋への攻撃も強めている。",
+      "en": "Russian strikes killed at least 10 people in Ukraine on the eve of the first of three 48-hour Christmas ceasefires, as both sides intensified attacks on bridges."
     },
     "category": "conflict",
     "country": "ウクライナ",
     "lat": 50.4547,
     "lon": 30.5238,
     "occurredAt": "2026-12-23T00:18:25+00:00",
-    "updatedAt": "2026-12-23T00:18:25+00:00",
+    "updatedAt": "2026-12-23T07:21:26+00:00",
     "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T07:21:26+00:00"
+      },
       {
         "name": "Al Jazeera All",
         "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
         "publishedAt": "2026-12-23T00:18:25+00:00"
       }
     ],
-    "reportCount": 1,
-    "reliability": "medium",
+    "reportCount": 2,
+    "reliability": "high",
     "auto": true,
     "eventKey": "russia_kyiv_zaporizhzhia_strikes_before_christmas_ceasefire_2026-12-23",
+    "severity": 4,
     "tags": [
       "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-125008",
-    "headline": {
-      "ja": "サウジ連合、フーシ派の巡航ミサイルとドローン迎撃と発表",
-      "en": "Saudi-led coalition says it intercepted Houthi cruise missile, drone targeting western Saudi Arabia"
-    },
-    "summary": {
-      "ja": "サウジアラビア主導の連合は、イエメンのフーシ派による巡航ミサイルとドローンによるサウジ西部への攻撃を迎撃したと発表した。",
-      "en": "The Saudi-led coalition announced it intercepted a Houthi cruise missile and drone aimed at western Saudi Arabia."
-    },
-    "category": "conflict",
-    "country": "サウジアラビア",
-    "lat": 24.6877,
-    "lon": 46.7219,
-    "occurredAt": "2026-12-22T12:00:00+00:00",
-    "updatedAt": "2026-12-22T22:47:06+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNkFhQ0JOSDg0aXlmSktSdHVTVFFTZlBtOE16V0lGUG9JNU1kSHA2TmFSd3dFbWpKazA4RlYtUldDY09aaXd4NE5VSXBBOFBZeDN3M2s3ZmVfeGg0UExWY0FhRFJoazFEN0cxN3p5WFlhZ2FzVml0aUZibm5MbTJ3SHdBekZQQWRsMUFwTHo0d1FNTVQxM0I1dzRSSzFVTEE5aXBqS281VE53cm9ZT2NVWjdOVzRDOU56VGtQRXNURF9ZQTJrclRfZWhDLU83Nzg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNkFhQ0JOSDg0aXlmSktSdHVTVFFTZlBtOE16V0lGUG9JNU1kSHA2TmFSd3dFbWpKazA4RlYtUldDY09aaXd4NE5VSXBBOFBZeDN3M2s3ZmVfeGg0UExWY0FhRFJoazFEN0cxN3p5WFlhZ2FzVml0aUZibm5MbTJ3SHdBekZQQWRsMUFwTHo0d1FNTVQxM0I1dzRSSzFVTEE5aXBqS281VE53cm9ZT2NVWjdOVzRDOU56VGtQRXNURF9ZQTJrclRfZWhDLU83Nzg?oc=5",
-        "publishedAt": "2026-12-22T22:47:06+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_coalition_intercepts_houthi_missile_drone_western_saudi_2026-12-22",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃",
-      "ミサイル攻撃"
     ]
   },
   {
@@ -86,7 +139,7 @@
     "lat": 23.133,
     "lon": -82.383,
     "occurredAt": "2026-12-22T12:00:00+00:00",
-    "updatedAt": "2026-12-22T22:27:05+00:00",
+    "updatedAt": "2026-12-23T07:21:06+00:00",
     "source": {
       "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWFUZUQxc2F2SkkzOVNDWjB0ZjVsZDFLY04yQ0ZRVmozOGpxaW5SX3ZueUgyUXJhRnVmdWF4R005UG54d3A1NmpxQzNaWlZ4UEIzcFl6Zi1iNkVVUHBvcU56LU16UExGNi1EQmlUWjQ0RU1lSXBpN01jWTVhLUlNWmhvLUhkdGhDd0RaTk8tZ3BuZ3czRlNRSHZBeUNEOWkzVThSNnYyOHRvWWFsc2NaNmItOFBHaUE?oc=5"
@@ -143,7 +196,7 @@
         "publishedAt": "2026-12-22T13:36:03+00:00"
       }
     ],
-    "reportCount": 50,
+    "reportCount": 52,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_guantanamo_bay_military_drills_cuba_invasion_2026-12-22",
@@ -151,7 +204,113 @@
     "tags": [
       "キューバクライシス2026",
       "攻撃・ミサイル",
+      "爆撃・空爆",
+      "軍事支援"
+    ]
+  },
+  {
+    "id": "auto-125531",
+    "headline": {
+      "ja": "アフガンのタリバン、パキスタン空爆で12人死亡と発表",
+      "en": "Afghan Taliban says 12 killed in Pakistani air strike"
+    },
+    "summary": {
+      "ja": "アフガニスタンを実効支配するタリバンは、パキスタンによる空爆で12人が死亡したと発表した。パキスタンは越境して武装勢力を繰り返し攻撃しているとされる。",
+      "en": "Afghanistan's Taliban government said a Pakistani air strike killed 12 people, amid repeated Pakistani strikes targeting alleged armed groups in Afghanistan."
+    },
+    "category": "conflict",
+    "country": "アフガニスタン",
+    "lat": 34.5281,
+    "lon": 69.1723,
+    "occurredAt": "2026-12-23T07:05:53+00:00",
+    "updatedAt": "2026-12-23T07:05:53+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+        "publishedAt": "2026-12-23T07:05:53+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "pakistan_afghanistan_airstrike_kills_12_2026-12-23",
+    "tags": [
+      "攻撃・ミサイル",
       "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-125364",
+    "headline": {
+      "ja": "トランプ氏、対イラン追加軍事行動の予定なしと発言",
+      "en": "Trump says no immediate plan for further military action against Iran"
+    },
+    "summary": {
+      "ja": "トランプ米大統領は、イスラエルのアイゼンコット新首相との初会談後、イランへのさらなる軍事行動の即時の計画はないと述べた。",
+      "en": "After his first meeting with new Israeli PM Eisenkot, US President Trump said there was no immediate plan for further military action in Iran."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-23T02:16:02+00:00",
+    "updatedAt": "2026-12-23T02:16:02+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T02:16:02+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "trump_no_further_iran_military_action_eisenkot_meeting_2026-12-22"
+  },
+  {
+    "id": "auto-125008",
+    "headline": {
+      "ja": "サウジ連合、フーシ派の巡航ミサイルとドローン迎撃と発表",
+      "en": "Saudi-led coalition says it intercepted Houthi cruise missile, drone targeting western Saudi Arabia"
+    },
+    "summary": {
+      "ja": "サウジアラビア主導の連合は、イエメンのフーシ派による巡航ミサイルとドローンによるサウジ西部への攻撃を迎撃したと発表した。",
+      "en": "The Saudi-led coalition announced it intercepted a Houthi cruise missile and drone aimed at western Saudi Arabia."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.6877,
+    "lon": 46.7219,
+    "occurredAt": "2026-12-22T12:00:00+00:00",
+    "updatedAt": "2026-12-22T22:47:06+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNkFhQ0JOSDg0aXlmSktSdHVTVFFTZlBtOE16V0lGUG9JNU1kSHA2TmFSd3dFbWpKazA4RlYtUldDY09aaXd4NE5VSXBBOFBZeDN3M2s3ZmVfeGg0UExWY0FhRFJoazFEN0cxN3p5WFlhZ2FzVml0aUZibm5MbTJ3SHdBekZQQWRsMUFwTHo0d1FNTVQxM0I1dzRSSzFVTEE5aXBqS281VE53cm9ZT2NVWjdOVzRDOU56VGtQRXNURF9ZQTJrclRfZWhDLU83Nzg?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNkFhQ0JOSDg0aXlmSktSdHVTVFFTZlBtOE16V0lGUG9JNU1kSHA2TmFSd3dFbWpKazA4RlYtUldDY09aaXd4NE5VSXBBOFBZeDN3M2s3ZmVfeGg0UExWY0FhRFJoazFEN0cxN3p5WFlhZ2FzVml0aUZibm5MbTJ3SHdBekZQQWRsMUFwTHo0d1FNTVQxM0I1dzRSSzFVTEE5aXBqS281VE53cm9ZT2NVWjdOVzRDOU56VGtQRXNURF9ZQTJrclRfZWhDLU83Nzg?oc=5",
+        "publishedAt": "2026-12-22T22:47:06+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "saudi_coalition_intercepts_houthi_missile_drone_western_saudi_2026-12-22",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃",
+      "ミサイル攻撃"
     ]
   },
   {
@@ -1076,7 +1235,7 @@
     "country": "ウクライナ",
     "lat": 50.4547,
     "lon": 30.5238,
-    "occurredAt": "2026-12-22T18:14:28+00:00",
+    "occurredAt": "2026-12-22T13:13:43+00:00",
     "updatedAt": "2026-12-22T18:14:28+00:00",
     "source": {
       "name": "ロシア タス通信(国営)(Google News経由)",
@@ -1087,9 +1246,14 @@
         "name": "ロシア タス通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1yMzhab0RLQ1pmSl84S3ZTNnF5ZU9sOGZueEJjb1JBRm1DUm1SUW42MUVzU21hSVc5QVI1WkVpdUg0NDBJ0gFKQVVfeXFMTTNkaVl3cEZISno0LVZ2YzU0WEsya1ZwS1UxYWdlVFlURWtKQzhkTFdBSHlZYTVsVGhhQ2RLOTdsMlhsQ3ByRll5dVE?oc=5",
         "publishedAt": "2026-12-22T18:14:28+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QWE02dGFDeUF4aHFIYlNsUk5Nd3NFSFhvcXJUcVlQaDhlNk0tLXFOQ3ctM0dfNHN4OUdwdm5DV24wOXhT?oc=5",
+        "publishedAt": "2026-12-22T13:13:43+00:00"
       }
     ],
-    "reportCount": 1,
+    "reportCount": 2,
     "reliability": "medium",
     "auto": true,
     "eventKey": "ukraine_zelensky_trump_discuss_air_defense_missiles_2026-12-22",
@@ -2061,43 +2225,6 @@
     ]
   },
   {
-    "id": "auto-123724",
-    "headline": {
-      "ja": "露ウクライナ、停戦前に橋への攻撃激化",
-      "en": "Russia, Ukraine intensify bridge strikes ahead of Christmas truce"
-    },
-    "summary": {
-      "ja": "ロシアとウクライナが、初のクリスマス停戦を控え橋への攻撃を激化させている。ウクライナは国産弾道ミサイルによる攻撃に初めて成功したとしている。",
-      "en": "Russia and Ukraine have stepped up attacks on bridges ahead of a planned Christmas ceasefire, as Ukraine says it carried out a successful strike with a domestically produced ballistic missile."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-22T15:18:27+00:00",
-    "updatedAt": "2026-12-22T15:18:27+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-    },
-    "sources": [
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T15:18:27+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_ukraine_bridge_strikes_intensify_christmas_truce_2026-12-22",
-    "pushScore": 7,
-    "tags": [
-      "インフラ被害",
-      "攻撃・その他"
-    ]
-  },
-  {
     "id": "auto-122356",
     "headline": {
       "ja": "イラン海軍、ホルムズ海峡で規則違反タンカー3隻が機雷で炎上と発表",
@@ -2762,6 +2889,42 @@
     "auto": true,
     "eventKey": "israel_gaza_attacks_kill_10_palestinians_2026-12-22",
     "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-123857",
+    "headline": {
+      "ja": "イスラエル軍のガザ攻撃で5人死亡、18人負傷",
+      "en": "Israeli strikes in Gaza kill 5 Palestinians, injure 18"
+    },
+    "summary": {
+      "ja": "トルコの国営通信アナドル通信によると、イスラエル軍によるガザ地区への新たな攻撃で、パレスチナ人5人が死亡、18人が負傷した。",
+      "en": "According to Turkey's state news agency Anadolu, fresh Israeli attacks in Gaza killed five Palestinians and injured 18."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2026-12-22T08:20:41+00:00",
+    "updatedAt": "2026-12-22T08:20:41+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlLMU85bnNlcm1WRGVkUTNmbmM2cUFSZUxxeUtVTkQxZXRMRG1ZOGJZb01fR0V4SHoxM2NJbnBOazVZYnpGLVREaFJteW9NNkE2S0NRSXpiR0pnRFdTaWxwNWVTT0NUWnZUNVhnTUt0dmlZZnE2WmpkTmZBd3NGMzR1cnhyNkVtNHZSdHNNOVlOUkxBV0d3Y3dQTTViZGlwZ04zX0RmSGVKaUVrZVE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlLMU85bnNlcm1WRGVkUTNmbmM2cUFSZUxxeUtVTkQxZXRMRG1ZOGJZb01fR0V4SHoxM2NJbnBOazVZYnpGLVREaFJteW9NNkE2S0NRSXpiR0pnRFdTaWxwNWVTT0NUWnZUNVhnTUt0dmlZZnE2WmpkTmZBd3NGMzR1cnhyNkVtNHZSdHNNOVlOUkxBV0d3Y3dQTTViZGlwZ04zX0RmSGVKaUVrZVE?oc=5",
+        "publishedAt": "2026-12-22T08:20:41+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_gaza_strikes_kill_5_injure_18_2026-12-22",
+    "tags": [
+      "攻撃・ミサイル",
       "攻撃・その他"
     ]
   },
@@ -8016,147 +8179,5 @@
       "攻撃・ミサイル",
       "ミサイル攻撃"
     ]
-  },
-  {
-    "id": "auto-118772",
-    "headline": {
-      "ja": "露、ベルゴロド州ヴァルイキへのウクライナ軍大規模ドローン攻撃と発表",
-      "en": "Russia says Ukraine conducted massive drone attack on Valuiki in Belgorod region"
-    },
-    "summary": {
-      "ja": "ロシア側は、ウクライナ軍がベルゴロド州ヴァルイキに大規模なドローン攻撃を行ったと発表した。被害の詳細は明らかでない。",
-      "en": "Russian authorities reported a large-scale Ukrainian drone attack on Valuiki in the Belgorod region; details of damage were not given."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-20T20:01:19+00:00",
-    "updatedAt": "2026-12-20T20:01:19+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50VndvZF9rRHY3SlpmRlFRTFZhbjJ0THplZjN0Y1pwanlfemJPU2hvUGNuUW9lcE5sb0NwaUFrbWVKS0xYbkNJ0gFMQVVfeXFMTUVWb2FrR0IwQ1RCeWhsaXJfX3ByNHM3Q1Mtb3piT1JPbktwd2tnQWtEOU9Na2hSWmZzMl9tYzM5NFMxUjhlcGhlUlNheg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50VndvZF9rRHY3SlpmRlFRTFZhbjJ0THplZjN0Y1pwanlfemJPU2hvUGNuUW9lcE5sb0NwaUFrbWVKS0xYbkNJ0gFMQVVfeXFMTUVWb2FrR0IwQ1RCeWhsaXJfX3ByNHM3Q1Mtb3piT1JPbktwd2tnQWtEOU9Na2hSWmZzMl9tYzM5NFMxUjhlcGhlUlNheg?oc=5",
-        "publishedAt": "2026-12-20T20:01:19+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_belgorod_valuiki_drone_attack_2026-12-20",
-    "tags": [
-      "攻撃・ミサイル",
-      "ドローン攻撃"
-    ]
-  },
-  {
-    "id": "auto-118773",
-    "headline": {
-      "ja": "露軍、ドニプロ水力発電所の橋を攻撃したと発表",
-      "en": "Russian forces say they struck a trestle bridge at Ukraine's Dnieper Hydroelectric Power Plant"
-    },
-    "summary": {
-      "ja": "ロシア軍は、ウクライナのドニプロ水力発電所にあるトレッスル橋(送電用の橋)を攻撃したと発表した。被害の詳細は明らかでない。",
-      "en": "Russian forces said they struck a trestle bridge belonging to Ukraine's Dnieper Hydroelectric Power Plant; the extent of damage was not disclosed."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 47.5161,
-    "lon": 35.3691,
-    "occurredAt": "2026-12-20T19:42:12+00:00",
-    "updatedAt": "2026-12-20T19:42:12+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2a3RGRzVpSFlnMC1Tc0Y2NmI1N2UtT3hpdEZNeEdLMGZ2RmZLUWhRX2UxckgzZnRyQjJuc2J2MmtoV2JIZDNR0gFMQVVfeXFMTno4ZklOcFRabDhNa2tzNFNZdGxWV0ZheWFfRkpHRTVMUkRuaFRTOENvV1Q3bkhGdnlvdG03aWRrUlRlUW12eGFOVkdRYQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2a3RGRzVpSFlnMC1Tc0Y2NmI1N2UtT3hpdEZNeEdLMGZ2RmZLUWhRX2UxckgzZnRyQjJuc2J2MmtoV2JIZDNR0gFMQVVfeXFMTno4ZklOcFRabDhNa2tzNFNZdGxWV0ZheWFfRkpHRTVMUkRuaFRTOENvV1Q3bkhGdnlvdG03aWRrUlRlUW12eGFOVkdRYQ?oc=5",
-        "publishedAt": "2026-12-20T19:42:12+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "russia_strike_dniprohes_trestle_bridge_2026-12-20",
-    "severity": 4,
-    "tags": [
-      "インフラ被害",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-118700",
-    "headline": {
-      "ja": "フーシ派系メディア、サウジ空爆でイエメン9人死亡と報道",
-      "en": "Houthi media: 9 killed in Saudi-led airstrikes in Yemen"
-    },
-    "summary": {
-      "ja": "イエメンのフーシ派系メディアは、サウジアラビア主導連合による空爆で同国内9人が死亡したと伝えた。サウジ側の確認は示されていない。",
-      "en": "Houthi-aligned media reported that Saudi-led coalition airstrikes killed nine people in Yemen, a claim not confirmed by Saudi authorities."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-12-20T19:34:30+00:00",
-    "updatedAt": "2026-12-20T19:34:30+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00bDNPR2tYV1ZoN0I3ZC1Eal9HMjZ2Z1BtRVloVzVXdHdEUUpaeTdPWm9RVElIc0hUaVRoVUhBTTZ5M2xFeFlaQl9tVGFLRHFUVkstVXlUX3JSME4yREhtYndxV2lRdGxHdHhWU0NfV05TV0VXQ3RpY2x0UUw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00bDNPR2tYV1ZoN0I3ZC1Eal9HMjZ2Z1BtRVloVzVXdHdEUUpaeTdPWm9RVElIc0hUaVRoVUhBTTZ5M2xFeFlaQl9tVGFLRHFUVkstVXlUX3JSME4yREhtYndxV2lRdGxHdHhWU0NfV05TV0VXQ3RpY2x0UUw?oc=5",
-        "publishedAt": "2026-12-20T19:34:30+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "yemen_houthi_media_saudi_airstrikes_9_killed_2026-12-20",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ]
-  },
-  {
-    "id": "auto-119452",
-    "headline": {
-      "ja": "独外相、『トランプ氏は世界にとって危険』と発言",
-      "en": "German foreign minister says Trump is dangerous for the world"
-    },
-    "summary": {
-      "ja": "ドイツの外相は、トランプ米大統領について『世界にとって危険な存在』だと述べた。",
-      "en": "Germany's foreign minister said that US President Trump is dangerous for the world."
-    },
-    "category": "conflict",
-    "country": "ドイツ",
-    "lat": 52.5244,
-    "lon": 13.4105,
-    "occurredAt": "2026-12-20T19:25:29+00:00",
-    "updatedAt": "2026-12-20T19:25:29+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenlhT0ctSld4ZFZFV1hVZmN4Yk9pU1Z4V2hkN2dXNF9WWjZDemRIN1AyR09yMzIxWmpYNUhlWWQtZTFpUmQ5U2F2S2c1R3J4VlNTNEVLbHhMbmgyb1Z1d0REV3Z4dGQxaE9FWENsNHlEZVJOSEZ2aHZ2V011R01MRC1FNE1pSEdFcHlLZEU0ZkMtT05Jak45T05vaWNYQQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenlhT0ctSld4ZFZFV1hVZmN4Yk9pU1Z4V2hkN2dXNF9WWjZDemRIN1AyR09yMzIxWmpYNUhlWWQtZTFpUmQ5U2F2S2c1R3J4VlNTNEVLbHhMbmgyb1Z1d0REV3Z4dGQxaE9FWENsNHlEZVJOSEZ2aHZ2V011R01MRC1FNE1pSEdFcHlLZEU0ZkMtT05Jak45T05vaWNYQQ?oc=5",
-        "publishedAt": "2026-12-20T19:25:29+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "germany_fm_trump_dangerous_statement_2026-12-20"
   }
 ]
