@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T00:21:48.859Z",
+  "generatedAt": "2026-12-23T07:05:42.952Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 190,
+  "count": 186,
   "warnings": [
     {
       "id": "NAVAREA11-260562",
@@ -312,30 +312,6 @@
       "geometry": null,
       "rawText": "番号:26-5092   発表日時:2026年12月23日 08時\r\n\n\r\n北太平洋、\r\r\n宇宙ゴミ落下終了。\r\r\n(4994、5016削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265092&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265090",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "5090",
-      "title": "インド洋、宇宙ゴミ落下に関する情報削除",
-      "publishedAt": "2026-12-22T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5090   発表日時:2026年12月22日 20時\r\n\n\r\n★ インド洋、\r\r\n宇宙ゴミ落下に関する情報削除。\r\r\n(4996削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265090&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265089",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "5089",
-      "title": "インド洋、宇宙ゴミ落下終了",
-      "publishedAt": "2026-12-22T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5089   発表日時:2026年12月22日 20時\r\n\n\r\n★ インド洋、\r\r\n宇宙ゴミ落下終了。\r\r\n(4995削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265089&LANG=JP"
     },
     {
       "id": "JAPANNW-265088",
@@ -3048,6 +3024,54 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262463",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2463",
+      "title": "隠岐諸島西、射撃終了",
+      "publishedAt": "2026-12-23T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2463    発表日時:2026年12月23日 13時\r\n\n\r\n隠岐諸島西、\r\r\n射撃終了。\r\r\n(2453削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262463&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262462",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2462",
+      "title": "沖縄島南西、照明弾を使用した救難訓練",
+      "publishedAt": "2026-12-23T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            127.40555555555557,
+            25.95
+          ],
+          [
+            126.5,
+            25.95
+          ],
+          [
+            126.5,
+            25.5
+          ],
+          [
+            127.5,
+            25.5
+          ],
+          [
+            127.5,
+            25.9
+          ]
+        ]
+      },
+      "rawText": "番号:26-2462    発表日時:2026年12月23日 13時\r\n\n\r\n沖縄島南西、\r\r\n照明弾を使用した救難訓練、12月23日1730-2000、\r\r\n25-57-00N 127-24-20E\r\r\n25-57-00N 126-30-00E\r\r\n25-30-00N 126-30-00E\r\r\n25-30-00N 127-30-00E\r\r\n25-54-00N 127-30-00Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262462&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262461",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3092,18 +3116,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262460&LANG=JP"
     },
     {
-      "id": "NAVTEX-262459",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2459",
-      "title": "伊予灘、八島灯台消灯、仮灯設置",
-      "publishedAt": "2026-12-22T17:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2459    発表日時:2026年12月22日 17時\r\n\n\r\n伊予灘、\r\r\n八島灯台(33-42.8N 132-08.1E、\r\r\n灯台表第1巻、4918、M5414)消灯、仮灯設置、単閃白光\r\r\n10秒に1閃、3海里。\r\r\n(2447削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262459&LANG=JP"
-    },
-    {
       "id": "NAVTEX-262458",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3114,54 +3126,6 @@
       "geometry": null,
       "rawText": "番号:26-2458    発表日時:2026年12月22日 17時\r\n\n\r\n紀伊水道南、\r\r\n射撃終了。\r\r\n(2429削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262458&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262457",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2457",
-      "title": "猿山岬灯台復旧",
-      "publishedAt": "2026-12-22T17:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2457    発表日時:2026年12月22日 17時\r\n\n\r\n猿山岬灯台復旧。\r\r\n(2445削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262457&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262454",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "曳航",
-      "number": "2454",
-      "title": "三田尻中関港沖−東播磨港、起重機船えい航",
-      "publishedAt": "2026-12-21T19:00:00+09:00",
-      "geometry": {
-        "type": "line",
-        "coordinates": [
-          [
-            131.96666666666667,
-            33.75
-          ],
-          [
-            134.81666666666666,
-            34.7
-          ]
-        ]
-      },
-      "rawText": "番号:26-2454    発表日時:2026年12月21日 19時\r\n\n\r\n三田尻中関港沖-東播磨港、\r\r\nえい船(第3神好丸、MMSI 432993000)による\r\r\n起重機船(海しょう)えい航、祝島南(33-45N \r\r\n131-58E)12月21日1945通過、釣島水道、\r\r\n来島海峡航路、備讃瀬戸南航路、備讃瀬戸東航路経由、東播磨港\r\r\n(34-42N 134-49E)23日0740頃到着予定、\r\r\n速力約5ノット、長さ最大300メートル。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262454&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262453",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2453",
-      "title": "隠岐諸島西、射撃",
-      "publishedAt": "2026-12-21T17:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2453    発表日時:2026年12月21日 17時\r\n\n\r\n隠岐諸島西、\r\r\n射撃、12月23日0730-2400、36-10.2N \r\r\n132-38.9Eを中心とする半径5海里の円内。\r\r\n(2428削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262453&LANG=JP"
     },
     {
       "id": "NAVTEX-262451",
