@@ -1,264 +1,5 @@
 [
   {
-    "id": "2026-12-21-01",
-    "headline": {
-      "ja": "エクアドルでエルニーニョ豪雨による洪水・土砂災害が継続、死者63人に",
-      "en": "Ecuador floods: El Nino-driven rains leave 63 dead as disaster continues"
-    },
-    "summary": {
-      "ja": "エルニーニョに伴う記録的豪雨で、エクアドル各地(特にマナビ州沿岸部)で洪水・土砂災害が8月以降続いている。防災当局によると12月13日時点の死者は少なくとも63人、被災者は22万人超に上り、ノボア大統領は復旧資金として最大9億8000万ドル規模の融資枠を活用できる90日間の国家非常事態を宣言した。12月19日の報道では、新たな豪雨でさらに死者が出て約10人規模の行方不明者が出ていると伝えられているが、具体的な人数は報道により幅があり確定していない。[信頼性: 高]",
-      "en": "Record El Nino-driven rains have caused flooding and landslides across Ecuador, especially along the Manabi coast, since August. Authorities reported at least 63 deaths and over 220,000 affected as of Dec 13, and President Noboa declared a 90-day state of emergency enabling up to $980 million in financing. A Dec 19 report said fresh rains caused more deaths and left roughly a dozen people missing, though exact figures vary between sources and remain unconfirmed. [Reliability: High]"
-    },
-    "category": "disaster",
-    "country": "エクアドル",
-    "region": "マナビ州",
-    "lat": -1.0546,
-    "lon": -80.4549,
-    "occurredAt": "2026-12-19T00:00:00+00:00",
-    "source": {
-      "name": "France 24 / Watchers.news",
-      "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-02",
-    "headline": {
-      "ja": "ロシア国防省、ウクライナとの「クリスマス休戦」(12月24〜26日)実施を確認",
-      "en": "Russia's Defence Ministry confirms Dec 24-26 'Christmas ceasefire' with Ukraine"
-    },
-    "summary": {
-      "ja": "ロシア国防省は、トランプ米大統領の仲介で合意された祝日休戦の一環として、モスクワ時間12月24日午前0時1分から26日午前0時1分までの休戦を実施すると確認した。これは既に合意されている新年・ロシア正教クリスマス(1月6〜8日)の休戦に追加されるもの。ゼレンスキー大統領側も休戦提案を支持する意向を示したと報じられている。ただし休戦の正確な時間帯や、カトリック・ウクライナ暦クリスマス(12月25日)を基準とするか等の細部については報道間で食い違いがあり、恒久的な停戦ではなく一時的な戦闘休止にとどまる。[信頼性: 高]",
-      "en": "Russia's Defence Ministry confirmed a Dec 24-26 holiday ceasefire with Ukraine, part of a Trump-brokered set of truces that also cover New Year and Orthodox Christmas (Jan 6-8). Ukrainian President Zelenskyy's side has indicated support for the holiday truce proposals. However, reports differ on the exact time window and whether it aligns with Catholic/Ukrainian Christmas (Dec 25), and the pause is described as temporary rather than a lasting ceasefire. [Reliability: High]"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "",
-    "lat": 48.3794,
-    "lon": 31.1656,
-    "occurredAt": "2026-12-14T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-03",
-    "headline": {
-      "ja": "米国務省、イラン産石油・石化製品取引に関与した企業・個人を新たに制裁",
-      "en": "US State Department sanctions firms and individuals over Iranian oil trade"
-    },
-    "summary": {
-      "ja": "米国務省は12月18日、イラン産石油・石化製品の取引に関与したとして、通関業者・船舶代理店・船舶管理会社2社・個人3人に加え、さらに企業8社・個人1人を制裁対象に指定したと発表した。対象にはインド・パキスタン・トルコの事業体が含まれるという。これは8月開始の「経済的追放作戦」の一環で、12月8日には米財務省も別途、イラン産原油輸送に関わったとして企業21社・個人11人とタンカー2隻を制裁しており、制裁の対象拡大が続いている。イラン側は制裁が市民の健康・生活を脅かすと反発している。[信頼性: 高]",
-      "en": "The US State Department on Dec 18 sanctioned a customs broker, a shipping agent, two vessel management firms and three individuals, plus eight more companies and one individual, for facilitating trade in Iranian petroleum and petrochemical products, including entities in India, Pakistan and Turkey. This follows a Dec 8 Treasury action sanctioning 21 companies, 11 individuals and two tankers over Iranian oil shipments, under the 'Operation Economic Outcast' campaign launched in August. Iran's government says the sanctions endanger civilians' health and livelihoods. [Reliability: High]"
-    },
-    "category": "economy",
-    "country": "イラン",
-    "region": "",
-    "lat": 32.4279,
-    "lon": 53.688,
-    "occurredAt": "2026-12-18T00:00:00+00:00",
-    "source": {
-      "name": "GV Wire (State Dept発表報道)",
-      "url": "https://gvwire.com/2026/12/18/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade/"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-04",
-    "headline": {
-      "ja": "キューバ、米軍の圧力増大を受け国防態勢を強化",
-      "en": "Cuba strengthens defenses as US military pressure mounts"
-    },
-    "summary": {
-      "ja": "キューバ政府は米国による軍事的圧力の高まりを受け国防態勢を強化していると報じられた。軍幹部は米軍偵察飛行の増加を指摘し、共産党は国防を最優先課題と位置づけたという。米側は数百人規模の部隊をグアンタナモ基地に派遣し演習を行う計画と報じられているが、軍事作戦の発令はないとされる。",
-      "en": "Cuba is reportedly strengthening its defenses amid growing US military pressure. Cuban officials cited increased US reconnaissance flights, and the Communist Party named defense its top priority. US media report the Pentagon plans to send hundreds of troops to Guantanamo Bay for exercises, though no military operation has been ordered."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 21.5218,
-    "lon": -77.7812,
-    "occurredAt": "2026-12-18T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-05",
-    "headline": {
-      "ja": "米上院委、エヌビディアAIチップ対中密輸疑惑でラトニック商務長官を追及",
-      "en": "US Senate panel grills Commerce Secretary Lutnick over Nvidia AI chip smuggling allegations"
-    },
-    "summary": {
-      "ja": "米上院銀行委員会は商務長官ラトニック氏を招致し、エヌビディア製AIチップが輸出規制を回避して中国に流出した疑惑について超党派で追及した。疑惑の中心はシンガポールのデータセンター企業で、米商務省は同社を輸出禁止リストに追加したとされる。上院側はエヌビディアに来年1月の公聴会出席を要請したという。",
-      "en": "The US Senate Banking Committee questioned Commerce Secretary Howard Lutnick in a bipartisan hearing over allegations that Nvidia AI chips reached China in violation of export controls. A Singapore-based data center firm is at the center of the allegations, and Commerce has reportedly added it to a list barred from sensitive US technology. Senators have asked Nvidia to testify in January."
-    },
-    "category": "economy",
-    "country": "米国",
-    "lat": 37.0902,
-    "lon": -95.7129,
-    "occurredAt": "2026-12-17T00:00:00+00:00",
-    "source": {
-      "name": "Roll Call",
-      "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-06",
-    "headline": {
-      "ja": "スーダン国軍、RSF拠点都市ニャラの司令部を空爆",
-      "en": "Sudan's army bombs RSF paramilitary headquarters in Nyala"
-    },
-    "summary": {
-      "ja": "スーダン国軍は12月15日、南ダルフール州ニャラのRSF司令部を空爆したと報じられた。軍関係者によると少なくとも150人が死亡したというが、この数字は軍側発表のみに基づく。",
-      "en": "Sudan's army reportedly bombed an RSF paramilitary headquarters in Nyala, South Darfur, on December 15. A military source said at least 150 fighters were killed, though the figure is based solely on the army's account."
-    },
-    "category": "conflict",
-    "country": "スーダン",
-    "region": "南ダルフール州(ニャラ)",
-    "lat": 12.05,
-    "lon": 24.88,
-    "occurredAt": "2026-12-15T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-21-07",
-    "headline": {
-      "ja": "ECB(欧州中央銀行)、政策金利を0.25%引き上げ",
-      "en": "ECB raises key interest rates by 0.25 percentage points"
-    },
-    "summary": {
-      "ja": "ECBは12月17日の理事会で主要政策金利の0.25ポイント引き上げを決定した。エネルギー価格高止まりの波及を防ぐ狙いで、2026年のユーロ圏成長率は1.1%にとどまる見通しという。",
-      "en": "The ECB decided on December 17 to raise its key interest rates by 0.25 percentage points, aiming to keep elevated energy costs from spreading into broader prices. Eurozone growth for 2026 is projected at 1.1%."
-    },
-    "category": "economy",
-    "country": "ドイツ",
-    "region": "フランクフルト(ECB本部)",
-    "lat": 50.1109,
-    "lon": 8.6821,
-    "occurredAt": "2026-12-17T00:00:00+00:00",
-    "source": {
-      "name": "European Central Bank",
-      "url": "https://www.banque-france.fr/system/files/2026-12/ecb-press-release_2026-12-17_monetary-policy-statement.pdf"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-08",
-    "headline": {
-      "ja": "ペルー・ワンカベリカ州で地滑り、13人死亡",
-      "en": "Landslide in Peru's Huancavelica region kills at least 13"
-    },
-    "summary": {
-      "ja": "ペルー国家防災庁によると、12月16日に中部ワンカベリカ州でエルニーニョに伴う豪雨による地滑りが発生し、少なくとも13人が死亡、4人が行方不明になったという。",
-      "en": "According to Peru's civil defense agency, a landslide triggered by El Niño-linked heavy rain hit the Huancavelica region on December 16, killing at least 13 people and leaving 4 missing."
-    },
-    "category": "disaster",
-    "country": "ペルー",
-    "region": "ワンカベリカ州",
-    "lat": -12.7864,
-    "lon": -74.9756,
-    "occurredAt": "2026-12-16T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-09",
-    "headline": {
-      "ja": "北朝鮮、黄海に向け弾道ミサイル発射 2日連続・年21回目",
-      "en": "North Korea fires ballistic missile toward Yellow Sea, second straight day, 21st launch of the year"
-    },
-    "summary": {
-      "ja": "事実: 韓国軍合同参謀本部は、12月16日午後4時20分頃、北朝鮮が平安北道付近から黄海(西海)に向けて弾道ミサイルを含む複数の飛翔体を発射したと発表した。報道によれば、これは2026年に入って21回目の弾道ミサイル発射で、12月9〜10日に東海(日本海)方向へ行われた短距離弾道ミサイル発射から6日ぶりの実施だという。発射されたのはKN-23型とみられる短距離弾道ミサイルと報じられている。韓国軍は監視・偵察態勢を強化し、米国・日本と情報を共有しているとした。推測: 専門家は、G20を機に韓国・米国が抑止協力を進める中、北朝鮮が自国の存在感を誇示する狙いがあるとの見方を示しているという。[信頼性: 高](CP24・Stripes・SCMP等複数メディアが一致)",
-      "en": "Fact: South Korea's Joint Chiefs of Staff said North Korea fired several projectiles, including at least one short-range ballistic missile believed to be a KN-23, from near North Pyongan province toward the Yellow Sea at around 4:20pm local time on Dec 16 — the second straight day of launches and the 21st ballistic missile launch of the year, coming six days after SRBM tests toward the East Sea on Dec 9-10. South Korea's military said it strengthened surveillance and is sharing information with the US and Japan. Speculation: analysts say the launch may be intended as a show of force amid US-South Korea deterrence coordination around the G20. [Reliability: High — consistent across CP24, Stripes, SCMP and other outlets]"
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 40.3399,
-    "lon": 127.5101,
-    "occurredAt": "2026-12-16T07:20:00+00:00",
-    "source": {
-      "name": "CP24 (AP)",
-      "url": "https://www.cp24.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-10",
-    "headline": {
-      "ja": "米越、関税撤廃とボーイング機購入含む貿易協定が実質合意 G20で発表",
-      "en": "US and Vietnam reach trade deal including Boeing jet purchases, near-total tariff removal, announced at G20"
-    },
-    "summary": {
-      "ja": "事実: トランプ米大統領とベトナム側首脳は12月14日、フロリダ州ドーラルで開催されたG20サミットの傍らで、相互・公正・均衡な貿易協定の交渉が実質合意に達したとする共同声明を発表した。報道によれば、ベトナムは米国からの輸入品のほぼすべてに対する関税を撤廃し、ベトナム企業は26億ドル超の米国産農産品を購入するほか、ボーイング製旅客機の購入も含まれるという。ベトナム側は協定に伴う米国側の関税率を明らかにしていない。推測: 一部報道は、協定発表の数日前にベトナム政府がハノイでの9億1900万ドル規模のトランプタワー計画を承認していたと指摘し、利益相反への懸念を伝えているが、トランプ氏はこれを否定しているという。[信頼性: 高](CP24・ITV News・Fox19等複数メディアが一致)",
-      "en": "Fact: President Trump and Vietnam's leadership announced on Dec 14, on the sidelines of the G20 summit in Doral, Florida, that negotiations on an Agreement on Reciprocal, Fair, and Balanced Trade had \"substantially concluded.\" Reports say Vietnam will remove tariffs on nearly all US imports, Vietnamese firms will buy over $2.6 billion in US agricultural products, and the deal includes purchases of Boeing aircraft. Vietnam's side did not state the resulting US tariff rate. Speculation: some reports note Vietnam's government approved a $919 million Trump Tower project in Hanoi just days before the announcement, raising conflict-of-interest questions that Trump has dismissed. [Reliability: High — consistent across CP24, ITV News, Fox19 and other outlets]"
-    },
-    "category": "economy",
-    "country": "ベトナム",
-    "lat": 14.0583,
-    "lon": 108.2772,
-    "occurredAt": "2026-12-14T00:00:00+00:00",
-    "source": {
-      "name": "CP24 (AP)",
-      "url": "https://www.cp24.com/news/world/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-21-11",
-    "headline": {
-      "ja": "米印、5000億ドル規模と報じられる貿易協定が実質合意 G20で発表",
-      "en": "US and India announce trade deal, reported at $500 billion scale, at G20"
-    },
-    "summary": {
-      "ja": "事実: トランプ米大統領とインドのモディ首相は12月14日、G20サミットに合わせ、暫定的な二国間貿易協定の交渉が実質合意に達したと発表した。トランプ氏はこれを5000億ドル規模の取引と呼んだが、ホワイトハウスは詳細を直ちに公表していない。一部報道によれば、協定下でインドからの対象輸出品には17%の関税が適用される見通しで、協定が無ければ25%になるという。推測: 同協定の正式な細部は2027年初めまで確定しない見通しだという。[信頼性: 中](複数メディアが交渉実質合意の事実では一致するが、関税率や金額の詳細は情報源により表現が異なり未確定)",
-      "en": "Fact: President Trump and Indian PM Narendra Modi announced on Dec 14, around the G20 summit, that negotiations on an interim bilateral trade agreement had \"substantially concluded.\" Trump called it a $500 billion deal, though the White House did not immediately release further details. Some reports say eligible Indian exports would face a 17% US tariff under the deal, versus 25% without one. Speculation: full details of the agreement are not expected to be finalized until early 2027. [Reliability: Medium — sources agree a deal was substantially concluded, but figures and tariff details vary and remain unconfirmed]"
-    },
-    "category": "economy",
-    "country": "インド",
-    "lat": 20.5937,
-    "lon": 78.9629,
-    "occurredAt": "2026-12-14T00:00:00+00:00",
-    "source": {
-      "name": "SupplyChainBrain",
-      "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581572/trump-announces-trade-deals-with-india-vietnam-at-g20"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-21-12",
-    "headline": {
-      "ja": "北海道東方沖でM7.2の地震、津波の脅威は解消 原発への影響点検",
-      "en": "M7.2 earthquake strikes off eastern Hokkaido, Japan; tsunami threat passes, nuclear plants checked"
-    },
-    "summary": {
-      "ja": "事実: 気象庁によると、12月18日午後9時55分頃、北海道東方沖を震源とするマグニチュード7.2(米地質調査所の暫定値はM7.1)、深さ約40キロの地震が発生した。発生当初は一部で津波に関する注意情報が伝えられたが、その後日本当局は津波警報・注意報が発表されていないことを確認し、米国の太平洋津波警報センターも脅威は去ったとした。高市早苗首相は国民に警戒を呼びかけ、政府は原子力発電所への影響を点検したと報じられている。本稿時点で、大きな被害や死傷者の報告は確認されていない。[信頼性: 高](The News(Pakistan)、Times of Oman、IBTimes Australia等複数メディアが気象庁発表を一致して報道)",
-      "en": "Fact: Japan's Meteorological Agency said a magnitude-7.2 earthquake (USGS preliminary estimate: 7.1), at a depth of about 40km, struck off the eastern coast of Hokkaido at around 9:55pm local time on Dec 18. Some early reports mentioned a tsunami advisory, but Japanese authorities subsequently confirmed no tsunami warning remained in effect, and the US-based Pacific Tsunami Warning Center said the threat had passed. PM Sanae Takaichi urged public vigilance, and the government reportedly checked nuclear power plants for any impact. No major damage or casualties had been reported as of this writing. [Reliability: High — consistently reported by The News (Pakistan), Times of Oman, IBTimes Australia and others]"
-    },
-    "category": "disaster",
-    "country": "日本",
-    "region": "北海道",
-    "lat": 43.0642,
-    "lon": 141.3469,
-    "occurredAt": "2026-12-18T12:55:00+00:00",
-    "source": {
-      "name": "Times of Oman",
-      "url": "https://timesofoman.com/article/180537-magnitude-72-earthquake-hits-off-japans-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-22-01",
     "headline": {
       "ja": "ナイジェリア・コギ州で武装集団が学校襲撃、教員殺害・生徒25人拉致",
@@ -624,6 +365,50 @@
     "source": {
       "name": "MINING.COM",
       "url": "https://www.mining.com/web/trump-imposes-100-tariff-on-us-anthracite-coal-imports/"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-24-01",
+    "headline": {
+      "ja": "スーダン・ニャラの避難民キャンプ等へのドローン攻撃、国連「数十人死亡」 死者数は情報源により大きく相違",
+      "en": "Drone strikes hit displacement camp and market near Sudan's Nyala; UN says dozens killed, tolls vary widely by source"
+    },
+    "summary": {
+      "ja": "事実: 国連人道問題調整事務所(OCHA)は12月21日、南ダルフール州ニャラ近郊の避難民キャンプ(デリグ)でのサッカー場を含む複数地点が12月20日(土)にドローン攻撃を受け、数十人が死亡、数百人が負傷したと確認したが、具体的な死者数の公表や攻撃主体の特定は行わなかった。人権団体「エマージェンシー・ロイヤーズ」は、キャンプのサッカー場への攻撃で子供4人を含む民間人13〜19人が死亡したとし、スーダン国軍によるものと非難した。一方、RSF寄りの連合組織「タシス」は、市場への別の攻撃を含め計120人が死亡したと主張しているが、この数字は対立当事者側の発表であり独立検証はできていない。\n\n推測: なし(国連・人権団体・複数メディアの報道に基づく事実のみ。死者数は13人〜120人まで情報源により大きく異なり、本稿では未確定として扱う)\n\n[信頼性: 高](国連人道問題調整事務所の攻撃発生・民間人被害確認自体は確認済み)。具体的な死者数・攻撃主体については[信頼性: 未確認情報](出典により13人・19人・75人・120人と大きく相違)",
+      "en": "Fact: The UN's humanitarian office (OCHA) confirmed on Dec 21 that drone strikes hit several sites, including a football pitch at the Derig displacement camp, near Nyala in South Darfur on Saturday Dec 20, killing dozens and injuring hundreds, though it did not give a precise toll or assign blame. Rights group Emergency Lawyers said 13-19 civilians, including 4 children, died in the strike on the camp's football pitch and blamed Sudan's army. The RSF-aligned Tasis coalition claimed a combined 120 deaths across the camp and a separate market strike, but this figure comes from a warring party and is not independently verified.\n\nSpeculation: none (based on UN, rights-group and multiple media reports; death toll estimates range from 13 to 120 depending on source and are treated here as unconfirmed)\n\n[Reliability: High for the fact that an attack with civilian casualties occurred, per UN OCHA]. Specific death toll and attribution: [Reliability: Unconfirmed — sources vary widely, from 13 to 120 deaths]"
+    },
+    "category": "conflict",
+    "country": "スーダン",
+    "region": "ニャラ(南ダルフール州)",
+    "lat": 12.05,
+    "lon": 24.88,
+    "occurredAt": "2026-12-20T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera / UN OCHA",
+      "url": "https://aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-24-02",
+    "headline": {
+      "ja": "エクアドル・サンビセンテで豪雨による洪水・土砂災害、死者19人に エルニーニョ豪雨の全国死者は85人に拡大",
+      "en": "Floods and mudslides kill 19 in Ecuador's San Vicente; nationwide El Nino death toll rises to 85"
+    },
+    "summary": {
+      "ja": "事実: エクアドル国家リスク管理庁(SNGR)によると、同国北西部マナビ州サンビセンテで12月18日(金)の豪雨による洪水・土砂災害が発生し、12月21日時点で確認された死者は19人、行方不明者は1人となった。郡当局者は一部メディアに対し死者27人との見方を示しているが、SNGRの確認数とは一致していない。国防省は軍のヘリコプターで孤立地域から住民・ペット55人を救助したと発表した。エクアドルでは8月29日の非常事態宣言以降、エルニーニョに伴う豪雨関連の災害による全国の死者が85人に達したという。\n\n推測: なし(SNGR・エクアドル国防省発表、複数メディアの報道に基づく事実のみ。郡当局者による死者27人という数字は未確定の推測情報として扱う)\n\n[信頼性: 高](SNGR公式発表、Al Jazeera・AP通信配信記事等複数メディアが死者19人・行方不明1人を一致して報道)",
+      "en": "Fact: Ecuador's National Risk Management Secretariat (SNGR) said floods and mudslides triggered by heavy rain hit San Vicente, a coastal town in northwestern Manabi province, on Friday Dec 18, with the confirmed death toll reaching 19 and one person still missing as of Dec 21. A provincial official separately told some outlets the toll could be as high as 27, a figure that does not match SNGR's official count. Ecuador's defense ministry said the armed forces rescued 55 people and their pets by helicopter from a flood-isolated area. The nationwide death toll from El Nino-linked rain disasters since Ecuador's Aug 29 state of emergency declaration has reached 85.\n\nSpeculation: none (based on SNGR and Ecuador's defense ministry statements and multiple media reports; the provincial official's toll of 27 is treated as unconfirmed)\n\n[Reliability: High — SNGR's official statement and multiple outlets including Al Jazeera and AP wire reports consistently report 19 confirmed deaths and 1 missing]"
+    },
+    "category": "disaster",
+    "country": "エクアドル",
+    "region": "マナビ州(サンビセンテ)",
+    "lat": -0.59,
+    "lon": -80.407,
+    "occurredAt": "2026-12-18T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
     },
     "reliability": "high"
   }
