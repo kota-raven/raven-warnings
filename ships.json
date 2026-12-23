@@ -50,6 +50,32 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2027-01-24-jp-000425",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": null,
+    "position": {
+      "area": "日米豪共同離島等統合防災訓練",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "統合幕僚監部発表。2027年1月22-24日に実施予定の日米豪共同離島等統合防災訓練に、海上自衛隊の輸送艦しもきた(LST-4002)、海上輸送群の巡視艇、エアクッション艇など計5隻が参加。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40119/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 5,
+    "periodStart": "2027-01-22T00:00:00Z",
+    "periodEnd": "2027-01-24T00:00:00Z"
+  },
+  {
     "id": "2027-01-15-in-000410",
     "recordType": "individual",
     "country": "IN",
@@ -98,6 +124,102 @@
     "observedAt": null
   },
   {
+    "id": "2026-12-23-ca-000429",
+    "recordType": "individual",
+    "country": "CA",
+    "shipName": "プロテクチュール級補給艦プリザーバー",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "カナダ",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "カナダ海軍のプロテクチュール級補給艦2番艦プリザーバーの命名式を実施。12月23日進水予定。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40086/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "2026-12-23-us-000430",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "バージニア級原子力潜水艦アーカンソー",
+    "shipNumber": null,
+    "shipType": "submarine",
+    "position": {
+      "area": "米国",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米バージニア級原子力潜水艦アーカンソーが、ハンティントン・インゴルス・インダストリーズ(HII)から米海軍へ引き渡された。同級27番艦。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40084/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-jp-000422",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "砕氷艦しらせ",
+    "shipNumber": "AGB-5003",
+    "shipType": "transport",
+    "position": {
+      "area": "南極・昭和基地沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "海上自衛隊の砕氷艦しらせが昭和基地沖に接岸。ラミング回数0回。燃料・物資輸送を実施予定。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-39972/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T08:31:00Z"
+  },
+  {
+    "id": "2026-12-22-jp-000426",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "砕氷艦しらせ",
+    "shipNumber": "AGB-5003",
+    "shipType": "transport",
+    "position": {
+      "area": "南極・昭和基地沖",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "海上自衛隊の砕氷艦しらせが、同日、南極・昭和基地沖に接岸。接岸時刻は現地時間8時31分。ラミング回数は0回。今後は燃料・物資輸送を実施。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40117/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T08:31:00Z"
+  },
+  {
     "id": "2026-12-22-cn-000419",
     "recordType": "individual",
     "country": "CN",
@@ -141,6 +263,54 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-22T21:20:00Z",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-kr-000424",
+    "recordType": "individual",
+    "country": "KR",
+    "shipName": "다산정약용(タサン・チョン・ヤギョン)",
+    "shipNumber": "DDG-996",
+    "shipType": "destroyer",
+    "position": {
+      "area": "蔚山(韓国)",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "韓国海軍の正祖大王級イージス駆逐艦2番艦タサン・チョン・ヤギョンが、HD現代重工業で引き渡された。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40125/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-us-000427",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "ミサイル駆逐艦マスティン",
+    "shipNumber": "DDG-89",
+    "shipType": "destroyer",
+    "position": {
+      "area": "横須賀(神奈川県)",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "米海軍第7艦隊のアーレイ・バーク級ミサイル駆逐艦マスティンが、252日間の長期任務を終え、12月22日に横須賀基地に帰港。4万海里以上を航行。新型Mk38 Mod4の実弾射撃も実施。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40111/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-22T00:00:00Z"
@@ -194,6 +364,32 @@
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-21T00:00:00Z"
+  },
+  {
+    "id": "2026-12-21-cn-000428",
+    "recordType": "aggregate",
+    "country": "CN",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "奄美大島と横当島の間の海域を南西進して東シナ海へ",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部発表。中国人民解放軍海軍のミサイル駆逐艦斉斉哈爾とヘリ搭載高速戦闘支援艦呼倫湖が、奄美大島と横当島の間を南西進し、東シナ海へ向けて航行。護衛艦はるさめ等が警戒監視を実施。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40108/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": null,
+    "periodEnd": null
   },
   {
     "id": "2026-12-21-us-000417",
@@ -7405,6 +7601,30 @@
     "lastCheckedAt": "2026-11-27T21:22:37.301341+00:00",
     "anomalyLevel": "watch",
     "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "observedAt": null
+  },
+  {
+    "id": "-tw-000423",
+    "recordType": "individual",
+    "country": "TW",
+    "shipName": "陳德(ROCS Chen De)",
+    "shipNumber": "PFG-1208",
+    "shipType": "frigate",
+    "position": {
+      "area": "台湾",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "康定級フリゲート陳德が、改装により国産8連装ランチャー(華揚VLS)を装備。シースパロー対空ミサイルシステムに替わり、4発×8セルで計32発のシースオード-2Nミサイルを搭載可能に。台湾海軍の防空能力大幅向上。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-23T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
