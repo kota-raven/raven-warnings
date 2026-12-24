@@ -1,5 +1,151 @@
 [
   {
+    "id": "auto-128243",
+    "headline": {
+      "ja": "イラン革命防衛隊、南部ジャスク沖で米軍MQ-9ドローンを撃墜と発表",
+      "en": "IRGC says it downed US MQ-9 drone near Jask"
+    },
+    "summary": {
+      "ja": "イラン革命防衛隊は、南部ジャスク沖で米軍のMQ-9無人機を撃墜したと発表した。",
+      "en": "Iran's IRGC announced it shot down a US MQ-9 drone over an area near Jask in southern Iran."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 25.6453,
+    "lon": 57.7755,
+    "occurredAt": "2026-12-24T08:09:58+00:00",
+    "updatedAt": "2026-12-24T08:09:58+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86357968/IRGC-downs-60th-US-MQ-9-drone-near-Jask"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86357968/IRGC-downs-60th-US-MQ-9-drone-near-Jask",
+        "publishedAt": "2026-12-24T08:09:58+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_irgc_downs_us_mq9_drone_jask_2026-12-24",
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-128225",
+    "headline": {
+      "ja": "露占領下ザポリージャ州知事、停戦前のメリトポリ攻撃を非難",
+      "en": "Russian-installed Zaporizhzhia governor condemns pre-ceasefire drone attack on Melitopol"
+    },
+    "summary": {
+      "ja": "露が任命したザポリージャ州知事は、停戦発効前に行われたメリトポリへのドローン攻撃を挑発行為だと非難したと発表した。",
+      "en": "The Russian-installed governor of occupied Zaporizhzhia region said a drone attack on Melitopol before the ceasefire was a provocation."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 46.8473,
+    "lon": 35.382,
+    "occurredAt": "2026-12-24T07:40:29+00:00",
+    "updatedAt": "2026-12-24T07:40:29+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WS2JGN2h2V0dzenpCc2RxZUNOVS1UclhIQm1xUmo5dWdKYjFpZkRkYlNvTE1ESmxkM2FaR3BTQUNTV1NfMHhqX9IBTkFVX3lxTFBsWXg1YWZ3VDF4aGIybVBxSm1IM19hSExtdUhQdmc5Wk5SZTBlRFR3cm91cTZVMVZuR0lqYXNGQjFPNkVpM2x5aTRjQlAtUQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WS2JGN2h2V0dzenpCc2RxZUNOVS1UclhIQm1xUmo5dWdKYjFpZkRkYlNvTE1ESmxkM2FaR3BTQUNTV1NfMHhqX9IBTkFVX3lxTFBsWXg1YWZ3VDF4aGIybVBxSm1IM19hSExtdUhQdmc5Wk5SZTBlRFR3cm91cTZVMVZuR0lqYXNGQjFPNkVpM2x5aTRjQlAtUQ?oc=5",
+        "publishedAt": "2026-12-24T07:40:29+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "russia_occupied_zaporizhzhia_melitopol_drone_attack_2026-12-24",
+    "pushScore": 7,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃"
+    ]
+  },
+  {
+    "id": "auto-128070",
+    "headline": {
+      "ja": "米、プエルトリコでの軍事映像公開 キューバ攻撃検討との報道",
+      "en": "US releases Puerto Rico military footage as Trump weighs Cuba strikes, report says"
+    },
+    "summary": {
+      "ja": "トランプ政権が対キューバ軍事行動を検討していると報じられる中、米軍はプエルトリコでの演習映像を公開し、ハバナは侵攻への懸念を強めている。",
+      "en": "Amid reports that the Trump administration is weighing strikes on Cuba, the US released military footage from Puerto Rico drills, as Havana braces for a possible invasion."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-24T05:45:03+00:00",
+    "updatedAt": "2026-12-24T05:45:03+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORmtlVjU3c0U1RVF5Zm1PNVhfOXdGaGpXVnJEdE9XcVhVb1dSdXZZZ0VCWHJ3VnZCRGx4UVBvUGZHTTB5S09zNlBUYlF5akdqN2tMcGpaV2lpdTVkN04zanY5MDlEQVp0SEhGZ2JKYVdmbzZZNkROZW03NTU2TEc0aVpoLUY0Q1lKMW9fU3FPR1doUkFsaW9kXy1ZWXRYZU84YkxfQVhlQ0J2WE9KbGFHb2V5VVRuQmJ6OTk1Z1hENEd4ZGlzRFMtNnV1S2h5S1BKUlRRR0xBWUJjNm82Y3F3dFg3X2htMG1vMVpwc0s2OG96bnJjb3kzb2hRWWxNVEt5Y0Jwd190X3TSAY4CQVVfeXFMTU1CUURkRndSQldNVjhZajB2MWRhdGtNWklCTFlXc1FQNkxFd2dqckNyWFM1MjlVdG10WFRjV294emgyV0xpcGF1Y3ZCQTVCdElGQ2x2RDJpamdZNmV0bEZyNHJjYm5lU09rZ1BHNDBCMnlFWms0ZTFYRy0talN4bGNkcnQ1UVlwVGtLREZhekpiMi1LUmE2bnU2ekptalFGTUpkVnRnSVltdEN2dVF1WVZPSThmWkNEVGlYWTVJY2dwQlVRRVlaUXpFbjN4V1ZOS21HWnZxT0xBd2RnVVQ1YnNablFYX2I0Y1FHcXN2anpNQ2kxN19nak5Qa0FhQjM5NGVQbksyZDNONlE5cERR?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORmtlVjU3c0U1RVF5Zm1PNVhfOXdGaGpXVnJEdE9XcVhVb1dSdXZZZ0VCWHJ3VnZCRGx4UVBvUGZHTTB5S09zNlBUYlF5akdqN2tMcGpaV2lpdTVkN04zanY5MDlEQVp0SEhGZ2JKYVdmbzZZNkROZW03NTU2TEc0aVpoLUY0Q1lKMW9fU3FPR1doUkFsaW9kXy1ZWXRYZU84YkxfQVhlQ0J2WE9KbGFHb2V5VVRuQmJ6OTk1Z1hENEd4ZGlzRFMtNnV1S2h5S1BKUlRRR0xBWUJjNm82Y3F3dFg3X2htMG1vMVpwc0s2OG96bnJjb3kzb2hRWWxNVEt5Y0Jwd190X3TSAY4CQVVfeXFMTU1CUURkRndSQldNVjhZajB2MWRhdGtNWklCTFlXc1FQNkxFd2dqckNyWFM1MjlVdG10WFRjV294emgyV0xpcGF1Y3ZCQTVCdElGQ2x2RDJpamdZNmV0bEZyNHJjYm5lU09rZ1BHNDBCMnlFWms0ZTFYRy0talN4bGNkcnQ1UVlwVGtLREZhekpiMi1LUmE2bnU2ekptalFGTUpkVnRnSVltdEN2dVF1WVZPSThmWkNEVGlYWTVJY2dwQlVRRVlaUXpFbjN4V1ZOS21HWnZxT0xBd2RnVVQ1YnNablFYX2I0Y1FHcXN2anpNQ2kxN19nak5Qa0FhQjM5NGVQbksyZDNONlE5cERR?oc=5",
+        "publishedAt": "2026-12-24T05:45:03+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_puerto_rico_military_footage_cuba_invasion_prep_2026-12-24",
+    "tags": [
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-128083",
+    "headline": {
+      "ja": "年末年始の対キューバ侵攻リスク、報道で懸念高まる",
+      "en": "Reports raise concern over risk of Cuba invasion around New Year"
+    },
+    "summary": {
+      "ja": "日本メディアは、トランプ政権が年末年始にキューバへ軍事侵攻する可能性について分析し、緊張の高まりを報じた。",
+      "en": "Japanese media analyzed the possibility of the Trump administration launching a military invasion of Cuba around the New Year, amid rising tensions."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-24T05:40:00+00:00",
+    "updatedAt": "2026-12-24T05:40:00+00:00",
+    "source": {
+      "name": "重点ワード: カリブ海 (米軍 OR 空母 OR 艦艇 OR 派遣)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56TWt2em8xQkVpR0ZZdXcwV2t2RnhscXg1d0lqbUpVcW5LT3hnVDhsY0R2emhic1drWTcyVzhsZGJpV2NkcDBGdVlmT2F0VjlQWVdNUGt6WmJtdw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: カリブ海 (米軍 OR 空母 OR 艦艇 OR 派遣)",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56TWt2em8xQkVpR0ZZdXcwV2t2RnhscXg1d0lqbUpVcW5LT3hnVDhsY0R2emhic1drWTcyVzhsZGJpV2NkcDBGdVlmT2F0VjlQWVdNUGt6WmJtdw?oc=5",
+        "publishedAt": "2026-12-24T05:40:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "japan_media_analysis_cuba_invasion_risk_newyear_2026-12-24",
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-126840",
     "headline": {
       "ja": "フィンランド、露国境越えた無人物体を撃墜と発表",
@@ -1191,6 +1337,11 @@
         "publishedAt": "2026-12-22T14:49:00+00:00"
       },
       {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86357217/Third-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+        "publishedAt": "2026-12-23T06:17:36+00:00"
+      },
+      {
         "name": "トルコ アナドル通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHhCaFIwanZGdkVwdjBPV1g2QUJGaFptbjJHbjVXQ25fVTdZblh2SWthVG1kOUJETVN4RGtmWFdEMU1pTnpKcF9PZ2laWDBwMzZ6bDZ6VlpXMndBTUxqbGxadE1YRW9XbUJ3blRKb3k0dG10QkZ3WHlyVmt2NVVTZFVIYUdwU0V2MjB0V0pramh4R0hhTTRaZlNFQ3BRWUR3ampReHdweVBlUC1DQnVTN3JfUVVzdTRDeDc5Z0J3?oc=5",
         "publishedAt": "2026-12-23T08:44:04+00:00"
@@ -1201,14 +1352,15 @@
         "publishedAt": "2026-12-23T09:25:00+00:00"
       }
     ],
-    "reportCount": 4,
+    "reportCount": 5,
     "reliability": "medium",
     "auto": true,
     "eventKey": "iran_hormuz_tankers_mines_explosion_2026-12-22",
     "severity": 4,
     "tags": [
       "攻撃・その他",
-      "エネルギー"
+      "エネルギー",
+      "要衝海域"
     ]
   },
   {
@@ -6436,6 +6588,43 @@
     ]
   },
   {
+    "id": "auto-124204",
+    "headline": {
+      "ja": "キューバ国民、ルビオ氏の制裁政策を批判 米の侵攻論も再燃",
+      "en": "Cubans condemn Rubio's sanctions as Trump threatens invasion"
+    },
+    "summary": {
+      "ja": "キューバ国民は、米国の制裁により島が困窮しているとしてルビオ国務長官を非難しており、トランプ氏による侵攻の脅しも報じられている。",
+      "en": "Cubans are condemning Secretary Rubio over US sanctions they say are starving the island, amid reports that Trump is threatening invasion."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-22T17:15:21+00:00",
+    "updatedAt": "2026-12-22T17:15:21+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sejBLLUNlWHhDZHFCMGY3RHh0dzh3OHluaDlNMUZZQXN1emw5UDZXcHk4VkZuNzY3Z25ueFBXTFJ6LXJuWVdMN2ZHMEZXOEVueHlnUVBRbjltS190a0liRjJJdGY5dC1YRkx2RWEtNnhkYzQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sejBLLUNlWHhDZHFCMGY3RHh0dzh3OHluaDlNMUZZQXN1emw5UDZXcHk4VkZuNzY3Z25ueFBXTFJ6LXJuWVdMN2ZHMEZXOEVueHlnUVBRbjltS190a0liRjJJdGY5dC1YRkx2RWEtNnhkYzQ?oc=5",
+        "publishedAt": "2026-12-22T17:15:21+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "cuba_citizens_condemn_rubio_sanctions_2026-12-22",
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-124075",
     "headline": {
       "ja": "米下院、半導体輸出規制強化法案を可決",
@@ -7840,185 +8029,6 @@
     "severity": 4,
     "tags": [
       "エネルギー"
-    ]
-  },
-  {
-    "id": "auto-122667",
-    "headline": {
-      "ja": "イスラエル軍、ガザ各地攻撃で10人死亡",
-      "en": "Israeli attacks kill 10 Palestinians across Gaza"
-    },
-    "summary": {
-      "ja": "イスラエル軍によるガザ地区各地への攻撃により、新たに10人のパレスチナ人が死亡したと報じられた。",
-      "en": "Israeli attacks across the Gaza Strip have killed 10 Palestinians, according to reports."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.7834,
-    "lon": 35.2339,
-    "occurredAt": "2026-12-22T08:26:15+00:00",
-    "updatedAt": "2026-12-22T08:26:15+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0FiTXpIOFQwcGMtWDZFaWFGQUR5UVh1UTJJX3FELWxQZnpDdEZkaEFOTVc0QjcwVTFQYXJjbWl6UGJtdXdudWlsMl9SNTVlUkxkM0lleHVFMnVHYXk4MldTVjNSdDNTdWxDUzd4ajdlSk9nVVA1Y3huWGhlVnFLYzRoUHBuWnh1QmdlZ2lZX09tMlUwWDNXZg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0FiTXpIOFQwcGMtWDZFaWFGQUR5UVh1UTJJX3FELWxQZnpDdEZkaEFOTVc0QjcwVTFQYXJjbWl6UGJtdXdudWlsMl9SNTVlUkxkM0lleHVFMnVHYXk4MldTVjNSdDNTdWxDUzd4ajdlSk9nVVA1Y3huWGhlVnFLYzRoUHBuWnh1QmdlZ2lZX09tMlUwWDNXZg?oc=5",
-        "publishedAt": "2026-12-22T08:26:15+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_gaza_attacks_kill_10_palestinians_2026-12-22",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-123857",
-    "headline": {
-      "ja": "イスラエル軍のガザ攻撃で5人死亡、18人負傷",
-      "en": "Israeli strikes in Gaza kill 5 Palestinians, injure 18"
-    },
-    "summary": {
-      "ja": "トルコの国営通信アナドル通信によると、イスラエル軍によるガザ地区への新たな攻撃で、パレスチナ人5人が死亡、18人が負傷した。",
-      "en": "According to Turkey's state news agency Anadolu, fresh Israeli attacks in Gaza killed five Palestinians and injured 18."
-    },
-    "category": "conflict",
-    "country": "パレスチナ",
-    "lat": 31.7834,
-    "lon": 35.2339,
-    "occurredAt": "2026-12-22T08:20:41+00:00",
-    "updatedAt": "2026-12-22T08:20:41+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlLMU85bnNlcm1WRGVkUTNmbmM2cUFSZUxxeUtVTkQxZXRMRG1ZOGJZb01fR0V4SHoxM2NJbnBOazVZYnpGLVREaFJteW9NNkE2S0NRSXpiR0pnRFdTaWxwNWVTT0NUWnZUNVhnTUt0dmlZZnE2WmpkTmZBd3NGMzR1cnhyNkVtNHZSdHNNOVlOUkxBV0d3Y3dQTTViZGlwZ04zX0RmSGVKaUVrZVE?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlLMU85bnNlcm1WRGVkUTNmbmM2cUFSZUxxeUtVTkQxZXRMRG1ZOGJZb01fR0V4SHoxM2NJbnBOazVZYnpGLVREaFJteW9NNkE2S0NRSXpiR0pnRFdTaWxwNWVTT0NUWnZUNVhnTUt0dmlZZnE2WmpkTmZBd3NGMzR1cnhyNkVtNHZSdHNNOVlOUkxBV0d3Y3dQTTViZGlwZ04zX0RmSGVKaUVrZVE?oc=5",
-        "publishedAt": "2026-12-22T08:20:41+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_gaza_strikes_kill_5_injure_18_2026-12-22",
-    "tags": [
-      "攻撃・ミサイル",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-125217",
-    "headline": {
-      "ja": "ハルキウ州住民、強制避難逃れ子ども隠すとロシア通信報道",
-      "en": "Residents of Ukraine's Kharkov region hide children to avoid forced evacuation, authorities say"
-    },
-    "summary": {
-      "ja": "ロシア国営タス通信は、ウクライナのハルキウ州住民が強制避難を避けるため子どもを隠していると、現地当局の話として報じた。",
-      "en": "Russia's state-run TASS reported that residents of Ukraine's Kharkov region are hiding their children to avoid forced evacuation, citing local authorities."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 49.9818,
-    "lon": 36.2548,
-    "occurredAt": "2026-12-22T08:13:16+00:00",
-    "updatedAt": "2026-12-22T08:13:16+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVE9JRk5TbzY0aGNtSXV3aUtjNHNUa2t0enc5ckl6cjVsa1dBcHRzU3RMMVI0aGw0M1VPSHBzbzU1ZG9GYUtr0gFMQVVfeXFMTTRyZjVNZGNiYjBaRXpndjNMWVJUNXItRnJnUk1oQkl1dXNXTm40S1NsWU5vMVJ0TFlULXJ4LU1iY0padGxtZlZBem5tXw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVE9JRk5TbzY0aGNtSXV3aUtjNHNUa2t0enc5ckl6cjVsa1dBcHRzU3RMMVI0aGw0M1VPSHBzbzU1ZG9GYUtr0gFMQVVfeXFMTTRyZjVNZGNiYjBaRXpndjNMWVJUNXItRnJnUk1oQkl1dXNXTm40S1NsWU5vMVJ0TFlULXJ4LU1iY0padGxtZlZBem5tXw?oc=5",
-        "publishedAt": "2026-12-22T08:13:16+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "low",
-    "auto": true,
-    "eventKey": "ukraine_kharkiv_forced_evacuation_children_hidden_2026-12-22"
-  },
-  {
-    "id": "auto-123949",
-    "headline": {
-      "ja": "イラン政府、東部でのパキスタン人への襲撃を非難",
-      "en": "Tehran condemns deadly armed attack against Pakistani nationals in southeast Iran"
-    },
-    "summary": {
-      "ja": "イラン政府は、同国南東部で発生したパキスタン人への武装襲撃事件を非難する声明を発表した。",
-      "en": "Iran's government condemned a deadly armed attack against Pakistani nationals in southeastern Iran."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-21T21:22:45+00:00",
-    "updatedAt": "2026-12-22T08:09:17+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yRC1hZkN0SFdEXzV2WUp1ay1PdGJ4UjlSTE9nWEUyaVl5eTc4eVl4ckxNajg1ekVUaktjSjFOVTlPdnluNTdFbGhWSlJlTUJDUUp2Q2hoMHVhODdLVzZqLWI2RVJjZXdBYnpwVFRKZHk2WGViZXEzb1VBaVM?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yRC1hZkN0SFdEXzV2WUp1ay1PdGJ4UjlSTE9nWEUyaVl5eTc4eVl4ckxNajg1ekVUaktjSjFOVTlPdnluNTdFbGhWSlJlTUJDUUp2Q2hoMHVhODdLVzZqLWI2RVJjZXdBYnpwVFRKZHk2WGViZXEzb1VBaVM?oc=5",
-        "publishedAt": "2026-12-21T21:22:45+00:00"
-      },
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86356493/Iran-strongly-condemns-attack-on-Pakistani-nationals",
-        "publishedAt": "2026-12-22T08:09:17+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "pakistani_nationals_killed_attack_eastern_iran_2026-12-22",
-    "severity": 4,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-122612",
-    "headline": {
-      "ja": "中国、甘粛地震への救援へ指導部会議を習近平主席が主宰",
-      "en": "Xi chairs CPC leadership meeting to plan earthquake relief in Gansu"
-    },
-    "summary": {
-      "ja": "中国共産党中央は、甘粛省で発生した地震の救援活動を計画するため、習近平国家主席が指導部会議を主宰したと発表した。",
-      "en": "China's government said President Xi Jinping chaired a Communist Party leadership meeting to plan earthquake relief efforts in Gansu province."
-    },
-    "category": "disaster",
-    "country": "中国",
-    "lat": 35.7746,
-    "lon": 104.4033,
-    "occurredAt": "2026-12-22T07:58:29+00:00",
-    "updatedAt": "2026-12-22T07:58:29+00:00",
-    "source": {
-      "name": "中国 国防部(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zUXhXN3dEX0dKZ0haR0k5eE55V0hvaHQ2N0hTd1NSbGJ5SGFIcGZFTzlxVDBOSmw3QmJ3N3ZEYzB4VEVMNklfaFZ6cHNkYzd0aHNBZXVSbm94QQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 国防部(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zUXhXN3dEX0dKZ0haR0k5eE55V0hvaHQ2N0hTd1NSbGJ5SGFIcGZFTzlxVDBOSmw3QmJ3N3ZEYzB4VEVMNklfaFZ6cHNkYzd0aHNBZXVSbm94QQ?oc=5",
-        "publishedAt": "2026-12-22T07:58:29+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "china_gansu_earthquake_relief_leadership_meeting_2026-12-22",
-    "tags": [
-      "地震"
     ]
   }
 ]
