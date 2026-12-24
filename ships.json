@@ -6468,30 +6468,6 @@
     "observedAt": "2026-10-26T00:00:00Z"
   },
   {
-    "id": "2026-10-25-us-000155",
-    "recordType": "individual",
-    "country": "US",
-    "shipName": "USS Stout",
-    "shipNumber": "DDG-55",
-    "shipType": "destroyer",
-    "position": {
-      "area": "Augusta Bay, Italy",
-      "lat": null,
-      "lon": null,
-      "approximate": false
-    },
-    "activity": "ポート訪問中にエンジニアリング障害で停電が発生。36時間以内に重要システムの電力を復旧、3日以内に完全復旧",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/11/05/uss-stout-loses-power-during-port-visit-due-to-engineering-casualty"
-    },
-    "confidence": "media_based",
-    "lastCheckedAt": "2026-11-07T21:21:27.623468+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-10-25T00:00:00Z"
-  },
-  {
     "id": "-au-000062",
     "recordType": "individual",
     "country": "AU",
