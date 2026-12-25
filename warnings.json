@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T21:57:54.184Z",
+  "generatedAt": "2026-12-25T02:24:41.795Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 157,
+  "count": 161,
   "warnings": [
     {
       "id": "NAVAREA11-260563",
@@ -222,28 +222,122 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
     },
     {
+      "id": "JAPANNW-265118",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5118",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2026-12-25T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            69.4,
+            21.533333333333335
+          ],
+          [
+            69.4,
+            21.283333333333335
+          ],
+          [
+            69.1,
+            21.283333333333335
+          ],
+          [
+            68.93333333333334,
+            21.533333333333335
+          ]
+        ]
+      },
+      "rawText": "番号:26-5118   発表日時:2026年12月25日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、12月28日-30日0330Z-0830Z、\r\r\n21-32N 069-24E 21-17N 069-24E\r\r\n21-17N 069-06E 21-32N 068-56Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265118&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265117",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5117",
+      "title": "インド東岸、飛しょう体発射",
+      "publishedAt": "2026-12-25T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            87.75,
+            21.683333333333334
+          ],
+          [
+            87.7,
+            21.516666666666666
+          ],
+          [
+            87.38333333333334,
+            21.216666666666665
+          ],
+          [
+            86.9,
+            20.95
+          ]
+        ]
+      },
+      "rawText": "番号:26-5117   発表日時:2026年12月25日 08時\r\n\n\r\n★ インド東岸、\r\r\n飛しょう体発射、12月28日0330Z-1130Z、29日-31日毎日0330Z-\r\r\n0430Z、0630Z-0830Z、1030Z-1130Z、           \r\r\n21-41N 087-45E 21-31N 087-42E\r\r\n21-13N 087-23E 20-57N 086-54E\r\r\nを結ぶ線及び陸岸で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265117&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265116",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5116",
+      "title": "インド東岸、危険な訓練",
+      "publishedAt": "2026-12-25T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5116   発表日時:2026年12月25日 08時\r\n\n\r\nインド東岸、\r\r\n危険な訓練、\r\r\n12月29日-31日毎日0430Z-0630Z、0830Z-1030Z、\r\r\n21-09.53N 086-49.50E 21-19.00N 086-54.00E\r\r\n21-24.00N 086-58.00E 21-30.00N 087-08.00E\r\r\n21-33.17N 087-16.10E 21-02.55N 088-50.13E\r\r\n19-58.72N 088-10.13Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265116&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265115",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5115",
+      "title": "インド東岸、危険な訓練",
+      "publishedAt": "2026-12-25T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5115   発表日時:2026年12月25日 08時\r\n\n\r\n★ インド東岸、\r\r\n危険な訓練、12月26日0630Z-1200Z、\r\r\n17-21.1N 083-18.0E\r\r\n17-21.1N 083-30.5E\r\r\n16-59.6N 083-16.5E\r\r\n16-59.6N 083-04.0E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265115&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265114",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5114",
+      "title": "インド東岸、射撃",
+      "publishedAt": "2026-12-25T08:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          83.68333333333334,
+          17.55
+        ]
+      },
+      "rawText": "番号:26-5114   発表日時:2026年12月25日 08時\r\n\n\r\n★ インド東岸、\r\r\n射撃、12月27日、28日毎日2330Z-翌日1030Z、\r\r\n17-23N 17-33N 083-41E 083-51Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265114&LANG=JP"
+    },
+    {
       "id": "JAPANNW-265113",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
       "category": "漂流物等",
       "number": "5113",
-      "title": "オマーン湾、火災船漂流",
+      "title": "オマーン湾、火災船あり",
       "publishedAt": "2026-12-25T00:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-5113   発表日時:2026年12月25日 00時\r\n\n\r\n★ オマーン湾、\r\r\n火災船(M/V AL TARF)漂流、12月25日、\r\r\n24-52.56N 056-32.83E。",
+      "rawText": "番号:26-5113   発表日時:2026年12月25日 00時\r\n\n\r\n★ オマーン湾、\r\r\n火災船(M/V AL TARF)あり、12月24日、\r\r\n24-52.56N 056-32.83E。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265113&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265112",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "5112",
-      "title": "オーストラリア北西岸、水中作業終了",
-      "publishedAt": "2026-12-24T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5112   発表日時:2026年12月24日 20時\r\n\n\r\n★ オーストラリア北西岸、\r\r\nM/V SKANDI SINGAPOREによる水中作業終了。\r\r\n(4855削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265112&LANG=JP"
     },
     {
       "id": "JAPANNW-265111",
