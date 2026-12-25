@@ -50,6 +50,32 @@
     "periodEnd": "2027-11-30T23:59:59Z"
   },
   {
+    "id": "2027-01-24-jp-000439",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "輸送艦・エアクッション艇",
+    "shipNumber": null,
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "Japan (exercise location TBD)",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "輸送艦「しもきた」「にほんばれ」やエアクッション艇など5隻が、2027年1月22日から24日の「日米豪共同離島等統合防災訓練」に参加予定。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40119/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 7,
+    "periodStart": "2027-01-22T00:00:00Z",
+    "periodEnd": "2027-01-24T00:00:00Z"
+  },
+  {
     "id": "2027-01-24-jp-000425",
     "recordType": "aggregate",
     "country": "JP",
@@ -124,6 +150,102 @@
     "observedAt": null
   },
   {
+    "id": "2026-12-25-jp-000443",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "護衛艦すずつき",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "与那国島と西表島の間、東シナ海",
+      "lat": 24.3,
+      "lon": 123.0,
+      "approximate": true
+    },
+    "activity": "護衛艦「すずつき」がロシア駆逐艦2隻を警戒監視。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40158/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-25T00:00:00Z"
+  },
+  {
+    "id": "2026-12-25-kr-000438",
+    "recordType": "individual",
+    "country": "KR",
+    "shipName": "正祖大王級イージス駆逐艦2番艦タサン・チョン・ヤギョン",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "South Korea",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "韓国海軍が正祖大王級イージス駆逐艦の2番艦をHD現代重工業から受領。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40125/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-25T00:00:00Z"
+  },
+  {
+    "id": "2026-12-25-ru-000441",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "駆逐艦マルシャル・シャポシニコフ",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "与那国島と西表島の間、東シナ海",
+      "lat": 24.3,
+      "lon": 123.0,
+      "approximate": true
+    },
+    "activity": "ロシア海軍駆逐艦「マルシャル・シャポシニコフ」が与那国島と西表島の間を北東進し、東シナ海へ。護衛艦「すずつき」が警戒監視。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40158/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-25T00:00:00Z"
+  },
+  {
+    "id": "2026-12-25-ru-000442",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "駆逐艦アドミラル・トリブツ",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "与那国島と西表島の間、東シナ海",
+      "lat": 24.3,
+      "lon": 123.0,
+      "approximate": true
+    },
+    "activity": "ロシア海軍駆逐艦「アドミラル・トリブツ」が与那国島と西表島の間を北東進し、東シナ海へ。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40158/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-25T00:00:00Z"
+  },
+  {
     "id": "2026-12-24-cn-000434",
     "recordType": "individual",
     "country": "CN",
@@ -191,6 +313,30 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-24T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-24T00:00:00Z"
+  },
+  {
+    "id": "2026-12-24-jp-000437",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "MSV-2052 ひなた",
+    "shipNumber": "MSV-2052",
+    "shipType": "transport",
+    "position": {
+      "area": "Japan",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "陸上自衛隊海上輸送群の新型輸送艇MSV-2052が進水。2027年7月に引き渡し予定。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40184/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-24T00:00:00Z"
@@ -388,6 +534,30 @@
     "observedAt": "2026-12-22T00:00:00Z"
   },
   {
+    "id": "2026-12-22-jp-000440",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "砕氷艦しらせ",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "南極 昭和基地沖",
+      "lat": -69.0,
+      "lon": 39.583,
+      "approximate": true
+    },
+    "activity": "砕氷艦「しらせ」が12月22日に昭和基地沖へ接岸。ラミング回数は0回。今後は燃料・物資輸送を実施予定。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40117/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
     "id": "2026-12-22-kr-000424",
     "recordType": "individual",
     "country": "KR",
@@ -431,6 +601,78 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-24T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-us-000444",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Boxer",
+    "shipNumber": "LHD-4",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "タイ, マップターファット及びサッタヒップ海軍エリア",
+      "lat": 12.598,
+      "lon": 101.015,
+      "approximate": true
+    },
+    "activity": "USS Boxer (LHD-4)がタイのマップターファット及びサッタヒップ海軍エリアに到着。ボクサーARG(第11遠征旅団搭載)。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-us-000445",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Portland",
+    "shipNumber": "LPD-27",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "タイ, マップターファット及びサッタヒップ海軍エリア",
+      "lat": 12.598,
+      "lon": 101.015,
+      "approximate": true
+    },
+    "activity": "USS Portland (LPD-27)がタイのマップターファット及びサッタヒップ海軍エリアに到着。ボクサーARG所属。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-22T00:00:00Z"
+  },
+  {
+    "id": "2026-12-22-us-000446",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Comstock",
+    "shipNumber": "LSD-45",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "タイ, マップターファット及びサッタヒップ海軍エリア",
+      "lat": 12.598,
+      "lon": 101.015,
+      "approximate": true
+    },
+    "activity": "USS Comstock (LSD-45)がタイのマップターファット及びサッタヒップ海軍エリアに到着。ボクサーARG所属。",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-25T21:21:25.405264+00:00",
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": "2026-12-22T00:00:00Z"
@@ -2587,8 +2829,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-12-08T21:20:55.690816+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比4.0倍) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-12-07T00:00:00Z"
   },
   {
@@ -3100,7 +3342,7 @@
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-04T05:09:56+00:00",
     "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
     "observedAt": "2026-12-02T00:00:00Z"
   },
   {
@@ -3269,8 +3511,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-17T21:22:13.618401+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
@@ -3367,8 +3609,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -3419,8 +3661,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-12-01T21:30:00+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "count": 1,
     "periodStart": null,
     "periodEnd": null
@@ -4967,8 +5209,8 @@
     },
     "confidence": "media_based",
     "lastCheckedAt": "2026-11-09T21:00:00+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-11-09T00:00:00Z"
   },
   {
@@ -7819,8 +8061,8 @@
     },
     "confidence": "announced_plan",
     "lastCheckedAt": "2026-10-13T21:21:15.945171+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍)",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
     "observedAt": null
   },
   {
