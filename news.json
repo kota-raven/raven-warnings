@@ -368,5 +368,51 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-25-01",
+    "headline": {
+      "ja": "パキスタン軍、アフガニスタン・パクティカ州を空爆し12人死亡 アフガン側は報復攻撃を主張",
+      "en": "Pakistani airstrikes on Afghanistan's Paktika province kill 12; Kabul claims retaliatory strike"
+    },
+    "summary": {
+      "ja": "事実:アフガニスタンのターリバーン政権当局は、12月23日にパキスタン軍がアフガニスタン東部パクティカ州バルマル地区を空爆し、女性・子どもを含む12人が死亡したと発表した。パキスタン側からの直接のコメントは本チェック時点で確認できていない。これを受けアフガニスタン側は、12月23日深夜から24日にかけて、報復としてパキスタン北西部(北ワジリスタン)のパキスタン情報機関関連施設を狙った越境攻撃を実施したと主張した。パキスタン情報省はこの報復攻撃の発生自体を「根拠がなく、くだらない」として全面的に否定し、「存在しないターリバーン空軍による存在しない標的への攻撃」と皮肉を交えて退けた。背景として、パキスタン軍は12月4日のレコディック銅金鉱山襲撃(死者8人)がアフガニスタン側で画策されたとする証拠があるとしており、両国の軍事的緊張が続いている。\n\n推測:アフガン側が主張する報復攻撃の具体的な実施方法・被害は本チェック時点で独立検証できておらず、パキスタン側は発生自体を否定しているため、実際に越境攻撃が行われたか自体が未確定である。\n\n[信頼性: 中](パキスタン軍によるパクティカ州空爆と死者12人という数字はターリバーン政権当局の発表に基づくもので、独立検証はされていない。アフガン側の報復攻撃の主張は複数の国際メディアが報じているが、パキスタン側は全面否定しており事実関係が対立している)",
+      "en": "Fact: Afghan Taliban authorities said Pakistani airstrikes on Dec 23 hit Barmal district, Paktika province in eastern Afghanistan, killing 12 people including women and children. No direct comment from Pakistan has been confirmed. Afghanistan then claimed it carried out a retaliatory cross-border strike overnight into Dec 24 targeting a Pakistani intelligence-linked facility in North Waziristan, northwestern Pakistan. Pakistan's Information Ministry flatly denied the retaliatory strike occurred, dismissing it as attacks by a \"make believe Taliban Air Force on make believe targets.\" Tensions follow Pakistan's claim that the Dec 4 Reko Diq mine attack (8 killed) was orchestrated from Afghan soil.\n\n[Reliability: Medium — the Pakistani strike and 12 deaths are from Taliban government statements, unverified independently; Afghanistan's retaliatory-strike claim is reported by multiple outlets but flatly denied by Pakistan, leaving the facts in dispute]"
+    },
+    "category": "conflict",
+    "country": "アフガニスタン",
+    "region": "パクティカ州",
+    "lat": 32.7131,
+    "lon": 69.2766,
+    "occurredAt": "2026-12-23T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera / US News (AP配信)",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    "reliability": "medium",
+    "severity": 3
+  },
+  {
+    "id": "2026-12-25-02",
+    "headline": {
+      "ja": "パキスタン北西部ハイバル管区の葬儀で自爆攻撃、27人死亡",
+      "en": "Suicide bombing at funeral in Pakistan's Khyber district kills 27"
+    },
+    "summary": {
+      "ja": "事実:12月24日、パキスタン北西部ハイバル・パクトゥンクワ州ハイバル管区バラ(カンバル・ヘル村)で、前日(12月23日)に射殺された住民2人の葬儀の最中に自爆攻撃が発生し、州当局によれば少なくとも27人が死亡、数十人(報道により37〜52人)が負傷した。当初の報道では死者数は14〜19人とされていたが、その後27人に上方修正された。パキスタン・ターリバーン運動(TTP)は犯行への関与を否定したという。ザルダリ大統領は「極めて卑劣で非人道的な行為」と非難した。本件は、パキスタン・アフガニスタン間の越境攻撃応酬(同じ12月23〜24日)と同時期・同地域で発生しているが、現時点で両者の直接の関連を示す一次報道はない。\n\n推測:実行主体は本チェック時点で特定されておらず、前日の住民射殺事件との関係も含め背景は未確定。\n\n[信頼性: 中](攻撃の発生と27人という最新の死者数は複数の国際通信社(UPI、ABC、IOL等)が報じているが、死傷者数の内訳・発生時刻の詳細には報道間で差異があり、実行主体も未確定のため「中」とした)",
+      "en": "Fact: On Dec 24, a suicide bombing struck a funeral in Qambar Khel village, Bara tehsil, Khyber district, Khyber Pakhtunkhwa province, northwestern Pakistan — the funeral of two residents shot dead the previous day. Provincial authorities put the death toll at 27, with dozens more wounded (reports range 37-52). Early reports had put the toll at 14-19 before it was revised upward. The Pakistani Taliban (TTP) denied involvement. President Asif Ali Zardari called it \"an act of extreme cowardice and inhumanity.\" The attack occurred in the same period and region as the Pakistan-Afghanistan cross-border strike exchange, but no primary reporting yet links the two directly.\n\n[Reliability: Medium — the attack and the revised toll of 27 are reported by multiple international wire services (UPI, ABC, IOL), but casualty breakdowns and timing details vary across reports, and the perpetrator remains unconfirmed]"
+    },
+    "category": "conflict",
+    "country": "パキスタン",
+    "region": "ハイバル・パクトゥンクワ州",
+    "lat": 33.9147,
+    "lon": 71.4681,
+    "occurredAt": "2026-12-24T00:00:00+00:00",
+    "source": {
+      "name": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/24/Pakistan-funeral-suicide-bombing/6561798117107"
+    },
+    "reliability": "medium",
+    "severity": 3
   }
 ]
