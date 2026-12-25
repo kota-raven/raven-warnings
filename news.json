@@ -414,5 +414,49 @@
     },
     "reliability": "medium",
     "severity": 3
+  },
+  {
+    "id": "2026-12-25-03",
+    "headline": {
+      "ja": "ペルー南部プーノ州サンガバンで土石流、死者32〜54人(集計により相違)",
+      "en": "Mudslide in San Gaban, Puno region, southern Peru kills 32-54 (tolls vary by source)"
+    },
+    "summary": {
+      "ja": "事実:12月21日午後11時頃(現地時間)、ペルー南部プーノ州カラバヤ郡サンガバン地区チアコネケ地区ティウニ地区で、豪雨による土石流がインターオセアニック・ハイウェイを襲い、長距離バス2台・乗用車5台・ミニバン1台を巻き込んだ。現地当局はエルニーニョに伴う豪雨が原因としている。死者数は情報源・時点により32人(地元市長発表、12月23日時点)から54人(プーノ州緊急対応センター集計)まで幅があり、行方不明者数も60人前後と報じられているが未確定。負傷者は100人超との報道もある。\n\n推測:土砂の深さが2〜2.5メートルに達しており、死者数・行方不明者数は今後さらに変動する可能性がある。\n\n[信頼性: 中](Al Jazeera・CTV News等複数の国際メディアが報じているが、死者数が報道・発表主体により32人から54人まで大きく異なり、確定した公式統計に至っていないため「中」とした)",
+      "en": "Fact: Around 11pm local time on Dec 21, heavy rain triggered a mudslide in the Thiuni sector, Chacaneque, San Gaban district, Carabaya province, Puno region, southern Peru, hitting the Interoceanic Highway and sweeping away two long-distance buses, five cars and one minivan. Authorities attribute the rain to El Nino. Death tolls vary by source and date: the local mayor cited 32 deaths (as of Dec 23) while the Puno regional emergency operations centre's tally reached 54; roughly 60 people are reported missing, though this is unconfirmed, and over 100 injuries have been reported.\n\nSpeculation: With mud 2-2.5m deep still being cleared, the death and missing counts may change further.\n\n[Reliability: Medium — reported by multiple international outlets (Al Jazeera, CTV News, etc.), but the death toll ranges widely from 32 to 54 depending on the source and reporting time, with no single confirmed official count yet]"
+    },
+    "category": "disaster",
+    "country": "ペルー",
+    "region": "プーノ州サンガバン",
+    "lat": -13.3167,
+    "lon": -70.4333,
+    "occurredAt": "2026-12-22T04:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-people-die-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
+    },
+    "reliability": "medium"
+  },
+  {
+    "id": "2026-12-25-04",
+    "headline": {
+      "ja": "ガザ地区でイスラエル軍の攻撃、デイル・アル・バラ等6か所で少なくとも4〜5人死亡",
+      "en": "Israeli strikes across Gaza kill at least 4-5 in six locations including Deir al-Balah"
+    },
+    "summary": {
+      "ja": "事実:12月23日、ガザ地区のデイル・アル・バラ、ハンユニス、マガジ、アッ・ザワイダ、アッ・トゥファ、ヌセイラト難民キャンプの計6か所でイスラエル軍による攻撃があり、現地当局によれば少なくとも4〜5人が死亡、複数人が負傷した。昨年10月発効の停戦は続いているが、イスラエル軍は11月25日〜12月22日の間に停戦違反(ハマス等武装勢力によるものおよびそれに対するイスラエル側の軍事行動の双方を含む)が33件あったと発表しており、本件もこうした散発的な攻撃・応酬が続く中で発生した。\n\n推測:攻撃の対象・理由の詳細は報道により特定されていない。\n\n[信頼性: 中](Al Jazeeraが報じているが、死者数が記事タイトルと本文で「4人」「5人」と揺れており、イスラエル軍による公式な攻撃目的の発表は確認できていないため「中」とした)",
+      "en": "Fact: On Dec 23, Israeli forces struck six locations across Gaza — Deir al-Balah, Khan Younis, Maghazi, az-Zawayda, al-Tuffah and Nuseirat refugee camp — killing at least 4-5 people and wounding several others, according to local authorities. The ceasefire that took effect last October remains in place, but the Israeli military has reported 33 ceasefire-violation incidents (involving both Hamas-linked armed groups and Israeli military action against them) between Nov 25 and Dec 22; this incident occurred amid this pattern of sporadic strikes and exchanges.\n\nSpeculation: The specific targets and stated rationale for the strikes have not been detailed in reporting.\n\n[Reliability: Medium — reported by Al Jazeera, but the death toll is inconsistent between the headline (\"four\") and the article URL (\"five\"), and no official Israeli military statement on the strikes' objective has been confirmed]"
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "region": "ガザ地区(デイル・アル・バラ他)",
+    "lat": 31.4175,
+    "lon": 34.3503,
+    "occurredAt": "2026-12-23T00:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
+    },
+    "reliability": "medium"
   }
 ]
