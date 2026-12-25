@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T10:14:22.789Z",
+  "generatedAt": "2026-12-25T17:38:37.622Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 162,
+  "count": 171,
   "warnings": [
     {
       "id": "NAVAREA11-260563",
       "type": "NAVAREA11",
       "typeLabel": "NAVAREA XI",
-      "category": "その他",
+      "category": "海底施設",
       "number": "0563",
       "title": "北太平洋、マリアナ諸島北西、海底線回収作業",
       "publishedAt": "2026-12-24T21:00:00+09:00",
@@ -222,6 +222,452 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
     },
     {
+      "id": "JAPANNW-265134",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5134",
+      "title": "済州島南西、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          125.81666666666666,
+          32.983333333333334
+        ]
+      },
+      "rawText": "番号:26-5134   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島南岸、済州島南西、\r\r\n射撃、12月27日、30日、31日毎日2300Z-翌日0900Z、29日、30日\r\r\n毎日0000Z-0900Z、32-59N 125-49Eを中心とする半径5海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265134&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265133",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5133",
+      "title": "注文津港東（Ｄ−１５６）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            129,
+            38.233333333333334
+          ],
+          [
+            129.76666666666668,
+            38.233333333333334
+          ],
+          [
+            129.76666666666668,
+            37.8
+          ],
+          [
+            129.63333333333333,
+            37.8
+          ],
+          [
+            129.31666666666666,
+            38.166666666666664
+          ],
+          [
+            129,
+            38.166666666666664
+          ]
+        ]
+      },
+      "rawText": "番号:26-5133   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、注文津港東、\r\r\n射撃、12月27日-30日毎日2300Z-翌日0900Z、\r\r\n38-14N 129-00E 38-14N 129-46E \r\r\n37-48N 129-46E 37-48N 129-38E \r\r\n38-10N 129-19E 38-10N 129-00Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265133&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265132",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5132",
+      "title": "大青群島付近（Ｄ−１５３）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            124.08611111111111,
+            37.74861111111111
+          ],
+          [
+            124.6111111111111,
+            37.74861111111111
+          ],
+          [
+            124.6111111111111,
+            37.50277777777778
+          ],
+          [
+            124.08611111111111,
+            37.50388888888889
+          ]
+        ]
+      },
+      "rawText": "番号:26-5132   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島西岸、大青群島付近、\r\r\n射撃、12月28日0400Z-0700Z、29日-9年1月1日毎日0500Z-\r\r\n0800Z、37-44-55N 124-05-10E \r\r\n37-44-55N 124-36-40E 37-30-10N 124-36-40E\r\r\n37-30-14N 124-05-10Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265132&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265131",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5131",
+      "title": "済州島南（Ｄ−１４７）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          126.33333333333333,
+          32.666666666666664
+        ]
+      },
+      "rawText": "番号:26-5131   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島南岸、済州島南、\r\r\n射撃、12月28日-30日毎日0300Z-0900Z、\r\r\n32-40N 126-20Eを中心とする半径6海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265131&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265130",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5130",
+      "title": "迎日湾北東（Ｄ−１４２Ｂ）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          129.83333333333334,
+          36.333333333333336
+        ]
+      },
+      "rawText": "番号:26-5130   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、迎日湾北東、\r\r\n射撃、12月28日-9年1月2日毎日0000Z-0900Z、\r\r\n36-20N 129-50Eを中心とする半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265130&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265129",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5129",
+      "title": "鬱陵島東（Ｄ−１４１）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          131.2,
+          37.668055555555554
+        ]
+      },
+      "rawText": "番号:26-5129   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、鬱陵島東、\r\r\n射撃、12月27日1500Z-9年1月2日1459Z、3日0000Z-0900Z、\r\r\n37-30-05N 37-40-05N \r\r\n131-12-00E 131-25-00Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265129&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265128",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5128",
+      "title": "注文津港東（Ｄ−１３５）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128.96249999999998,
+            38.1
+          ],
+          [
+            129.06666666666666,
+            38.15833333333333
+          ],
+          [
+            129.50555555555556,
+            37.61666666666667
+          ],
+          [
+            129.40416666666667,
+            37.55833333333333
+          ]
+        ]
+      },
+      "rawText": "番号:26-5128   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、注文津港東、\r\r\n射撃、12月27日-30日毎日2300Z-翌日0900Z、\r\r\n38-06-00N 128-57-45E 38-09-30N 129-04-00E\r\r\n37-37-00N 129-30-20E 37-33-30N 129-24-15E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265128&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265127",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5127",
+      "title": "大青群島付近（Ｄ−１３１）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            124.06944444444444,
+            37.9
+          ],
+          [
+            124.06944444444444,
+            37.983333333333334
+          ],
+          [
+            124.63611111111112,
+            37.983333333333334
+          ],
+          [
+            124.70833333333334,
+            37.98916666666667
+          ],
+          [
+            124.70833333333334,
+            37.9
+          ],
+          [
+            124.63611111111112,
+            37.9
+          ]
+        ]
+      },
+      "rawText": "番号:26-5127   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島西岸、大青群島付近、\r\r\n射撃、12月28日、30日毎日0900Z-1400Z、\r\r\n37-54-00N 124-04-10E 37-59-00N 124-04-10E\r\r\n37-59-00N 124-38-10E 37-59-21N 124-42-30E\r\r\n37-54-00N 124-42-30E 37-54-00N 124-38-10E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265127&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265126",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5126",
+      "title": "群山港西（Ｄ−１２３）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          125,
+          36
+        ]
+      },
+      "rawText": "番号:26-5126   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島西岸、群山港西、\r\r\n射撃、12月27日2300Z-翌日0900Z、28日-30日毎日2300Z-\r\r\n翌日1000Z、35-35N 36-00N 125-00E 125-30E\r\r\nの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265126&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265125",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5125",
+      "title": "迎日湾北東（Ｄ−１２０）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            130.41666666666666,
+            36.733333333333334
+          ],
+          [
+            130.91666666666666,
+            36.416666666666664
+          ],
+          [
+            130.91666666666666,
+            36.28333333333333
+          ],
+          [
+            130.48333333333332,
+            36.03333333333333
+          ],
+          [
+            130.41666666666666,
+            36.03333333333333
+          ]
+        ]
+      },
+      "rawText": "番号:26-5125   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、迎日湾北東、\r\r\n射撃、12月27日、28日毎日2300Z-翌日0900Z、\r\r\n36-44N 130-25E 36-25N 130-55E\r\r\n36-17N 130-55E 36-02N 130-29E\r\r\n36-02N 130-25Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265125&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265124",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5124",
+      "title": "蔚山港北東（Ｄ−１１９）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            129.66805555555555,
+            35.78333333333333
+          ],
+          [
+            130.20333333333332,
+            35.71666666666667
+          ],
+          [
+            130.20333333333332,
+            35.626666666666665
+          ],
+          [
+            129.86333333333332,
+            35.46555555555556
+          ],
+          [
+            129.66805555555555,
+            35.46666666666667
+          ]
+        ]
+      },
+      "rawText": "番号:26-5124   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、蔚山港北東、\r\r\n射撃、12月28日0000Z-0700Z、29日0000Z-1200Z、\r\r\n30日、31日毎日0000Z-0900Z、35-47-00N 129-40-05E\r\r\n35-43-00N 130-12-12E 35-37-36N 130-12-12E\r\r\n35-27-56N 129-51-48E 35-28-00N 129-40-05E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265124&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265123",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5123",
+      "title": "済州島東（Ｄ−１１８）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            127.66666666666667,
+            34
+          ],
+          [
+            128.5,
+            34
+          ],
+          [
+            127.83333333333333,
+            33.166666666666664
+          ],
+          [
+            127.66666666666667,
+            33.166666666666664
+          ]
+        ]
+      },
+      "rawText": "番号:26-5123   発表日時:2026年12月25日 20時\r\n\n\r\n朝鮮半島南岸、済州島東、\r\r\n射撃、12月30日、31日、9年1月3日毎日0400Z-0900Z、\r\r\n34-00N 127-40E 34-00N 128-30E\r\r\n33-10N 127-50E 33-10N 127-40Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265123&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265122",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5122",
+      "title": "鬱陵島南西（Ｄ−１１５）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5122   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、鬱陵島南西、\r\r\n射撃、12月27日-30日毎日2300Z-翌日0900Z、\r\r\n37-24.0N 129-45.0E 37-13.5N 131-00.0E\r\r\n36-49.0N 131-00.0Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265122&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265121",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5121",
+      "title": "巨済島南東（Ｄ−９９）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128.72416666666666,
+            34.68444444444444
+          ],
+          [
+            128.84194444444447,
+            34.76833333333333
+          ],
+          [
+            128.89388888888888,
+            34.778888888888886
+          ],
+          [
+            129.05583333333334,
+            34.56305555555555
+          ],
+          [
+            128.71972222222223,
+            34.15361111111111
+          ],
+          [
+            128.58722222222224,
+            34.336666666666666
+          ]
+        ]
+      },
+      "rawText": "番号:26-5121   発表日時:2026年12月25日 20時\r\n\n\r\n朝鮮半島南岸、巨済島南東、\r\r\n射撃、12月27日、28日毎日2300Z-翌日0600Z、\r\r\n29日、30日毎日2300Z-0900Z、34-41-04N 128-43-27E\r\r\n34-46-06N 128-50-31E 34-46-44N 128-53-38E\r\r\n34-33-47N 129-03-21E 34-09-13N 128-43-11E\r\r\n34-20-12N 128-35-14Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265121&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265120",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5120",
+      "title": "巨済島南西（Ｄ−７２）、射撃",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128,
+            34.16138888888889
+          ],
+          [
+            128.19083333333333,
+            34.30027777777777
+          ],
+          [
+            128.58333333333334,
+            34.3
+          ],
+          [
+            128.58722222222224,
+            34.336666666666666
+          ],
+          [
+            128.71972222222223,
+            34.15361111111111
+          ],
+          [
+            128.58333333333334,
+            34
+          ],
+          [
+            128,
+            34
+          ]
+        ]
+      },
+      "rawText": "番号:26-5120   発表日時:2026年12月25日 20時\r\n\n\r\n朝鮮半島南岸、巨済島南西、\r\r\n射撃、12月28日、30日、31日毎日0000Z-0700Z、29日0000Z-\r\r\n1200Z、34-09-41N 128-00-00E\r\r\n34-18-01N 128-11-27E 34-18-00N 128-35-00E\r\r\n34-20-12N 128-35-14E 34-09-13N 128-43-11E\r\r\n34-00-00N 128-35-00E 34-00-00N 128-00-00E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265120&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265119",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "漂流物等",
+      "number": "5119",
+      "title": "オマーン湾、火災船あり",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5119   発表日時:2026年12月25日 20時\r\n\n\r\n★ オマーン湾、\r\r\n火災船(M/V UANG YUAN JU XING)あり、12月25日、\r\r\n24-14.0N 057-08.8E。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265119&LANG=JP"
+    },
+    {
       "id": "JAPANNW-265118",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -336,14 +782,14 @@
       "title": "オマーン湾、火災船あり",
       "publishedAt": "2026-12-25T00:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-5113   発表日時:2026年12月25日 00時\r\n\n\r\n★ オマーン湾、\r\r\n火災船(M/V AL TARF)あり、12月24日、\r\r\n24-52.56N 056-32.83E。",
+      "rawText": "番号:26-5113   発表日時:2026年12月25日 00時\r\n\n\r\n★ オマーン湾、\r\r\n火災船(M/V AL TARF)あり、\r\r\n24-52.56N 056-32.83E。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265113&LANG=JP"
     },
     {
       "id": "JAPANNW-265111",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
-      "category": "その他",
+      "category": "海底施設",
       "number": "5111",
       "title": "北太平洋、マリアナ諸島北西、海底線回収作業",
       "publishedAt": "2026-12-24T20:00:00+09:00",
@@ -374,54 +820,6 @@
       "geometry": null,
       "rawText": "番号:26-5110   発表日時:2026年12月24日 20時\r\n\n\r\n沖縄島東及びソロモン諸島北西、\r\r\n宇宙ゴミ落下、12月27日0900-1500、\r\r\n(1)27-15.05N 131-07.27E\r\r\n   27-47.25N 131-39.75E\r\r\n   26-49.20N 132-51.40E\r\r\n   26-16.95N 132-18.85E、\r\r\n(2)26-55.72N 131-33.25E\r\r\n   27-27.82N 132-05.77E\r\r\n   26-29.50N 133-16.97E\r\r\n   25-57.37N 132-44.40E、\r\r\n12月27日0000Z-0600Z、\r\r\n(3)03-24.63S 160-19.07E\r\r\n   02-56.60S 160-52.02E\r\r\n   05-25.65S 162-57.90E\r\r\n   05-53.60S 162-24.92E、\r\r\nで囲まれる各海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265110&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265109",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5109",
-      "title": "沖縄島西、射撃終了",
-      "publishedAt": "2026-12-24T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5109   発表日時:2026年12月24日 20時\r\n\n\r\n沖縄島西、\r\r\n射撃終了。\r\r\n(5052削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265109&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265108",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5108",
-      "title": "相模湾、射撃終了",
-      "publishedAt": "2026-12-24T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5108   発表日時:2026年12月24日 20時\r\n\n\r\n相模湾、\r\r\n射撃終了。\r\r\n(5051削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265108&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265107",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5107",
-      "title": "隠岐諸島東、射撃中止",
-      "publishedAt": "2026-12-24T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5107   発表日時:2026年12月24日 20時\r\n\n\r\n隠岐諸島東、\r\r\n射撃中止。\r\r\n(5071削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265107&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265105",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5105",
-      "title": "インド東岸、危険な訓練",
-      "publishedAt": "2026-12-24T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5105   発表日時:2026年12月24日 08時\r\n\n\r\n★ インド東岸、\r\r\n危険な訓練、12月25日0030Z-0530Z、\r\r\n16-39.17N 16-49.38N 082-40.49E 082-51.08E\r\r\nの各線で囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265105&LANG=JP"
     },
     {
       "id": "JAPANNW-265102",
@@ -1048,42 +1446,6 @@
       },
       "rawText": "番号:26-5056   発表日時:2026年12月20日 08時\r\n\n\r\n★ 朝鮮半島南岸、済州島南、\r\r\n射撃、12月24日-27日毎日0300Z-0900Z、32-40N 126-20E\r\r\nを中心とする半径6海里の円内。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265056&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265055",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5055",
-      "title": "迎日湾北東（Ｄ−１４２Ｂ）、射撃",
-      "publishedAt": "2026-12-20T08:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          129.83333333333334,
-          36.333333333333336
-        ]
-      },
-      "rawText": "番号:26-5055   発表日時:2026年12月20日 08時\r\n\n\r\n★ 朝鮮半島東岸、迎日湾北東、\r\r\n射撃、12月21日-25日毎日0000Z-0900Z、36-20N 129-50E\r\r\nを中心とする半径5海里の円内。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265055&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265054",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5054",
-      "title": "鬱陵島東（Ｄ−１４１）、射撃",
-      "publishedAt": "2026-12-20T08:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          131.2,
-          37.668055555555554
-        ]
-      },
-      "rawText": "番号:26-5054   発表日時:2026年12月20日 08時\r\n\n\r\n★ 朝鮮半島東岸、鬱陵島東、\r\r\n射撃、12月20日、21日毎日1500Z-翌日1459Z、23日0000Z-\r\r\n1400Z、24日0000Z-1400Z、1500Z-翌日1459Z、\r\r\n37-30-05N 37-40-05N 131-12-00E 131-25-00E\r\r\nの各線で囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265054&LANG=JP"
     },
     {
       "id": "JAPANNW-265053",
@@ -2602,16 +2964,28 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
-      "id": "NAVTEX-262484",
+      "id": "NAVTEX-262486",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
       "category": "協力依頼",
-      "number": "2484",
-      "title": "北海道東岸、本州北岸及び北西岸、避難勧告",
-      "publishedAt": "2026-12-25T17:00:00+09:00",
+      "number": "2486",
+      "title": "本州北岸及び本州北西岸、避難勧告",
+      "publishedAt": "2026-12-25T21:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-2484    発表日時:2026年12月25日 17時\r\n\n\r\n北海道東岸、本州北岸及び北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(2473削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262484&LANG=JP"
+      "rawText": "番号:26-2486    発表日時:2026年12月25日 21時\r\n\n\r\n本州北岸及び本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(2484削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262486&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262485",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "航路標識",
+      "number": "2485",
+      "title": "姫路港、広畑航路第４号灯浮標復旧",
+      "publishedAt": "2026-12-25T21:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2485    発表日時:2026年12月25日 21時\r\n\n\r\n姫路港、\r\r\n広畑航路第4号灯浮標復旧。\r\r\n(1925削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262485&LANG=JP"
     },
     {
       "id": "NAVTEX-262483",
@@ -2776,18 +3150,6 @@
       "geometry": null,
       "rawText": "番号:26-2477    発表日時:2026年12月24日 20時\r\n\n\r\n秋田船川港、船川区、\r\r\n荒天のため対象船舶に対し錨泊自粛の勧告、解除発表までの間、\r\r\n詳細は秋田船川港長に問い合わせられたい。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262477&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262476",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "訓練試験",
-      "number": "2476",
-      "title": "隠岐諸島東、射撃中止",
-      "publishedAt": "2026-12-24T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2476    発表日時:2026年12月24日 21時\r\n\n\r\n隠岐諸島東、\r\r\n射撃中止。\r\r\n(2451削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262476&LANG=JP"
     },
     {
       "id": "NAVTEX-262475",
@@ -3364,18 +3726,6 @@
       "geometry": null,
       "rawText": "番号:26-1929    発表日時:2026年10月10日 23時\r\n\n\r\n苫小牧港、4区、\r\r\n水中障害物(錨鎖、長さ316メートル)あり、\r\r\n42-34.64N 141-40.96E。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=261929&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-261925",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "1925",
-      "title": "姫路港、広畑航路第４号灯浮標流失",
-      "publishedAt": "2026-10-10T11:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-1925    発表日時:2026年10月10日 11時\r\n\n\r\n姫路港、\r\r\n広畑航路第4号灯浮標(34-44.5N\r\r\n134-37.4E、灯台表第1巻、3869)流失。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=261925&LANG=JP"
     },
     {
       "id": "NAVTEX-261788",
