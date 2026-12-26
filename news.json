@@ -1,180 +1,5 @@
 [
   {
-    "id": "2026-12-24-01",
-    "headline": {
-      "ja": "スーダン・ニャラの避難民キャンプ等へのドローン攻撃、国連「数十人死亡」 死者数は情報源により大きく相違",
-      "en": "Drone strikes hit displacement camp and market near Sudan's Nyala; UN says dozens killed, tolls vary widely by source"
-    },
-    "summary": {
-      "ja": "事実: 国連人道問題調整事務所(OCHA)は12月21日、南ダルフール州ニャラ近郊の避難民キャンプ(デリグ)でのサッカー場を含む複数地点が12月20日(土)にドローン攻撃を受け、数十人が死亡、数百人が負傷したと確認したが、具体的な死者数の公表や攻撃主体の特定は行わなかった。人権団体「エマージェンシー・ロイヤーズ」は、キャンプのサッカー場への攻撃で子供4人を含む民間人13〜19人が死亡したとし、スーダン国軍によるものと非難した。一方、RSF寄りの連合組織「タシス」は、市場への別の攻撃を含め計120人が死亡したと主張しているが、この数字は対立当事者側の発表であり独立検証はできていない。\n\n推測: なし(国連・人権団体・複数メディアの報道に基づく事実のみ。死者数は13人〜120人まで情報源により大きく異なり、本稿では未確定として扱う)\n\n[信頼性: 高](国連人道問題調整事務所の攻撃発生・民間人被害確認自体は確認済み)。具体的な死者数・攻撃主体については[信頼性: 未確認情報](出典により13人・19人・75人・120人と大きく相違)",
-      "en": "Fact: The UN's humanitarian office (OCHA) confirmed on Dec 21 that drone strikes hit several sites, including a football pitch at the Derig displacement camp, near Nyala in South Darfur on Saturday Dec 20, killing dozens and injuring hundreds, though it did not give a precise toll or assign blame. Rights group Emergency Lawyers said 13-19 civilians, including 4 children, died in the strike on the camp's football pitch and blamed Sudan's army. The RSF-aligned Tasis coalition claimed a combined 120 deaths across the camp and a separate market strike, but this figure comes from a warring party and is not independently verified.\n\nSpeculation: none (based on UN, rights-group and multiple media reports; death toll estimates range from 13 to 120 depending on source and are treated here as unconfirmed)\n\n[Reliability: High for the fact that an attack with civilian casualties occurred, per UN OCHA]. Specific death toll and attribution: [Reliability: Unconfirmed — sources vary widely, from 13 to 120 deaths]"
-    },
-    "category": "conflict",
-    "country": "スーダン",
-    "region": "ニャラ(南ダルフール州)",
-    "lat": 12.05,
-    "lon": 24.88,
-    "occurredAt": "2026-12-20T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera / UN OCHA",
-      "url": "https://aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-24-02",
-    "headline": {
-      "ja": "エクアドル・サンビセンテで豪雨による洪水・土砂災害、死者19人に エルニーニョ豪雨の全国死者は85人に拡大",
-      "en": "Floods and mudslides kill 19 in Ecuador's San Vicente; nationwide El Nino death toll rises to 85"
-    },
-    "summary": {
-      "ja": "事実: エクアドル国家リスク管理庁(SNGR)によると、同国北西部マナビ州サンビセンテで12月18日(金)の豪雨による洪水・土砂災害が発生し、12月21日時点で確認された死者は19人、行方不明者は1人となった。郡当局者は一部メディアに対し死者27人との見方を示しているが、SNGRの確認数とは一致していない。国防省は軍のヘリコプターで孤立地域から住民・ペット55人を救助したと発表した。エクアドルでは8月29日の非常事態宣言以降、エルニーニョに伴う豪雨関連の災害による全国の死者が85人に達したという。\n\n推測: なし(SNGR・エクアドル国防省発表、複数メディアの報道に基づく事実のみ。郡当局者による死者27人という数字は未確定の推測情報として扱う)\n\n[信頼性: 高](SNGR公式発表、Al Jazeera・AP通信配信記事等複数メディアが死者19人・行方不明1人を一致して報道)",
-      "en": "Fact: Ecuador's National Risk Management Secretariat (SNGR) said floods and mudslides triggered by heavy rain hit San Vicente, a coastal town in northwestern Manabi province, on Friday Dec 18, with the confirmed death toll reaching 19 and one person still missing as of Dec 21. A provincial official separately told some outlets the toll could be as high as 27, a figure that does not match SNGR's official count. Ecuador's defense ministry said the armed forces rescued 55 people and their pets by helicopter from a flood-isolated area. The nationwide death toll from El Nino-linked rain disasters since Ecuador's Aug 29 state of emergency declaration has reached 85.\n\nSpeculation: none (based on SNGR and Ecuador's defense ministry statements and multiple media reports; the provincial official's toll of 27 is treated as unconfirmed)\n\n[Reliability: High — SNGR's official statement and multiple outlets including Al Jazeera and AP wire reports consistently report 19 confirmed deaths and 1 missing]"
-    },
-    "category": "disaster",
-    "country": "エクアドル",
-    "region": "マナビ州(サンビセンテ)",
-    "lat": -0.59,
-    "lon": -80.407,
-    "occurredAt": "2026-12-18T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-24-03",
-    "headline": {
-      "ja": "バングラデシュ・ゴパルガンジ/マダリプルで衝突、禁止政党アワミ連盟支持者ら少なくとも9人死亡",
-      "en": "At least 9 killed in clashes between banned Awami League supporters and security forces in Bangladesh's Gopalganj, Madaripur"
-    },
-    "summary": {
-      "ja": "事実: バングラデシュ中部のゴパルガンジ県ムクスドプル(ボライトラ)およびマダリプル県ラジョイル(テケルハット)で12月19日(土)、禁止政党アワミ連盟(元首相シェイク・ハシナ氏の政党)の支持者らと治安部隊・新党NCP関係者との衝突が発生し、ダッカ〜バリサル幹線道路が封鎖された。地元警察当局は12月20日時点で死者が9人に増加したと確認し、アワミ連盟関係者ら100人超が負傷したとされる。内務相は当初死者8人としていた。衝突は、ハシナ氏の帰国表明を巡る緊張の高まりを背景に発生した。\n\n推測: なし(バングラデシュ警察当局・複数現地メディアの報道に基づく事実のみ。アワミ連盟側は死者12人と主張しているが他メディアでは確認が取れていない)\n\n[信頼性: 中](死者数は報道時点により4人→7人→8人→9人と変動しており、最終確定値ではない可能性がある)",
-      "en": "Fact: Clashes broke out on Sat Dec 19 between supporters of the banned Awami League (former PM Sheikh Hasina's party) and security forces/NCP activists in Boraitola (Muksudpur, Gopalganj district) and Tekerhat (Rajoir, Madaripur district) in central Bangladesh, blocking the Dhaka-Barishal highway. Local police confirmed the death toll had risen to 9 as of Dec 20, with more than 100 Awami League-linked activists injured; the home minister had earlier given a toll of 8. The violence came amid rising tension over Hasina's announced plan to return from exile.\n\nSpeculation: none (based on Bangladesh police and multiple local media reports; the Awami League's own claim of 12 dead is unverified by other outlets)\n\n[Reliability: Medium — death toll has shifted upward across reports (4→7→8→9) and may not yet be final]"
-    },
-    "category": "conflict",
-    "country": "バングラデシュ",
-    "region": "ゴパルガンジ県・マダリプル県",
-    "lat": 23.005,
-    "lon": 89.8266,
-    "occurredAt": "2026-12-19T00:00:00+00:00",
-    "source": {
-      "name": "The Financial Express (Bangladesh)",
-      "url": "https://thefinancialexpress.com.bd/national/at-least-nine-killed-in-clashes-across-madaripur-gopalganj"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-24-04",
-    "headline": {
-      "ja": "イエメン・ラスイサ港へのサウジ主導連合軍攻撃でタンカー被弾、フーシ派はジッダ・ジザーンへ報復攻撃",
-      "en": "Saudi-led coalition strikes Houthi-held Ras Isa port hitting tankers; Houthis retaliate with strikes on Jeddah, Jazan"
-    },
-    "summary": {
-      "ja": "事実: サウジ主導連合軍は12月19日、フーシ派(イエメン)支配下のホデイダ州ラスイサ港(燃料輸入ターミナル)を、密輸物資の集積拠点であるとして攻撃し、国連検査を経ずに入港したとする船舶3隻にも何らかの措置を取ったと発表した。インド海運当局によると、同港に係留中だったモザンビーク船籍ガスタンカー「MT Ruha Gas」(インド人船員19人含む)が「飛翔体」に被弾したという。別の報道ではパナマ船籍原油タンカー「ANAYA」が同日ミサイルを受け、乗員・警備要員計26人全員が救命いかだで避難したとされるが、両報道の船名は一致せず、被弾船舶の特定は未確定。これを受けフーシ派はサウジ主要港への報復を警告し、連合軍は12月20日、フーシ派のドローンがサウジ・ジッダのガス施設「Khazeen Gas」を攻撃したと発表、12月21日にはジザーン港の埠頭への攻撃でフィリピン人労働者1人が死亡、2人が負傷したと報じられた。\n\n推測: なし(サウジ主導連合軍発表・インド海運当局・複数メディアの報道に基づく事実のみ。被弾タンカーの船名・隻数は報道により相違し未確定)\n\n[信頼性: 中](攻撃の発生自体は連合軍発表・複数メディアで確認済みだが、被弾船舶の特定・死傷者数の一部に相違あり)",
-      "en": "Fact: On Dec 19 the Saudi-led coalition struck the Houthi-held Ras Isa fuel-import terminal in Yemen's Hodeidah governorate, saying it was being used to store smuggled supplies, and said it took action against three vessels it said had entered Yemeni waters without UN inspection. India's shipping ministry said the Mozambique-flagged gas tanker MT Ruha Gas (with 19 Indian crew) was hit by a projectile while moored at the terminal; a separate report says the Panama-flagged crude tanker ANAYA was struck by missiles the same day, with all 26 crew and security personnel abandoning ship safely — the two reports' vessel names do not match and the identification remains unconfirmed. The Houthis warned of retaliation against major Saudi ports; the coalition said a Houthi drone hit the Khazeen Gas facility in Jeddah on Dec 20, and a Dec 21 strike on a wharf at Jazan port reportedly killed one Filipino worker and injured two others.\n\nSpeculation: none (based on coalition statements, India's shipping ministry and multiple media reports; the identity/number of struck tankers differs between sources and is unconfirmed)\n\n[Reliability: Medium — that strikes occurred is confirmed by the coalition and multiple outlets, but vessel identification and some casualty details conflict]"
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "region": "ラスイサ港(ホデイダ州)",
-    "lat": 15.2,
-    "lon": 42.64,
-    "occurredAt": "2026-12-19T00:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera / The National",
-      "url": "https://aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-24-05",
-    "headline": {
-      "ja": "日銀、政策金利を0.25%引き上げ1.5%に 31年ぶり高水準、インフレ対応で追加利上げ",
-      "en": "Bank of Japan raises policy rate to 1.5%, a 31-year high, as inflation picks up"
-    },
-    "summary": {
-      "ja": "事実: 日本銀行は12月18日の金融政策決定会合で、政策金利を0.25%引き上げて約1.5%とすることを決定した(7対2の賛成多数、反対は浅田統一郎氏・佐藤文乃氏)。新しい金利は12月21日から適用される。利上げは1995年以来31年ぶりの高水準で、2026年中では3回目の利上げとなる。植田和男総裁は次回利上げの時期について明言しなかったが、日銀は今回が最後の利上げではないとの姿勢を示した。ロイターの調査では、2027年3月末までに1.75%、2028年までに2%への到達が見込まれるという。\n\n推測: なし(日本銀行発表・複数メディアの報道に基づく事実のみ)\n\n[信頼性: 高](日本銀行の公式発表に基づく)",
-      "en": "Fact: The Bank of Japan's Monetary Policy Meeting on Dec 18 raised its policy rate by 0.25 percentage points to around 1.5%, in a 7-2 vote (dissenters: Toichiro Asada, Ayano Sato), effective Dec 21. The rate is the highest since 1995, and the third hike of 2026. Governor Kazuo Ueda gave no clear signal on timing of the next move, but the BOJ indicated this would not be the last hike; a Reuters poll expects 1.75% by end-March 2027 and 2% by 2028.\n\nSpeculation: none (based on the Bank of Japan's official statement and multiple media reports)\n\n[Reliability: High — based on the Bank of Japan's official announcement]"
-    },
-    "category": "economy",
-    "country": "日本",
-    "lat": 36.2048,
-    "lon": 138.2529,
-    "occurredAt": "2026-12-18T00:00:00+00:00",
-    "source": {
-      "name": "stockanalysis.com(ロイター配信)",
-      "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
-    },
-    "reliability": "high"
-  },
-  {
-    "id": "2026-12-24-06",
-    "headline": {
-      "ja": "セルビア爆薬工場爆発、死者20人に上方修正 米情報当局「ロシアGRUが関与」との報道も",
-      "en": "Serbia explosives plant blast toll rises to 20; US intelligence reportedly ties blast to Russia's GRU"
-    },
-    "summary": {
-      "ja": "事実: セルビア内相イヴィツァ・ダチッチ氏は12月22日、バリッチの国営爆薬工場「プルヴァ・イスクラ」爆発(12月12日発生、既報)の確定死者数を20人(16人から4人上方修正)と発表した。別途、ニューヨーク・タイムズ紙は12月21日、米情報当局がロシア軍参謀本部情報総局(GRU)の関与を評価していると報じ、ブルームバーグ通信も同工場がロシア情報機関の標的リストに含まれていたと伝えた。同工場はウクライナ向け弾薬を供給するセルビア最大手メーカー、クルシク社・スロボダ社に爆薬を供給しているとされ、ロシア対外情報庁(SVR)は2025年にセルビアの軍需企業によるウクライナへの弾薬供給を公に非難していた。ロシア側は関与を否定しており、セルビア当局も原因(過失か破壊工作か)について結論を出しておらず捜査を継続している。\n\n推測: なし(セルビア内相の公式発表、ニューヨーク・タイムズ/ブルームバーグ(いずれも匿名の米情報当局者を情報源とする)の報道に基づく事実のみ。GRU関与は米政府の公式確認・ロシア側の認否を伴わない情報機関評価の報道段階にとどまる)\n\n[信頼性: 高](死者20人への上方修正はダチッチ内相の公式発表に基づく)。ロシアGRU関与説は[信頼性: 未確認情報](匿名の米情報当局者の見解の報道であり、米政府の公式確認はなくロシア側は否定)",
-      "en": "Fact: Serbian Interior Minister Ivica Dačić announced on Dec 22 that the confirmed death toll from the Dec 12 explosions at the state explosives plant \"Prva Iskra\" in Baric (previously reported) had risen to 20, up from 16, after four more deaths were confirmed. Separately, the New York Times reported on Dec 21 that U.S. intelligence assesses Russia's military intelligence agency (GRU) was behind the blast, and Bloomberg reported the plant had been on a Russian intelligence target list. The plant reportedly supplies explosives to Serbia's largest ammunition makers, Krušik and Sloboda, which have been linked to arms reaching Ukraine; Russia's foreign intelligence service (SVR) publicly accused Serbian arms makers in 2025 of supplying ammunition to Ukraine. Moscow has denied involvement, and Serbian authorities have not determined a cause (accident vs. sabotage) as the investigation continues.\n\n[Reliability: High] for the toll revision to 20 (official statement by the Interior Minister). [Reliability: Unconfirmed] for the Russia/GRU involvement claim (based on anonymous U.S. intelligence sources reported by NYT/Bloomberg; no on-record U.S. government confirmation, and Russia denies it)."
-    },
-    "category": "conflict",
-    "country": "セルビア",
-    "region": "バリッチ(ベオグラード近郊・オブレノヴァツ市)",
-    "lat": 44.6667,
-    "lon": 20.3333,
-    "occurredAt": "2026-12-21T00:00:00+00:00",
-    "source": {
-      "name": "Dawn / Al Jazeera / N1",
-      "url": "https://www.dawn.com/news/2052702/us-believes-russia-was-behind-serbia-explosives-factory-blast"
-    },
-    "reliability": "medium"
-  },
-  {
-    "id": "2026-12-24-07",
-    "headline": {
-      "ja": "イラン・テヘラン近郊で車両爆発、技術専門家ら2人死亡 暗殺疑惑も身元・実行者は未確定",
-      "en": "Car bomb kills two near Tehran, Iran; suspected assassination but identity and culprit unconfirmed"
-    },
-    "summary": {
-      "ja": "事実: イラン国営通信IRNA・準公式タスニム通信は、12月20日(日)午前8時30分頃、テヘラン西方サファダシュト(首都から約65km)で乗用車(青いニッサン車)が爆発し、技術専門家とその運転手の男性2人が死亡したと報じた。被害者の身元についてAl Arabiyaは無線通信技術者ファルシャド・ラーホーティー氏と報じたが、IRNAはテヘラン州司法当局者の話として同報道を「不正確」としており、身元は本稿時点で確定していない。イラン内外のメディアは本件を「標的を絞った暗殺」の可能性があると報じ、一部ではイスラエルの関与を示唆しているが、いずれの当事者からも関与の確認・認否はない。テヘラン州司法当局トップは死者2人を確認し、捜査当局に調査を指示したという。\n\n推測: なし(イラン国営・準公式メディアおよび複数国際メディアの報道に基づく事実のみ。爆発の原因・実行主体・被害者の身元はいずれも未確定であり、断定しない)\n\n[信頼性: 未確認情報](爆発の発生・死者2人という事実自体は複数メディアが報じているが、原因・実行主体・被害者の身元についてはイラン国営メディア自身が食い違う情報を出しており未確定)",
-      "en": "Fact: Iranian state and semi-official media (IRNA, Tasnim) reported that a car (a blue Nissan) exploded around 8:30am local time on Sunday, Dec 20, in Safadasht, about 65km west of Tehran, killing a \"technical specialist\" and his driver. Al Arabiya reported the victim was wireless communications expert Farshad Lahouti, but IRNA cited provincial judiciary officials calling that report \"inaccurate,\" leaving the victim's identity unconfirmed. Iranian and international media described the blast as a suspected \"targeted assassination,\" with some reports speculating Israeli involvement, though no party has confirmed or acknowledged responsibility. The head of Tehran province's judiciary confirmed two deaths and ordered an investigation.\n\n[Reliability: Unconfirmed] — the explosion and two deaths are reported by multiple outlets, but the cause, perpetrator and victim's identity remain unconfirmed and even contradictory within Iranian state media."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "region": "テヘラン州",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2026-12-20T05:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
-    },
-    "reliability": "unconfirmed"
-  },
-  {
-    "id": "2026-12-24-08",
-    "headline": {
-      "ja": "ウクライナ・ロシア、クリスマス休戦開始も双方が違反を相互非難 ザポリージャで死傷者",
-      "en": "Ukraine and Russia begin Christmas truce, but both sides accuse each other of violations; casualties in Zaporizhzhia"
-    },
-    "summary": {
-      "ja": "事実: ウクライナとロシアは米国の仲介により12月24日0時1分(モスクワ時間)から12月26日までの3日間のクリスマス休戦を開始した。ウクライナのNGO「ZMINA」は、12月24日のロシア軍砲撃により民間人少なくとも3人が死亡、32人が負傷したと報じた。休戦開始後もザポリージャ州でロシア軍無人機による車両への攻撃があったと報じられ、クラマトルシクでもロシア軍によるインフラ攻撃が当局から報告された。一方ロシア国防省は、ウクライナ軍による休戦違反が346件に上ったと主張し、自軍は休戦を厳格に順守していると発表、ロシア南部ロストフ州へのウクライナ軍無人機攻撃で1人が死亡したとした。双方とも本稿時点で長距離による大規模な航空攻撃は報告していない。ゼレンスキー大統領は休戦の2週間への延長を改めて求めたが、クレムリン報道官は延長についてはまだ協議していないとした。\n\n推測: なし(複数の一次報道・当局発表に基づく事実のみ。双方の「相手が違反した」との主張はいずれも当事者発表であり独立検証はされていない)\n\n[信頼性: 高](休戦開始および12月24日の民間人死傷者数は、Al Jazeera・ABC News・Kyiv Post等複数メディアが一致して報道)。ロシア国防省による「ウクライナ側違反346件」との主張は[信頼性: 未確認情報](ロシア政府の一方的発表であり独立検証なし)",
-      "en": "Fact: Ukraine and Russia began a US-brokered three-day Christmas truce from 00:01 Moscow time on Dec 24 through Dec 26. Ukrainian NGO ZMINA reported Russian shelling on Dec 24 killed at least three civilians and injured 32. Reports said a Russian drone struck a vehicle in Zaporizhzhia oblast after the truce began, and authorities reported a Russian attack on infrastructure in Kramatorsk. Russia's Defense Ministry claimed Ukrainian forces committed 346 truce violations while its own forces strictly observed the ceasefire, and said a Ukrainian drone strike on Russia's Rostov region killed one person. Neither side reported large-scale long-range aerial strikes as of this report. President Zelenskyy renewed his call to extend the truce to two weeks, but the Kremlin spokesman said no extension talks had taken place.\n\n[Reliability: High for the truce start and Dec 24 civilian casualties (Al Jazeera, ABC News, Kyiv Post, ZMINA). Russia's claim of \"346 Ukrainian violations\" is Unconfirmed — an unverified one-sided government statement]"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "ザポリッジャ州",
-    "lat": 47.8388,
-    "lon": 35.1396,
-    "occurredAt": "2026-12-24T05:00:00+00:00",
-    "source": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-    },
-    "reliability": "high"
-  },
-  {
     "id": "2026-12-25-01",
     "headline": {
       "ja": "パキスタン軍、アフガニスタン・パクティカ州を空爆し12人死亡 アフガン側は報復攻撃を主張",
@@ -394,5 +219,26 @@
       "url": "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
     },
     "reliability": "medium"
+  },
+  {
+    "id": "2026-12-27-01",
+    "headline": {
+      "ja": "ミャンマー国軍、クリスマスに36時間の一方的停戦を宣言 空爆は継続と報道",
+      "en": "Myanmar military declares unilateral 36-hour Christmas ceasefire; airstrikes reportedly continue"
+    },
+    "summary": {
+      "ja": "事実: ミャンマー国軍政権(ミン・アウン・フライン大統領)は12月23日、12月24日18時から26日6時まで(現地時間)の36時間の一方的停戦を発表した。「自衛的対応」は停戦の対象外とされた。Al Jazeera等は発表前後も空爆が続いていると報じた。反政府の国民統合政府(NUG)報道官は停戦を「信頼できない」と一蹴した。あわせて2月5〜9日に民族武装勢力等を招く連邦和平会議の開催も発表された。[信頼性: 高](停戦発表自体はAl Jazeera・Anadolu通信など複数の通信社・メディアが一致して報道。実際の遵守状況・反政府側各勢力の統一的な対応は未確認)",
+      "en": "Fact: Myanmar's military government under President Min Aung Hlaing announced on Dec 23 a unilateral 36-hour ceasefire running from 6pm Dec 24 to 6am Dec 26 local time, with \"self-defense\" operations excluded. Al Jazeera and other outlets reported airstrikes continuing around the announcement. The opposition National Unity Government's spokesperson dismissed the truce as \"not credible.\" The junta also announced a Union Peace Conference for Feb 5-9, inviting ethnic armed organizations. [Reliability: High] (the announcement itself is consistently reported by multiple wire services and outlets; actual compliance and a unified opposition response remain unconfirmed)"
+    },
+    "category": "conflict",
+    "country": "ミャンマー",
+    "lat": 21.9162,
+    "lon": 95.956,
+    "occurredAt": "2026-12-24T11:30:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"
+    },
+    "reliability": "high"
   }
 ]
