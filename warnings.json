@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T22:45:10.584Z",
+  "generatedAt": "2026-12-26T02:54:23.170Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 171,
+  "count": 173,
   "warnings": [
     {
       "id": "NAVAREA11-260563",
@@ -220,6 +220,50 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265136",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5136",
+      "title": "インド西岸、危険な訓練",
+      "publishedAt": "2026-12-26T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            75.3,
+            9.85
+          ],
+          [
+            75.46666666666667,
+            9.883333333333333
+          ],
+          [
+            75.5,
+            9.716666666666667
+          ],
+          [
+            75.35,
+            9.683333333333334
+          ]
+        ]
+      },
+      "rawText": "番号:26-5136   発表日時:2026年12月26日 08時\r\n\n\r\n★ インド西岸、\r\r\n危険な訓練、12月28日1200Z-1600Z、29日0315Z-0830Z、\r\r\n09-51N 075-18E 09-53N 075-28E\r\r\n09-43N 075-30E 09-41N 075-21Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265136&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265135",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海底施設",
+      "number": "5135",
+      "title": "南太平洋東部、海底線作業",
+      "publishedAt": "2026-12-26T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5135   発表日時:2026年12月26日 08時\r\n\n\r\n★ 南太平洋東部、\r\r\nC/S ENDEAVOURによる海底線作業、12月30日1300Zまで、\r\r\n16-51.28S 142-30.68W 17-00.39S 149-33.67W\r\r\nを結ぶ線上付近。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265135&LANG=JP"
     },
     {
       "id": "JAPANNW-265134",
@@ -2964,16 +3008,16 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
-      "id": "NAVTEX-262486",
+      "id": "NAVTEX-262487",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
       "category": "協力依頼",
-      "number": "2486",
-      "title": "本州北岸及び本州北西岸、避難勧告",
-      "publishedAt": "2026-12-25T21:00:00+09:00",
+      "number": "2487",
+      "title": "本州北西岸、避難勧告",
+      "publishedAt": "2026-12-26T09:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-2486    発表日時:2026年12月25日 21時\r\n\n\r\n本州北岸及び本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(2484削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262486&LANG=JP"
+      "rawText": "番号:26-2487    発表日時:2026年12月26日 09時\r\n\n\r\n本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(2486削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262487&LANG=JP"
     },
     {
       "id": "NAVTEX-262485",
