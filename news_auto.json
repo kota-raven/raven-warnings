@@ -1,32 +1,503 @@
 [
   {
-    "id": "auto-133648",
+    "id": "auto-134179",
     "headline": {
-      "ja": "イスラエル軍、ガザのベイトラヒヤを砲撃 パレスチナ人2人死亡",
-      "en": "Two Palestinians killed in Israeli artillery shelling of Beit Lahia"
+      "ja": "米当局、ハバナ北方に新たな飛行制限区域を設定",
+      "en": "US issues new NOTAMs north of Havana citing possible military operations"
     },
     "summary": {
-      "ja": "パレスチナ公式通信WAFAによると、イスラエル軍によるベイトラヒヤへの砲撃でパレスチナ人2人が死亡、他に負傷者が出た。",
-      "en": "WAFA, the Palestinian official news agency, reported that Israeli artillery shelling of Beit Lahia killed two Palestinians and injured others."
+      "ja": "米当局が、軍事作戦の可能性を理由にハバナ北方の空域に新たな飛行制限情報(NOTAM)を出したと報じられた。",
+      "en": "U.S. authorities have issued new NOTAMs restricting airspace north of Havana, citing the possibility of military operations, according to reports."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-26T11:37:41+00:00",
+    "updatedAt": "2026-12-26T11:37:41+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXp4VERXS0JOb0xLc0tVUGRMTU81UXV2aDkyZ05nWUM0SEdVWDYtUlEwaFRYSVhHRVBJYldqX1pnUkNFZkZtb1hrZGlqMVE3LVRKQzFCWkh5UmFNZ1pvZk10bjI1QzNhbThhV1hkS1dPWTlsNnlYQlozc1dMMEtYMThQRXNZX2JSUjduNVU4T3ZsenNjUEcxVUdqeHBzMUJaTXRGcW9ORF9SRXFtYXZrbDk2QlJFSkUwV1dQeHV3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXp4VERXS0JOb0xLc0tVUGRMTU81UXV2aDkyZ05nWUM0SEdVWDYtUlEwaFRYSVhHRVBJYldqX1pnUkNFZkZtb1hrZGlqMVE3LVRKQzFCWkh5UmFNZ1pvZk10bjI1QzNhbThhV1hkS1dPWTlsNnlYQlozc1dMMEtYMThQRXNZX2JSUjduNVU4T3ZsenNjUEcxVUdqeHBzMUJaTXRGcW9ORF9SRXFtYXZrbDk2QlJFSkUwV1dQeHV3?oc=5",
+        "publishedAt": "2026-12-26T11:37:41+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_notam_north_havana_military_operations_2026-12-26",
+    "severity": 4,
+    "tags": [
+      "空海封鎖",
+      "キューバクライシス2026"
+    ]
+  },
+  {
+    "id": "auto-134073",
+    "headline": {
+      "ja": "コンゴ民主共和国、エボラ出血熱の死者7000人超に",
+      "en": "Ebola death toll surpasses 7,000 in DR Congo"
+    },
+    "summary": {
+      "ja": "コンゴ民主共和国で発生しているエボラ出血熱の死者数が7000人を超えた。致死率は5割を超え、東部での戦闘が封じ込め活動を妨げているとWHOが指摘した。",
+      "en": "The death toll from the Ebola outbreak in the Democratic Republic of Congo has surpassed 7,000, with a fatality ratio topping 50%. The WHO warns that ongoing fighting in the east is hampering containment efforts."
+    },
+    "category": "disaster",
+    "country": "コンゴ民主共和国",
+    "lat": -4.3276,
+    "lon": 15.3136,
+    "occurredAt": "2026-12-26T11:35:49+00:00",
+    "updatedAt": "2026-12-26T11:35:49+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+        "publishedAt": "2026-12-26T11:35:49+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "drc_ebola_death_toll_7000_2026-12-26",
+    "severity": 4
+  },
+  {
+    "id": "auto-133914",
+    "headline": {
+      "ja": "キューバ沖で米軍艦が目撃され、『侵攻』懸念が再燃",
+      "en": "Cuba war fears erupt as US warship spotted after invasion threats"
+    },
+    "summary": {
+      "ja": "米国によるキューバへの『侵攻』警告が続く中、キューバ沖で米軍艦が目撃されたとして、戦争への懸念が高まっていると報じられた。",
+      "en": "Reports say fears of war have erupted after a U.S. warship was spotted off Cuba, following threats described as hinting at a possible invasion."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-25T18:49:00+00:00",
+    "updatedAt": "2026-12-26T11:00:31+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zanlxRUcyVTN3S3ZLdHdQaGZkbWtXaXQ1VHR2YUdFNmFtODdZNmU1MFFXUUZaMVNHOE53MmpqQUdHWkJ2Q29BYVFMZ0ZiMHR6VjR0TThXSmNWQjFWVkd4ajFCb1NsZlRZSENWUk9HSDA2dDlVTzJ4bA?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zanlxRUcyVTN3S3ZLdHdQaGZkbWtXaXQ1VHR2YUdFNmFtODdZNmU1MFFXUUZaMVNHOE53MmpqQUdHWkJ2Q29BYVFMZ0ZiMHR6VjR0TThXSmNWQjFWVkd4ajFCb1NsZlRZSENWUk9HSDA2dDlVTzJ4bA?oc=5",
+        "publishedAt": "2026-12-26T09:53:22+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUTBlZ2Q5UWRFNFJtT1M2Q3h0bktKZ1pvM0FyMkRxTFAxdDY1S2dGUXpIaHJKdlVEa1FlWURMTVQzZjFqMldBR0Z6ZjBmUWtRSzZLVS1LcXppXzd6OHZMcE0taUotb0o0OGJGVkJBZTlxQUlKajZOZm05V3pXU0doOWdHdXkxNnpuM2FpNm1Wa2NqR2t1VFhGcktjNkF3eXEwcHlycnduYmpkME9GTVlrNHdWeVFHNTFlQnlYZ25xOWo2b2gzeXdYR0lwY0dCNTdaaW1HRG1HbUNOdTBqSUlOVHNUWTQya3hva1lxQnJn0gHzAUFVX3lxTE5ZUzJUdmstbnVwVHVON21EMlAxT3JSOC1rb1JmaHFDbXRyMWlfbmFkdmFJXzJNYjRueGN4SnVXdGlld0hQVVcyUGgtYkFaQ1lROG1oRWVXRGtva2Y3c0ZyUlRxeGMzSHNRS0ctLUljS0JtUktnNVc5aEtGNDh0dGNELVZ2Njc0YlBCdlptcGNUMWdyS1F6dE8tUWJvWmszQ3BGRUFPTWFBT1FuYkFHaWxGUzVkYVFZRkd1a1NmS09rT0pkdW9PZFhpMkVEWjhQM0xvOG1SZ3RLc2NQVzNuTFNLczRDZ1J0Vmo5T1dxWi1nTGI5TQ?oc=5",
+        "publishedAt": "2026-12-25T18:49:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzlWT1BfRVNXUHYydWxqNjBZUmJVc3BGNERpeXRVWmZQMk9Dd21YNUtHWmNaT3dSZm80SGNXbTBXeHlJMmpSVzRfbmhBUFJtV2RVWmQwSjV1S3JRdURJV1g1cmJpU0Z3U2UzTE91LWd5OEtYMnBJc0tVWVlSRmFrNXZvU29IcGM0YkVfWHViVVhwRUFlNGFzQXpYUXpCcTRmc0l0VHV1VXJvbExTbkk3SUs5RElmZ2ZNai1BQzJMZmg4OEpL0gHEAUFVX3lxTE43OVZPUF9FU1dQdjJ1bGo2MFlSYlVzcEY0RGl5dFVaZlAyT0N3bVg1S0daY1pPd1JmbzRIY1dtMFd4eUkyalJXNF9uaEFQUm1XZFVaZDBKNXVLclF1RElXWDVyYmlTRndTZTNMT3UtZ3k4S1gycElzS1VZWVJGYWs1dm9Tb0hwYzRiRV9YdWJVWHBFQWU0YXNBelhRekJxNGZzSXRUdXVVcm9sTFNuSTdJSzlESWZnZk1qLUFDMkxmaDg4Sks?oc=5",
+        "publishedAt": "2026-12-25T22:45:01+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+        "publishedAt": "2026-12-26T01:43:00+00:00"
+      },
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWl82THlfR2RrZldXQzJkR2x1NFh6eThhNXF1eEQ1SHRHN0xHZU85UnljRG13RUw4eVA0ZzJHYTUtVUJBNFo2dUJTazQ1eUlwbWY0WmZBMlo4VENCS0JNcnVXRkMtOTBqc01MTzNjUjM5aDFjbnJTX0oyVzZWSmc?oc=5",
+        "publishedAt": "2026-12-26T02:13:21+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSl9RMzZ0VEpScW51QmUtQktfREdSR0FlYnpRY2Z0RlVpRUJzaFJIRG43LWl0NlFqbEE0cWVYVXBkM3BPUHVlMFZUYk1Uc0RyYkdIcDdYSDVSYm1CNDhtaEJDRDZmZEI2bko3SEVKbWRiUUkwYVh5OGtPbkRaTUdUbXlwbUI1MEhrTWowNkY0VFVtNnRlOXhoRUE5enBQb1E0UXVsNGwxSzVTY01tZzJsanRjYXdKLURSSV9aMm00V08?oc=5",
+        "publishedAt": "2026-12-26T02:36:49+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG9xRWU1b01ZWVFQUU1HX2N5N05vSURnaXBlSVZSMkJsV2pRNWVlZFB1U0pUNXZ0OUd1QzF1d2NEQ2hxOExJZzFEOTFMSUFWSW5VY1dQMjRxbEhXTzZHZXBWOXhLeEgzS1ZRVnZvN0tTMENfZmRBbndUdENTZHhVR242alpnWjI5aXl6RnZWYnNXMGxMUmNiQWV2aGJQQVFoNFdUMmFQLWpXaFFRZGN5ZFNEYUNyczVj?oc=5",
+        "publishedAt": "2026-12-26T02:37:33+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOODIzalBSajA4SVZ4aW9rZVVzTXZKMGE2RGNtdk9uNHJQUzFqSHU0di1zZW14Tjkyd2RyaDJlVUtoWTJ2a3lteTBTLWRYWHdlRUlYaUV1djRpcWFGYV9nNkt3bnM4NVlNSFd5V014enBvdnNLWGtaOVNaYlhTRldLcEZIcXlBR3FGMkRqYzNLd1l2ZEtfalRRVG9sVjJVWnprZmVTdFdtUDltX0RkYXJoZWFQc3VXYldlcXktMHUtWDJoMFVwUEJYNklUZWZPMWtZUTNwNzg2MnJscDFEYi1yd0V3VEY4bGlpUzUyTm9yQkx3Z2c?oc=5",
+        "publishedAt": "2026-12-26T03:05:15+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd4bzZBQnEwNk5RRVRRTFNHZ3l1bjMtajl3ZGpzUTdQZjItQ2t1RG1lbEQ5ZzQtT09zcVEwOW10S1NoOXA0NFNlb2FkQzRiUHd0NmoyZENDNWJTYUJzQ0VrQ1UzU3JfWmVPeXZ4NWpXQzdoeG9uRnFPNVRESVNOWExFRVJCem5VMEJVVWxTcmtaTlhjNHFxRVRSVUxFcjFnZDZUQkpha1dib2ZhZkRnM05admVybjdUTU4zYtIBwgFBVV95cUxOc1B4amRjNXFLTGx2WjRPOWR6VlZzU1dtMzBBalJ4QXR6X29LUEZqXy1CRjFaeU05ZnVkUmFPLWVRcTZKNnF4Nl82WlNwV1NpcGZkbmxyY0ZSNHVDTVdGTEhjNUUwMUREbXZnMU1HUFg3S01aM19hZGw2Z1ZjV29pQnVPTi1ZMXp2Uk5BSnNwV1B4TUlQcVJJaUE0dkM2dkNQUEI0bExRazY0MnpVOGE0X3VDRFhHajJTclZjNGJKM01iUQ?oc=5",
+        "publishedAt": "2026-12-26T03:10:08+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcThLODViLXVsZnZkNS1ZRzg5RzBsM3JrNHEwcHgwZGhmQldjN0FmMk1jaktZZzhvNjN3RHRmQ29yZERUTEhLZlh3NnJXSFFkWjE0LXU5aTk1T3FUSFdGVlFHS1MwUVlONHd3RHBKQ1l6QWdfQWc2bWxUeU42cWkwQkQ5eVFQdzJHX0xxbDN2NUFNQjNPZWRtUFBPX1FET3IwSVFRTVY2dDZWdjZiX29TZE9NeFJSODcxbl9jaXlnWmdwUW4yMjZfLWQyWF9TZkxjLVo5U1NRRDdtd3Z3c204UXJhOVpyWURfWXVkZWxpbmpYYVd1OFdLSmNBZ03SAYICQVVfeXFMT2Z4YmgteEpmTklBY3NhWi1tQUI1T2h4OGdBVVlGM3JCNUpsb3Myd0o5dkYtV1RlM0ZjZFVXWnZfNlJ4akxZdnhKaE9zeElsOV9SamltblR6LWNPS001WEpVM3pILXZqYnN5SkUzcHdKdjJZMnRfTDAweVVzdDE1eXEzeFRiYnltNjRmaUJibEFMOTNYTWl3dGtJTUZmMnpkUDB0dHFhRUw1N0RJXzllSlRWVTF0dDlLbVdHYUtJZThuRHdncnJSREE2cTZEUUl2eXhNUnFzUm45N3B3R2ZJQ2JZRUlNNlktRHFSZkNyVnowcUg5V09HMTRnZVFDckcycUlB?oc=5",
+        "publishedAt": "2026-12-26T03:16:10+00:00"
+      }
+    ],
+    "reportCount": 49,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_warship_near_cuba_sighted_invasion_fears_2026-12-26",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-132988",
+    "headline": {
+      "ja": "停戦終了直後、キーウで爆発音",
+      "en": "Explosions heard in Kyiv immediately after ceasefire ends"
+    },
+    "summary": {
+      "ja": "クリスマス停戦の終了直後、ウクライナの首都キーウで爆発音が確認されたと報じられた。",
+      "en": "Explosions were reported in Kyiv, Ukraine's capital, immediately after the Christmas ceasefire ended."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-25T12:00:00+00:00",
+    "updatedAt": "2026-12-26T10:21:23+00:00",
+    "source": {
+      "name": "Yahoo!ニュース トピックス(国際)",
+      "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss"
+    },
+    "sources": [
+      {
+        "name": "Yahoo!ニュース トピックス(国際)",
+        "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
+        "publishedAt": "2026-12-26T01:55:44+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4eHRWc3VfeXJLbmVpbXA3eU1WMnY3VTBwSHVtZzdzeGlqR3dMUk5XNDJKTE5IWXNrZUtBMWw2cUhNeHBhUV9VeVFmYmRWcldVbFVCVlZDNzI?oc=5",
+        "publishedAt": "2026-12-25T21:22:46+00:00"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-25T23:21:36+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+        "publishedAt": "2026-12-26T00:28:00+00:00"
+      },
+      {
+        "name": "重点ワード: カリブ海 (米軍 OR 空母 OR 艦艇 OR 派遣)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Vc2hySnZFTjUyek93dGtxOVBqT3dQV0RibU9lN01WX1NVR0NYaGNaTHNEZ3RvNHk4b3FMUXZXYTZ5ODdTdi1mQVdtTmgwVVpCY3U0c0I1TF85TFlCZnpJNG5vM1NTMlhVZGhDN2l3?oc=5",
+        "publishedAt": "2026-12-26T01:14:00+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+        "publishedAt": "2026-12-26T01:27:27+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa056Q0JxOVUzME0yWXRwUVJRQzVfR3p1ZTRTMGJmYjJvQ2dCT1hmcFZNajF1LVU1SnIyT1hjel9CTlF3ZGxTM0RWZi1BM0lZaVF3Q0JOcUNQRU5Va3MtdWllUjR4aThSMjFsdDNiZ2Fya1R3LXRWc05jNkVHc2VUdUIya3A0YkV3RFBDcGRvOWxRUnpTcGdPY2t0WWFIRE4zOU5rMHZVZ1Q0U3BiOFBvSUU3UjB3TjFYbXhFeFdXbWhLSGxCSjVxZHJLOVFDYjFCTy02VmdsYmlKbkw3Q2dnY1dZNGlFS2xGUjFYOFJKR2laTWZv0gH6AUFVX3lxTE1JMVRwTTJDSFZMdURDRFlheU9YY3UwRnl6bHpNU1d1QTVDTkZQYnY3NDRoclBUX0lxaDI1U2ZIWkg1UzMzUXlQb1MwQ3NVbVZOVWRwWW9GYkR4N195TzN3NkQ3Zk1HOFZTSkR5SjM2SElLVGlNeHdtWC1ralJuTnVGdk1tZjM1VmtHMVRETGhlbUlqd3FsQTdVVE9abE9kb3NMLXoxeGJuMDZOUFpxTFF1TnBpS1hpMmVteDJIRU44bUVfSVhNQkFMZ2hlTnBzXzdWcWdoQ2JoQlR5RWFQMEhRT0gtdjZkeTNBZmlXdXM5Si05WjVSLXJpb3c?oc=5",
+        "publishedAt": "2026-12-26T03:24:00+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+        "publishedAt": "2026-12-26T03:26:31+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONy1ENVRUY2tscmZJdFdWN1Z5MG1MNjFkYjM1QklBN3dPSS1ZTG1YdkZhUW9vUTc4azFSWG9RdXk0XzN2WVNVVzZ6WGtmdzRCRWR0RDFxY3EzUVl5QW5FX2pJaGRmZU8tdVFBQXd3c0NBTFhkekN2ajJNMzZjaEJjUHRnS0RnNE05cGdKeVJoM3dzNEltQW1uMGJmMFd4b2NUY1BGbXdFbGdRY2VGeUt5YnNqcnZlZ9IBuwFBVV95cUxNMk01a25hQlVJWE9kNXFqa0haZFVYMU4yeXQ5QnE3TUpQZXprQkx2ZjVvY0pHYkRpQ1RWVmN3bjlsSFJBZ0J0M0hQeFhlQ2FtSkZ4cUIyWjRLZGIyNU1Zb0Y2MnFITDBPRHQxTDFWY1hxcHZ6aG9Eb3RaTmNLWTc4ODVTSDMtYkpNVHozdzk1QWlkMERia2tFTlg3cWZvTHcxS1h6UjJtdUFkWUlMSmpHNUhUQ19DLVdrYm44?oc=5",
+        "publishedAt": "2026-12-26T06:30:01+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUtkdFY5dGljazlhZFB1dUxfdHJUd3RQZnRPdXdrNXBSZDhGdF9IaFF4UE1rNGtBWmtuZk1lTjlqSC1zMlVNMkhkTVpZOFVKanpmaVlwY1JCdVotUFVzdFZsUU5aWVBlY1R1b1JReU5kNWYwdEVFSFRoY1NmT2tCbkNOdEswSnlDdzRwWTV1Wkl3MWx1ZzdDc1QxY0ZrTjJxU0NHVmVxa2pDS1FMU3pQbVVGMmtGbkNBS1JKcVBqYWZLVWtfVlJxcWhnRQ?oc=5",
+        "publishedAt": "2026-12-26T07:46:00+00:00"
+      }
+    ],
+    "reportCount": 11,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_strikes_kyiv_missiles_after_christmas_ceasefire_expires_2026-12-25",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-133424",
+    "headline": {
+      "ja": "ロシア軍用機、フィンランド領空を再び侵犯",
+      "en": "Russian military aircraft violates Finnish airspace again"
+    },
+    "summary": {
+      "ja": "ロシアの軍用機が、再びフィンランドの領空を侵犯したと報じられた。",
+      "en": "A Russian military aircraft violated Finnish airspace again, according to a report."
+    },
+    "category": "conflict",
+    "country": "フィンランド",
+    "lat": 60.1695,
+    "lon": 24.9354,
+    "occurredAt": "2026-12-25T12:00:00+00:00",
+    "updatedAt": "2026-12-26T10:00:00+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDkweEl3VEpHcjZmTnR0RUdmMHg4UU5LaDVQdjkydU9ZWGxFOE5ZR1N4RGQtRHlkVlA1VkFlbFVZOVZKY3ZvWnJfbUZLdlBwNmdhR2g0TU94SWs0cXdnU0lRZ2w3aWJzbDNuVldGMTJwUE5YREVaTjVWTFhGVUhPVjVnMTJqcDB2ZXA2cWs4cjdCWTdMM1VyclpydVdxX1Nl0gGmAUFVX3lxTE5OYndrNk5hRmdCYzJHc0dGemNPQWdjZVJBdGNpVmVHMkZaTGtfYTR0eTB5YWhRUGtnRmZjdE83UUZuZENwSGpKcTZ5TkV0ZU1TWGxGV2loQ0V0S1NQUENzOHBlRjl5UHZSaW5ySDZYU2hfU19tR1ZVU3Y2aE9ObURKME1vTGtHRS0tT0tYbVB1SXh2MkNsT1ZuVmZvSXpVWEhweHFiLWc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDkweEl3VEpHcjZmTnR0RUdmMHg4UU5LaDVQdjkydU9ZWGxFOE5ZR1N4RGQtRHlkVlA1VkFlbFVZOVZKY3ZvWnJfbUZLdlBwNmdhR2g0TU94SWs0cXdnU0lRZ2w3aWJzbDNuVldGMTJwUE5YREVaTjVWTFhGVUhPVjVnMTJqcDB2ZXA2cWs4cjdCWTdMM1VyclpydVdxX1Nl0gGmAUFVX3lxTE5OYndrNk5hRmdCYzJHc0dGemNPQWdjZVJBdGNpVmVHMkZaTGtfYTR0eTB5YWhRUGtnRmZjdE83UUZuZENwSGpKcTZ5TkV0ZU1TWGxGV2loQ0V0S1NQUENzOHBlRjl5UHZSaW5ySDZYU2hfU19tR1ZVU3Y2aE9ObURKME1vTGtHRS0tT0tYbVB1SXh2MkNsT1ZuVmZvSXpVWEhweHFiLWc?oc=5",
+        "publishedAt": "2026-12-26T06:28:00+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+        "publishedAt": "2026-12-26T00:31:00+00:00"
+      },
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/United24media/status/2136763988520194393",
+        "publishedAt": "2026-12-26T10:00:00+00:00"
+      }
+    ],
+    "reportCount": 3,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "finland_russian_plane_airspace_violation_2026-12-26",
+    "pushScore": 11
+  },
+  {
+    "id": "auto-133777",
+    "headline": {
+      "ja": "トランプ氏の圧力強化で米のキューバ侵攻懸念が拡大",
+      "en": "Fears of US invasion of Cuba grow as Trump escalates pressure"
+    },
+    "summary": {
+      "ja": "トランプ米大統領がキューバへの圧力を強め、カリブ海での軍事活動を強化する中、米軍による侵攻への懸念が高まっていると報じられた。",
+      "en": "Reports say fears of a possible U.S. invasion of Cuba are growing as President Trump escalates pressure and American military activity intensifies across the Caribbean."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2026-12-26T00:51:09+00:00",
+    "updatedAt": "2026-12-26T09:28:05+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVFVmOEV5MTF3WlpxblZJMWlDNTFWa0YxbW5ldk9ERG13Zmg5VEFWUTh5WXVjTy1KSm9ubDIyVWdtYzRad3NjUTlpZWI1RkNySlJJWVRxUTF0YzA1VDNZbWQtLUl6X01HTjRULVdyYmdpYVpsZ1JLX0F1ZlJYeU9QeWgyeGFBQktsTVpXUFJhQW9OWXJKYV83NWx5WVBXVEwzdHNLM1llajIxZ3gxWV9ra3UyYWJvTkxvd1Z4bDJNTWJoNy1fM0JkYTZDdndFY19DTTRKa2UwNG5qSS1Jb0xWNHc1RkVGRkNjZHlfVDBqZjQxSXJ4c21tTWlxakZUeWpST2c?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVFVmOEV5MTF3WlpxblZJMWlDNTFWa0YxbW5ldk9ERG13Zmg5VEFWUTh5WXVjTy1KSm9ubDIyVWdtYzRad3NjUTlpZWI1RkNySlJJWVRxUTF0YzA1VDNZbWQtLUl6X01HTjRULVdyYmdpYVpsZ1JLX0F1ZlJYeU9QeWgyeGFBQktsTVpXUFJhQW9OWXJKYV83NWx5WVBXVEwzdHNLM1llajIxZ3gxWV9ra3UyYWJvTkxvd1Z4bDJNTWJoNy1fM0JkYTZDdndFY19DTTRKa2UwNG5qSS1Jb0xWNHc1RkVGRkNjZHlfVDBqZjQxSXJ4c21tTWlxakZUeWpST2c?oc=5",
+        "publishedAt": "2026-12-26T09:28:05+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWx2VDNJVnU5NFFpaE9hUHcyZ3NtTVRTRmY3N0NVZG52ZWNvdVlsRUJFNXh4NnNCTVhBZlVRQmFkMkJUTHNHeVVvRnFFdGgxNFpvMkhoQmFUWXN2b2NRN0piYUQ0bkVVRXpXeEhha1JoNWZGX0FOQ2JqMDU5OFNsalhn?oc=5",
+        "publishedAt": "2026-12-26T00:51:09+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTnF2UzlqSmNBVkdwWWl0enZIZndDY195YUFreUF2TlFfNGhlLTZNVjhWQTU1SnJyT25PLUZ3dHZJX1EwWjJtakxhSjhRV1hncEVMTS1qRG5TVy0wTDNFTTZGcTN3TFBJS0hPU3RvYWZiWG9lTk5WLTlXS0NCeXQzaW9yMlczdnpmZW5LY2p0a05KajM2eWhPcTc1OEltTGgtN1BWcGlJWTVJcndTa3FuNUVaak9OeTNpdkEwcVB6aW5ZSWhjaWMyYkR2SDVGYzBrSFHSAdcBQVVfeXFMTzNzcE5ZUlhtX1IteVI4eUJ0RXN4SkJDSnJadW4yM0VTYVhfQTRZZ3o4NWxybmhVQ3NOVGIzMnJBekdMbFVYZjJ2TzZxSHhJNXFFWGY5Qnd2alpiM2JhdEFJZ2JIakFkaUZ3azVKeXN5XzJWZng3NDhIWi1kNG1TMVhIbUxXblJHaTRPZzQ4WF9IY1pVNTVlWmcwTHZnN2lGX3JrekF1SFVqTUtSQ0VvOXduTkdzTjhVUW9tWi1ndHUzNlF1dnI5U1dzc1plbFd1WGFnd2NaYzA?oc=5",
+        "publishedAt": "2026-12-26T03:14:52+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uVC1qYmlrSjdJQ09DRUZuS0daUDd6OXJMOHFMTUdyS0N0YXZpdGV3Zm5wOEFlbjcydmN2VkVDSW1KMnZ5LTZrTU5pOEdBSzdTcHFYdV9KeEhiY1VEQk56a1B0ZWsyUy1NNUE2VjVlamFseW54MHQ4?oc=5",
+        "publishedAt": "2026-12-26T05:02:39+00:00"
+      }
+    ],
+    "reportCount": 4,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_escalates_military_threats_cuba_2026-12-26",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-129274",
+    "headline": {
+      "ja": "ホルムズ海峡でタンカー機雷接触、インド人乗組員2人不明",
+      "en": "Tankers hit by mines in Strait of Hormuz, two Indian crew missing off Oman coast"
+    },
+    "summary": {
+      "ja": "イラン軍当局者は、ホルムズ海峡でタンカー少なくとも3隻が機雷に接触したと発表した。オマーン沖で被災したタンカーからインド人乗組員2人が行方不明になっている。",
+      "en": "Iranian military officials said at least three tankers struck naval mines in the Strait of Hormuz; two Indian crew members are reported missing from a tanker affected off the Omani coast."
+    },
+    "category": "conflict",
+    "country": "オマーン",
+    "lat": 23.5841,
+    "lon": 58.4078,
+    "occurredAt": "2026-12-24T12:00:00+00:00",
+    "updatedAt": "2026-12-26T09:11:59+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+        "publishedAt": "2026-12-24T16:04:11+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZElwYnN5SWcxQzF4bVVvMGoxdElGamxWT195NENndUVmRzA1ODQ2dFMzeWxEY0ppTS1neTR4ak9xWjJRNnRLdXVnZjBJQ2ZPLTlNTy1zZWJMQ1dEbDZXdkNObTJZXy1CbF9iX1hkZDZyUnVDREJNRE1WTUcwNWVLdV9CX2Q5cmpKMUdPX3hndlJlYm5ZVElnSm5sbXJYaDgwa19UaWJEdGg4bzFYalk5bFd1UXcydEtNVmFhRHRyNDlOdzg?oc=5",
+        "publishedAt": "2026-12-22T07:40:04+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BVFNtMTBMZzlZOGM5M3FFTmQ4OVRRdmV4OXBkWklYUXBTN1o2bjcxcjFrMW1rYnlvNENHUVlockpTbGRySTlrLU10bHN6M1R6ckF4dTVNVDI5MzcxenBBdzRHaFBrMlQ4anAzdGJCRmJLX2VzMXIxM09qR0U?oc=5",
+        "publishedAt": "2026-12-22T14:49:00+00:00"
+      },
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86357217/Third-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+        "publishedAt": "2026-12-23T06:17:36+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHhCaFIwanZGdkVwdjBPV1g2QUJGaFptbjJHbjVXQ25fVTdZblh2SWthVG1kOUJETVN4RGtmWFdEMU1pTnpKcF9PZ2laWDBwMzZ6bDZ6VlpXMndBTUxqbGxadE1YRW9XbUJ3blRKb3k0dG10QkZ3WHlyVmt2NVVTZFVIYUdwU0V2MjB0V0pramh4R0hhTTRaZlNFQ3BRWUR3ampReHdweVBlUC1DQnVTN3JfUVVzdTRDeDc5Z0J3?oc=5",
+        "publishedAt": "2026-12-23T08:44:04+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjZmdaODdNR0RMQWNUdURIOEtNdlp2LWdPSUNKUlMxTFprelpWOTFReGZrb3NGV3I4OWlJQk5YSnVNMXE3YlBfU0hBRi1tNzNPUGZoZ1VhLW85VHlLVk5kTnpuc1pIVk1MckhscXdyeHl2NEk2YUdpR3lvcjA?oc=5",
+        "publishedAt": "2026-12-23T09:25:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xSzdiVjVienNkcWhJeE1vQ3k5WjdqR3JwR1NPdmZmVXdnOHFINzg3RUF1dkU1aE9RajQ1ZGR4cUo0UjdW0gFKQVVfeXFMTTNVN0RBWnlFUXlzUWN6WXg2R3BMVU5MbTk2VzFDNm01cjJPUTNUWVVLcDJRWnMxYWtoTmtmb29LdVp2SXA3MkN5ZWc?oc=5",
+        "publishedAt": "2026-12-23T18:09:35+00:00"
+      },
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86357858/More-tankers-catch-fire-after-striking-sea-mines-in-Strait-of",
+        "publishedAt": "2026-12-24T06:15:57+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSm10Uko3c3ptU2swSWViQmMxTDEzRzJNZ3RmOWNpQ2lZUVpVekFxWjRQSFA5My1jM0phd1V0eUtGeTZGTWkyeGtnTFJUU0pTZ0pDOXVGclNfY1hlcEZTRlRJTHNpYllTSnllZEhJVG9jcFltbmZJX2RoTWFmd3dUdktWNG1LOEx3LW1LcmtkWUhFVURLa19tLUhqdGRHaXdOLWZSUDg1M2ROU3RfTjZEcE96TEczaUNsWXY3WXFYdw?oc=5",
+        "publishedAt": "2026-12-24T09:47:42+00:00"
+      },
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/HIT/status/2136039523154874767",
+        "publishedAt": "2026-12-24T10:01:00+00:00"
+      }
+    ],
+    "reportCount": 16,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_hormuz_tankers_mines_explosion_2026-12-22",
+    "severity": 4,
+    "pushScore": 8,
+    "tags": [
+      "エネルギー",
+      "攻撃・その他",
+      "要衝海域"
+    ]
+  },
+  {
+    "id": "auto-133739",
+    "headline": {
+      "ja": "チャド軍、ボコ・ハラム戦闘で兵士56人死亡と発表",
+      "en": "Chad's army says 56 soldiers killed in Boko Haram clash"
+    },
+    "summary": {
+      "ja": "チャド軍は、巡回中の部隊がボコ・ハラムに攻撃され兵士56人が死亡したと発表した。同軍によると、戦闘でボコ・ハラムの戦闘員約200人も死亡したという。",
+      "en": "Chad's military said 56 soldiers were killed when Boko Haram attacked a patrol, adding that about 200 Boko Haram fighters were also killed in the clash."
+    },
+    "category": "conflict",
+    "country": "チャド",
+    "lat": 12.1067,
+    "lon": 15.0444,
+    "occurredAt": "2026-12-25T12:31:16+00:00",
+    "updatedAt": "2026-12-26T09:08:28+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+        "publishedAt": "2026-12-26T09:08:28+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbVRCb3NKQ2pyejc2Q3VBclNacThLRXU1RjZjaXpaRVNJcFJDd24zVHB1NG8zOEF4Ry1xaFZYcHp6UWFFeExUZ1VJQy16WTlEREVwX3ljRWNrSzZVUTlrM2hnV3VEYVBfSVZqNDhGRGRxMGN6UDlrdkhxMEtpUFF4UGUtZTk2QQ?oc=5",
+        "publishedAt": "2026-12-25T12:31:16+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkJVZFlMM29GZFA0aG9HVkZXckpOM2tLdU9EWjRfdDRqZEVjdkdxdjlhUjdmMHc1YUM3S0NpUEJxT0VJb1Nnam15MnpsbkNubDdkNFpxVFctay03OTV0T3ZJUjBwLVk1YjNkanFEb0xEblRVV2Qxa0VOVG5XSkdHTnppdEtaZw?oc=5",
+        "publishedAt": "2026-12-26T04:43:00+00:00"
+      },
+      {
+        "name": "UAE 国営WAM通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSTlrY3h1VzZtLThSc2ktRmVJTmtINWJXUnRxb3dvdUp6TlVQdnJXSG9OMG54WWdPbmlNOEVPWHBKUVh3ZHJQZjBaaGVCRkJvWTdiUjFnczFYbFBrTG1HMm1XZFNYdjlPbDVsSWVZdHJCX0lzamtuQ251Zm8zYzBmXzg0dUs?oc=5",
+        "publishedAt": "2026-12-26T07:30:55+00:00"
+      }
+    ],
+    "reportCount": 4,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "chad_army_boko_haram_clashes_dozens_dead_2026-12-25",
+    "severity": 4,
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-133998",
+    "headline": {
+      "ja": "イスラエル軍、ガザ北部を砲撃 パレスチナ人2人死亡",
+      "en": "2 Palestinians killed in Israeli shelling in northern Gaza"
+    },
+    "summary": {
+      "ja": "ガザ地区北部でイスラエル軍による砲撃があり、パレスチナ人2人が死亡したと報じられた。",
+      "en": "Two Palestinians were killed in Israeli artillery shelling in northern Gaza, according to reports."
     },
     "category": "conflict",
     "country": "パレスチナ",
-    "lat": 31.5464,
-    "lon": 34.4951,
+    "lat": 31.7834,
+    "lon": 35.2339,
     "occurredAt": "2026-12-26T08:12:39+00:00",
-    "updatedAt": "2026-12-26T08:12:39+00:00",
+    "updatedAt": "2026-12-26T08:51:36+00:00",
     "source": {
-      "name": "パレスチナ WAFA通信(公式)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVWoxWHFIeFBJX0lTcGVYb3JBQTkteUxWTFZueHJrOFplSVNBNHBPdjFhYnlwZElEd1REbC1maDQtQl9qX0lBMWZEZXVUYWthRzM5dE5GNA?oc=5"
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczFzblZkQXBGbmVTTi04M3BfREViSEZkVlRWcU9oYnBfQkluZDFpdDJqQmYtSWREcmItYnpVQ3o3RnBMRFVkRkU4TnpOVXZkejFoUFF5eW11M2JZR0Y2LXRSc2dGWHJLcTBtNmo5WGRxOVh0NXhCZEtoVmtnWElQNzNPRmh0TDBJZFBWOEZ4SEp0cFMzd1VITHRzd192V1A4S0hIVUhn?oc=5"
     },
     "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczFzblZkQXBGbmVTTi04M3BfREViSEZkVlRWcU9oYnBfQkluZDFpdDJqQmYtSWREcmItYnpVQ3o3RnBMRFVkRkU4TnpOVXZkejFoUFF5eW11M2JZR0Y2LXRSc2dGWHJLcTBtNmo5WGRxOVh0NXhCZEtoVmtnWElQNzNPRmh0TDBJZFBWOEZ4SEp0cFMzd1VITHRzd192V1A4S0hIVUhn?oc=5",
+        "publishedAt": "2026-12-26T08:51:36+00:00"
+      },
       {
         "name": "パレスチナ WAFA通信(公式)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVWoxWHFIeFBJX0lTcGVYb3JBQTkteUxWTFZueHJrOFplSVNBNHBPdjFhYnlwZElEd1REbC1maDQtQl9qX0lBMWZEZXVUYWthRzM5dE5GNA?oc=5",
         "publishedAt": "2026-12-26T08:12:39+00:00"
       }
     ],
-    "reportCount": 1,
+    "reportCount": 2,
     "reliability": "medium",
     "auto": true,
     "eventKey": "israel_beit_lahia_artillery_shelling_palestinians_killed_2026-12-26",
@@ -177,88 +648,6 @@
     "pushScore": 7
   },
   {
-    "id": "auto-132988",
-    "headline": {
-      "ja": "停戦終了直後、キーウで爆発音",
-      "en": "Explosions heard in Kyiv immediately after ceasefire ends"
-    },
-    "summary": {
-      "ja": "クリスマス停戦の終了直後、ウクライナの首都キーウで爆発音が確認されたと報じられた。",
-      "en": "Explosions were reported in Kyiv, Ukraine's capital, immediately after the Christmas ceasefire ended."
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "lat": 50.4547,
-    "lon": 30.5238,
-    "occurredAt": "2026-12-25T12:00:00+00:00",
-    "updatedAt": "2026-12-26T07:46:00+00:00",
-    "source": {
-      "name": "Yahoo!ニュース トピックス(国際)",
-      "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss"
-    },
-    "sources": [
-      {
-        "name": "Yahoo!ニュース トピックス(国際)",
-        "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
-        "publishedAt": "2026-12-26T01:55:44+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4eHRWc3VfeXJLbmVpbXA3eU1WMnY3VTBwSHVtZzdzeGlqR3dMUk5XNDJKTE5IWXNrZUtBMWw2cUhNeHBhUV9VeVFmYmRWcldVbFVCVlZDNzI?oc=5",
-        "publishedAt": "2026-12-25T21:22:46+00:00"
-      },
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-25T23:21:36+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-        "publishedAt": "2026-12-26T00:28:00+00:00"
-      },
-      {
-        "name": "重点ワード: カリブ海 (米軍 OR 空母 OR 艦艇 OR 派遣)",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Vc2hySnZFTjUyek93dGtxOVBqT3dQV0RibU9lN01WX1NVR0NYaGNaTHNEZ3RvNHk4b3FMUXZXYTZ5ODdTdi1mQVdtTmgwVVpCY3U0c0I1TF85TFlCZnpJNG5vM1NTMlhVZGhDN2l3?oc=5",
-        "publishedAt": "2026-12-26T01:14:00+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-        "publishedAt": "2026-12-26T01:27:27+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa056Q0JxOVUzME0yWXRwUVJRQzVfR3p1ZTRTMGJmYjJvQ2dCT1hmcFZNajF1LVU1SnIyT1hjel9CTlF3ZGxTM0RWZi1BM0lZaVF3Q0JOcUNQRU5Va3MtdWllUjR4aThSMjFsdDNiZ2Fya1R3LXRWc05jNkVHc2VUdUIya3A0YkV3RFBDcGRvOWxRUnpTcGdPY2t0WWFIRE4zOU5rMHZVZ1Q0U3BiOFBvSUU3UjB3TjFYbXhFeFdXbWhLSGxCSjVxZHJLOVFDYjFCTy02VmdsYmlKbkw3Q2dnY1dZNGlFS2xGUjFYOFJKR2laTWZv0gH6AUFVX3lxTE1JMVRwTTJDSFZMdURDRFlheU9YY3UwRnl6bHpNU1d1QTVDTkZQYnY3NDRoclBUX0lxaDI1U2ZIWkg1UzMzUXlQb1MwQ3NVbVZOVWRwWW9GYkR4N195TzN3NkQ3Zk1HOFZTSkR5SjM2SElLVGlNeHdtWC1ralJuTnVGdk1tZjM1VmtHMVRETGhlbUlqd3FsQTdVVE9abE9kb3NMLXoxeGJuMDZOUFpxTFF1TnBpS1hpMmVteDJIRU44bUVfSVhNQkFMZ2hlTnBzXzdWcWdoQ2JoQlR5RWFQMEhRT0gtdjZkeTNBZmlXdXM5Si05WjVSLXJpb3c?oc=5",
-        "publishedAt": "2026-12-26T03:24:00+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-        "publishedAt": "2026-12-26T03:26:31+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONy1ENVRUY2tscmZJdFdWN1Z5MG1MNjFkYjM1QklBN3dPSS1ZTG1YdkZhUW9vUTc4azFSWG9RdXk0XzN2WVNVVzZ6WGtmdzRCRWR0RDFxY3EzUVl5QW5FX2pJaGRmZU8tdVFBQXd3c0NBTFhkekN2ajJNMzZjaEJjUHRnS0RnNE05cGdKeVJoM3dzNEltQW1uMGJmMFd4b2NUY1BGbXdFbGdRY2VGeUt5YnNqcnZlZ9IBuwFBVV95cUxNMk01a25hQlVJWE9kNXFqa0haZFVYMU4yeXQ5QnE3TUpQZXprQkx2ZjVvY0pHYkRpQ1RWVmN3bjlsSFJBZ0J0M0hQeFhlQ2FtSkZ4cUIyWjRLZGIyNU1Zb0Y2MnFITDBPRHQxTDFWY1hxcHZ6aG9Eb3RaTmNLWTc4ODVTSDMtYkpNVHozdzk1QWlkMERia2tFTlg3cWZvTHcxS1h6UjJtdUFkWUlMSmpHNUhUQ19DLVdrYm44?oc=5",
-        "publishedAt": "2026-12-26T06:30:01+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUtkdFY5dGljazlhZFB1dUxfdHJUd3RQZnRPdXdrNXBSZDhGdF9IaFF4UE1rNGtBWmtuZk1lTjlqSC1zMlVNMkhkTVpZOFVKanpmaVlwY1JCdVotUFVzdFZsUU5aWVBlY1R1b1JReU5kNWYwdEVFSFRoY1NmT2tCbkNOdEswSnlDdzRwWTV1Wkl3MWx1ZzdDc1QxY0ZrTjJxU0NHVmVxa2pDS1FMU3pQbVVGMmtGbkNBS1JKcVBqYWZLVWtfVlJxcWhnRQ?oc=5",
-        "publishedAt": "2026-12-26T07:46:00+00:00"
-      }
-    ],
-    "reportCount": 10,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_strikes_kyiv_missiles_after_christmas_ceasefire_expires_2026-12-25",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
-  },
-  {
     "id": "auto-133154",
     "headline": {
       "ja": "エクアドルの地滑り、救助隊が生存者捜索",
@@ -358,88 +747,6 @@
     "severity": 4,
     "tags": [
       "火災"
-    ]
-  },
-  {
-    "id": "auto-133449",
-    "headline": {
-      "ja": "別の米軍艦、木曜にキューバへ向け航行中と目撃=ABC",
-      "en": "Another US warship spotted sailing toward Cuba Thursday: ABC"
-    },
-    "summary": {
-      "ja": "別の米軍艦が木曜日にキューバへ向けて航行しているのが目撃されたと、ABCが報じた。",
-      "en": "Another US warship was spotted sailing toward Cuba on Thursday, ABC reported."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-25T18:49:00+00:00",
-    "updatedAt": "2026-12-26T06:58:50+00:00",
-    "source": {
-      "name": "重点ワード: Caribbean (carrier OR amphibious OR \"naval deployment\" OR warships)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QRWxwLUpDaXEwNjlOZi1NN29uVjRkd21mSWJ2T295anVwZFo1R1cyWm5EUndkZFdmS3JYVDUtcDZKaTJiSVZPag?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Caribbean (carrier OR amphibious OR \"naval deployment\" OR warships)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QRWxwLUpDaXEwNjlOZi1NN29uVjRkd21mSWJ2T295anVwZFo1R1cyWm5EUndkZFdmS3JYVDUtcDZKaTJiSVZPag?oc=5",
-        "publishedAt": "2026-12-26T05:46:07+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUTBlZ2Q5UWRFNFJtT1M2Q3h0bktKZ1pvM0FyMkRxTFAxdDY1S2dGUXpIaHJKdlVEa1FlWURMTVQzZjFqMldBR0Z6ZjBmUWtRSzZLVS1LcXppXzd6OHZMcE0taUotb0o0OGJGVkJBZTlxQUlKajZOZm05V3pXU0doOWdHdXkxNnpuM2FpNm1Wa2NqR2t1VFhGcktjNkF3eXEwcHlycnduYmpkME9GTVlrNHdWeVFHNTFlQnlYZ25xOWo2b2gzeXdYR0lwY0dCNTdaaW1HRG1HbUNOdTBqSUlOVHNUWTQya3hva1lxQnJn0gHzAUFVX3lxTE5ZUzJUdmstbnVwVHVON21EMlAxT3JSOC1rb1JmaHFDbXRyMWlfbmFkdmFJXzJNYjRueGN4SnVXdGlld0hQVVcyUGgtYkFaQ1lROG1oRWVXRGtva2Y3c0ZyUlRxeGMzSHNRS0ctLUljS0JtUktnNVc5aEtGNDh0dGNELVZ2Njc0YlBCdlptcGNUMWdyS1F6dE8tUWJvWmszQ3BGRUFPTWFBT1FuYkFHaWxGUzVkYVFZRkd1a1NmS09rT0pkdW9PZFhpMkVEWjhQM0xvOG1SZ3RLc2NQVzNuTFNLczRDZ1J0Vmo5T1dxWi1nTGI5TQ?oc=5",
-        "publishedAt": "2026-12-25T18:49:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzlWT1BfRVNXUHYydWxqNjBZUmJVc3BGNERpeXRVWmZQMk9Dd21YNUtHWmNaT3dSZm80SGNXbTBXeHlJMmpSVzRfbmhBUFJtV2RVWmQwSjV1S3JRdURJV1g1cmJpU0Z3U2UzTE91LWd5OEtYMnBJc0tVWVlSRmFrNXZvU29IcGM0YkVfWHViVVhwRUFlNGFzQXpYUXpCcTRmc0l0VHV1VXJvbExTbkk3SUs5RElmZ2ZNai1BQzJMZmg4OEpL0gHEAUFVX3lxTE43OVZPUF9FU1dQdjJ1bGo2MFlSYlVzcEY0RGl5dFVaZlAyT0N3bVg1S0daY1pPd1JmbzRIY1dtMFd4eUkyalJXNF9uaEFQUm1XZFVaZDBKNXVLclF1RElXWDVyYmlTRndTZTNMT3UtZ3k4S1gycElzS1VZWVJGYWs1dm9Tb0hwYzRiRV9YdWJVWHBFQWU0YXNBelhRekJxNGZzSXRUdXVVcm9sTFNuSTdJSzlESWZnZk1qLUFDMkxmaDg4Sks?oc=5",
-        "publishedAt": "2026-12-25T22:45:01+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
-        "publishedAt": "2026-12-26T01:43:00+00:00"
-      },
-      {
-        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWl82THlfR2RrZldXQzJkR2x1NFh6eThhNXF1eEQ1SHRHN0xHZU85UnljRG13RUw4eVA0ZzJHYTUtVUJBNFo2dUJTazQ1eUlwbWY0WmZBMlo4VENCS0JNcnVXRkMtOTBqc01MTzNjUjM5aDFjbnJTX0oyVzZWSmc?oc=5",
-        "publishedAt": "2026-12-26T02:13:21+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSl9RMzZ0VEpScW51QmUtQktfREdSR0FlYnpRY2Z0RlVpRUJzaFJIRG43LWl0NlFqbEE0cWVYVXBkM3BPUHVlMFZUYk1Uc0RyYkdIcDdYSDVSYm1CNDhtaEJDRDZmZEI2bko3SEVKbWRiUUkwYVh5OGtPbkRaTUdUbXlwbUI1MEhrTWowNkY0VFVtNnRlOXhoRUE5enBQb1E0UXVsNGwxSzVTY01tZzJsanRjYXdKLURSSV9aMm00V08?oc=5",
-        "publishedAt": "2026-12-26T02:36:49+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG9xRWU1b01ZWVFQUU1HX2N5N05vSURnaXBlSVZSMkJsV2pRNWVlZFB1U0pUNXZ0OUd1QzF1d2NEQ2hxOExJZzFEOTFMSUFWSW5VY1dQMjRxbEhXTzZHZXBWOXhLeEgzS1ZRVnZvN0tTMENfZmRBbndUdENTZHhVR242alpnWjI5aXl6RnZWYnNXMGxMUmNiQWV2aGJQQVFoNFdUMmFQLWpXaFFRZGN5ZFNEYUNyczVj?oc=5",
-        "publishedAt": "2026-12-26T02:37:33+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOODIzalBSajA4SVZ4aW9rZVVzTXZKMGE2RGNtdk9uNHJQUzFqSHU0di1zZW14Tjkyd2RyaDJlVUtoWTJ2a3lteTBTLWRYWHdlRUlYaUV1djRpcWFGYV9nNkt3bnM4NVlNSFd5V014enBvdnNLWGtaOVNaYlhTRldLcEZIcXlBR3FGMkRqYzNLd1l2ZEtfalRRVG9sVjJVWnprZmVTdFdtUDltX0RkYXJoZWFQc3VXYldlcXktMHUtWDJoMFVwUEJYNklUZWZPMWtZUTNwNzg2MnJscDFEYi1yd0V3VEY4bGlpUzUyTm9yQkx3Z2c?oc=5",
-        "publishedAt": "2026-12-26T03:05:15+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd4bzZBQnEwNk5RRVRRTFNHZ3l1bjMtajl3ZGpzUTdQZjItQ2t1RG1lbEQ5ZzQtT09zcVEwOW10S1NoOXA0NFNlb2FkQzRiUHd0NmoyZENDNWJTYUJzQ0VrQ1UzU3JfWmVPeXZ4NWpXQzdoeG9uRnFPNVRESVNOWExFRVJCem5VMEJVVWxTcmtaTlhjNHFxRVRSVUxFcjFnZDZUQkpha1dib2ZhZkRnM05admVybjdUTU4zYtIBwgFBVV95cUxOc1B4amRjNXFLTGx2WjRPOWR6VlZzU1dtMzBBalJ4QXR6X29LUEZqXy1CRjFaeU05ZnVkUmFPLWVRcTZKNnF4Nl82WlNwV1NpcGZkbmxyY0ZSNHVDTVdGTEhjNUUwMUREbXZnMU1HUFg3S01aM19hZGw2Z1ZjV29pQnVPTi1ZMXp2Uk5BSnNwV1B4TUlQcVJJaUE0dkM2dkNQUEI0bExRazY0MnpVOGE0X3VDRFhHajJTclZjNGJKM01iUQ?oc=5",
-        "publishedAt": "2026-12-26T03:10:08+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcThLODViLXVsZnZkNS1ZRzg5RzBsM3JrNHEwcHgwZGhmQldjN0FmMk1jaktZZzhvNjN3RHRmQ29yZERUTEhLZlh3NnJXSFFkWjE0LXU5aTk1T3FUSFdGVlFHS1MwUVlONHd3RHBKQ1l6QWdfQWc2bWxUeU42cWkwQkQ5eVFQdzJHX0xxbDN2NUFNQjNPZWRtUFBPX1FET3IwSVFRTVY2dDZWdjZiX29TZE9NeFJSODcxbl9jaXlnWmdwUW4yMjZfLWQyWF9TZkxjLVo5U1NRRDdtd3Z3c204UXJhOVpyWURfWXVkZWxpbmpYYVd1OFdLSmNBZ03SAYICQVVfeXFMT2Z4YmgteEpmTklBY3NhWi1tQUI1T2h4OGdBVVlGM3JCNUpsb3Myd0o5dkYtV1RlM0ZjZFVXWnZfNlJ4akxZdnhKaE9zeElsOV9SamltblR6LWNPS001WEpVM3pILXZqYnN5SkUzcHdKdjJZMnRfTDAweVVzdDE1eXEzeFRiYnltNjRmaUJibEFMOTNYTWl3dGtJTUZmMnpkUDB0dHFhRUw1N0RJXzllSlRWVTF0dDlLbVdHYUtJZThuRHdncnJSREE2cTZEUUl2eXhNUnFzUm45N3B3R2ZJQ2JZRUlNNlktRHFSZkNyVnowcUg5V09HMTRnZVFDckcycUlB?oc=5",
-        "publishedAt": "2026-12-26T03:16:10+00:00"
-      }
-    ],
-    "reportCount": 47,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_warship_near_cuba_sighted_invasion_fears_2026-12-26",
-    "tags": [
-      "キューバクライシス2026",
-      "攻撃・その他",
-      "攻撃・ミサイル"
     ]
   },
   {
@@ -546,43 +853,6 @@
     "auto": true,
     "eventKey": "nigeria_christmas_aid_stampede_deaths_2026-12-25",
     "severity": 4
-  },
-  {
-    "id": "auto-133424",
-    "headline": {
-      "ja": "ロシア軍用機、フィンランド領空を再び侵犯",
-      "en": "Russian military aircraft violates Finnish airspace again"
-    },
-    "summary": {
-      "ja": "ロシアの軍用機が、再びフィンランドの領空を侵犯したと報じられた。",
-      "en": "A Russian military aircraft violated Finnish airspace again, according to a report."
-    },
-    "category": "conflict",
-    "country": "フィンランド",
-    "lat": 60.1695,
-    "lon": 24.9354,
-    "occurredAt": "2026-12-26T00:31:00+00:00",
-    "updatedAt": "2026-12-26T06:28:00+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDkweEl3VEpHcjZmTnR0RUdmMHg4UU5LaDVQdjkydU9ZWGxFOE5ZR1N4RGQtRHlkVlA1VkFlbFVZOVZKY3ZvWnJfbUZLdlBwNmdhR2g0TU94SWs0cXdnU0lRZ2w3aWJzbDNuVldGMTJwUE5YREVaTjVWTFhGVUhPVjVnMTJqcDB2ZXA2cWs4cjdCWTdMM1VyclpydVdxX1Nl0gGmAUFVX3lxTE5OYndrNk5hRmdCYzJHc0dGemNPQWdjZVJBdGNpVmVHMkZaTGtfYTR0eTB5YWhRUGtnRmZjdE83UUZuZENwSGpKcTZ5TkV0ZU1TWGxGV2loQ0V0S1NQUENzOHBlRjl5UHZSaW5ySDZYU2hfU19tR1ZVU3Y2aE9ObURKME1vTGtHRS0tT0tYbVB1SXh2MkNsT1ZuVmZvSXpVWEhweHFiLWc?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDkweEl3VEpHcjZmTnR0RUdmMHg4UU5LaDVQdjkydU9ZWGxFOE5ZR1N4RGQtRHlkVlA1VkFlbFVZOVZKY3ZvWnJfbUZLdlBwNmdhR2g0TU94SWs0cXdnU0lRZ2w3aWJzbDNuVldGMTJwUE5YREVaTjVWTFhGVUhPVjVnMTJqcDB2ZXA2cWs4cjdCWTdMM1VyclpydVdxX1Nl0gGmAUFVX3lxTE5OYndrNk5hRmdCYzJHc0dGemNPQWdjZVJBdGNpVmVHMkZaTGtfYTR0eTB5YWhRUGtnRmZjdE83UUZuZENwSGpKcTZ5TkV0ZU1TWGxGV2loQ0V0S1NQUENzOHBlRjl5UHZSaW5ySDZYU2hfU19tR1ZVU3Y2aE9ObURKME1vTGtHRS0tT0tYbVB1SXh2MkNsT1ZuVmZvSXpVWEhweHFiLWc?oc=5",
-        "publishedAt": "2026-12-26T06:28:00+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
-        "publishedAt": "2026-12-26T00:31:00+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "finland_russian_plane_airspace_violation_2026-12-26"
   },
   {
     "id": "auto-133396",
@@ -702,90 +972,6 @@
     ]
   },
   {
-    "id": "auto-129274",
-    "headline": {
-      "ja": "ホルムズ海峡でタンカー機雷接触、インド人乗組員2人不明",
-      "en": "Tankers hit by mines in Strait of Hormuz, two Indian crew missing off Oman coast"
-    },
-    "summary": {
-      "ja": "イラン軍当局者は、ホルムズ海峡でタンカー少なくとも3隻が機雷に接触したと発表した。オマーン沖で被災したタンカーからインド人乗組員2人が行方不明になっている。",
-      "en": "Iranian military officials said at least three tankers struck naval mines in the Strait of Hormuz; two Indian crew members are reported missing from a tanker affected off the Omani coast."
-    },
-    "category": "conflict",
-    "country": "オマーン",
-    "lat": 23.5841,
-    "lon": 58.4078,
-    "occurredAt": "2026-12-24T12:00:00+00:00",
-    "updatedAt": "2026-12-26T05:32:55+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-        "publishedAt": "2026-12-24T16:04:11+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZElwYnN5SWcxQzF4bVVvMGoxdElGamxWT195NENndUVmRzA1ODQ2dFMzeWxEY0ppTS1neTR4ak9xWjJRNnRLdXVnZjBJQ2ZPLTlNTy1zZWJMQ1dEbDZXdkNObTJZXy1CbF9iX1hkZDZyUnVDREJNRE1WTUcwNWVLdV9CX2Q5cmpKMUdPX3hndlJlYm5ZVElnSm5sbXJYaDgwa19UaWJEdGg4bzFYalk5bFd1UXcydEtNVmFhRHRyNDlOdzg?oc=5",
-        "publishedAt": "2026-12-22T07:40:04+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BVFNtMTBMZzlZOGM5M3FFTmQ4OVRRdmV4OXBkWklYUXBTN1o2bjcxcjFrMW1rYnlvNENHUVlockpTbGRySTlrLU10bHN6M1R6ckF4dTVNVDI5MzcxenBBdzRHaFBrMlQ4anAzdGJCRmJLX2VzMXIxM09qR0U?oc=5",
-        "publishedAt": "2026-12-22T14:49:00+00:00"
-      },
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86357217/Third-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
-        "publishedAt": "2026-12-23T06:17:36+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHhCaFIwanZGdkVwdjBPV1g2QUJGaFptbjJHbjVXQ25fVTdZblh2SWthVG1kOUJETVN4RGtmWFdEMU1pTnpKcF9PZ2laWDBwMzZ6bDZ6VlpXMndBTUxqbGxadE1YRW9XbUJ3blRKb3k0dG10QkZ3WHlyVmt2NVVTZFVIYUdwU0V2MjB0V0pramh4R0hhTTRaZlNFQ3BRWUR3ampReHdweVBlUC1DQnVTN3JfUVVzdTRDeDc5Z0J3?oc=5",
-        "publishedAt": "2026-12-23T08:44:04+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjZmdaODdNR0RMQWNUdURIOEtNdlp2LWdPSUNKUlMxTFprelpWOTFReGZrb3NGV3I4OWlJQk5YSnVNMXE3YlBfU0hBRi1tNzNPUGZoZ1VhLW85VHlLVk5kTnpuc1pIVk1MckhscXdyeHl2NEk2YUdpR3lvcjA?oc=5",
-        "publishedAt": "2026-12-23T09:25:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xSzdiVjVienNkcWhJeE1vQ3k5WjdqR3JwR1NPdmZmVXdnOHFINzg3RUF1dkU1aE9RajQ1ZGR4cUo0UjdW0gFKQVVfeXFMTTNVN0RBWnlFUXlzUWN6WXg2R3BMVU5MbTk2VzFDNm01cjJPUTNUWVVLcDJRWnMxYWtoTmtmb29LdVp2SXA3MkN5ZWc?oc=5",
-        "publishedAt": "2026-12-23T18:09:35+00:00"
-      },
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86357858/More-tankers-catch-fire-after-striking-sea-mines-in-Strait-of",
-        "publishedAt": "2026-12-24T06:15:57+00:00"
-      },
-      {
-        "name": "Grok War Sign調査(X経由・未確認)",
-        "url": "https://x.com/HIT/status/2136039523154874767",
-        "publishedAt": "2026-12-24T10:01:00+00:00"
-      },
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86358503/Three-oil-tankers-catch-fire-in-eastern-Strait-of-Hormuz-Iranian",
-        "publishedAt": "2026-12-25T06:44:29+00:00"
-      }
-    ],
-    "reportCount": 14,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_hormuz_tankers_mines_explosion_2026-12-22",
-    "severity": 4,
-    "pushScore": 8,
-    "tags": [
-      "エネルギー",
-      "攻撃・その他",
-      "要衝海域"
-    ]
-  },
-  {
     "id": "auto-133241",
     "headline": {
       "ja": "キューバ軍、米艦接近の中ハバナを清掃",
@@ -863,52 +1049,6 @@
     "auto": true,
     "eventKey": "peru_southern_landslide_death_toll_2026-12-25",
     "severity": 4
-  },
-  {
-    "id": "auto-133398",
-    "headline": {
-      "ja": "フロリダの軍事的動きとトランプ氏の警告、キューバ情勢を深める",
-      "en": "Military movements in Florida and Trump warnings deepen uncertainty over Cuba"
-    },
-    "summary": {
-      "ja": "フロリダでの軍事的な動きとトランプ氏の警告が重なり、キューバを巡る情勢の不透明感が深まっていると報じられた。",
-      "en": "Military movements in Florida combined with warnings from President Trump are deepening uncertainty over the situation with Cuba, according to a report."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-26T00:51:09+00:00",
-    "updatedAt": "2026-12-26T05:02:39+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uVC1qYmlrSjdJQ09DRUZuS0daUDd6OXJMOHFMTUdyS0N0YXZpdGV3Zm5wOEFlbjcydmN2VkVDSW1KMnZ5LTZrTU5pOEdBSzdTcHFYdV9KeEhiY1VEQk56a1B0ZWsyUy1NNUE2VjVlamFseW54MHQ4?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uVC1qYmlrSjdJQ09DRUZuS0daUDd6OXJMOHFMTUdyS0N0YXZpdGV3Zm5wOEFlbjcydmN2VkVDSW1KMnZ5LTZrTU5pOEdBSzdTcHFYdV9KeEhiY1VEQk56a1B0ZWsyUy1NNUE2VjVlamFseW54MHQ4?oc=5",
-        "publishedAt": "2026-12-26T05:02:39+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWx2VDNJVnU5NFFpaE9hUHcyZ3NtTVRTRmY3N0NVZG52ZWNvdVlsRUJFNXh4NnNCTVhBZlVRQmFkMkJUTHNHeVVvRnFFdGgxNFpvMkhoQmFUWXN2b2NRN0piYUQ0bkVVRXpXeEhha1JoNWZGX0FOQ2JqMDU5OFNsalhn?oc=5",
-        "publishedAt": "2026-12-26T00:51:09+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTnF2UzlqSmNBVkdwWWl0enZIZndDY195YUFreUF2TlFfNGhlLTZNVjhWQTU1SnJyT25PLUZ3dHZJX1EwWjJtakxhSjhRV1hncEVMTS1qRG5TVy0wTDNFTTZGcTN3TFBJS0hPU3RvYWZiWG9lTk5WLTlXS0NCeXQzaW9yMlczdnpmZW5LY2p0a05KajM2eWhPcTc1OEltTGgtN1BWcGlJWTVJcndTa3FuNUVaak9OeTNpdkEwcVB6aW5ZSWhjaWMyYkR2SDVGYzBrSFHSAdcBQVVfeXFMTzNzcE5ZUlhtX1IteVI4eUJ0RXN4SkJDSnJadW4yM0VTYVhfQTRZZ3o4NWxybmhVQ3NOVGIzMnJBekdMbFVYZjJ2TzZxSHhJNXFFWGY5Qnd2alpiM2JhdEFJZ2JIakFkaUZ3azVKeXN5XzJWZng3NDhIWi1kNG1TMVhIbUxXblJHaTRPZzQ4WF9IY1pVNTVlWmcwTHZnN2lGX3JrekF1SFVqTUtSQ0VvOXduTkdzTjhVUW9tWi1ndHUzNlF1dnI5U1dzc1plbFd1WGFnd2NaYzA?oc=5",
-        "publishedAt": "2026-12-26T03:14:52+00:00"
-      }
-    ],
-    "reportCount": 3,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_escalates_military_threats_cuba_2026-12-26",
-    "tags": [
-      "キューバクライシス2026",
-      "攻撃・その他"
-    ]
   },
   {
     "id": "auto-133335",
@@ -1292,44 +1432,6 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "south_korea_nuclear_submarine_project_us_fuel_2026-12-26"
-  },
-  {
-    "id": "auto-133248",
-    "headline": {
-      "ja": "チャド軍とボコ・ハラムの衝突、死者250人超に",
-      "en": "More than 250 killed in clashes between Chad army, Boko Haram"
-    },
-    "summary": {
-      "ja": "チャド軍とボコ・ハラムの戦闘で、死者が250人を超えたと新華社が報じた。",
-      "en": "More than 250 people have been killed in clashes between Chad's army and Boko Haram, Xinhua reported."
-    },
-    "category": "conflict",
-    "country": "チャド",
-    "lat": 12.1067,
-    "lon": 15.0444,
-    "occurredAt": "2026-12-25T12:31:16+00:00",
-    "updatedAt": "2026-12-26T04:43:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkJVZFlMM29GZFA0aG9HVkZXckpOM2tLdU9EWjRfdDRqZEVjdkdxdjlhUjdmMHc1YUM3S0NpUEJxT0VJb1Nnam15MnpsbkNubDdkNFpxVFctay03OTV0T3ZJUjBwLVk1YjNkanFEb0xEblRVV2Qxa0VOVG5XSkdHTnppdEtaZw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkJVZFlMM29GZFA0aG9HVkZXckpOM2tLdU9EWjRfdDRqZEVjdkdxdjlhUjdmMHc1YUM3S0NpUEJxT0VJb1Nnam15MnpsbkNubDdkNFpxVFctay03OTV0T3ZJUjBwLVk1YjNkanFEb0xEblRVV2Qxa0VOVG5XSkdHTnppdEtaZw?oc=5",
-        "publishedAt": "2026-12-26T04:43:00+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbVRCb3NKQ2pyejc2Q3VBclNacThLRXU1RjZjaXpaRVNJcFJDd24zVHB1NG8zOEF4Ry1xaFZYcHp6UWFFeExUZ1VJQy16WTlEREVwX3ljRWNrSzZVUTlrM2hnV3VEYVBfSVZqNDhGRGRxMGN6UDlrdkhxMEtpUFF4UGUtZTk2QQ?oc=5",
-        "publishedAt": "2026-12-25T12:31:16+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "chad_army_boko_haram_clashes_dozens_dead_2026-12-25",
-    "severity": 4
   },
   {
     "id": "auto-133285",
@@ -8148,74 +8250,5 @@
     "reliability": "high",
     "auto": true,
     "eventKey": "turkey_iraq_development_road_project_accord_2026-12-24"
-  },
-  {
-    "id": "auto-128146",
-    "headline": {
-      "ja": "rybarのアカウントで、スウェーデンがゴットランド島の防衛強化との投稿があった",
-      "en": "Pro-Russian Telegram account claims Sweden is reinforcing Gotland island defenses amid fears of new conflict"
-    },
-    "summary": {
-      "ja": "親ロシア系Telegramアカウント「rybar」は、新たな紛争への懸念からスウェーデン当局がゴットランド島の防衛を強化していると投稿した。",
-      "en": "A post on the pro-Russian Telegram channel 'rybar' claimed that Swedish authorities are reinforcing defenses on Gotland island due to fears of a new conflict."
-    },
-    "category": "conflict",
-    "country": "スウェーデン",
-    "lat": 57.6409,
-    "lon": 18.296,
-    "occurredAt": "2026-12-24T07:27:01+00:00",
-    "updatedAt": "2026-12-24T07:27:01+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85567"
-    },
-    "sources": [
-      {
-        "name": "Telegram @rybar(親ロシア・東側)",
-        "url": "https://t.me/rybar/85567",
-        "publishedAt": "2026-12-24T07:27:01+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "sweden_reinforces_gotland_defense_conflict_fears_2026-12-24"
-  },
-  {
-    "id": "auto-128152",
-    "headline": {
-      "ja": "元自衛官、中国大使館侵入事件で執行猶予付き禁錮18カ月の判決",
-      "en": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident"
-    },
-    "summary": {
-      "ja": "裁判官は、この犯行が外交関係の基礎を標的にしたものであり、特に悪質だと指摘した。元自衛官は中国大使館侵入事件で執行猶予付きの禁錮18カ月の判決を受けた。",
-      "en": "The presiding judge said the offense was particularly severe because it targeted the foundation of diplomatic relations. A former GSDF officer received an 18-month suspended sentence over the Chinese Embassy incident."
-    },
-    "category": "conflict",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-24T02:28:00+00:00",
-    "updatedAt": "2026-12-24T07:26:00+00:00",
-    "source": {
-      "name": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/"
-    },
-    "sources": [
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/",
-        "publishedAt": "2026-12-24T07:26:00+00:00"
-      },
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026122400152&g=soc&m=rss",
-        "publishedAt": "2026-12-24T02:28:00+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "japan_gsdf_officer_sentenced_chinese_embassy_intrusion_2026-12-24"
   }
 ]
