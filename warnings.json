@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T16:15:24.025Z",
+  "generatedAt": "2026-12-26T20:46:52.155Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 173,
+  "count": 169,
   "warnings": [
     {
       "id": "NAVAREA11-260563",
@@ -220,6 +220,18 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265139",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "漂流物等",
+      "number": "5139",
+      "title": "ベンガル湾、遺棄船漂流",
+      "publishedAt": "2026-12-27T02:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5139   発表日時:2026年12月27日 02時\r\n\n\r\n★ ベンガル湾、\r\r\n遺棄船(M/V RAON TERESA)漂流、12月26日、\r\r\n06-05.30N 089-06.66E付近。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265139&LANG=JP"
     },
     {
       "id": "JAPANNW-265138",
@@ -956,18 +968,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265116&LANG=JP"
     },
     {
-      "id": "JAPANNW-265115",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5115",
-      "title": "インド東岸、危険な訓練",
-      "publishedAt": "2026-12-25T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5115   発表日時:2026年12月25日 08時\r\n\n\r\n★ インド東岸、\r\r\n危険な訓練、12月26日0630Z-1200Z、\r\r\n17-21.1N 083-18.0E\r\r\n17-21.1N 083-30.5E\r\r\n16-59.6N 083-16.5E\r\r\n16-59.6N 083-04.0E\r\r\nで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265115&LANG=JP"
-    },
-    {
       "id": "JAPANNW-265114",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -1200,70 +1200,6 @@
       },
       "rawText": "番号:26-5101   発表日時:2026年12月23日 20時\r\n\n\r\n★ 北太平洋東部、\r\r\nロケット打上げ、\r\r\n(1)12月28日0148Z-0611Z、(予備29日0134Z-0557Z、\r\r\n   30日0120Z-0543Z、31日0106Z-0529Z、\r\r\n   9年1月1日0052Z-0515Z、2日0039Z-0502Z、\r\r\n   3日0025Z-0448Z)、32-05N 119-08W\r\r\n   32-30N 119-18W 33-15N 119-38W\r\r\n   34-12N 120-06W 34-31N 120-18W\r\r\n   34-40N 120-38W 34-36N 120-39W\r\r\n   34-27N 120-37W 34-19N 120-34W\r\r\n   32-05N 119-09W、\r\r\n(2)12月28日0148Z-0612Z、(予備29日0134Z-0558Z、\r\r\n   30日0120Z-0544Z、31日0106Z-0530Z、\r\r\n   9年1月1日0052Z-0516Z、2日0039Z-0503Z、\r\r\n   3日0025Z-0449Z)、30-46N 118-15W\r\r\n   31-23N 118-47W 30-26N 118-31W\r\r\n   29-35N 118-12W 29-52N 117-54W\r\r\n   29-48N 117-39W、\r\r\n(3)12月28日0148Z-0631Z、(予備29日0134Z-0617Z、\r\r\n   30日0120Z-0603Z、31日0106Z-0549Z、\r\r\n   9年1月1日0052Z-0535Z、2日0039Z-0522Z、\r\r\n   3日0025Z-0508Z)、29-02N 117-59W\r\r\n   29-15N 118-02W 29-24N 118-08W\r\r\n   29-35N 118-12W 29-52N 117-54W\r\r\n   29-48N 117-39W 29-36N 117-16W \r\r\n   28-50N 117-19W 28-15N 117-19W \r\r\n   28-16N 117-21W 28-50N 117-49W、\r\r\nで囲まれる各海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265101&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265099",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "5099",
-      "title": "奄美大島北西、宇宙ゴミ落下",
-      "publishedAt": "2026-12-23T20:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            125.98333333333333,
-            30.583333333333332
-          ],
-          [
-            126.86666666666666,
-            30.066666666666666
-          ],
-          [
-            126.51666666666667,
-            29.616666666666667
-          ],
-          [
-            125.63333333333334,
-            30.133333333333333
-          ]
-        ]
-      },
-      "rawText": "番号:26-5099   発表日時:2026年12月23日 20時\r\n\n\r\n奄美大島北西、\r\r\n宇宙ゴミ落下、12月26日2034-2101、\r\r\n30-35N 125-59E 30-04N 126-52E\r\r\n29-37N 126-31E 30-08N 125-38Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265099&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265093",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5093",
-      "title": "インド東岸、射撃",
-      "publishedAt": "2026-12-23T08:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            87.25,
-            19.533333333333335
-          ],
-          [
-            87.4,
-            19.233333333333334
-          ],
-          [
-            86.08333333333333,
-            18.65
-          ],
-          [
-            85.93333333333334,
-            18.966666666666665
-          ]
-        ]
-      },
-      "rawText": "番号:26-5093   発表日時:2026年12月23日 08時\r\n\n\r\n★ インド東岸、\r\r\n射撃、12月26日0630Z-1200Z、\r\r\n19-32N 087-15E 19-14N 087-24E \r\r\n18-39N 086-05E 18-58N 085-56Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265093&LANG=JP"
     },
     {
       "id": "JAPANNW-265087",
@@ -3146,6 +3082,18 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262489",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "航路標識",
+      "number": "2489",
+      "title": "鳥取港西、長尾鼻灯台消灯",
+      "publishedAt": "2026-12-27T02:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2489    発表日時:2026年12月27日 02時\r\n\n\r\n鳥取港西、\r\r\n長尾鼻灯台(35-32.2N 134-00.4E、\r\r\n灯台表第1巻、0934、M7289)消灯。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262489&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262488",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3168,18 +3116,6 @@
       "geometry": null,
       "rawText": "番号:26-2487    発表日時:2026年12月26日 09時\r\n\n\r\n本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(2486削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262487&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262485",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2485",
-      "title": "姫路港、広畑航路第４号灯浮標復旧",
-      "publishedAt": "2026-12-25T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2485    発表日時:2026年12月25日 21時\r\n\n\r\n姫路港、\r\r\n広畑航路第4号灯浮標復旧。\r\r\n(1925削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262485&LANG=JP"
     },
     {
       "id": "NAVTEX-262483",
@@ -3344,50 +3280,6 @@
       "geometry": null,
       "rawText": "番号:26-2475    発表日時:2026年12月24日 21時\r\n\n\r\n沖縄島東、\r\r\n宇宙ゴミ落下、12月27日0900-1500、\r\r\n(1)27-15.05N 131-07.27E\r\r\n   27-47.25N 131-39.75E\r\r\n   26-49.20N 132-51.40E\r\r\n   26-16.95N 132-18.85E、\r\r\n(2)26-55.72N 131-33.25E\r\r\n   27-27.82N 132-05.77E\r\r\n   26-29.50N 133-16.97E\r\r\n   25-57.37N 132-44.40E、\r\r\nで囲まれる各海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262475&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262471",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "その他",
-      "number": "2471",
-      "title": "奄美大島北西、宇宙ゴミ落下",
-      "publishedAt": "2026-12-23T21:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            125.98333333333333,
-            30.583333333333332
-          ],
-          [
-            126.86666666666666,
-            30.066666666666666
-          ],
-          [
-            126.51666666666667,
-            29.616666666666667
-          ],
-          [
-            125.63333333333334,
-            30.133333333333333
-          ]
-        ]
-      },
-      "rawText": "番号:26-2471    発表日時:2026年12月23日 21時\r\n\n\r\n奄美大島北西、\r\r\n宇宙ゴミ落下、12月26日2034-2101、\r\r\n30-35N 125-59E 30-04N 126-52E\r\r\n29-37N 126-31E 30-08N 125-38E\r\r\nで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262471&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262470",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "漂流物等",
-      "number": "2470",
-      "title": "対馬東、漁網漂流",
-      "publishedAt": "2026-12-23T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2470    発表日時:2026年12月23日 21時\r\n\n\r\n対馬東、\r\r\n漁網(5メートル四方)漂流、12月23日1638、\r\r\n34-34.4N 129-33.0E。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262470&LANG=JP"
     },
     {
       "id": "NAVTEX-262460",
