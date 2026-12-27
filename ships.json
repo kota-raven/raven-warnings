@@ -24,6 +24,108 @@
     "observedAt": null
   },
   {
+    "id": "2028-03-31-jp-000451",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "海上自衛隊艦艇",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度予算案で、海上自衛隊艦艇へのトマホーク発射機能付加に12億円を計上",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40308/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": null,
+    "periodStart": "2027-04-01T00:00:00Z",
+    "periodEnd": "2028-03-31T23:59:59Z"
+  },
+  {
+    "id": "2028-03-31-jp-000452",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "MQ-9B シーガーディアン",
+    "shipNumber": null,
+    "shipType": "drone",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度予算案で、海上自衛隊のMQ-9B『シーガーディアン』3機の取得予定を発表(取得費606億円、概算要求の17機から縮小)",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40307/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 3,
+    "periodStart": "2027-04-01T00:00:00Z",
+    "periodEnd": "2028-03-31T23:59:59Z"
+  },
+  {
+    "id": "2028-03-31-jp-000453",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "いずも型護衛艦",
+    "shipNumber": null,
+    "shipType": "carrier",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度予算案で、海上自衛隊のいずも型護衛艦の改修に関する経費として28億円を計上",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40305/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
+  },
+  {
+    "id": "2028-03-31-jp-000454",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "P-1哨戒機",
+    "shipNumber": null,
+    "shipType": "reconnaissance",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度予算案で、海上自衛隊のP-1哨戒機2機の取得予定を発表(取得費812億円)",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40304/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 2,
+    "periodStart": "2027-04-01T00:00:00Z",
+    "periodEnd": "2028-03-31T23:59:59Z"
+  },
+  {
     "id": "2027-11-30-jp-000173",
     "recordType": "aggregate",
     "country": "JP",
@@ -48,6 +150,82 @@
     "count": null,
     "periodStart": "2026-11-10T00:00:00Z",
     "periodEnd": "2027-11-30T23:59:59Z"
+  },
+  {
+    "id": "2027-05-31-jp-000448",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "補給艦",
+    "shipNumber": null,
+    "shipType": "transport",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度(2027年度)予算案で、海上自衛隊の補給艦1隻の建造予定を発表(建造費1,139億円)",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40302/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": "2027-04-01T00:00:00Z",
+    "periodEnd": "2027-05-31T23:59:59Z"
+  },
+  {
+    "id": "2027-05-31-jp-000449",
+    "recordType": "aggregate",
+    "country": "JP",
+    "shipName": "音響測定艦",
+    "shipNumber": null,
+    "shipType": "other",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度予算案で、海上自衛隊の音響測定艦1隻の建造予定を発表(建造費658億円)",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40303/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": "2027-04-01T00:00:00Z",
+    "periodEnd": "2027-05-31T23:59:59Z"
+  },
+  {
+    "id": "2027-03-31-jp-000450",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "さくら型哨戒艦",
+    "shipNumber": null,
+    "shipType": "frigate",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": false
+    },
+    "activity": "防衛省が令和9年度予算案の概要で、さくら型哨戒艦の建造費計上を見送ることを発表",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40317/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-27T21:21:21.441731+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
   },
   {
     "id": "2027-01-24-jp-000439",
@@ -4801,8 +4979,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-14T21:21:11.773188+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-11-14T00:00:00Z"
   },
   {
