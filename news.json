@@ -262,5 +262,27 @@
     },
     "reliability": "unconfirmed",
     "severity": 3
+  },
+  {
+    "id": "2026-12-27-03",
+    "headline": {
+      "ja": "コンゴ(民)の首都キンシャサで記録的豪雨による洪水、少なくとも115人死亡",
+      "en": "At least 115 killed in flooding in DR Congo capital Kinshasa after record rains"
+    },
+    "summary": {
+      "ja": "コンゴ民主共和国の首都キンシャサで12月21日(月)頃から続いた記録的豪雨による洪水で、保健当局は12月24日(木)、少なくとも115人が死亡したと発表した。うち81人は22〜24日の間に集中して死亡。少なくとも5600世帯が被災し、12人が行方不明。[信頼性: 高](AP通信配信記事が複数の主要メディアで一致して報じ、死者数はコンゴ保健省保健局の発表に基づく。最終的な死者数は変動する可能性がある)",
+      "en": "Health authorities in Kinshasa, capital of the Democratic Republic of Congo, said on Thursday Dec. 24 that at least 115 people had died in flooding caused by days of record rainfall since around Monday Dec. 21; 81 of the deaths occurred between Dec. 22-24. At least 5,600 households were affected and 12 people remain missing. [Reliability: High] (AP wire report corroborated by multiple major outlets, citing the DRC health ministry's provincial health division; the final toll may still change.)"
+    },
+    "category": "disaster",
+    "country": "コンゴ民主共和国",
+    "region": "キンシャサ",
+    "lat": -4.4419,
+    "lon": 15.2663,
+    "occurredAt": "2026-12-24T00:00:00+00:00",
+    "source": {
+      "name": "AP (via ABC News)",
+      "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823"
+    },
+    "reliability": "high"
   }
 ]
