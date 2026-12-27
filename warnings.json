@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T00:34:41.982Z",
+  "generatedAt": "2026-12-27T07:01:29.710Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 169,
+  "count": 172,
   "warnings": [
     {
       "id": "NAVAREA11-260563",
@@ -3082,6 +3082,168 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262495",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2495",
+      "title": "八戸港北、爆撃（令和９年１月分）",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          141.34361111111113,
+          40.86472222222223
+        ]
+      },
+      "rawText": "番号:26-2495    発表日時:2026年12月27日 13時\r\n\n\r\n八戸港北、\r\r\n爆撃、9年1月1日-31日毎日0700-2000、\r\r\n40-51-53N 141-20-37Eを中心とする\r\r\n半径6.3海里の円のうち58-108度の扇形海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262495&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262494",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "制限禁止",
+      "number": "2494",
+      "title": "酒田港、荒天に伴う錨泊自粛の勧告解除",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2494    発表日時:2026年12月27日 13時\r\n\n\r\n酒田港、\r\r\n錨泊自粛解除。\r\r\n(2478削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262494&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262493",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "協力依頼",
+      "number": "2493",
+      "title": "本州北西岸、避難勧告解除",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2493    発表日時:2026年12月27日 13時\r\n\n\r\n本州北西岸、\r\r\n避難勧告解除。\r\r\n(2487削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262493&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262492",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2492",
+      "title": "若狭湾北、ミサイル射撃（令和９年１月分）",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            136.16361111111112,
+            39.45277777777778
+          ],
+          [
+            136.16361111111112,
+            37.23638888888889
+          ],
+          [
+            134.7472222222222,
+            36.55305555555555
+          ],
+          [
+            133.4138888888889,
+            37.669444444444444
+          ],
+          [
+            134.03055555555557,
+            38.55277777777778
+          ]
+        ]
+      },
+      "rawText": "番号:26-2492    発表日時:2026年12月27日 13時\r\n\n\r\n若狭湾北、\r\r\nミサイル射撃、9年1月1日-31日毎日0700-1900、\r\r\n39-27-10N 136-09-49E\r\r\n37-14-11N 136-09-49E\r\r\n36-33-11N 134-44-50E\r\r\n37-40-10N 133-24-50E\r\r\n38-33-10N 134-01-50Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262492&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262491",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2491",
+      "title": "沖縄島東南東（インディア・インディア）、射撃（９年１月分）",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            130.79777777777778,
+            24.3875
+          ],
+          [
+            131.6977777777778,
+            25.4375
+          ],
+          [
+            132.51444444444445,
+            25.22083333333333
+          ],
+          [
+            132.99777777777777,
+            24.004444444444445
+          ],
+          [
+            131.37722222222223,
+            24.004166666666666
+          ],
+          [
+            131.17361111111111,
+            24.125833333333333
+          ]
+        ]
+      },
+      "rawText": "番号:26-2491    発表日時:2026年12月27日 13時\r\n\n\r\n沖縄島東南東、\r\r\n射撃、9年1月1日-31日毎日1100-2300、\r\r\n24-23-15N 130-47-52E\r\r\n25-26-15N 131-41-52E\r\r\n25-13-15N 132-30-52E\r\r\n24-00-16N 132-59-52E\r\r\n24-00-15N 131-22-38E\r\r\n24-07-33N 131-10-25Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262491&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262490",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2490",
+      "title": "沖縄島東南東（マイク・マイク）、爆撃（９年１月分）",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128.8647222222222,
+            25.6875
+          ],
+          [
+            129.03861111111112,
+            25.810277777777777
+          ],
+          [
+            129.4311111111111,
+            25.7375
+          ],
+          [
+            130.1811111111111,
+            25.7375
+          ],
+          [
+            130.5977777777778,
+            25.723333333333333
+          ],
+          [
+            130.74777777777777,
+            25.6875
+          ],
+          [
+            130.06444444444446,
+            24.8875
+          ]
+        ]
+      },
+      "rawText": "番号:26-2490    発表日時:2026年12月27日 13時\r\n\n\r\n沖縄島東南東、\r\r\n爆撃、9年1月1日-31日毎日0600-1800、\r\r\n25-41-15N 128-51-53E\r\r\n25-48-37N 129-02-19E\r\r\n25-44-15N 129-25-52E\r\r\n25-44-15N 130-10-52E\r\r\n25-43-24N 130-35-52E\r\r\n25-41-15N 130-44-52E\r\r\n24-53-15N 130-03-52Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262490&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262489",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3092,30 +3254,6 @@
       "geometry": null,
       "rawText": "番号:26-2489    発表日時:2026年12月27日 02時\r\n\n\r\n鳥取港西、\r\r\n長尾鼻灯台(35-32.2N 134-00.4E、\r\r\n灯台表第1巻、0934、M7289)消灯。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262489&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262488",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "制限禁止",
-      "number": "2488",
-      "title": "秋田船川港、船川区、荒天に伴う錨泊自粛の勧告解除",
-      "publishedAt": "2026-12-26T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2488    発表日時:2026年12月26日 13時\r\n\n\r\n秋田船川港、船川区、\r\r\n錨泊自粛解除。\r\r\n(2477削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262488&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262487",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "協力依頼",
-      "number": "2487",
-      "title": "本州北西岸、避難勧告",
-      "publishedAt": "2026-12-26T09:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2487    発表日時:2026年12月26日 09時\r\n\n\r\n本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(2486削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262487&LANG=JP"
     },
     {
       "id": "NAVTEX-262483",
@@ -3256,18 +3394,6 @@
       "geometry": null,
       "rawText": "番号:26-2479    発表日時:2026年12月25日 01時\r\n\n\r\n室戸岬西南西、 \r\r\n土佐黒潮牧場20号施設灯付設AIS(33-01.0N\r\r\n133-35.0E、灯台表第1巻、9630.7)業務休止。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262479&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262478",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "制限禁止",
-      "number": "2478",
-      "title": "酒田港、荒天に伴う錨泊自粛の勧告",
-      "publishedAt": "2026-12-24T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2478    発表日時:2026年12月24日 20時\r\n\n\r\n酒田港、\r\r\n荒天のため対象船舶に対し錨泊自粛の勧告、解除発表までの間、\r\r\n詳細は酒田港長に問い合わせられたい。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262478&LANG=JP"
     },
     {
       "id": "NAVTEX-262475",
