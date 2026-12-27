@@ -284,5 +284,47 @@
       "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2026-12-27-04",
+    "headline": {
+      "ja": "ロシア・ウクライナ、クリスマス休戦が終了 双方が違反を相互非難",
+      "en": "Russia-Ukraine Christmas truce ends amid mutual violation claims"
+    },
+    "summary": {
+      "ja": "ロシアとウクライナの間で12月24日から48時間の予定で始まったクリスマス休戦が、12月25日深夜(モスクワ時間)に終了した。ロシア国防省はウクライナ側による違反が3,000件超(当初3,210件、後に3,556件)あったと主張。ウクライナ軍参謀本部も前線での交戦が101件あったと発表し、双方が相手の違反を非難した。大規模な長射程攻撃は休戦中おおむね抑制されたとする報道がある一方、前線での散発的な戦闘・死傷者の発生も報じられた。次の休戦枠は12月31日〜1月2日(年末年始)、来年1月6〜8日(ロシア正教クリスマス)が予定されている。[信頼性: 高](Al Jazeera、Kyiv Independent等複数の主要メディアが、ロシア・ウクライナ双方の発表を相互に報道。具体的な死傷者数・違反件数は出典により一致せず、いずれも当事者側の自己申告である点に留意)",
+      "en": "A 48-hour Christmas truce between Russia and Ukraine that began Dec. 24 expired around midnight Moscow time on Dec. 25. Russia's Defense Ministry claimed over 3,000 Ukrainian violations (initially 3,210, later revised to 3,556), while Ukraine's General Staff reported 101 clashes along the front and accused Russia of continuing attacks; both sides traded blame. Reports suggest large-scale long-range strikes were largely curtailed during the truce, though sporadic frontline fighting and casualties were still reported. The next truce windows are planned for Dec. 31-Jan. 2 (New Year) and Jan. 6-8, 2027 (Orthodox Christmas). [Reliability: High] (Multiple major outlets including Al Jazeera and Kyiv Independent reported both sides' claims; exact casualty/violation figures differ by source and are self-reported by each party, which should be kept in mind.)"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 48.3794,
+    "lon": 31.1656,
+    "occurredAt": "2026-12-25T20:00:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2026-12-27-05",
+    "headline": {
+      "ja": "米国株式市場、クリスマス明けに最高値を更新 AI企業間提携・米中関税停戦延長が追い風",
+      "en": "US stocks hit fresh highs after Christmas, lifted by Nvidia-Groq deal and US-China tariff truce extension"
+    },
+    "summary": {
+      "ja": "12月26日(土、米国は金曜取引)の米国株式市場で、S&P500種指数がクリスマス明けの薄商いの中で過去最高値を更新したと報じられた。直前に伝えられたエヌビディアによるAIチップ新興企業Groqの技術ライセンス契約(報道額は推測:約200億ドル規模とされるが、両社とも金額は公式には確認していない)や、12月23日に発表済みの米中関税停戦6カ月延長(既報)が相場の支援材料になったとされる。[信頼性: 高](Yahoo Finance等の市場報道が指数の最高値更新自体を報道。Nvidia-Groq取引の金額は未確定情報であり、事実と区別して扱う)",
+      "en": "US stocks were reported to have reached fresh record highs on Dec. 26 in thin post-Christmas trading, with the S&P 500 notching a new high. Market commentary attributed the move partly to Nvidia's reported technology-licensing deal with AI chip startup Groq (reported, unconfirmed value of roughly $20 billion) and the previously reported six-month extension of the US-China tariff truce announced Dec. 23. [Reliability: High] (Market reports such as Yahoo Finance confirm the index record; the Nvidia-Groq deal value remains unconfirmed by either company and is treated as unverified, not fact.)"
+    },
+    "category": "economy",
+    "country": "米国",
+    "lat": 37.0902,
+    "lon": -95.7129,
+    "occurredAt": "2026-12-26T00:00:00+00:00",
+    "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/stock-market-today-dec-26-224918688.html"
+    },
+    "reliability": "high"
   }
 ]
