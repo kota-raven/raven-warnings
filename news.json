@@ -459,5 +459,28 @@
     },
     "reliability": "high",
     "severity": 4
+  },
+  {
+    "id": "2026-12-29-01",
+    "headline": {
+      "ja": "米国のキューバ攻撃を受け、キューバが米国との国交断絶を宣言 軍は全軍戦闘即応態勢に",
+      "en": "Cuba severs diplomatic relations with US and puts military on full combat alert after US strike on Havana"
+    },
+    "summary": {
+      "ja": "事実: 米軍によるハバナ港の軍事施設・海軍造船所への「精密攻撃」(12月28日未明、本DB既報 id: 2026-12-28-11、重要度4)を受け、キューバ外相ブルーノ・ロドリゲス氏は同日、ハバナでの記者会見で米国との国交断絶を正式に宣言した。2015年の国交正常化以降では初めて(1961年の断絶以来2度目)の断交。キューバは米国との移民協定に基づく被送還者の受け入れ便の停止も発表した。同時にディアスカネル大統領は、革命軍が侵略を撃退するため全軍戦闘即応態勢にあると表明し、国民に動員維持・警戒を呼びかける一方、エスカレーション回避に全力を尽くすとも述べた。ロドリゲス氏は、トランプ政権が主張する攻撃前後の米キューバ間協議を事実無根と否定した。[信頼性: 高](Al Jazeera、The Jerusalem Post、Arab News、新華社、APA等複数の主要メディアが国交断絶・軍の全面戦闘即応態勢を一致して報道)",
+      "en": "Fact: Following the US military \"precision strike\" on a military facility and naval shipyard at the Port of Havana early on Dec 28 (previously reported, id: 2026-12-28-11, severity 4), Cuban Foreign Minister Bruno Rodriguez announced at a Havana press conference the same day that Cuba was formally severing diplomatic relations with the United States -- the first such break since ties were normalized in 2015 (and only the second ever, after 1961). Cuba also said it would suspend flights receiving deportees under the bilateral migration agreement. President Diaz-Canel separately said Cuba’s Revolutionary Armed Forces are on full combat alert to repel aggression, urging citizens to stay mobilized and vigilant while saying Cuba would do everything possible to avoid further escalation. Rodriguez denied Trump administration claims that talks had taken place before, during or after the strike. [Reliability: High] (Multiple major outlets -- Al Jazeera, The Jerusalem Post, Arab News, Xinhua, APA -- consistently report the diplomatic break and the full military combat alert.)"
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "region": "ハバナ",
+    "lat": 23.1136,
+    "lon": -82.3666,
+    "occurredAt": "2026-12-28T14:30:00+00:00",
+    "source": {
+      "name": "Al Jazeera / The Jerusalem Post / Arab News / Xinhua / APA",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    "reliability": "high",
+    "severity": 4
   }
 ]
