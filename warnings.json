@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-27T23:42:49.634Z",
+  "generatedAt": "2026-12-28T05:59:38.345Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 171,
+  "count": 172,
   "warnings": [
+    {
+      "id": "NAVAREA11-260566",
+      "type": "NAVAREA11",
+      "typeLabel": "NAVAREA XI",
+      "category": "海底施設",
+      "number": "0566",
+      "title": "北太平洋西部、海底線敷設作業終了",
+      "publishedAt": "2026-12-28T09:00:00+09:00",
+      "geometry": null,
+      "rawText": "NO.26-0566    発表日時:2026年12月28日 09時\r\n\n\r\nNORTH PACIFIC, WESTERN PART.\r\r\nSUBMARINE CABLE LAYING WORKS BY\r\r\nC/S RENE DESCARTES CONCLUDED.\r\r\nCANCEL 0539/26 AND THIS MSG.",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260566&LANG=JP"
+    },
     {
       "id": "NAVAREA11-260565",
       "type": "NAVAREA11",
@@ -70,18 +82,6 @@
       "geometry": null,
       "rawText": "NO.26-0552    発表日時:2026年12月16日 20時\r\n\n\r\nNORTH PACIFIC, NANPO SHOTO.\r\r\nPOSSIBLE PUMICES ADRIFT OVER \r\r\nA WIDE AREA IN VICINITY OF\r\r\n24-45.8N 141-20.1E AT 160444Z DEC.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260552&LANG=JP"
-    },
-    {
-      "id": "NAVAREA11-260539",
-      "type": "NAVAREA11",
-      "typeLabel": "NAVAREA XI",
-      "category": "海底施設",
-      "number": "0539",
-      "title": "北太平洋西部、海底線敷設作業",
-      "publishedAt": "2026-12-08T09:00:00+09:00",
-      "geometry": null,
-      "rawText": "NO.26-0539    発表日時:2026年12月08日 09時\r\n\n\r\nNORTH PACIFIC, WESTERN PART.\r\r\nSUBMARINE CABLE LAYING WORKS BY C/S\r\r\nRENE DESCARTES. UNTIL FURTHER NOTICE.\r\r\nIN VICINITY OF LINE JOINING\r\r\n24-51.3N 180-00.0E 26-37.0N 176-27.4E\r\r\n29-06.1N 167-26.8E 31-05.6N 165-32.9E\r\r\n35-04.9N 156-51.8E.",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260539&LANG=JP"
     },
     {
       "id": "NAVAREA11-260534",
@@ -3000,16 +3000,100 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
-      "id": "NAVTEX-262496",
+      "id": "NAVTEX-262500",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2500",
+      "title": "八戸港東、爆撃（令和９年１月分）",
+      "publishedAt": "2026-12-28T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            142.1797222222222,
+            40.836111111111116
+          ],
+          [
+            142.9961111111111,
+            40.836111111111116
+          ],
+          [
+            142.9961111111111,
+            40.736111111111114
+          ],
+          [
+            142.54638888888888,
+            40.40277777777778
+          ],
+          [
+            142.22972222222222,
+            40.40277777777778
+          ]
+        ]
+      },
+      "rawText": "番号:26-2500    発表日時:2026年12月28日 13時\r\n\n\r\n八戸港東、\r\r\n爆撃、9年1月2日、4日-9日、12日-16日、\r\r\n18日-23日、25日-30日毎日0800-1700、\r\r\n40-50-10N 142-10-47E\r\r\n40-50-10N 142-59-46E\r\r\n40-44-10N 142-59-46E\r\r\n40-24-10N 142-32-47E\r\r\n40-24-10N 142-13-47Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262500&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262499",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
       "category": "航路標識",
-      "number": "2496",
-      "title": "鳥取港西、長尾鼻灯台復旧",
-      "publishedAt": "2026-12-27T17:00:00+09:00",
+      "number": "2499",
+      "title": "小名浜港南西、大津岬灯台消灯",
+      "publishedAt": "2026-12-28T13:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-2496    発表日時:2026年12月27日 17時\r\n\n\r\n鳥取港西、\r\r\n長尾鼻灯台復旧。\r\r\n(2489削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262496&LANG=JP"
+      "rawText": "番号:26-2499    発表日時:2026年12月28日 13時\r\n\n\r\n小名浜港南西、\r\r\n大津岬灯台(36-49.8N 140-48.2E、\r\r\n灯台表第1巻、1827、M6496.6)消灯。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262499&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262498",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2498",
+      "title": "犬吠埼北東、爆撃（令和９年１月分）",
+      "publishedAt": "2026-12-28T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            141.34666666666666,
+            36.64333333333333
+          ],
+          [
+            142.17944444444444,
+            36.67861111111111
+          ],
+          [
+            141.99777777777777,
+            36.16638888888889
+          ],
+          [
+            141.76777777777778,
+            36.083333333333336
+          ],
+          [
+            141.34666666666666,
+            36.083333333333336
+          ]
+        ]
+      },
+      "rawText": "番号:26-2498    発表日時:2026年12月28日 13時\r\n\n\r\n犬吠埼北東、\r\r\n爆撃、9年1月2日、4日-9日、12日-16日、\r\r\n18日-23日、25日-30日毎日0700-1700、\r\r\n36-38-36N 141-20-48E\r\r\n36-40-43N 142-10-46E\r\r\n36-09-59N 141-59-52E\r\r\n36-05-00N 141-46-04E\r\r\n36-05-00N 141-20-48Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262498&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262497",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "海底施設",
+      "number": "2497",
+      "title": "種子島東、海底線修理作業",
+      "publishedAt": "2026-12-28T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2497    発表日時:2026年12月28日 13時\r\n\n\r\n種子島東、\r\r\nC/S CLIPPER(11629トン)による\r\r\n海底線修理作業、12月29日-当分の間、\r\r\n30-29.31N 131-39.28E付近。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262497&LANG=JP"
     },
     {
       "id": "NAVTEX-262495",
@@ -3028,30 +3112,6 @@
       },
       "rawText": "番号:26-2495    発表日時:2026年12月27日 13時\r\n\n\r\n八戸港北、\r\r\n爆撃、9年1月1日-31日毎日0700-2000、\r\r\n40-51-53N 141-20-37Eを中心とする\r\r\n半径6.3海里の円のうち58-108度の扇形海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262495&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262494",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "制限禁止",
-      "number": "2494",
-      "title": "酒田港、荒天に伴う錨泊自粛の勧告解除",
-      "publishedAt": "2026-12-27T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2494    発表日時:2026年12月27日 13時\r\n\n\r\n酒田港、\r\r\n錨泊自粛解除。\r\r\n(2478削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262494&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262493",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "協力依頼",
-      "number": "2493",
-      "title": "本州北西岸、避難勧告解除",
-      "publishedAt": "2026-12-27T13:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2493    発表日時:2026年12月27日 13時\r\n\n\r\n本州北西岸、\r\r\n避難勧告解除。\r\r\n(2487削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262493&LANG=JP"
     },
     {
       "id": "NAVTEX-262492",
