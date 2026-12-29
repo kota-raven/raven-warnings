@@ -328,6 +328,226 @@
     "observedAt": null
   },
   {
+    "id": "2026-12-28-cn-000462",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "Dongguan",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "Miyako Strait to East China Sea",
+      "lat": 25.5,
+      "lon": 125.0,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、中国海軍ミサイル駆逐艦「東莞」が沖縄本島と宮古島との間の海域を北西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
+    "id": "2026-12-28-cn-000463",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "Baotou",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "Miyako Strait to East China Sea",
+      "lat": 25.5,
+      "lon": 125.0,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、中国海軍ミサイル駆逐艦「包頭」が沖縄本島と宮古島との間の海域を北西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
+    "id": "2026-12-28-cn-000464",
+    "recordType": "aggregate",
+    "country": "CN",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "Miyako Strait to East China Sea",
+      "lat": 25.5,
+      "lon": 125.0,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、中国海軍艦艇3隻が沖縄本島と宮古島との間の海域を北西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
+    "id": "2026-12-28-cn-000465",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "China Coast Guard",
+    "shipNumber": null,
+    "shipType": "coast_guard",
+    "position": {
+      "area": "Miyako Strait to East China Sea",
+      "lat": 25.5,
+      "lon": 125.0,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、中国海警船1隻が沖縄本島と宮古島との間の海域を北西進し東シナ海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
+    "id": "2026-12-28-ru-000459",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Marshal Shaposhnikov",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "Tsushima Strait to Sea of Japan",
+      "lat": 34.5,
+      "lon": 129.5,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、ロシア海軍ウダロイIII級駆逐艦「マーシャル・シャポシニコフ」が対馬海峡を北東進し日本海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40354/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
+    "id": "2026-12-28-ru-000460",
+    "recordType": "individual",
+    "country": "RU",
+    "shipName": "Admiral Tributs",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "Tsushima Strait to Sea of Japan",
+      "lat": 34.5,
+      "lon": 129.5,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、ロシア海軍ウダロイIII級駆逐艦「アドミラル・トリブツ」が対馬海峡を北東進し日本海へ",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40354/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
+    "id": "2026-12-28-ru-000461",
+    "recordType": "aggregate",
+    "country": "RU",
+    "shipName": null,
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "Tsushima Strait to Sea of Japan",
+      "lat": 34.5,
+      "lon": 129.5,
+      "approximate": true
+    },
+    "activity": "防衛省統合幕僚監部の発表によれば、ロシア海軍艦艇3隻(ウダロイIII級駆逐艦2隻を含む)が対馬海峡を北東進し日本海へ航行",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40354/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "count": 1,
+    "periodStart": null,
+    "periodEnd": null
+  },
+  {
+    "id": "2026-12-28-us-000456",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS Tripoli",
+    "shipNumber": "LHA-7",
+    "shipType": "amphibious_assault",
+    "position": {
+      "area": "Sasebo, Japan",
+      "lat": 34.3461,
+      "lon": 129.6465,
+      "approximate": true
+    },
+    "activity": "USNI News報道によれば、佐世保に停泊中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
+    "id": "2026-12-28-us-000457",
+    "recordType": "individual",
+    "country": "US",
+    "shipName": "USS George Washington",
+    "shipNumber": "CVN-73",
+    "shipType": "carrier",
+    "position": {
+      "area": "Yokosuka, Japan",
+      "lat": 35.2821,
+      "lon": 139.6428,
+      "approximate": true
+    },
+    "activity": "USNI News報道によれば、横須賀に停泊中",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
     "id": "2026-12-25-jp-000443",
     "recordType": "individual",
     "country": "JP",

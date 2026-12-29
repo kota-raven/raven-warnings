@@ -26,6 +26,30 @@
     "periodEnd": "2027-12-31T23:59:59Z"
   },
   {
+    "id": "2026-12-28-us-000458",
+    "recordType": "individual",
+    "country": "US",
+    "unitName": "F-35",
+    "unitNumber": null,
+    "aircraftType": "fighter",
+    "position": {
+      "area": "La Habana Naval Shipyard, Havana, Cuba",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "approximate": true
+    },
+    "activity": "米国のF-35戦闘機4機がハバナ海軍造船所のドローン施設に対してスタンドオフ兵器による攻撃を実施",
+    "source": {
+      "name": "USNI News(Fleet and Marine Tracker等)",
+      "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+    },
+    "confidence": "media_based",
+    "lastCheckedAt": "2026-12-29T21:20:00+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-28T00:00:00Z"
+  },
+  {
     "id": "2026-12-27-us-000455",
     "recordType": "individual",
     "country": "US",
