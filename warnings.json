@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T08:07:57.108Z",
+  "generatedAt": "2026-12-29T17:07:18.145Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 176,
+  "count": 169,
   "warnings": [
     {
       "id": "NAVAREA11-260565",
@@ -326,30 +326,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265154&LANG=JP"
     },
     {
-      "id": "JAPANNW-265153",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "5153",
-      "title": "南太平洋東部、宇宙ゴミ落下終了",
-      "publishedAt": "2026-12-29T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5153   発表日時:2026年12月29日 08時\r\n\n\r\n★ 南太平洋東部、\r\r\n宇宙ゴミ落下終了。\r\r\n(5029削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265153&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265152",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5152",
-      "title": "グアム島付近、危険な訓練",
-      "publishedAt": "2026-12-28T20:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5152   発表日時:2026年12月28日 20時\r\n\n\r\n★ グアム島付近、\r\r\n危険な訓練、12月29日0100Z-1300Z、\r\r\n(1)13-25.58N 145-09.86E、\r\r\n(2)13-42.00N 144-36.00E、\r\r\nを中心とする半径3海里の各円内。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265152&LANG=JP"
-    },
-    {
       "id": "JAPANNW-265151",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -604,18 +580,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265140&LANG=JP"
     },
     {
-      "id": "JAPANNW-265139",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "漂流物等",
-      "number": "5139",
-      "title": "ベンガル湾、遺棄船漂流",
-      "publishedAt": "2026-12-27T02:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-5139   発表日時:2026年12月27日 02時\r\n\n\r\n★ ベンガル湾、\r\r\n遺棄船(M/V RAON TERESA)漂流、12月26日、\r\r\n06-05.30N 089-06.66E付近。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265139&LANG=JP"
-    },
-    {
       "id": "JAPANNW-265138",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -782,38 +746,6 @@
       },
       "rawText": "番号:26-5137   発表日時:2026年12月26日 20時\r\n\n\r\n★ 北太平洋東部、\r\r\nロケット打上げ、\r\r\n(1)12月30日1821Z-2244Z、(予備31日1807Z-2230Z、\r\r\n   9年1月1日1752Z-2215Z、2日1738Z-2201Z)、\r\r\n   32-05N 119-08W 32-30N 119-18W\r\r\n   33-15N 119-38W 34-12N 120-06W\r\r\n   34-31N 120-18W 34-40N 120-38W\r\r\n   34-36N 120-39W 34-27N 120-37W\r\r\n   34-19N 120-34W 32-05N 119-09W、\r\r\n(2)12月30日1821Z-2245Z、(予備31日1807Z-2231Z、\r\r\n   9年1月1日1752Z-2216Z、2日1738Z-2202Z)、\r\r\n   30-46N 118-15W 31-23N 118-47W\r\r\n   30-26N 118-31W 29-35N 118-12W\r\r\n   29-52N 117-54W 29-48N 117-39W、\r\r\n(3)12月30日1821Z-2304Z、(予備31日1807Z-2250Z、\r\r\n   9年1月1日1752Z-2235Z、2日1738Z-2221Z)、\r\r\n   29-02N 117-59W 29-15N 118-02W\r\r\n   29-24N 118-08W 29-35N 118-12W\r\r\n   29-52N 117-54W 29-48N 117-39W\r\r\n   29-36N 117-16W 28-50N 117-19W\r\r\n   28-15N 117-19W 28-16N 117-21W\r\r\n   28-50N 117-49W、\r\r\nで囲まれる各海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265137&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265136",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5136",
-      "title": "インド西岸、危険な訓練",
-      "publishedAt": "2026-12-26T08:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            75.3,
-            9.85
-          ],
-          [
-            75.46666666666667,
-            9.883333333333333
-          ],
-          [
-            75.5,
-            9.716666666666667
-          ],
-          [
-            75.35,
-            9.683333333333334
-          ]
-        ]
-      },
-      "rawText": "番号:26-5136   発表日時:2026年12月26日 08時\r\n\n\r\n★ インド西岸、\r\r\n危険な訓練、12月28日1200Z-1600Z、29日0315Z-0830Z、\r\r\n09-51N 075-18E 09-53N 075-28E\r\r\n09-43N 075-30E 09-41N 075-21Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265136&LANG=JP"
     },
     {
       "id": "JAPANNW-265134",
@@ -1048,42 +980,6 @@
       },
       "rawText": "番号:26-5126   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島西岸、群山港西、\r\r\n射撃、12月27日2300Z-翌日0900Z、28日-30日毎日2300Z-\r\r\n翌日1000Z、35-35N 36-00N 125-00E 125-30E\r\r\nの各線で囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265126&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265125",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5125",
-      "title": "迎日湾北東（Ｄ−１２０）、射撃",
-      "publishedAt": "2026-12-25T20:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            130.41666666666666,
-            36.733333333333334
-          ],
-          [
-            130.91666666666666,
-            36.416666666666664
-          ],
-          [
-            130.91666666666666,
-            36.28333333333333
-          ],
-          [
-            130.48333333333332,
-            36.03333333333333
-          ],
-          [
-            130.41666666666666,
-            36.03333333333333
-          ]
-        ]
-      },
-      "rawText": "番号:26-5125   発表日時:2026年12月25日 20時\r\n\n\r\n★ 朝鮮半島東岸、迎日湾北東、\r\r\n射撃、12月27日、28日毎日2300Z-翌日0900Z、\r\r\n36-44N 130-25E 36-25N 130-55E\r\r\n36-17N 130-55E 36-02N 130-29E\r\r\n36-02N 130-25Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265125&LANG=JP"
     },
     {
       "id": "JAPANNW-265124",
@@ -1324,24 +1220,6 @@
       "geometry": null,
       "rawText": "番号:26-5116   発表日時:2026年12月25日 08時\r\n\n\r\nインド東岸、\r\r\n危険な訓練、\r\r\n12月29日-31日毎日0430Z-0630Z、0830Z-1030Z、\r\r\n21-09.53N 086-49.50E 21-19.00N 086-54.00E\r\r\n21-24.00N 086-58.00E 21-30.00N 087-08.00E\r\r\n21-33.17N 087-16.10E 21-02.55N 088-50.13E\r\r\n19-58.72N 088-10.13Eで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265116&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-265114",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "5114",
-      "title": "インド東岸、射撃",
-      "publishedAt": "2026-12-25T08:00:00+09:00",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          83.68333333333334,
-          17.55
-        ]
-      },
-      "rawText": "番号:26-5114   発表日時:2026年12月25日 08時\r\n\n\r\n★ インド東岸、\r\r\n射撃、12月27日、28日毎日2330Z-翌日1030Z、\r\r\n17-23N 17-33N 083-41E 083-51Eの各線で囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265114&LANG=JP"
     },
     {
       "id": "JAPANNW-265111",
@@ -1852,50 +1730,6 @@
       "geometry": null,
       "rawText": "番号:26-4800   発表日時:2026年12月01日 20時\r\n\n\r\n★ アラビア海、\r\r\nC/S MARAMによる海底線修理作業、当分の間、\r\r\n24-15.62N 066-20.70E 24-16.35N 066-19.85E\r\r\n24-06.61N 066-10.44E 24-05.79N 066-11.23E\r\r\nで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264800&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-264795",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海洋調査",
-      "number": "4795",
-      "title": "インド南、地質調査作業",
-      "publishedAt": "2026-12-01T08:00:00+09:00",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          [
-            77.35,
-            7.683333333333334
-          ],
-          [
-            76.76666666666667,
-            6.5
-          ],
-          [
-            76.76666666666667,
-            5.35
-          ],
-          [
-            77.28333333333333,
-            5.25
-          ],
-          [
-            77.6,
-            5.583333333333333
-          ],
-          [
-            77.83333333333333,
-            5.9
-          ],
-          [
-            78.28333333333333,
-            6.716666666666667
-          ]
-        ]
-      },
-      "rawText": "番号:26-4795   発表日時:2026年12月01日 08時\r\n\n\r\n★ インド南、\r\r\nM/V EAGLE EXPLORERによる地質調査作業、\r\r\n12月1日-28日、07-41N 077-21E 06-30N 076-46E\r\r\n05-21N 076-46E 05-15N 077-17E\r\r\n05-35N 077-36E 05-54N 077-50E\r\r\n06-43N 078-17Eで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=264795&LANG=JP"
     },
     {
       "id": "JAPANNW-264794",
