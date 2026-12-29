@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:59:05.969Z",
+  "generatedAt": "2026-12-29T08:07:57.108Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 175,
+  "count": 176,
   "warnings": [
     {
       "id": "NAVAREA11-260565",
@@ -3036,6 +3036,42 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
+      "id": "NAVTEX-262505",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "曳航",
+      "number": "2505",
+      "title": "伊勢湾、津港−伊良湖水道航路、起重機船えい航",
+      "publishedAt": "2026-12-29T17:00:00+09:00",
+      "geometry": {
+        "type": "line",
+        "coordinates": [
+          [
+            136.55,
+            34.68333333333333
+          ],
+          [
+            137,
+            34.56666666666667
+          ]
+        ]
+      },
+      "rawText": "番号:26-2505    発表日時:2026年12月29日 17時\r\n\n\r\n伊勢湾、津港-伊良湖水道航路、\r\r\nえい船(第82たけ丸、MMSI 431300812による\r\r\n起重機船(富士)えい航、津港(34-41N 136-33E)\r\r\n12月29日1940出港、\r\r\n伊良湖水道航路(34-34N 137-00E)\r\r\n30日0348通過予定、速力約5ノット、長さ375メートル。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262505&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262504",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "航路標識",
+      "number": "2504",
+      "title": "室戸岬東、土佐黒潮牧場１５号施設灯移設及びＡＩＳ付設",
+      "publishedAt": "2026-12-29T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2504    発表日時:2026年12月29日 13時\r\n\n\r\n室戸岬東、 \r\r\n土佐黒潮牧場10号施設灯(33-17.2N\r\r\n134-29.2E、灯台表第1巻、3026.1)移設、\r\r\n33-18-05.0N 134-28-06.0E、\r\r\nAIS付設。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262504&LANG=JP"
+    },
+    {
       "id": "NAVTEX-262503",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -3082,18 +3118,6 @@
       },
       "rawText": "番号:26-2502    発表日時:2026年12月28日 21時\r\n\n\r\n甑島列島南西、\r\r\nARISTOTELIS 2(160737トン)による\r\r\n船舶間貨物油積替作業、12月29日0600-当分の間、\r\r\n31-40N 128-25E 31-40N 129-23E\r\r\n31-15N 129-10E 30-45N 129-10E\r\r\n30-45N 128-25Eで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262502&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-262501",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "航路標識",
-      "number": "2501",
-      "title": "小名浜港南西、大津岬灯台復旧",
-      "publishedAt": "2026-12-28T21:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:26-2501    発表日時:2026年12月28日 21時\r\n\n\r\n小名浜港南西、\r\r\n大津岬灯台復旧。\r\r\n(2499削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262501&LANG=JP"
     },
     {
       "id": "NAVTEX-262500",
