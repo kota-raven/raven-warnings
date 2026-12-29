@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T17:07:18.145Z",
+  "generatedAt": "2026-12-29T23:26:40.848Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 169,
+  "count": 171,
   "warnings": [
     {
       "id": "NAVAREA11-260565",
@@ -240,6 +240,94 @@
       "geometry": null,
       "rawText": "NO.26-0322    発表日時:2026年07月17日 03時\r\n\n\r\nNORTH PACIFIC, MARIANAS.\r\r\nDISCOLOURED WATER REPORTED IN VICINITY\r\r\nOF 20-26.0N 145-01.0E AT 160013Z JUL.\r\r\nCANCEL 0020/24.",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVAREA11&TANA=260322&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265162",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海洋調査",
+      "number": "5162",
+      "title": "インド南、地質調査作業",
+      "publishedAt": "2026-12-30T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            77.28333333333333,
+            5.25
+          ],
+          [
+            77.6,
+            5.583333333333333
+          ],
+          [
+            77.83333333333333,
+            5.9
+          ],
+          [
+            77.3,
+            6.483333333333333
+          ],
+          [
+            76.76666666666667,
+            6.483333333333333
+          ],
+          [
+            76.76666666666667,
+            5.366666666666666
+          ]
+        ]
+      },
+      "rawText": "番号:26-5162   発表日時:2026年12月30日 08時\r\n\n\r\n★ インド南、\r\r\nM/V EAGLE EXPLORERによる地質調査作業、\r\r\n12月30日-9年1月16日、05-15N 077-17E \r\r\n05-35N 077-36E 05-54N 077-50E\r\r\n06-29N 077-18E 06-29N 076-46E\r\r\n05-22N 076-46Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265162&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265161",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5161",
+      "title": "カリフォルニア、危険な訓練",
+      "publishedAt": "2026-12-30T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-5161   発表日時:2026年12月30日 08時\r\n\n\r\n★ カリフォルニア、\r\r\n危険な訓練、9年1月1日0800Z-2月1日0800Z、\r\r\n32-52.70N 119-11.96W 33-08.06N 118-52.09W\r\r\n33-08.06N 118-46.03W 33-03.86N 118-41.80W\r\r\n33-02.53N 118-43.55W 32-58.88N 118-43.52W\r\r\n32-47.66N 118-32.35W 32-36.92N 118-45.00W\r\r\n32-36.92N 118-56.95Wで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265161&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-265160",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "5160",
+      "title": "カリフォルニア、危険な訓練",
+      "publishedAt": "2026-12-30T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            -118.41666666666667,
+            32.55
+          ],
+          [
+            -118.26666666666667,
+            32.583333333333336
+          ],
+          [
+            -117.66666666666667,
+            32.583333333333336
+          ],
+          [
+            -117.66666666666667,
+            31.916666666666668
+          ],
+          [
+            -118.41666666666667,
+            31.916666666666668
+          ]
+        ]
+      },
+      "rawText": "番号:26-5160   発表日時:2026年12月30日 08時\r\n\n\r\n★ カリフォルニア、\r\r\n危険な訓練、9年1月1日0800Z-2月1日0800Z、\r\r\n32-33N 118-25W 32-35N 118-16W\r\r\n32-35N 117-40W 31-55N 117-40W\r\r\n31-55N 118-25Wで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=265160&LANG=JP"
     },
     {
       "id": "JAPANNW-265159",
@@ -2870,30 +2958,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
     },
     {
-      "id": "NAVTEX-262505",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "曳航",
-      "number": "2505",
-      "title": "伊勢湾、津港−伊良湖水道航路、起重機船えい航",
-      "publishedAt": "2026-12-29T17:00:00+09:00",
-      "geometry": {
-        "type": "line",
-        "coordinates": [
-          [
-            136.55,
-            34.68333333333333
-          ],
-          [
-            137,
-            34.56666666666667
-          ]
-        ]
-      },
-      "rawText": "番号:26-2505    発表日時:2026年12月29日 17時\r\n\n\r\n伊勢湾、津港-伊良湖水道航路、\r\r\nえい船(第82たけ丸、MMSI 431300812による\r\r\n起重機船(富士)えい航、津港(34-41N 136-33E)\r\r\n12月29日1940出港、\r\r\n伊良湖水道航路(34-34N 137-00E)\r\r\n30日0348通過予定、速力約5ノット、長さ375メートル。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262505&LANG=JP"
-    },
-    {
       "id": "NAVTEX-262504",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -2902,7 +2966,7 @@
       "title": "室戸岬東、土佐黒潮牧場１５号施設灯移設及びＡＩＳ付設",
       "publishedAt": "2026-12-29T13:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:26-2504    発表日時:2026年12月29日 13時\r\n\n\r\n室戸岬東、 \r\r\n土佐黒潮牧場10号施設灯(33-17.2N\r\r\n134-29.2E、灯台表第1巻、3026.1)移設、\r\r\n33-18-05.0N 134-28-06.0E、\r\r\nAIS付設。",
+      "rawText": "番号:26-2504    発表日時:2026年12月29日 13時\r\n\n\r\n室戸岬東、 \r\r\n土佐黒潮牧場15号施設灯(33-17.2N\r\r\n134-29.2E、灯台表第1巻、3026.1)移設、\r\r\n33-18-05.0N 134-28-06.0E、\r\r\nAIS付設。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262504&LANG=JP"
     },
     {
