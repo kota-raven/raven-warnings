@@ -71,7 +71,7 @@
         "publishedAt": "2026-12-28T12:40:56+00:00"
       }
     ],
-    "reportCount": 39,
+    "reportCount": 41,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_faa_notam_ban_flights_cuba_2026-12-28",
@@ -203,6 +203,42 @@
     "auto": true,
     "eventKey": "turkey_tayfun_block3_missile_inducted_2026-12-29",
     "pushScore": 6,
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-145230",
+    "headline": {
+      "ja": "ウクライナ軍機、ミサイル不足で対ドローンに機関砲使用と専門家",
+      "en": "Experts: Ukrainian aircraft using cannons against drones amid missile shortage"
+    },
+    "summary": {
+      "ja": "ロシア国営タス通信は、ウクライナ軍の航空機がミサイル不足のためロシアのドローン迎撃に機関砲を用いているとの専門家見解を報じた。",
+      "en": "Russian state agency TASS reported expert commentary that Ukrainian aircraft are using cannons rather than missiles against Russian drones due to a shortage."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-29T11:53:27+00:00",
+    "updatedAt": "2026-12-29T11:53:27+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fTjdJeUJjLV93cTM1RnVBQ1E5NFBsMWNsTzhwMHZpTUJnNTloc1UtS0RkaDNWMDI1RC1BOWhLR3ZNVVhPd0NV0gFMQVVfeXFMTVZYTlVvSWZsMXlKT2Z5OC16aUJ5YU9ITjNiM3ZvdDZPX2QtUzFxX2diMVVTZWVxRUZPTER5UVA2OXNpRFFxTjRueXhxMQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fTjdJeUJjLV93cTM1RnVBQ1E5NFBsMWNsTzhwMHZpTUJnNTloc1UtS0RkaDNWMDI1RC1BOWhLR3ZNVVhPd0NV0gFMQVVfeXFMTVZYTlVvSWZsMXlKT2Z5OC16aUJ5YU9ITjNiM3ZvdDZPX2QtUzFxX2diMVVTZWVxRUZPTER5UVA2OXNpRFFxTjRueXhxMQ?oc=5",
+        "publishedAt": "2026-12-29T11:53:27+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "ukraine_aircraft_cannons_vs_drones_missile_shortage_2026-12-29",
     "tags": [
       "攻撃・ミサイル",
       "攻撃・その他"
@@ -522,6 +558,92 @@
     ]
   },
   {
+    "id": "auto-142258",
+    "headline": {
+      "ja": "米国防当局『ハバナ港の精密攻撃は成功』",
+      "en": "Trump: precision strike 'successful' against Cuban drone threat"
+    },
+    "summary": {
+      "ja": "米国防当局は、ハバナ港への早朝の精密攻撃により、キューバの無人兵器計画に関連する標的の『大部分』を破壊することに成功したと発表した。",
+      "en": "The US War Department said an early-morning precision strike at the Port of Havana successfully destroyed the bulk of targets related to Cuba's uncrewed weapons programme."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-28T07:00:00+00:00",
+    "updatedAt": "2026-12-29T09:03:17+00:00",
+    "source": {
+      "name": "米国 戦争省(旧国防総省)",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
+    },
+    "sources": [
+      {
+        "name": "米国 戦争省(旧国防総省)",
+        "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/",
+        "publishedAt": "2026-12-28T17:00:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFFqNTVyaTY5aWFSUVAzLVA0cmVzcmktbmVZTmp6XzE3N2JLTUZTUGhMdFVIREVIQXllZGVSbXVjbzZOMm5yVjRsNXBEclVKRXBxTks5RXJkTEw3bVJWenhnQ2ZEQ3RIMTAtOUJiSjQ0SXFXblROOVB4amZwUGtNdjY5Mm84bkItempfWU4yY0FVaTFEMnNhX2lmSnVXRkVKaXRja3pyM2dpeklfRnRKbzEwRWJIYzRBbl82NnJiRXZ1YU9TSG9MNWhRSDRxTHZ1UzdoSVdFblhBdlk?oc=5",
+        "publishedAt": "2026-12-27T18:00:07+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmY3WXoxT2VFNnBfZVkyVkpyV2VCUGp0aEcxY3pXY1NFbHRMd1pTaVVmLUF4M0I2bUxtckdQU3RRMmFsQmtENkdrWjZzRUFlRG8wYWZwXzRmemtkbG8tXzFXNEswZGViSUpkYXRqTzQyUU9PTDZseW93VkN0Y2lHTUVuYTNaUFp6WU5oUnVpR0Y1VkI3amF0bnJWSWRPbVJpS0RObl8tZUt5WW5BanptTXBrUUtDYzVX?oc=5",
+        "publishedAt": "2026-12-27T23:30:43+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHV5OVhVV3hJWHR0Ty1SRkRHXzJhTm0yOVFaNHpRbWtsdkJDY2xrc1dHWjVfaVNXY1lwbUlvbzQyTndCcUc4UFdHUnE2V1NxeFItM2luenVnaE0tZjBhSGc3eXY5Z014SEhWVkJ1UnV5dFp0MHdBR21icUd3TnlJR3pQdnQ3ajNfY3RkbHh4cHZJOVFkZE4wOFVWdDJUa2paZXFqblVxTDlPcG1jT1BB?oc=5",
+        "publishedAt": "2026-12-28T01:29:45+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHRDTklRZHZXZ0xpZlJhUjd2ei01UFc5d1Y0ekhXNVFQbkN0UVM5UzVVcUFoX3pxdHZvZmd0NWRJV0M4N1hWWk5pVmx0WVVvMFlMZWtqQW1kLTZSM0ltT1YzN20zdENGbHZkaEVIRUw1NjJWQld6TTMxOUxQTGt1QlNocWt6QzRNczhCZURQVlhaZDEzc25WYlJfZnZqeU9jc0ZxRHZUOXhKaXNyMWZrdXdMa9IBxwFBVV95cUxQZ2piY0piX2FYZzVzeUtxcWd6ei1BZU85bE9BT2oycU1Rdm9LYURTR2hOS3J4bXBhTnlrNXZqeC1Sc1YxZGV4Tlk3WlVRZkpiaG9Ed01PcXBvR2JaVTM3ZVAweXMyY1dFMkVia2FFQmN5elFDWU1KdEhxWkVTMVBEMllqak9USkZlbkVhN0tVbEotYkZSME5RVXFWUDQtYmFQVDh0RWlNbFBlYnFwbkNGNHc2TzBWbVNuREpucVB6RDBtbzl5bktV?oc=5",
+        "publishedAt": "2026-12-28T05:48:15+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5",
+        "publishedAt": "2026-12-28T05:48:54+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMi1nM0dPY1F2NDUtYTNSWTNPblpMMW5kQW9DMTdhVkR2NXpRUU8wczRxbkZRY2NIektKSl9Peno4Y0ZmWmJQOUp2WDNtQmZocnQ5NVA4LVlpOEhqTngxYm1BOVNqNk1mOXZIdUFLMS1XbkF3QURJWUE3aFMteTJMUGNWT19ydFk0RzB2aU10OWxtbkk1Y1VlU3NRRWZ3Y1lzM284SE1kcmVJRTJEUHJuZGZfU3pBOFpadWNlYjNoSnlpQ2hIX1JFTmRZc3d6ellOU1JfMnlGaTZFQ3lFZk51Zzk2T1pGdGZNUUZkVnJBVHkybFBtelYyeXdzYm90UkZha1VWdEcxdUtqSEhfd3hjZjB3MnpkWXZFZ1E?oc=5",
+        "publishedAt": "2026-12-28T06:04:00+00:00"
+      },
+      {
+        "name": "Telegram @rybar(親ロシア・東側)",
+        "url": "https://t.me/rybar/85662",
+        "publishedAt": "2026-12-28T06:36:05+00:00"
+      },
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdFFoSnVmcm5ZakNJSEVDTEhNSHhlTEc2TV83YjlRdWsxZmxic1pLWVc2MUFmRFZBckRfc3JFODdhTENtVUZUYUkyMWcyN0JYbl9mZE1xaUtxakxwRm5abzJFdk90VGxBT1JzeHI2UUhsc21pRGhTcWtCaHlzN2xxRHlMTzJjNEE?oc=5",
+        "publishedAt": "2026-12-28T07:12:03+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYURNMFE3R3NNQnNnYUhQSkx0TTc3M184LUl3WWZIakEwRUFMcE1QVXQtZnBtblAtVDFOa0tjMGowT19vRmhCY2xOa04xYzV6TTFtdlF6cnI4X2lwVkdIMUdmVl9pQ2VTSTdLRFlLaWNGaXRBcTZtd0p2M2s1N2h0VQ?oc=5",
+        "publishedAt": "2026-12-28T07:12:21+00:00"
+      }
+    ],
+    "reportCount": 302,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_strikes_cuba_military_facilities_2026-12-28",
+    "severity": 5,
+    "tags": [
+      "ドローン攻撃",
+      "キューバクライシス2026",
+      "エネルギー",
+      "爆撃・空爆",
+      "攻撃・ミサイル"
+    ],
+    "pushScore": 10
+  },
+  {
     "id": "auto-142256",
     "headline": {
       "ja": "プーチン氏、ミサイルがフィンランド領に侵入と確認 ウクライナでは8人死亡",
@@ -807,7 +929,7 @@
         "publishedAt": "2026-12-27T22:14:30+00:00"
       }
     ],
-    "reportCount": 40,
+    "reportCount": 41,
     "reliability": "high",
     "auto": true,
     "eventKey": "trump_claims_cuba_drone_missile_arsenal_expansion_2026-12-27",
@@ -870,7 +992,7 @@
     "country": "中国",
     "lat": 39.9075,
     "lon": 116.3972,
-    "occurredAt": "2026-12-28T23:19:06+00:00",
+    "occurredAt": "2026-12-28T10:04:11+00:00",
     "updatedAt": "2026-12-29T06:31:25+00:00",
     "source": {
       "name": "Al Jazeera All",
@@ -881,6 +1003,11 @@
         "name": "Al Jazeera All",
         "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
         "publishedAt": "2026-12-29T06:31:25+00:00"
+      },
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ET2t5WjRKaVBRMkRtc0tBaUNmZ1BSLVZFbDlGcWRNSzNvQnA3TmdpZHlBNXVNbVlVVkpZTVZtMkFSemFvdG9hXzUxYTZLZHo1MlFYYXJUbnBlSV9OYm1JMTUzMjhJeXByYXV4QlE0eUwxdG1TMF9EYmdUQzZLd28?oc=5",
+        "publishedAt": "2026-12-28T10:04:11+00:00"
       },
       {
         "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
@@ -918,14 +1045,15 @@
         "publishedAt": "2026-12-29T04:37:33+00:00"
       }
     ],
-    "reportCount": 8,
+    "reportCount": 9,
     "reliability": "high",
     "auto": true,
     "eventKey": "iran_russia_china_condemn_us_cuba_strike_2026-12-28",
     "severity": 4,
     "tags": [
       "キューバクライシス2026",
-      "攻撃・その他"
+      "攻撃・その他",
+      "開戦口実"
     ]
   },
   {
@@ -1128,92 +1256,6 @@
       "外交断絶",
       "爆撃・空爆"
     ]
-  },
-  {
-    "id": "auto-142258",
-    "headline": {
-      "ja": "米国防当局『ハバナ港の精密攻撃は成功』",
-      "en": "Trump: precision strike 'successful' against Cuban drone threat"
-    },
-    "summary": {
-      "ja": "米国防当局は、ハバナ港への早朝の精密攻撃により、キューバの無人兵器計画に関連する標的の『大部分』を破壊することに成功したと発表した。",
-      "en": "The US War Department said an early-morning precision strike at the Port of Havana successfully destroyed the bulk of targets related to Cuba's uncrewed weapons programme."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-28T07:00:00+00:00",
-    "updatedAt": "2026-12-29T06:07:23+00:00",
-    "source": {
-      "name": "米国 戦争省(旧国防総省)",
-      "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
-    },
-    "sources": [
-      {
-        "name": "米国 戦争省(旧国防総省)",
-        "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/",
-        "publishedAt": "2026-12-28T17:00:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFFqNTVyaTY5aWFSUVAzLVA0cmVzcmktbmVZTmp6XzE3N2JLTUZTUGhMdFVIREVIQXllZGVSbXVjbzZOMm5yVjRsNXBEclVKRXBxTks5RXJkTEw3bVJWenhnQ2ZEQ3RIMTAtOUJiSjQ0SXFXblROOVB4amZwUGtNdjY5Mm84bkItempfWU4yY0FVaTFEMnNhX2lmSnVXRkVKaXRja3pyM2dpeklfRnRKbzEwRWJIYzRBbl82NnJiRXZ1YU9TSG9MNWhRSDRxTHZ1UzdoSVdFblhBdlk?oc=5",
-        "publishedAt": "2026-12-27T18:00:07+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmY3WXoxT2VFNnBfZVkyVkpyV2VCUGp0aEcxY3pXY1NFbHRMd1pTaVVmLUF4M0I2bUxtckdQU3RRMmFsQmtENkdrWjZzRUFlRG8wYWZwXzRmemtkbG8tXzFXNEswZGViSUpkYXRqTzQyUU9PTDZseW93VkN0Y2lHTUVuYTNaUFp6WU5oUnVpR0Y1VkI3amF0bnJWSWRPbVJpS0RObl8tZUt5WW5BanptTXBrUUtDYzVX?oc=5",
-        "publishedAt": "2026-12-27T23:30:43+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHV5OVhVV3hJWHR0Ty1SRkRHXzJhTm0yOVFaNHpRbWtsdkJDY2xrc1dHWjVfaVNXY1lwbUlvbzQyTndCcUc4UFdHUnE2V1NxeFItM2luenVnaE0tZjBhSGc3eXY5Z014SEhWVkJ1UnV5dFp0MHdBR21icUd3TnlJR3pQdnQ3ajNfY3RkbHh4cHZJOVFkZE4wOFVWdDJUa2paZXFqblVxTDlPcG1jT1BB?oc=5",
-        "publishedAt": "2026-12-28T01:29:45+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHRDTklRZHZXZ0xpZlJhUjd2ei01UFc5d1Y0ekhXNVFQbkN0UVM5UzVVcUFoX3pxdHZvZmd0NWRJV0M4N1hWWk5pVmx0WVVvMFlMZWtqQW1kLTZSM0ltT1YzN20zdENGbHZkaEVIRUw1NjJWQld6TTMxOUxQTGt1QlNocWt6QzRNczhCZURQVlhaZDEzc25WYlJfZnZqeU9jc0ZxRHZUOXhKaXNyMWZrdXdMa9IBxwFBVV95cUxQZ2piY0piX2FYZzVzeUtxcWd6ei1BZU85bE9BT2oycU1Rdm9LYURTR2hOS3J4bXBhTnlrNXZqeC1Sc1YxZGV4Tlk3WlVRZkpiaG9Ed01PcXBvR2JaVTM3ZVAweXMyY1dFMkVia2FFQmN5elFDWU1KdEhxWkVTMVBEMllqak9USkZlbkVhN0tVbEotYkZSME5RVXFWUDQtYmFQVDh0RWlNbFBlYnFwbkNGNHc2TzBWbVNuREpucVB6RDBtbzl5bktV?oc=5",
-        "publishedAt": "2026-12-28T05:48:15+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5",
-        "publishedAt": "2026-12-28T05:48:54+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMi1nM0dPY1F2NDUtYTNSWTNPblpMMW5kQW9DMTdhVkR2NXpRUU8wczRxbkZRY2NIektKSl9Peno4Y0ZmWmJQOUp2WDNtQmZocnQ5NVA4LVlpOEhqTngxYm1BOVNqNk1mOXZIdUFLMS1XbkF3QURJWUE3aFMteTJMUGNWT19ydFk0RzB2aU10OWxtbkk1Y1VlU3NRRWZ3Y1lzM284SE1kcmVJRTJEUHJuZGZfU3pBOFpadWNlYjNoSnlpQ2hIX1JFTmRZc3d6ellOU1JfMnlGaTZFQ3lFZk51Zzk2T1pGdGZNUUZkVnJBVHkybFBtelYyeXdzYm90UkZha1VWdEcxdUtqSEhfd3hjZjB3MnpkWXZFZ1E?oc=5",
-        "publishedAt": "2026-12-28T06:04:00+00:00"
-      },
-      {
-        "name": "Telegram @rybar(親ロシア・東側)",
-        "url": "https://t.me/rybar/85662",
-        "publishedAt": "2026-12-28T06:36:05+00:00"
-      },
-      {
-        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdFFoSnVmcm5ZakNJSEVDTEhNSHhlTEc2TV83YjlRdWsxZmxic1pLWVc2MUFmRFZBckRfc3JFODdhTENtVUZUYUkyMWcyN0JYbl9mZE1xaUtxakxwRm5abzJFdk90VGxBT1JzeHI2UUhsc21pRGhTcWtCaHlzN2xxRHlMTzJjNEE?oc=5",
-        "publishedAt": "2026-12-28T07:12:03+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYURNMFE3R3NNQnNnYUhQSkx0TTc3M184LUl3WWZIakEwRUFMcE1QVXQtZnBtblAtVDFOa0tjMGowT19vRmhCY2xOa04xYzV6TTFtdlF6cnI4X2lwVkdIMUdmVl9pQ2VTSTdLRFlLaWNGaXRBcTZtd0p2M2s1N2h0VQ?oc=5",
-        "publishedAt": "2026-12-28T07:12:21+00:00"
-      }
-    ],
-    "reportCount": 285,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_strikes_cuba_military_facilities_2026-12-28",
-    "severity": 5,
-    "tags": [
-      "ドローン攻撃",
-      "キューバクライシス2026",
-      "エネルギー",
-      "爆撃・空爆",
-      "攻撃・ミサイル"
-    ],
-    "pushScore": 10
   },
   {
     "id": "auto-144405",
@@ -6687,6 +6729,43 @@
     ]
   },
   {
+    "id": "auto-139666",
+    "headline": {
+      "ja": "ベイルート南部郊外で爆発3件、イスラエルは空爆を否定",
+      "en": "Three explosions rock Beirut's southern suburbs, Israel denies airstrikes"
+    },
+    "summary": {
+      "ja": "レバノン・ベイルート南部郊外で爆発が3件発生した。イスラエル政府は自国軍による空爆を否定している。",
+      "en": "Three explosions hit Beirut's southern suburbs; Israel's government denied carrying out airstrikes there."
+    },
+    "category": "conflict",
+    "country": "レバノン",
+    "lat": 33.8933,
+    "lon": 35.5016,
+    "occurredAt": "2026-12-28T01:10:45+00:00",
+    "updatedAt": "2026-12-28T01:10:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IR1dBNXVnbm1QTTVOLUlYb1N5aU14cnNfSWQ3c3cyNWZ1YUtCN1NHVjFPdzBDcUt5aGtqOXJmYlV0azRMSl9HSE5QSEluQ0o5b0IwSUwxVzgzWnAxbkIweU9wSXVBcjBNNnVaR3BuR2lYNHFkNWxoODQ5bU4?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IR1dBNXVnbm1QTTVOLUlYb1N5aU14cnNfSWQ3c3cyNWZ1YUtCN1NHVjFPdzBDcUt5aGtqOXJmYlV0azRMSl9HSE5QSEluQ0o5b0IwSUwxVzgzWnAxbkIweU9wSXVBcjBNNnVaR3BuR2lYNHFkNWxoODQ5bU4?oc=5",
+        "publishedAt": "2026-12-28T01:10:45+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "lebanon_beirut_southern_suburbs_explosions_2026-12-28",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
     "id": "auto-138394",
     "headline": {
       "ja": "イスラエル軍、ベイルート南部郊外に空爆3回",
@@ -8546,78 +8625,6 @@
       "キューバクライシス2026",
       "退避",
       "外交断絶"
-    ]
-  },
-  {
-    "id": "auto-137387",
-    "headline": {
-      "ja": "UAE、ナイジェリアの将棋倒し事故犠牲者に哀悼 バウチ州とクロスリバー州で発生",
-      "en": "UAE expresses solidarity with Nigeria, condolences over stampede victims in Bauchi and Cross River"
-    },
-    "summary": {
-      "ja": "UAEは、ナイジェリアのバウチ州とクロスリバー州で発生した将棋倒し事故の犠牲者に哀悼の意を表し、連帯を示した。",
-      "en": "The UAE expressed solidarity with Nigeria and conveyed condolences over victims of stampedes in Bauchi and Cross River states."
-    },
-    "category": "disaster",
-    "country": "ナイジェリア",
-    "lat": 9.0579,
-    "lon": 7.4951,
-    "occurredAt": "2026-12-27T16:08:40+00:00",
-    "updatedAt": "2026-12-27T16:08:40+00:00",
-    "source": {
-      "name": "UAE 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83S0xWMEhWVEh1eUxvR1YxQlRTRG9vd1R2dU1FaV8xdW94c1FxRGtUT3dpRTh0OTVNLTZsNml3Nk82ZmpFU2FvdXppUVlNaExhSWxCYTVtTHFnT2g2R0NIY3pMR1dHNnRvRml2bmdwdnU?oc=5"
-    },
-    "sources": [
-      {
-        "name": "UAE 外務省(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83S0xWMEhWVEh1eUxvR1YxQlRTRG9vd1R2dU1FaV8xdW94c1FxRGtUT3dpRTh0OTVNLTZsNml3Nk82ZmpFU2FvdXppUVlNaExhSWxCYTVtTHFnT2g2R0NIY3pMR1dHNnRvRml2bmdwdnU?oc=5",
-        "publishedAt": "2026-12-27T16:08:40+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "nigeria_bauchi_cross_river_stampedes_2026-12-27",
-    "tags": [
-      "事故"
-    ]
-  },
-  {
-    "id": "auto-137442",
-    "headline": {
-      "ja": "米紙報道、ペンタゴンの対キューバ作戦案に大統領拘束も",
-      "en": "Report: Pentagon's Cuba options range from full-scale invasion to capturing Díaz-Canel"
-    },
-    "summary": {
-      "ja": "報道によると、米国防総省は対キューバの選択肢として大規模侵攻からディアスカネル大統領の拘束まで複数の案を検討しているという。",
-      "en": "A report said the Pentagon is weighing options for Cuba ranging from a large-scale invasion to capturing President Miguel Díaz-Canel."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-27T16:00:03+00:00",
-    "updatedAt": "2026-12-27T16:00:03+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnQ1VzRERVBTbXRLb0lEeFBlcEJLUDVjUzBlU25PbDcwT3RlUEdiSDdDaUVmSFB4MlRfSzZ2RU5YYkVvZjBERFZ5dlRkVURGa0cxWm5OUzM4eHJOMXIyeWd1U3FRckN4WmhlQTc4WXNvTkY2THQxUmpaeUxHNWgwYm1ia9IBgwFBVV95cUxPWlE5SFlfZ1lfdHphWUxNUm56NHREZGh5UE81OXV0bEZlWkFkTktYck0xU1hOa2lIaUxUOF8zV2Z2NXI4WkRGemhEeTVFdUIwZldNbkZSb0N0MlNaOHNzcFh5Q3J0empHbDZzSmxWUElLTHpCOXhsenFha2xEMThKWG54QQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnQ1VzRERVBTbXRLb0lEeFBlcEJLUDVjUzBlU25PbDcwT3RlUEdiSDdDaUVmSFB4MlRfSzZ2RU5YYkVvZjBERFZ5dlRkVURGa0cxWm5OUzM4eHJOMXIyeWd1U3FRckN4WmhlQTc4WXNvTkY2THQxUmpaeUxHNWgwYm1ia9IBgwFBVV95cUxPWlE5SFlfZ1lfdHphWUxNUm56NHREZGh5UE81OXV0bEZlWkFkTktYck0xU1hOa2lIaUxUOF8zV2Z2NXI4WkRGemhEeTVFdUIwZldNbkZSb0N0MlNaOHNzcFh5Q3J0empHbDZzSmxWUElLTHpCOXhsenFha2xEMThKWG54QQ?oc=5",
-        "publishedAt": "2026-12-27T16:00:03+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_pentagon_cuba_invasion_options_diaz_canel_2026-12-27",
-    "tags": [
-      "攻撃・ミサイル",
-      "キューバクライシス2026",
-      "攻撃・その他"
     ]
   }
 ]
