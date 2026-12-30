@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T23:26:40.848Z",
+  "generatedAt": "2026-12-30T06:00:09.036Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 171,
+  "count": 176,
   "warnings": [
     {
       "id": "NAVAREA11-260565",
@@ -2956,6 +2956,156 @@
       },
       "rawText": "番号:26-0181   発表日時:2026年01月16日 20時\r\n\n\r\n東シナ海、\r\r\n海洋プラットフォームの架台らしきものあり、29-19N 125-30E付近。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=260181&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262510",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2510",
+      "title": "都井岬東北東、爆撃（令和９年１月分）",
+      "publishedAt": "2026-12-30T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            132.63083333333333,
+            32.02861111111111
+          ],
+          [
+            132.99749999999997,
+            32.15361111111111
+          ],
+          [
+            132.99749999999997,
+            31.803611111111113
+          ],
+          [
+            133.49749999999997,
+            32.036944444444444
+          ],
+          [
+            133.49749999999997,
+            31.703611111111112
+          ],
+          [
+            132.13083333333333,
+            31.07027777777778
+          ],
+          [
+            132.13083333333333,
+            31.42027777777778
+          ],
+          [
+            132.15583333333333,
+            31.511944444444445
+          ],
+          [
+            132.58083333333332,
+            32.00361111111111
+          ],
+          [
+            132.63083333333333,
+            32.05361111111111
+          ]
+        ]
+      },
+      "rawText": "番号:26-2510    発表日時:2026年12月30日 13時\r\n\n\r\n都井岬東北東、\r\r\n爆撃、9年1月4日-8日、12日-15日、18日-22日、\r\r\n25日-29日毎日0800-1700、\r\r\n32-01-43N 132-37-51E\r\r\n32-09-13N 132-59-51E\r\r\n31-48-13N 132-59-51E\r\r\n32-02-13N 133-29-51E\r\r\n31-42-13N 133-29-51E\r\r\n31-04-13N 132-07-51E\r\r\n31-25-13N 132-07-51E\r\r\n31-30-43N 132-09-21E\r\r\n32-00-13N 132-34-51E\r\r\n32-03-13N 132-37-51Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262510&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262509",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2509",
+      "title": "響灘北、爆撃（令和９年１月分）",
+      "publishedAt": "2026-12-30T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            130.4836111111111,
+            34.147777777777776
+          ],
+          [
+            130.21027777777778,
+            34.2825
+          ],
+          [
+            130.585,
+            34.85305555555556
+          ],
+          [
+            130.86694444444444,
+            34.72527777777778
+          ]
+        ]
+      },
+      "rawText": "番号:26-2509    発表日時:2026年12月30日 13時\r\n\n\r\n響灘北、\r\r\n爆撃、9年1月4日-8日、12日-15日、18日-22日、\r\r\n25日-29日毎日0800-1700、\r\r\n34-08-52N 130-29-01E\r\r\n34-16-57N 130-12-37E\r\r\n34-51-11N 130-35-06E\r\r\n34-43-31N 130-52-01Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262509&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262508",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2508",
+      "title": "五島列島南、爆撃（令和９年１月分）",
+      "publishedAt": "2026-12-30T13:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          128.76444444444445,
+          32.336666666666666
+        ]
+      },
+      "rawText": "番号:26-2508    発表日時:2026年12月30日 13時\r\n\n\r\n五島列島南、\r\r\n爆撃、9年1月4日-8日、12日-15日、18日-22日、\r\r\n25日-29日毎日0800-1700、\r\r\n31-47-12N 32-20-12N 128-45-52E\r\r\n129-09-52Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262508&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262507",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "海底施設",
+      "number": "2507",
+      "title": "屋久島南、海底線修理作業",
+      "publishedAt": "2026-12-30T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:26-2507    発表日時:2026年12月30日 13時\r\n\n\r\n屋久島南、\r\r\nC/S KDDI CABLE INFINITY\r\r\n(9766トン)による海底線修理作業、12月31日-\r\r\n当分の間、30-01.84N 130-22.25E付近。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262507&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-262506",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "2506",
+      "title": "台湾東、射撃",
+      "publishedAt": "2026-12-30T13:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            122.08333333333333,
+            23.716666666666665
+          ],
+          [
+            122.63333333333334,
+            23.716666666666665
+          ],
+          [
+            122.63333333333334,
+            23.333333333333332
+          ],
+          [
+            122.08333333333333,
+            23
+          ]
+        ]
+      },
+      "rawText": "番号:26-2506    発表日時:2026年12月30日 13時\r\n\n\r\n台湾東、\r\r\n射撃、9年1月3日-7日、10日-14日、17日-21日、\r\r\n24日-28日毎日2300Z-翌日0900Z、\r\r\n23-43N 122-05E 23-43N 122-38E\r\r\n23-20N 122-38E 23-00N 122-05E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=262506&LANG=JP"
     },
     {
       "id": "NAVTEX-262504",
