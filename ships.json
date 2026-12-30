@@ -126,6 +126,30 @@
     "periodEnd": "2028-03-31T23:59:59Z"
   },
   {
+    "id": "2028-03-31-jp-000471",
+    "recordType": "individual",
+    "country": "JP",
+    "shipName": "いずも",
+    "shipNumber": null,
+    "shipType": "carrier",
+    "position": {
+      "area": "日本",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "防衛省の令和9年度予算案における、いずも型護衛艦の改修に28億円を計上。F-35Bの取得は計上されず。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40305/"
+    },
+    "confidence": "announced_plan",
+    "lastCheckedAt": "2026-12-30T21:21:24.506365+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": null
+  },
+  {
     "id": "2027-11-30-jp-000173",
     "recordType": "aggregate",
     "country": "JP",
@@ -326,6 +350,126 @@
     "anomalyLevel": "none",
     "anomalyNote": null,
     "observedAt": null
+  },
+  {
+    "id": "2026-12-29-cn-000466",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "東莞",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "宮古海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "統合幕僚監部の発表による。中国海軍ミサイル駆逐艦「東莞」が宮古海峡を北西進し東シナ海へ向かった。海自P-3Cが警戒監視を実施。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-30T21:21:24.506365+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-29T00:00:00Z"
+  },
+  {
+    "id": "2026-12-29-cn-000467",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "包頭",
+    "shipNumber": null,
+    "shipType": "destroyer",
+    "position": {
+      "area": "宮古海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "統合幕僚監部の発表による。中国海軍ミサイル駆逐艦「包頭」が宮古海峡を北西進し東シナ海へ向かった。海自P-3Cが警戒監視を実施。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-30T21:21:24.506365+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-29T00:00:00Z"
+  },
+  {
+    "id": "2026-12-29-cn-000468",
+    "recordType": "individual",
+    "country": "CN",
+    "shipName": "中国海警船",
+    "shipNumber": null,
+    "shipType": "coast_guard",
+    "position": {
+      "area": "宮古海峡",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "統合幕僚監部の発表による。中国海警船が宮古海峡を北西進し東シナ海へ向かった。複数の艦艇がまとめて行動。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40352/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-30T21:21:24.506365+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-29T00:00:00Z"
+  },
+  {
+    "id": "2026-12-29-in-000469",
+    "recordType": "individual",
+    "country": "IN",
+    "shipName": "パラクラム",
+    "shipNumber": null,
+    "shipType": "coast_guard",
+    "position": {
+      "area": "ムンバイ",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "インド国防省の発表による。インド沿岸警備隊向けの高速巡視船「パラクラム」がマザゴン・ドック造船所で進水した。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40415/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-30T21:21:24.506365+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-29T00:00:00Z"
+  },
+  {
+    "id": "2026-12-29-in-000470",
+    "recordType": "individual",
+    "country": "IN",
+    "shipName": "プラシャスト",
+    "shipNumber": null,
+    "shipType": "coast_guard",
+    "position": {
+      "area": "ムンバイ",
+      "lat": null,
+      "lon": null,
+      "approximate": true
+    },
+    "activity": "インド国防省の発表による。インド沿岸警備隊向けの高速巡視船「プラシャスト」がマザゴン・ドック造船所で進水した。計14隻建造予定中の最初の2隻。",
+    "source": {
+      "name": "funeco.jp(Jディフェンスニュース。統幕発表を艦級付きで整理)",
+      "url": "https://funeco.jp/news/news-40415/"
+    },
+    "confidence": "confirmed",
+    "lastCheckedAt": "2026-12-30T21:21:24.506365+00:00",
+    "anomalyLevel": "none",
+    "anomalyNote": null,
+    "observedAt": "2026-12-29T00:00:00Z"
   },
   {
     "id": "2026-12-28-cn-000462",
@@ -5127,8 +5271,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-16T21:20:58.982709+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q3(滞留期間14日超)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-15T00:00:00Z"
   },
   {
@@ -5175,8 +5319,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-14T21:21:11.773188+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q3(滞留期間14日超)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-14T00:00:00Z"
   },
   {
@@ -5199,8 +5343,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-14T21:21:11.773188+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q3(滞留期間14日超)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-14T00:00:00Z"
   },
   {
@@ -6111,8 +6255,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-05T21:21:53.373754+00:00",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q3(滞留期間14日超)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q3(滞留期間14日超)",
     "observedAt": "2026-11-04T00:00:00Z"
   },
   {
@@ -6207,8 +6351,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-11-05T21:21:53.373754+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
+    "anomalyLevel": "watch",
+    "anomalyNote": "Q3(滞留期間14日超)",
     "observedAt": "2026-11-04T00:00:00Z"
   },
   {
@@ -6957,8 +7101,8 @@
     },
     "confidence": "confirmed",
     "lastCheckedAt": "2026-10-23T19:35:00Z",
-    "anomalyLevel": "watch",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現)",
+    "anomalyLevel": "alert",
+    "anomalyNote": "Q1(集結規模急増, 平時比8.0倍) + Q2(新規装備・部隊種別の出現)",
     "observedAt": null
   },
   {
