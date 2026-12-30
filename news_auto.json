@@ -1,5 +1,376 @@
 [
   {
+    "id": "auto-142229",
+    "headline": {
+      "ja": "キューバ、米攻撃後に空の便が完全途絶",
+      "en": "Cuba left without air connectivity after US attack"
+    },
+    "summary": {
+      "ja": "EL PAÍSは、米国の攻撃後、キューバが空の便を完全に失ったと報じた。",
+      "en": "EL PAÍS reported that Cuba was left without any air connectivity following the US attack."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-28T12:00:00+00:00",
+    "updatedAt": "2026-12-29T22:09:00+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlRPajY0Vy1JWXVPYWRDMHZadTZKWkdoWF90TVd6eGNUVDZQcUw1bHRLUnpSUmU1T21uZmVTMXY4R2FkQnV0STRUNlFnTjB2ZHpDVlB3YUdnOGFzcm5wVlktVmtqM3pGckctcXdZeENYZldtdVJseFByNHk1QzVvTjN0TzZISmplRDY2aE1uVTREV1dTU2w0clk3N3J3bjNXU2JZMTdB0gG6AUFVX3lxTFA2a1ZNamZISnFib1FuQzZkdjJQVHpxc3NGQlBieWQ4cThBRjlMR1I5ZUlyVWl4bm80cjRwVXR0VW1zb0xzcF80RmkxeFdHQTBkUEZsODFmQ29WTHNRNkVPcTZhN3o2aDdYTTFmRlRwWndjU1YycENFNEFCakNhbEFfNXRzX3FhMDVnZkFURTBzejNGOGl5YXFKSjZUeEZIcDNhTmRfVHVtZXkwNmhWX0VraTBNTndZcDZkQQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlRPajY0Vy1JWXVPYWRDMHZadTZKWkdoWF90TVd6eGNUVDZQcUw1bHRLUnpSUmU1T21uZmVTMXY4R2FkQnV0STRUNlFnTjB2ZHpDVlB3YUdnOGFzcm5wVlktVmtqM3pGckctcXdZeENYZldtdVJseFByNHk1QzVvTjN0TzZISmplRDY2aE1uVTREV1dTU2w0clk3N3J3bjNXU2JZMTdB0gG6AUFVX3lxTFA2a1ZNamZISnFib1FuQzZkdjJQVHpxc3NGQlBieWQ4cThBRjlMR1I5ZUlyVWl4bm80cjRwVXR0VW1zb0xzcF80RmkxeFdHQTBkUEZsODFmQ29WTHNRNkVPcTZhN3o2aDdYTTFmRlRwWndjU1YycENFNEFCakNhbEFfNXRzX3FhMDVnZkFURTBzejNGOGl5YXFKSjZUeEZIcDNhTmRfVHVtZXkwNmhWX0VraTBNTndZcDZkQQ?oc=5",
+        "publishedAt": "2026-12-28T16:59:32+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXFzUUZLdlJGeWF5dWFjWHA2QTlYUTYtckczaV9jNnNUOUNqSnNSaDVaUnFTSk5XckhYZE5qQnJIaHUwWG9KUFAyVEpBcGxFQzM4MnZxMGR2QUtBTkJqQWh2cWdpTmRGcTdTT09iUXdvMlhKazlaXzRGSzhXUnU4WE5ZVFZWaW10MlRwdU83NENINlF1c1d6ZGwzdw?oc=5",
+        "publishedAt": "2026-12-28T09:19:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01TVZQNmNyNE5ZWWtUeGhObHlqYmR2cERFclNTVVJxS2dQOVJUM3dkM0p0Nnl4Q1dPUXpKdC1xV05GQ2tyVmlPd1NVNkthVGROOE9kZUo3b2dLX2dPNHFLN1QxY01HeVhoTlZ4Vkl0dkdCbUF4U2VER0JxTQ?oc=5",
+        "publishedAt": "2026-12-28T09:21:03+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeXkwUy1JdmdnMzdPQzVnNVNQdlh4cGU4WHNvaXg5TjFWamxJYzhISjFhN3NtZHJEOXZ0UWwwU2k1MDMzMlUyOUpuLWRpd0U0SDMxWlBjMHpFM2txVmk5N0pUdGxrVmRCOWNOTldoWEYzaUotY0kxUE1pWUcwQzNuMjVLSWRMOE92cWxuLWxwYnpWaUJCbkdVaGFFVjI3c2ltRG9tQ280OERSVll2NU9EN1F0cGtUUzJTaXZoSFlTVW0yWTczV2otQ2ZydnhuRDA3cGM5UFVhLVU4eWdvNHBEdUd3ckpCeXNXRDNkUnp3c2EzYnJwT2FzR2Etc082UdIB_gFBVV95cUxOeXkwUy1JdmdnMzdPQzVnNVNQdlh4cGU4WHNvaXg5TjFWamxJYzhISjFhN3NtZHJEOXZ0UWwwU2k1MDMzMlUyOUpuLWRpd0U0SDMxWlBjMHpFM2txVmk5N0pUdGxrVmRCOWNOTldoWEYzaUotY0kxUE1pWUcwQzNuMjVLSWRMOE92cWxuLWxwYnpWaUJCbkdVaGFFVjI3c2ltRG9tQ280OERSVll2NU9EN1F0cGtUUzJTaXZoSFlTVW0yWTczV2otQ2ZydnhuRDA3cGM5UFVhLVU4eWdvNHBEdUd3ckpCeXNXRDNkUnp3c2EzYnJwT2FzR2Etc082UQ?oc=5",
+        "publishedAt": "2026-12-28T09:31:38+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HTVZnaDQ1NmJNVktrLTJpY0Foc2E4MVliaGVqdVFCM0FOUk1UeldvR2pfdm5EWnVpbG5TLVo3R2Q0TXR0MmxJ0gFMQVVfeXFMUHV4X2daeW9MOUFCemtNMVVKV1NfSUZEaW5KT3VkcjlpenpxQmVGejYxSzVaMTQwTW84d0pDdkJIeEkySTdpanFYbV8zNw?oc=5",
+        "publishedAt": "2026-12-28T10:34:41+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ2pRVlpiMnFGemtWbkpiT3pUazFWenlmU2NTNVZJVGVCdjYwUmZEUGRBT0RTVThjQ244VEd3Sks5UlNlQWxjWTdnbEVWLXY2N2tkWm5DMHJWS0RDRTBfUV9PZmJUNFFQRXdTQ0gxV0EtRnBnNElVSGVGZWhINmF3cFVkQUpkSWhneG5wQjFRT2ZBd2c5THpGdGF5UjN4YzgwX2x3alJNUjQxWFRjQWxLZDFWSUo2X0N3aWp3WUpuN1lmN09oeUpjU1dsa1UxdVFpcmk0SEVyTjEzTUFRY2lYajdWNlpSMnFfblHSAe8BQVVfeXFMTm9DTTg1azZ6VHp3SEVXdmdBYmo5dVdaRjR2dFh0WHptdC1TcDRCN2RqRy1hUzNFLU9iZDYtYUZvUk5PRDJjZHlsVnpkVUJ2bjk0eFBxOUJ4TGlISndOcXRseGo1VGNUVEl0aVVGVjZQZUJ5WEZFQ25zbFFKUno4T3lsMm1jeEtMRjNBcVVVWVdWMU81dElrSGFxRGtTWWkwVmZsZDlsM3RmaFMxb2ZtWklwWjAwTnc4NHV2Wll2aFQ1M3FwVzRuZzFvOVROWGxvUFNKelFZME54elRkdHdVWFFvNXpzZWh0UWQzWUg4Q2M?oc=5",
+        "publishedAt": "2026-12-28T10:39:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXEtM3lUdzItR3lUUThVb3o0WGNnSGdVMUUwcjctdV9KLUpDSnVLbVZ6NUNxRnJScHNnWjFPNmxNaWk2ZmxCaTY3MUFlOVp5X0J2NDlVY2lVRjc1YkowMEtiSG0zNjJSTkRRYXU2eWh3WVFKdEVNQTN4Y0dpN2ZNZDJacjlLeE1rekVNOS1UYUJLS2xRallEby1BdWEzel9UQ2RJNUhTdlBmSU9RUll0WnVKRF90Q0dBSlVBV2pZRXMyTmt0?oc=5",
+        "publishedAt": "2026-12-28T11:52:38+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakNTaThYT0JldWdYRTJHNzQxb08xeTlCS2hkUTQyVy1YQWdZbmRZUk9xTVVyQTdLXzExZGRNTFNfSEo5eTBjTVVCVl9BVHVOTDBzUGJkajNaTHdqUFZ0WFhDODRpTEhRdEtPSDg2M2JnYmVwWGZjQUhCREhJb051WUZhYVMxRG5Dd3dwN3JJRFdGb3hwRGtV?oc=5",
+        "publishedAt": "2026-12-28T12:27:31+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0RVUmVERlVvOXNfVTNLbHRFaEQxNDBQazdVVGFTb0VZaTJPTmN6d28zQmFITjdFZTJ0X3ljQzZMVDVpVmZtNTBOVGVCM3NjbkFjUkJqVW9JeFMwSV9ZblBmbzBsSnNpc29uNS1UblJBOFR4OTE0Vy1lNFRVM2MtNXg0Q2lmcGFrSzBSSHRkUGpZY3BtSERyNGFiTnl2ZV9WWWo2NUdwZFNURnZRWjlHZHRLanQta2tiZHg1UUZIRVl3dw?oc=5",
+        "publishedAt": "2026-12-28T12:35:34+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWTBnSnZUZ2NZcm9rNDQxMnVXZ2JaSUJyckJ0ZDE4TThESWlfUmRrWnFlemVYbVdMdmdsamg2Q245bEI1Y1dnMzdUX0FBZ3pUVkc1a0NDcmdSdW5rcUJnWm5CWHJjUWhFOGhqUURIT2NGMGJMNzQ5ZkRyVkEycDh2VlBicklwTV8ySmFITjdhTjdDVVNJVFJvTXZ5OVBEcHdqNFNJS0VUTEE?oc=5",
+        "publishedAt": "2026-12-28T12:40:56+00:00"
+      }
+    ],
+    "reportCount": 69,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_faa_notam_ban_flights_cuba_2026-12-28",
+    "severity": 4,
+    "tags": [
+      "キューバクライシス2026",
+      "空海封鎖",
+      "インフラ被害",
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ],
+    "pushScore": 8
+  },
+  {
+    "id": "auto-146681",
+    "headline": {
+      "ja": "キューバ、米と断交 トランプ氏は軍事圧力維持、近く高官協議へ",
+      "en": "Cuba severs ties with US; Trump maintains military pressure, senior talks expected soon"
+    },
+    "summary": {
+      "ja": "キューバは米国との断交を発表した。トランプ氏は軍事的圧力を維持する方針で、近く高官級の協議が行われる見通し。",
+      "en": "Cuba announced it is severing diplomatic relations with the United States. Trump plans to maintain military pressure, with senior-level talks expected soon."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-29T10:58:43+00:00",
+    "updatedAt": "2026-12-29T22:09:00+00:00",
+    "source": {
+      "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIXzdJazZpb3o3ZGdUeWNOaUxRTEF2WjRUVXVVdHZoYWtacllEeTBlaHhyeHJmTFN5RWIyRnA0cnNYMlZwUDRkNWdhNEVoR2Z5SDVlaHN1U0dOclkyUVE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIXzdJazZpb3o3ZGdUeWNOaUxRTEF2WjRUVXVVdHZoYWtacllEeTBlaHhyeHJmTFN5RWIyRnA0cnNYMlZwUDRkNWdhNEVoR2Z5SDVlaHN1U0dOclkyUVE?oc=5",
+        "publishedAt": "2026-12-29T19:00:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (\"US citizens\" OR Americans) (evacuate OR \"ordered departure\")",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNS1BNUhaQ2h0ZnV6ZVpIZzdzaThVMjJXRUlmcFZ3bmVOTXpiZEFSelBFdnNZdkxaaldqY0JWaE9jQm5hdGZqSkdERmYwd1VQRTRoZUMzenRFemdnTjFlamtFWHAwcVRIel9GQmdMMTlsOUFfcThmRFQ1clZHckF3cE04NWNFU29ReVBVV1FFRlViUHNEYkNfeElPMHN0UmtxY1hiS09BTzQ2NWJPNm1EQVlNYUF1UQ?oc=5",
+        "publishedAt": "2026-12-29T10:58:43+00:00"
+      },
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCQzZJRlZqbjJmRGJOYmtpWGNITUNGY2RPVzAtNVE3ZTRKbHhuNzA4SGttazZrbGtNZjlDMzJ3VkRtd0FXeWVLOU5sRGFOdTgybVFmMUJWRkhsYzA?oc=5",
+        "publishedAt": "2026-12-29T19:00:00+00:00"
+      },
+      {
+        "name": "Grok War Sign調査(X経由・未確認)",
+        "url": "https://x.com/Darkfibr3/status/2138034627910468049",
+        "publishedAt": "2026-12-29T22:09:00+00:00"
+      }
+    ],
+    "reportCount": 4,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "cuba_severs_ties_us_diplomats_expelled_2026-12-29",
+    "severity": 4,
+    "tags": [
+      "外交断絶",
+      "キューバクライシス2026"
+    ],
+    "pushScore": 8
+  },
+  {
+    "id": "auto-146975",
+    "headline": {
+      "ja": "ジャマイカ人学生、キューバ空域閉鎖で退避便待ち",
+      "en": "Jamaican students await evacuation flight as Cuba airspace remains closed"
+    },
+    "summary": {
+      "ja": "キューバの空域閉鎖が続く中、退避便を待つジャマイカ人学生がいると報じられた。",
+      "en": "Jamaican students in Cuba are reportedly waiting for evacuation flights amid the continued closure of Cuban airspace."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-29T19:32:54+00:00",
+    "updatedAt": "2026-12-29T21:53:53+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0tmWDQ5bVIwcS1XU3dTN0t5S1p0R2tZUkVxMTBTTWNtOGdGaF9fN1NweEhKdHo0RXhrdTU0U3BqNUx1SlB2YmtTaGwwTzFsYW50ak5wQzVlYlhoaFJjMzZrMWlTM3Baeng2QllHU1lqRnlsalpnY1pFTC00RlZmT05KcXZvMlF2Z2Z4S3ctZHFldS1PemNXaVA5c0dHUEdHcjVFa19ZMEY4MHd5OGN1ckZzOWtmei1zR2JJSHU2SQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0tmWDQ5bVIwcS1XU3dTN0t5S1p0R2tZUkVxMTBTTWNtOGdGaF9fN1NweEhKdHo0RXhrdTU0U3BqNUx1SlB2YmtTaGwwTzFsYW50ak5wQzVlYlhoaFJjMzZrMWlTM3Baeng2QllHU1lqRnlsalpnY1pFTC00RlZmT05KcXZvMlF2Z2Z4S3ctZHFldS1PemNXaVA5c0dHUEdHcjVFa19ZMEY4MHd5OGN1ckZzOWtmei1zR2JJSHU2SQ?oc=5",
+        "publishedAt": "2026-12-29T21:53:53+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (embassy OR evacuation OR \"travel advisory\" OR \"non-emergency\")",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWxkNjBBdzdsV3hsV2Y0QXBWOV9JdHJseU5NYU1MdkVGTVU3bjRGQk9uTlNkUUNEcFgxOGt4WU1McnFObEI4VGI3cTdGVWpxWmhndTl5X1BWM0hlNVJjbEVxSHcxV2pFRVI0LWMtYmR0c1N2bXBMSUFYTnpVczlZQXVHSTZVTzJDVWF2OFR1a0hDakEyQWJuMUtGTHZNdFdPOC1oUGFnQ3dwT3FoMXlaNTd4cHFRUEE0RzNDNi0yaDJJSS1XalVYMVZzeDRFcUUwRTNoYU1LeS1CMU5RR0pNSFVXNmdhMlNY?oc=5",
+        "publishedAt": "2026-12-29T19:32:54+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "jamaica_students_stranded_cuba_airspace_closure_2026-12-29",
+    "pushScore": 5,
+    "tags": [
+      "空海封鎖",
+      "キューバクライシス2026",
+      "攻撃・ミサイル",
+      "爆撃・空爆"
+    ]
+  },
+  {
+    "id": "auto-146768",
+    "headline": {
+      "ja": "ウクライナ、追加のパトリオットミサイル受領へ=外相",
+      "en": "Ukraine to receive additional Patriot missiles, foreign minister says"
+    },
+    "summary": {
+      "ja": "ウクライナ外相は、同国が追加のパトリオット地対空ミサイルを受け取ると発表した。",
+      "en": "Ukraine's foreign minister announced that the country will receive additional Patriot missiles."
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "lat": 50.4547,
+    "lon": 30.5238,
+    "occurredAt": "2026-12-29T20:28:52+00:00",
+    "updatedAt": "2026-12-29T20:28:52+00:00",
+    "source": {
+      "name": "ロシア タス通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUT05ob2FGX1JlQWdwbTJaSENuRVVKYkN3RmUwb1NfY2NUdkpqNzJ6ZEdPYkxrTmstdXdvUTBsT0EwazR50gFKQVVfeXFMTm9OeWFROXVoOWpFT3Z0RE1wWXF0T1dYZUNZTE5qcWhwWUo1TWtpdDNuVHdSY1Qwd0gtbHZlUDlub1FEVGctdkRxMmc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUT05ob2FGX1JlQWdwbTJaSENuRVVKYkN3RmUwb1NfY2NUdkpqNzJ6ZEdPYkxrTmstdXdvUTBsT0EwazR50gFKQVVfeXFMTm9OeWFROXVoOWpFT3Z0RE1wWXF0T1dYZUNZTE5qcWhwWUo1TWtpdDNuVHdSY1Qwd0gtbHZlUDlub1FEVGctdkRxMmc?oc=5",
+        "publishedAt": "2026-12-29T20:28:52+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "ukraine_receives_additional_patriot_missiles_2026-12-29",
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-142256",
+    "headline": {
+      "ja": "プーチン氏、ミサイルがフィンランド領に侵入と確認 ウクライナでは8人死亡",
+      "en": "Putin confirms missile entered Finland as Russian strikes kill 8 in Ukraine"
+    },
+    "summary": {
+      "ja": "プーチン大統領は、巡航ミサイルが先週『意図せず』フィンランド領内に侵入したことをフィンランド大統領に伝えたことを認めた。同時に、ロシア軍の攻撃でウクライナでは8人が死亡した。",
+      "en": "Russian President Putin confirmed telling his Finnish counterpart that a cruise missile had crossed into Finnish territory last week in an 'unintentional' incident, as separate Russian strikes killed 8 people in Ukraine."
+    },
+    "category": "conflict",
+    "country": "フィンランド",
+    "lat": 60.1695,
+    "lon": 24.9354,
+    "occurredAt": "2026-12-23T12:00:00+00:00",
+    "updatedAt": "2026-12-29T20:28:48+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+        "publishedAt": "2026-12-28T18:15:48+00:00"
+      },
+      {
+        "name": "ウクライナ 大統領府(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWG4zb2ZGODR5TXBnQ01OaWRDQ0ZTVm5ZUVh5RXV6ZWlIbjNJMGZ3R3Z2SVY4anlMMDdNLVUxZkYyZFRNQXh1MDRteGR1dlVhaXFtNjk1ZWxIYkN6X2tRQ09PN0JkVDRMU1l0NnZldnZSdFY2SXpuSVIxMlVuQ1pVZ0EySFNmWWh3SExuVjlKNFIwMk9QUlIyeW9XV0JWZXVfaEgtTXlrQQ?oc=5",
+        "publishedAt": "2026-12-28T09:51:00+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lZDZ5TkpueVJPLTlNVnQwcFdjZld5Mkd4WnZZQkYtY2tia0JfQzR1eU5zem9KdXBVLWViMGpUaHpVeDdFOXU3cNIBTkFVX3lxTE1WbHl0Y2R1RU5GaUEtQ0ZVX3QtVFh0a1ptM0JpQW9tczVyMzBfV0VyUHFQWXFQcXIzX1FNeGZqOWxrYS1jNjVEdjAyVWJQdw?oc=5",
+        "publishedAt": "2026-12-28T18:16:11+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DVmt6c2NXTU1rYzc0TnlBc3l6NTY1bTRKSmlfa3BBblpNUU1BWjZ5U3NBUWNyTkVxUjRwNDZyNmN0THgw0gFKQVVfeXFMUFc3VFZNQ0lla3gtdEVSMGExZmdGSVcxY0NmTHVzemEzdGd5SFUtQ0gwYUU0Q1pVdjJMc29iV2pkS2hBU2p3QzFJWWc?oc=5",
+        "publishedAt": "2026-12-28T19:15:44+00:00"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-28T20:03:17+00:00"
+      },
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2026122900239&g=int&m=rss",
+        "publishedAt": "2026-12-28T23:24:00+00:00"
+      },
+      {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
+        "publishedAt": "2026-12-29T00:12:00+00:00"
+      },
+      {
+        "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+        "url": "https://t.me/OSINTdefender/21024",
+        "publishedAt": "2026-12-29T08:50:45+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+        "publishedAt": "2026-12-29T15:53:32+00:00"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-29T16:44:33+00:00"
+      }
+    ],
+    "reportCount": 11,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "russia_missile_enters_finland_2026-12-28",
+    "severity": 5,
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-146743",
+    "headline": {
+      "ja": "有志連合、フーシ派のミサイル部品組立工房など破壊と発表",
+      "en": "Coalition says it destroyed Houthi missile/UAV assembly workshops, chemical labs"
+    },
+    "summary": {
+      "ja": "サウジ主導の有志連合は、テロ組織フーシ派が軍事活動支援に使用していた弾道ミサイル・UAV部品の組立工房や化学生産施設を破壊したと発表した。",
+      "en": "The Saudi-led coalition announced it destroyed workshops used by the Houthi militia to assemble ballistic missile and UAV components, as well as chemical production facilities supporting their military effort."
+    },
+    "category": "conflict",
+    "country": "イエメン",
+    "lat": 15.3545,
+    "lon": 44.2065,
+    "occurredAt": "2026-12-29T20:18:39+00:00",
+    "updatedAt": "2026-12-29T20:18:39+00:00",
+    "source": {
+      "name": "サウジアラビア 国営SPA通信(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzdzMxLTgyUVFjZ1VvQUwtdVhaWlYzTmo1UGIwSzFrM2xIbjBqTmYzelNERzZOZktxam91cmNpdGZ2WC1HbUlqa0pn?oc=5"
+    },
+    "sources": [
+      {
+        "name": "サウジアラビア 国営SPA通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzdzMxLTgyUVFjZ1VvQUwtdVhaWlYzTmo1UGIwSzFrM2xIbjBqTmYzelNERzZOZktxam91cmNpdGZ2WC1HbUlqa0pn?oc=5",
+        "publishedAt": "2026-12-29T20:18:39+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "coalition_strikes_houthi_missile_facilities_yemen_2026-12-29",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ドローン攻撃",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-146696",
+    "headline": {
+      "ja": "メキシコ、国連安保理でキューバ主権の絶対的尊重を要求",
+      "en": "Mexico demands absolute respect for Cuba's sovereignty at UN Security Council"
+    },
+    "summary": {
+      "ja": "メキシコは、米国のキューバ海軍施設への攻撃を受けた国連安保理緊急会合で、キューバの主権の絶対的な尊重を求めた。",
+      "en": "Mexico demanded absolute respect for Cuba's sovereignty during a UN Security Council emergency meeting convened over the US military attack on Cuban naval facilities."
+    },
+    "category": "conflict",
+    "country": "メキシコ",
+    "lat": 19.4285,
+    "lon": -99.1277,
+    "occurredAt": "2026-12-29T19:39:57+00:00",
+    "updatedAt": "2026-12-29T19:39:57+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdm12SUNySDlHeUI4ZFdwSkhpQlFxdnZ3YU5BVHJOM0Q1ZUp1TFp3ajdlR2hOd19FNUp4TmFOMEc1X3VnSExTTC1VZUUwTVhyYmVmTDB4ZGVnUmdZQTc1em9JcU1nWGNJNE9RcXM4cVJqb1NtYmdQaU1pTDc2RmRIVVozTjF5d2FrVDRRZFVvSjROcjFRYXhIV00xUjJDaGpNalo3aWNBY3kzM0UtbnZBcl9HZVRNNU5vZVd1VU1pRE5zdmZEbHFhbTFoMUYyS0NEckhEUnNnOHJwaWUzTHVrSFJTQ0xvX1h3U1c0MWxBdmsxQ2VvTklB?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdm12SUNySDlHeUI4ZFdwSkhpQlFxdnZ3YU5BVHJOM0Q1ZUp1TFp3ajdlR2hOd19FNUp4TmFOMEc1X3VnSExTTC1VZUUwTVhyYmVmTDB4ZGVnUmdZQTc1em9JcU1nWGNJNE9RcXM4cVJqb1NtYmdQaU1pTDc2RmRIVVozTjF5d2FrVDRRZFVvSjROcjFRYXhIV00xUjJDaGpNalo3aWNBY3kzM0UtbnZBcl9HZVRNNU5vZVd1VU1pRE5zdmZEbHFhbTFoMUYyS0NEckhEUnNnOHJwaWUzTHVrSFJTQ0xvX1h3U1c0MWxBdmsxQ2VvTklB?oc=5",
+        "publishedAt": "2026-12-29T19:39:57+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "brazil_canada_mexico_joint_condemnation_cuba_2026-12-29"
+  },
+  {
     "id": "auto-146353",
     "headline": {
       "ja": "米軍、ハバナ攻撃前にグアンタナモ湾を増強、基地と大使館を優先防護",
@@ -236,17 +607,17 @@
         "publishedAt": "2026-12-29T15:40:00+00:00"
       }
     ],
-    "reportCount": 16,
+    "reportCount": 17,
     "reliability": "high",
     "auto": true,
     "eventKey": "trump_justifies_cuba_strike_shipping_lanes_2026-12-28",
     "severity": 4,
     "tags": [
       "キューバクライシス2026",
-      "攻撃・その他",
       "開戦口実",
       "株・為替",
-      "エネルギー"
+      "エネルギー",
+      "外交断絶"
     ]
   },
   {
@@ -380,6 +751,42 @@
     ]
   },
   {
+    "id": "auto-146874",
+    "headline": {
+      "ja": "小笠原諸島沖でM5.2の地震",
+      "en": "M5.2 earthquake hits Bonin Islands, Japan region"
+    },
+    "summary": {
+      "ja": "GFZによると、日本の小笠原諸島付近でマグニチュード5.2の地震が発生した。被害の報告は確認されていない。",
+      "en": "GFZ reported a magnitude 5.2 earthquake near Japan's Bonin Islands; no damage has been confirmed."
+    },
+    "category": "disaster",
+    "country": "日本",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "occurredAt": "2026-12-29T18:45:00+00:00",
+    "updatedAt": "2026-12-29T18:45:00+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaERSS2RfaFE3NTJheGRROEVJa3o0cDl1Q1kxenNMRFhUS1pZRzVualBKcGtiejhiXzBDU0V6cDFKZ29CWFFhVmRVMFpJd3VaSDNxcUNVTmQ3VkxnWXByU0dNNExPbzRDNXV1T1FpUHdZMUZUUFgyUVItSDNyaEJvNDZHRkY3QWNQa2ZXVA?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaERSS2RfaFE3NTJheGRROEVJa3o0cDl1Q1kxenNMRFhUS1pZRzVualBKcGtiejhiXzBDU0V6cDFKZ29CWFFhVmRVMFpJd3VaSDNxcUNVTmQ3VkxnWXByU0dNNExPbzRDNXV1T1FpUHdZMUZUUFgyUVItSDNyaEJvNDZHRkY3QWNQa2ZXVA?oc=5",
+        "publishedAt": "2026-12-29T18:45:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "japan_bonin_islands_quake_m5_2_2026-12-29",
+    "pushScore": 5,
+    "tags": [
+      "地震"
+    ]
+  },
+  {
     "id": "auto-146502",
     "headline": {
       "ja": "米が標的としたキューバのドローン、その技術水準を検証",
@@ -451,7 +858,7 @@
         "publishedAt": "2026-12-27T22:14:30+00:00"
       }
     ],
-    "reportCount": 47,
+    "reportCount": 48,
     "reliability": "high",
     "auto": true,
     "eventKey": "trump_claims_cuba_drone_missile_arsenal_expansion_2026-12-27",
@@ -861,7 +1268,7 @@
         "publishedAt": "2026-12-28T07:12:21+00:00"
       }
     ],
-    "reportCount": 313,
+    "reportCount": 317,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_strikes_cuba_military_facilities_2026-12-28",
@@ -1040,92 +1447,6 @@
       "爆撃・空爆",
       "キューバクライシス2026"
     ]
-  },
-  {
-    "id": "auto-142229",
-    "headline": {
-      "ja": "キューバ、米攻撃後に空の便が完全途絶",
-      "en": "Cuba left without air connectivity after US attack"
-    },
-    "summary": {
-      "ja": "EL PAÍSは、米国の攻撃後、キューバが空の便を完全に失ったと報じた。",
-      "en": "EL PAÍS reported that Cuba was left without any air connectivity following the US attack."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-28T12:00:00+00:00",
-    "updatedAt": "2026-12-29T18:11:32+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlRPajY0Vy1JWXVPYWRDMHZadTZKWkdoWF90TVd6eGNUVDZQcUw1bHRLUnpSUmU1T21uZmVTMXY4R2FkQnV0STRUNlFnTjB2ZHpDVlB3YUdnOGFzcm5wVlktVmtqM3pGckctcXdZeENYZldtdVJseFByNHk1QzVvTjN0TzZISmplRDY2aE1uVTREV1dTU2w0clk3N3J3bjNXU2JZMTdB0gG6AUFVX3lxTFA2a1ZNamZISnFib1FuQzZkdjJQVHpxc3NGQlBieWQ4cThBRjlMR1I5ZUlyVWl4bm80cjRwVXR0VW1zb0xzcF80RmkxeFdHQTBkUEZsODFmQ29WTHNRNkVPcTZhN3o2aDdYTTFmRlRwWndjU1YycENFNEFCakNhbEFfNXRzX3FhMDVnZkFURTBzejNGOGl5YXFKSjZUeEZIcDNhTmRfVHVtZXkwNmhWX0VraTBNTndZcDZkQQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlRPajY0Vy1JWXVPYWRDMHZadTZKWkdoWF90TVd6eGNUVDZQcUw1bHRLUnpSUmU1T21uZmVTMXY4R2FkQnV0STRUNlFnTjB2ZHpDVlB3YUdnOGFzcm5wVlktVmtqM3pGckctcXdZeENYZldtdVJseFByNHk1QzVvTjN0TzZISmplRDY2aE1uVTREV1dTU2w0clk3N3J3bjNXU2JZMTdB0gG6AUFVX3lxTFA2a1ZNamZISnFib1FuQzZkdjJQVHpxc3NGQlBieWQ4cThBRjlMR1I5ZUlyVWl4bm80cjRwVXR0VW1zb0xzcF80RmkxeFdHQTBkUEZsODFmQ29WTHNRNkVPcTZhN3o2aDdYTTFmRlRwWndjU1YycENFNEFCakNhbEFfNXRzX3FhMDVnZkFURTBzejNGOGl5YXFKSjZUeEZIcDNhTmRfVHVtZXkwNmhWX0VraTBNTndZcDZkQQ?oc=5",
-        "publishedAt": "2026-12-28T16:59:32+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXFzUUZLdlJGeWF5dWFjWHA2QTlYUTYtckczaV9jNnNUOUNqSnNSaDVaUnFTSk5XckhYZE5qQnJIaHUwWG9KUFAyVEpBcGxFQzM4MnZxMGR2QUtBTkJqQWh2cWdpTmRGcTdTT09iUXdvMlhKazlaXzRGSzhXUnU4WE5ZVFZWaW10MlRwdU83NENINlF1c1d6ZGwzdw?oc=5",
-        "publishedAt": "2026-12-28T09:19:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01TVZQNmNyNE5ZWWtUeGhObHlqYmR2cERFclNTVVJxS2dQOVJUM3dkM0p0Nnl4Q1dPUXpKdC1xV05GQ2tyVmlPd1NVNkthVGROOE9kZUo3b2dLX2dPNHFLN1QxY01HeVhoTlZ4Vkl0dkdCbUF4U2VER0JxTQ?oc=5",
-        "publishedAt": "2026-12-28T09:21:03+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeXkwUy1JdmdnMzdPQzVnNVNQdlh4cGU4WHNvaXg5TjFWamxJYzhISjFhN3NtZHJEOXZ0UWwwU2k1MDMzMlUyOUpuLWRpd0U0SDMxWlBjMHpFM2txVmk5N0pUdGxrVmRCOWNOTldoWEYzaUotY0kxUE1pWUcwQzNuMjVLSWRMOE92cWxuLWxwYnpWaUJCbkdVaGFFVjI3c2ltRG9tQ280OERSVll2NU9EN1F0cGtUUzJTaXZoSFlTVW0yWTczV2otQ2ZydnhuRDA3cGM5UFVhLVU4eWdvNHBEdUd3ckpCeXNXRDNkUnp3c2EzYnJwT2FzR2Etc082UdIB_gFBVV95cUxOeXkwUy1JdmdnMzdPQzVnNVNQdlh4cGU4WHNvaXg5TjFWamxJYzhISjFhN3NtZHJEOXZ0UWwwU2k1MDMzMlUyOUpuLWRpd0U0SDMxWlBjMHpFM2txVmk5N0pUdGxrVmRCOWNOTldoWEYzaUotY0kxUE1pWUcwQzNuMjVLSWRMOE92cWxuLWxwYnpWaUJCbkdVaGFFVjI3c2ltRG9tQ280OERSVll2NU9EN1F0cGtUUzJTaXZoSFlTVW0yWTczV2otQ2ZydnhuRDA3cGM5UFVhLVU4eWdvNHBEdUd3ckpCeXNXRDNkUnp3c2EzYnJwT2FzR2Etc082UQ?oc=5",
-        "publishedAt": "2026-12-28T09:31:38+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HTVZnaDQ1NmJNVktrLTJpY0Foc2E4MVliaGVqdVFCM0FOUk1UeldvR2pfdm5EWnVpbG5TLVo3R2Q0TXR0MmxJ0gFMQVVfeXFMUHV4X2daeW9MOUFCemtNMVVKV1NfSUZEaW5KT3VkcjlpenpxQmVGejYxSzVaMTQwTW84d0pDdkJIeEkySTdpanFYbV8zNw?oc=5",
-        "publishedAt": "2026-12-28T10:34:41+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ2pRVlpiMnFGemtWbkpiT3pUazFWenlmU2NTNVZJVGVCdjYwUmZEUGRBT0RTVThjQ244VEd3Sks5UlNlQWxjWTdnbEVWLXY2N2tkWm5DMHJWS0RDRTBfUV9PZmJUNFFQRXdTQ0gxV0EtRnBnNElVSGVGZWhINmF3cFVkQUpkSWhneG5wQjFRT2ZBd2c5THpGdGF5UjN4YzgwX2x3alJNUjQxWFRjQWxLZDFWSUo2X0N3aWp3WUpuN1lmN09oeUpjU1dsa1UxdVFpcmk0SEVyTjEzTUFRY2lYajdWNlpSMnFfblHSAe8BQVVfeXFMTm9DTTg1azZ6VHp3SEVXdmdBYmo5dVdaRjR2dFh0WHptdC1TcDRCN2RqRy1hUzNFLU9iZDYtYUZvUk5PRDJjZHlsVnpkVUJ2bjk0eFBxOUJ4TGlISndOcXRseGo1VGNUVEl0aVVGVjZQZUJ5WEZFQ25zbFFKUno4T3lsMm1jeEtMRjNBcVVVWVdWMU81dElrSGFxRGtTWWkwVmZsZDlsM3RmaFMxb2ZtWklwWjAwTnc4NHV2Wll2aFQ1M3FwVzRuZzFvOVROWGxvUFNKelFZME54elRkdHdVWFFvNXpzZWh0UWQzWUg4Q2M?oc=5",
-        "publishedAt": "2026-12-28T10:39:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXEtM3lUdzItR3lUUThVb3o0WGNnSGdVMUUwcjctdV9KLUpDSnVLbVZ6NUNxRnJScHNnWjFPNmxNaWk2ZmxCaTY3MUFlOVp5X0J2NDlVY2lVRjc1YkowMEtiSG0zNjJSTkRRYXU2eWh3WVFKdEVNQTN4Y0dpN2ZNZDJacjlLeE1rekVNOS1UYUJLS2xRallEby1BdWEzel9UQ2RJNUhTdlBmSU9RUll0WnVKRF90Q0dBSlVBV2pZRXMyTmt0?oc=5",
-        "publishedAt": "2026-12-28T11:52:38+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakNTaThYT0JldWdYRTJHNzQxb08xeTlCS2hkUTQyVy1YQWdZbmRZUk9xTVVyQTdLXzExZGRNTFNfSEo5eTBjTVVCVl9BVHVOTDBzUGJkajNaTHdqUFZ0WFhDODRpTEhRdEtPSDg2M2JnYmVwWGZjQUhCREhJb051WUZhYVMxRG5Dd3dwN3JJRFdGb3hwRGtV?oc=5",
-        "publishedAt": "2026-12-28T12:27:31+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0RVUmVERlVvOXNfVTNLbHRFaEQxNDBQazdVVGFTb0VZaTJPTmN6d28zQmFITjdFZTJ0X3ljQzZMVDVpVmZtNTBOVGVCM3NjbkFjUkJqVW9JeFMwSV9ZblBmbzBsSnNpc29uNS1UblJBOFR4OTE0Vy1lNFRVM2MtNXg0Q2lmcGFrSzBSSHRkUGpZY3BtSERyNGFiTnl2ZV9WWWo2NUdwZFNURnZRWjlHZHRLanQta2tiZHg1UUZIRVl3dw?oc=5",
-        "publishedAt": "2026-12-28T12:35:34+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWTBnSnZUZ2NZcm9rNDQxMnVXZ2JaSUJyckJ0ZDE4TThESWlfUmRrWnFlemVYbVdMdmdsamg2Q245bEI1Y1dnMzdUX0FBZ3pUVkc1a0NDcmdSdW5rcUJnWm5CWHJjUWhFOGhqUURIT2NGMGJMNzQ5ZkRyVkEycDh2VlBicklwTV8ySmFITjdhTjdDVVNJVFJvTXZ5OVBEcHdqNFNJS0VUTEE?oc=5",
-        "publishedAt": "2026-12-28T12:40:56+00:00"
-      }
-    ],
-    "reportCount": 68,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_faa_notam_ban_flights_cuba_2026-12-28",
-    "severity": 4,
-    "tags": [
-      "キューバクライシス2026",
-      "空海封鎖",
-      "インフラ被害",
-      "攻撃・ミサイル",
-      "爆撃・空爆"
-    ],
-    "pushScore": 8
   },
   {
     "id": "auto-146500",
@@ -2067,88 +2388,6 @@
       "ドローン攻撃"
     ],
     "pushScore": 9
-  },
-  {
-    "id": "auto-142256",
-    "headline": {
-      "ja": "プーチン氏、ミサイルがフィンランド領に侵入と確認 ウクライナでは8人死亡",
-      "en": "Putin confirms missile entered Finland as Russian strikes kill 8 in Ukraine"
-    },
-    "summary": {
-      "ja": "プーチン大統領は、巡航ミサイルが先週『意図せず』フィンランド領内に侵入したことをフィンランド大統領に伝えたことを認めた。同時に、ロシア軍の攻撃でウクライナでは8人が死亡した。",
-      "en": "Russian President Putin confirmed telling his Finnish counterpart that a cruise missile had crossed into Finnish territory last week in an 'unintentional' incident, as separate Russian strikes killed 8 people in Ukraine."
-    },
-    "category": "conflict",
-    "country": "フィンランド",
-    "lat": 60.1695,
-    "lon": 24.9354,
-    "occurredAt": "2026-12-23T12:00:00+00:00",
-    "updatedAt": "2026-12-29T16:44:33+00:00",
-    "source": {
-      "name": "Al Jazeera All",
-      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
-    },
-    "sources": [
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-        "publishedAt": "2026-12-28T18:15:48+00:00"
-      },
-      {
-        "name": "ウクライナ 大統領府(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWG4zb2ZGODR5TXBnQ01OaWRDQ0ZTVm5ZUVh5RXV6ZWlIbjNJMGZ3R3Z2SVY4anlMMDdNLVUxZkYyZFRNQXh1MDRteGR1dlVhaXFtNjk1ZWxIYkN6X2tRQ09PN0JkVDRMU1l0NnZldnZSdFY2SXpuSVIxMlVuQ1pVZ0EySFNmWWh3SExuVjlKNFIwMk9QUlIyeW9XV0JWZXVfaEgtTXlrQQ?oc=5",
-        "publishedAt": "2026-12-28T09:51:00+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lZDZ5TkpueVJPLTlNVnQwcFdjZld5Mkd4WnZZQkYtY2tia0JfQzR1eU5zem9KdXBVLWViMGpUaHpVeDdFOXU3cNIBTkFVX3lxTE1WbHl0Y2R1RU5GaUEtQ0ZVX3QtVFh0a1ptM0JpQW9tczVyMzBfV0VyUHFQWXFQcXIzX1FNeGZqOWxrYS1jNjVEdjAyVWJQdw?oc=5",
-        "publishedAt": "2026-12-28T18:16:11+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DVmt6c2NXTU1rYzc0TnlBc3l6NTY1bTRKSmlfa3BBblpNUU1BWjZ5U3NBUWNyTkVxUjRwNDZyNmN0THgw0gFKQVVfeXFMUFc3VFZNQ0lla3gtdEVSMGExZmdGSVcxY0NmTHVzemEzdGd5SFUtQ0gwYUU0Q1pVdjJMc29iV2pkS2hBU2p3QzFJWWc?oc=5",
-        "publishedAt": "2026-12-28T19:15:44+00:00"
-      },
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-28T20:03:17+00:00"
-      },
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026122900239&g=int&m=rss",
-        "publishedAt": "2026-12-28T23:24:00+00:00"
-      },
-      {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
-        "publishedAt": "2026-12-29T00:12:00+00:00"
-      },
-      {
-        "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
-        "url": "https://t.me/OSINTdefender/21024",
-        "publishedAt": "2026-12-29T08:50:45+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-        "publishedAt": "2026-12-29T15:53:32+00:00"
-      },
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T16:44:33+00:00"
-      }
-    ],
-    "reportCount": 10,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "russia_missile_enters_finland_2026-12-28",
-    "severity": 5,
-    "tags": [
-      "攻撃・ミサイル",
-      "ミサイル攻撃"
-    ]
   },
   {
     "id": "auto-146161",
@@ -8375,208 +8614,6 @@
     "tags": [
       "キューバクライシス2026",
       "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-138844",
-    "headline": {
-      "ja": "リービット報道官『トランプ氏は長期戦望まぬ米国民に配慮』",
-      "en": "Leavitt says Trump 'very mindful' Americans don't want prolonged campaign"
-    },
-    "summary": {
-      "ja": "ホワイトハウスのリービット報道官は、トランプ氏が長期的な軍事作戦を望まない米国民の意向に『十分配慮している』と述べた。",
-      "en": "White House Press Secretary Leavitt said Trump is \"very mindful\" that Americans do not want a prolonged military campaign."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-28T03:56:00+00:00",
-    "updatedAt": "2026-12-28T03:56:00+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWpBbWRpMHJVRDNNdkNacnJwRHhRaEF3Z29HS1dFRjFEM3Jmc0NqbXdlOWxuckR3SFVIZkR3VXZmY3k0eXgxZUhMV19USzY1LWFiOU4zYl9JV21pSzJSTzBEYjNYSW9TWURNbVFBQ3ptVW40QU9oZXFabnRERDdZR1I4MGhDTTdVcGJ0dTlLM1VkNEJBT085Zy1HZkdmUElqcHJiakN30gGrAUFVX3lxTE5JTnEtb29LejRLSThLMWd2ZDVCM2hjRnU3NFQ2d0xzS1dUb3FlN0IzT1Y1aVd5ejZDbUtqbHFscGVPMzFrWkpLdDNGTWdIalhfX1hLZWxWRWNSemxlT2VXUHJBOHpKMEpuOGx2Yl92WVJIMlNLOWJHTVJudWtUM2FMZlNpcWt1NGZ5ajNSa1plb1B1Z3BWbnBpXzBWZTl0dnVtRTNoRmFBNEN1UQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWpBbWRpMHJVRDNNdkNacnJwRHhRaEF3Z29HS1dFRjFEM3Jmc0NqbXdlOWxuckR3SFVIZkR3VXZmY3k0eXgxZUhMV19USzY1LWFiOU4zYl9JV21pSzJSTzBEYjNYSW9TWURNbVFBQ3ptVW40QU9oZXFabnRERDdZR1I4MGhDTTdVcGJ0dTlLM1VkNEJBT085Zy1HZkdmUElqcHJiakN30gGrAUFVX3lxTE5JTnEtb29LejRLSThLMWd2ZDVCM2hjRnU3NFQ2d0xzS1dUb3FlN0IzT1Y1aVd5ejZDbUtqbHFscGVPMzFrWkpLdDNGTWdIalhfX1hLZWxWRWNSemxlT2VXUHJBOHpKMEpuOGx2Yl92WVJIMlNLOWJHTVJudWtUM2FMZlNpcWt1NGZ5ajNSa1plb1B1Z3BWbnBpXzBWZTl0dnVtRTNoRmFBNEN1UQ?oc=5",
-        "publishedAt": "2026-12-28T03:56:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "white_house_leavitt_no_prolonged_cuba_campaign_2026-12-27"
-  },
-  {
-    "id": "auto-142304",
-    "headline": {
-      "ja": "ロシア、ウクライナで『永続的な』和平を追求とラブロフ氏",
-      "en": "Putin seeks 'lasting, eternal' peace in Ukraine, Lavrov says"
-    },
-    "summary": {
-      "ja": "ロシアのラブロフ外相は、プーチン大統領がウクライナで『永続的で恒久的な』和平を追求していると述べた。",
-      "en": "Russian Foreign Minister Lavrov said President Putin is seeking a 'lasting, eternal' peace in Ukraine."
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "lat": 55.752,
-    "lon": 37.6178,
-    "occurredAt": "2026-12-28T03:10:34+00:00",
-    "updatedAt": "2026-12-28T03:10:34+00:00",
-    "source": {
-      "name": "ロシア タス通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwdmxOM1B0QUNIenVGZ2ZyRXRqQmlhYnIyQlE5STNSMzVwV3A2VmZtb3E4ZWZVak1lSjV0TDZEcHhVU0g2VzFwa9IBTkFVX3lxTE50UG5KS0JSMDRzUHdHQXpwX1FvS1pRTGhoV0FmU0l2SElfRWk2UGdGSGc5clBuOERZcDhhQTNyYnFGREc4Mmo1RThHLXIwdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwdmxOM1B0QUNIenVGZ2ZyRXRqQmlhYnIyQlE5STNSMzVwV3A2VmZtb3E4ZWZVak1lSjV0TDZEcHhVU0g2VzFwa9IBTkFVX3lxTE50UG5KS0JSMDRzUHdHQXpwX1FvS1pRTGhoV0FmU0l2SElfRWk2UGdGSGc5clBuOERZcDhhQTNyYnFGREc4Mmo1RThHLXIwdw?oc=5",
-        "publishedAt": "2026-12-28T03:10:34+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "putin_seeks_lasting_peace_ukraine_lavrov_2026-12-28"
-  },
-  {
-    "id": "auto-144192",
-    "headline": {
-      "ja": "米海軍艦船2隻がカリブ海で衝突、軽傷者あり",
-      "en": "Two US Navy ships collide in Caribbean, minor injuries reported"
-    },
-    "summary": {
-      "ja": "カリブ海で米海軍の艦船2隻が衝突する事故があり、軽傷者が出たと報じられた。",
-      "en": "Two US Navy ships collided in the Caribbean, with minor injuries reported."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-28T02:54:43+00:00",
-    "updatedAt": "2026-12-28T02:54:43+00:00",
-    "source": {
-      "name": "重点ワード: Caribbean (carrier OR amphibious OR \"naval deployment\" OR warships)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmpHS3BxbE5mb3pseDJ0NTV6cTZtUjN6ZXg2M3JVV0d3NU41U3VmQmZZWXFKd3MzUm1nN3VUQjJQUlZDb2FLMU9xbGJvdTdBNGdtY19WZFVINVhNR3BLSmp5ODF0eWVvRWd3Q0dod3pDbmtPcjBIV2RKcy1TaG9fM1JpSnBuM2YzRC1pLS15RFBVTDZacWxTR0VuMWnSAaIBQVVfeXFMUGU4Q01md21kdkhuLTJmWEtlNFhOWWYyb2h1ck5rX0N5elRlekNFbVVLYTNILUdON0w3bFFZR0tNVG5BWUFiUFVoSThkei1zd2hzNEJPWUlCY1FfdHc5ejdvZUMzNmRYcGJtRzFqUlNueVdqY0FPRE9la09KYzdsRE44TlJvWE0weDQtbm9nSllrc1pWc0Uydm5rWC1uUFJVTkVR?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Caribbean (carrier OR amphibious OR \"naval deployment\" OR warships)",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmpHS3BxbE5mb3pseDJ0NTV6cTZtUjN6ZXg2M3JVV0d3NU41U3VmQmZZWXFKd3MzUm1nN3VUQjJQUlZDb2FLMU9xbGJvdTdBNGdtY19WZFVINVhNR3BLSmp5ODF0eWVvRWd3Q0dod3pDbmtPcjBIV2RKcy1TaG9fM1JpSnBuM2YzRC1pLS15RFBVTDZacWxTR0VuMWnSAaIBQVVfeXFMUGU4Q01md21kdkhuLTJmWEtlNFhOWWYyb2h1ck5rX0N5elRlekNFbVVLYTNILUdON0w3bFFZR0tNVG5BWUFiUFVoSThkei1zd2hzNEJPWUlCY1FfdHc5ejdvZUMzNmRYcGJtRzFqUlNueVdqY0FPRE9la09KYzdsRE44TlJvWE0weDQtbm9nSllrc1pWc0Uydm5rWC1uUFJVTkVR?oc=5",
-        "publishedAt": "2026-12-28T02:54:43+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_navy_ships_collide_caribbean_2026-12-28"
-  },
-  {
-    "id": "auto-138882",
-    "headline": {
-      "ja": "ホンジュラス、米キューバ緊張巡り『平和的な民主化』を提唱",
-      "en": "Honduras advocates 'peaceful democratic opening' in Cuba amid US tensions"
-    },
-    "summary": {
-      "ja": "ホンジュラス政府は、米国とキューバの緊張が高まる中、キューバの平和的な民主化を提唱した。",
-      "en": "Honduras's government advocated for a \"peaceful, democratic opening\" in Cuba amid tensions with the US."
-    },
-    "category": "conflict",
-    "country": "ホンジュラス",
-    "lat": 14.0818,
-    "lon": -87.2068,
-    "occurredAt": "2026-12-28T02:45:00+00:00",
-    "updatedAt": "2026-12-28T02:45:00+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEZVNnBVc3BkM2dzNHFZcHE5VkV2eEwwckNzM2ZoZmczbl95NHZIOTVDU3FRcXlnMW02dTBFV2RkZElKallGUkpWN3gySjlxOHhWTDdzSFBwSTJXM05BakZJN0JscnFVbzlrajBET2FyczFucUJ2ZWt1VHlSWWdEUDZvM1dxWnRHVURnczhIVWc4bmpaQkNCTWlqOGlxQ05EZWdqY1VUNkVyR1diREQwVlJ6NGhTUUt1WGNZWlVpVTJwU2s4WHZucFdRaWdxSzJwcXVCWU1GWdIB8gFBVV95cUxOVnVhRGszV2VlVmdfVGhNUXoyQkpSZkRjRTVZX0sxMkFKc1NOOXMxdWNNYnNwQ2FGelAyNk9aQ3QyakJZaWRtNzIwMWJtZE5MWkhRYjdrZnFCcDdDbkJwMXBWYVN3QlMzS0JPdjA5U0lhdUlScXRTd0hmdF9zbEJzeE5rekk0Ti14aUY5bnJBaFZzeDR1NEh2V1BudGFFNVdwakNjUVNhNFBCZmpoV0pUTkU5MndabTVhMWFqa2FaZ1NEZUFIYmhkbDU5elBlNzRDMGNvRl8xU05hYVZaSVlIdzhleFY0a3lBSWIyVE42VnNxdw?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEZVNnBVc3BkM2dzNHFZcHE5VkV2eEwwckNzM2ZoZmczbl95NHZIOTVDU3FRcXlnMW02dTBFV2RkZElKallGUkpWN3gySjlxOHhWTDdzSFBwSTJXM05BakZJN0JscnFVbzlrajBET2FyczFucUJ2ZWt1VHlSWWdEUDZvM1dxWnRHVURnczhIVWc4bmpaQkNCTWlqOGlxQ05EZWdqY1VUNkVyR1diREQwVlJ6NGhTUUt1WGNZWlVpVTJwU2s4WHZucFdRaWdxSzJwcXVCWU1GWdIB8gFBVV95cUxOVnVhRGszV2VlVmdfVGhNUXoyQkpSZkRjRTVZX0sxMkFKc1NOOXMxdWNNYnNwQ2FGelAyNk9aQ3QyakJZaWRtNzIwMWJtZE5MWkhRYjdrZnFCcDdDbkJwMXBWYVN3QlMzS0JPdjA5U0lhdUlScXRTd0hmdF9zbEJzeE5rekk0Ti14aUY5bnJBaFZzeDR1NEh2V1BudGFFNVdwakNjUVNhNFBCZmpoV0pUTkU5MndabTVhMWFqa2FaZ1NEZUFIYmhkbDU5elBlNzRDMGNvRl8xU05hYVZaSVlIdzhleFY0a3lBSWIyVE42VnNxdw?oc=5",
-        "publishedAt": "2026-12-28T02:45:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "honduras_calls_peaceful_democratic_opening_cuba_2026-12-28"
-  },
-  {
-    "id": "auto-138687",
-    "headline": {
-      "ja": "メキシコ前大統領、対キューバ侵攻に警告",
-      "en": "Mexico's ex-president warns against Cuba invasion"
-    },
-    "summary": {
-      "ja": "メキシコのロペスオブラドール前大統領は、トランプ米大統領にキューバへの侵攻命令という誤りを犯さないよう警告した。",
-      "en": "Former Mexican President López Obrador reemerged to warn Trump not to make the mistake of ordering an invasion of Cuba."
-    },
-    "category": "conflict",
-    "country": "メキシコ",
-    "lat": 19.4285,
-    "lon": -99.1277,
-    "occurredAt": "2026-12-28T01:37:23+00:00",
-    "updatedAt": "2026-12-28T01:37:23+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbW9PV2I3cnRLTnBTR3ZQRlBZNzdfLTZNa0FRN0h3TDVKd1lXUS12bnFnMGY2TlhhVmt4aVdqMWVEWjlyNkdtN3RBT1l0YUY4UzcxUE8wY3hNNUNWajVKLUNkZ0dJSDJBUTFleVN5Q3hmMGItMmxCamJlYkU3dEtDRHRLTGUybGYteFNKalRaSnNqRDRmYnpLaHZrVzVRWTd0R1VPTUhucFVybVhEWTlnbXpkTEFtLUtlR1RsOThGX1hFMEk2NTczT1ZmNlp3a01rYmfSAeYBQVVfeXFMTXB0QmVMSUtxY0xaYlgtTV9vOXlYaGlJSDN5UTlUV1I2MDk5MS1BMHF4am8yQ0lTZW9aSks4aFk5VGlLX1Z5WnlkTlZtYWR2NzVLaHZLMDczajBsd3duOW1GcjB4aFM0RGNWajZ1S2FvUzdrbkh2SzZTWC0zMWNrRENaclVCcnhOM2RXREpDSElDSkdlSDRid3lOZTZrMkFRT0t5ZmtOWnA4RmoyNFUwZlYtSEtTX29QejdCMWhoY0gySXR6MVdvaGl4SkZEbHBNS2I1eUZYczJ3NmM4NGo5OThyMHpvM2c?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbW9PV2I3cnRLTnBTR3ZQRlBZNzdfLTZNa0FRN0h3TDVKd1lXUS12bnFnMGY2TlhhVmt4aVdqMWVEWjlyNkdtN3RBT1l0YUY4UzcxUE8wY3hNNUNWajVKLUNkZ0dJSDJBUTFleVN5Q3hmMGItMmxCamJlYkU3dEtDRHRLTGUybGYteFNKalRaSnNqRDRmYnpLaHZrVzVRWTd0R1VPTUhucFVybVhEWTlnbXpkTEFtLUtlR1RsOThGX1hFMEk2NTczT1ZmNlp3a01rYmfSAeYBQVVfeXFMTXB0QmVMSUtxY0xaYlgtTV9vOXlYaGlJSDN5UTlUV1I2MDk5MS1BMHF4am8yQ0lTZW9aSks4aFk5VGlLX1Z5WnlkTlZtYWR2NzVLaHZLMDczajBsd3duOW1GcjB4aFM0RGNWajZ1S2FvUzdrbkh2SzZTWC0zMWNrRENaclVCcnhOM2RXREpDSElDSkdlSDRid3lOZTZrMkFRT0t5ZmtOWnA4RmoyNFUwZlYtSEtTX29QejdCMWhoY0gySXR6MVdvaGl4SkZEbHBNS2I1eUZYczJ3NmM4NGo5OThyMHpvM2c?oc=5",
-        "publishedAt": "2026-12-28T01:37:23+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "lopez_obrador_warns_trump_cuba_invasion_2026-12-27",
-    "tags": [
-      "攻撃・ミサイル",
-      "キューバクライシス2026",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-139666",
-    "headline": {
-      "ja": "ベイルート南部郊外で爆発3件、イスラエルは空爆を否定",
-      "en": "Three explosions rock Beirut's southern suburbs, Israel denies airstrikes"
-    },
-    "summary": {
-      "ja": "レバノン・ベイルート南部郊外で爆発が3件発生した。イスラエル政府は自国軍による空爆を否定している。",
-      "en": "Three explosions hit Beirut's southern suburbs; Israel's government denied carrying out airstrikes there."
-    },
-    "category": "conflict",
-    "country": "レバノン",
-    "lat": 33.8933,
-    "lon": 35.5016,
-    "occurredAt": "2026-12-28T01:10:45+00:00",
-    "updatedAt": "2026-12-28T01:10:45+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IR1dBNXVnbm1QTTVOLUlYb1N5aU14cnNfSWQ3c3cyNWZ1YUtCN1NHVjFPdzBDcUt5aGtqOXJmYlV0azRMSl9HSE5QSEluQ0o5b0IwSUwxVzgzWnAxbkIweU9wSXVBcjBNNnVaR3BuR2lYNHFkNWxoODQ5bU4?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IR1dBNXVnbm1QTTVOLUlYb1N5aU14cnNfSWQ3c3cyNWZ1YUtCN1NHVjFPdzBDcUt5aGtqOXJmYlV0azRMSl9HSE5QSEluQ0o5b0IwSUwxVzgzWnAxbkIweU9wSXVBcjBNNnVaR3BuR2lYNHFkNWxoODQ5bU4?oc=5",
-        "publishedAt": "2026-12-28T01:10:45+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "lebanon_beirut_southern_suburbs_explosions_2026-12-28",
-    "severity": 4,
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
     ]
   }
 ]
