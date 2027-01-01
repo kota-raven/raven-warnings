@@ -1,5 +1,73 @@
 [
   {
+    "id": "auto-154745",
+    "headline": {
+      "ja": "スーダン内戦、エチオピア国境へ拡大の懸念強まる",
+      "en": "Fears grow that Sudan's war will spread to the Ethiopian border"
+    },
+    "summary": {
+      "ja": "スーダン政府は、民兵組織RSFがエチオピア領内からドローン攻撃を行った証拠があるとし、内戦がエチオピア国境方面へ拡大する恐れが高まっていると発表した。",
+      "en": "Sudan's government said it has evidence that the RSF militia launched drone attacks from inside Ethiopia, raising fears the civil war could spread to the Ethiopian border region."
+    },
+    "category": "conflict",
+    "country": "スーダン",
+    "lat": 15.5518,
+    "lon": 32.5324,
+    "occurredAt": "2027-01-01T07:10:27+00:00",
+    "updatedAt": "2027-01-01T07:10:27+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+        "publishedAt": "2027-01-01T07:10:27+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "sudan_war_shifts_ethiopia_border_drone_attacks_2027-01-01"
+  },
+  {
+    "id": "auto-154751",
+    "headline": {
+      "ja": "金正恩氏、軍需工場視察し弾道ミサイル迎撃『成功』と主張",
+      "en": "Kim Jong Un visits munitions factory, claims successful missile interception"
+    },
+    "summary": {
+      "ja": "北朝鮮は、金正恩氏が重要軍需工場を視察し、弾道ミサイルの迎撃に成功したと主張したと伝えた。",
+      "en": "North Korea reported that Kim Jong Un visited an important munitions factory and claimed the country had successfully intercepted a ballistic missile."
+    },
+    "category": "conflict",
+    "country": "北朝鮮",
+    "lat": 39.0339,
+    "lon": 125.7543,
+    "occurredAt": "2027-01-01T05:30:00+00:00",
+    "updatedAt": "2027-01-01T05:30:00+00:00",
+    "source": {
+      "name": "時事通信 ランキング",
+      "url": "https://www.jiji.com/jc/article?k=2027010100275&g=int&m=rss"
+    },
+    "sources": [
+      {
+        "name": "時事通信 ランキング",
+        "url": "https://www.jiji.com/jc/article?k=2027010100275&g=int&m=rss",
+        "publishedAt": "2027-01-01T05:30:00+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "low",
+    "auto": true,
+    "eventKey": "north_korea_kim_visits_factory_missile_interception_claim_2027-01-01",
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
     "id": "auto-154299",
     "headline": {
       "ja": "金正恩氏、米のキューバ攻撃受け『主権死守』呼びかけ",
@@ -854,18 +922,24 @@
         "publishedAt": "2026-12-31T18:11:20+00:00"
       },
       {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUc0ZktEWFloajNGNWhoRDJ2YXpkMy1sNVRFbWY2YzlRaGtmT2NxdjJuRXVYcTBxUmFEeGJUR3RucDNaSWpQWE4zV0J4UThJZnNweTNqb0R2RDgxdHhVSGZUSTJDaU1uYnE5VGlLS3ZFdTZJTVJzY1hNWWd5NkVMeXk5Vm4wdUVHUlNMbDhid0xWU2Qzc0RkcTMxNmROVG4tRVdsckpOY2hKQ1gza3VGckxhQ2M2aG80Qk9GSHRTSVJkUQ?oc=5",
+        "publishedAt": "2026-12-31T18:27:00+00:00"
+      },
+      {
         "name": "トルコ アナドル通信(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOclJ0ZWZmOV91Um02U1RiUDZiUmdQajM0d01kUndLdHQxYTJCeWlkMXlpWTdwOTdLcXRLTTFUbGdiazF5Z3FTYkZCTnZaNWNIazdsVmhkRU9OV2VBOUw3YWZMd09wYm1TOWdjTC1LQ0RVdlByWDU5NEd4S20wZnh6Mmp5MWt1ai0wS3QyaHl4RHYxMmVHZXMtSDBoS2h3M0ZsTGRLT1FmZzhTbmdJ?oc=5",
         "publishedAt": "2026-12-31T18:42:55+00:00"
       }
     ],
-    "reportCount": 8,
+    "reportCount": 9,
     "reliability": "high",
     "auto": true,
     "eventKey": "trump_weighs_new_iran_strikes_2026-12-31",
     "severity": 4,
     "tags": [
-      "攻撃・その他"
+      "攻撃・その他",
+      "キューバクライシス2026"
     ]
   },
   {
@@ -2143,6 +2217,43 @@
     "auto": true,
     "eventKey": "rybar_analysis_russia_escalation_deterrence_2026-12-31",
     "pushScore": 6
+  },
+  {
+    "id": "auto-154716",
+    "headline": {
+      "ja": "トルコ、ロケットサン社とタイフン弾道ミサイル量産拡大で契約",
+      "en": "Turkey signs deal with Roketsan to mass-produce Tayfun missiles"
+    },
+    "summary": {
+      "ja": "トルコ国防当局は、国営ロケットサン社とタイフン弾道ミサイルの量産体制拡大に向けた契約を締結したと発表した。",
+      "en": "Turkey's defense authorities signed a contract with state-run Roketsan to expand mass production of the Tayfun ballistic missile."
+    },
+    "category": "conflict",
+    "country": "トルコ",
+    "lat": 39.9199,
+    "lon": 32.8543,
+    "occurredAt": "2026-12-31T14:40:32+00:00",
+    "updatedAt": "2026-12-31T14:40:32+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVdhTXJtVE9pSVZvRWVFelhpN18yVzZHWUhaTWlCc1dIYmdXSTViTlBSUGY1TFlpVUNLcGs5Y2pOanphUnB4SGotYkhVSG14aGF5QXQ3ODFnbGM5Qy03NGFBSFBuYVg1ZGJIR3EteG9ZTC1MRzdXOUg5WXZZWXdBSi1lb2JwWW5NeF80YXlrRUUxejg2azVWMzJJNnl2bDhncE5Qc01PY3J2VG1BTUhlT3Vmb2dxellweUJLTzJVbW5tUQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVdhTXJtVE9pSVZvRWVFelhpN18yVzZHWUhaTWlCc1dIYmdXSTViTlBSUGY1TFlpVUNLcGs5Y2pOanphUnB4SGotYkhVSG14aGF5QXQ3ODFnbGM5Qy03NGFBSFBuYVg1ZGJIR3EteG9ZTC1MRzdXOUg5WXZZWXdBSi1lb2JwWW5NeF80YXlrRUUxejg2azVWMzJJNnl2bDhncE5Qc01PY3J2VG1BTUhlT3Vmb2dxellweUJLTzJVbW5tUQ?oc=5",
+        "publishedAt": "2026-12-31T14:40:32+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "turkey_roketsan_tayfun_missile_deal_2026-12-31",
+    "pushScore": 6,
+    "tags": [
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-153111",
@@ -7036,6 +7147,43 @@
     ]
   },
   {
+    "id": "auto-150095",
+    "headline": {
+      "ja": "米、国際的な停戦要請押し切りキューバへ軍事攻撃",
+      "en": "US strikes Cuba despite global calls for peace"
+    },
+    "summary": {
+      "ja": "国際社会が平和的解決を呼びかける中、米国はキューバへの軍事攻撃に踏み切ったと報じられた。",
+      "en": "Despite international calls for a peaceful resolution, the United States carried out a military strike on Cuba, reports said."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-30T14:45:45+00:00",
+    "updatedAt": "2026-12-30T14:45:45+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rUmpZRk9uaGRRaHZnV2x1NVkxb2IxMmtiREYtNnFIN3VJUDA4WDM1OGdvQ3JPcnpveDZqcW1rdEVvbVhkdDl3Z2hWZ0paaVhaQ1g0OTNoR0trM3BHOUMyWmFR?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rUmpZRk9uaGRRaHZnV2x1NVkxb2IxMmtiREYtNnFIN3VJUDA4WDM1OGdvQ3JPcnpveDZqcW1rdEVvbVhkdDl3Z2hWZ0paaVhaQ1g0OTNoR0trM3BHOUMyWmFR?oc=5",
+        "publishedAt": "2026-12-30T14:45:45+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_strikes_cuba_global_peace_appeals_2026-12-30",
+    "severity": 4,
+    "tags": [
+      "キューバクライシス2026",
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-153380",
     "headline": {
       "ja": "民主党上院議員18人、トランプ氏に対キューバ攻撃の正当性説明を要求",
@@ -7942,139 +8090,5 @@
       "攻撃・ミサイル",
       "爆撃・空爆"
     ]
-  },
-  {
-    "id": "auto-149113",
-    "headline": {
-      "ja": "キューバ巡り米中応酬、軍事施設で主張対立",
-      "en": "US-China Clash Over Cuba Airstrikes as Each Side Makes Rival Claims"
-    },
-    "summary": {
-      "ja": "米国はキューバに中国・ロシアの世界最大級の軍事・情報施設があったと主張し、中国は『全くのでたらめ』と反論した。",
-      "en": "The US claimed Cuba hosted one of the world's largest China-Russia military and intelligence facilities, while China dismissed the claim as 'complete nonsense.'"
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-30T11:21:00+00:00",
-    "updatedAt": "2026-12-30T11:21:00+00:00",
-    "source": {
-      "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVXI2UmRzbXMxTUE5M0xpdmRjX3BFWXlaMGEzVVhkZldxbTBOWEJVbE1NTjZuZVF4QVpYOURPZFNtaW0yN2NuOGZfRHJLTUZi?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVXI2UmRzbXMxTUE5M0xpdmRjX3BFWXlaMGEzVVhkZldxbTBOWEJVbE1NTjZuZVF4QVpYOURPZFNtaW0yN2NuOGZfRHJLTUZi?oc=5",
-        "publishedAt": "2026-12-30T11:21:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_china_cuba_military_facility_dispute_2026-12-30",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆",
-      "キューバクライシス2026"
-    ]
-  },
-  {
-    "id": "auto-149917",
-    "headline": {
-      "ja": "三井住友FG、インド大手銀行の買収を発表",
-      "en": "Sumitomo Mitsui Financial Group announces acquisition of major Indian bank"
-    },
-    "summary": {
-      "ja": "三井住友フィナンシャルグループは、インドの大手銀行を買収すると発表したと時事通信が報じた。",
-      "en": "Sumitomo Mitsui Financial Group announced it will acquire a major Indian bank, Jiji Press reported."
-    },
-    "category": "economy",
-    "country": "日本",
-    "lat": 35.6895,
-    "lon": 139.6917,
-    "occurredAt": "2026-12-30T11:04:00+00:00",
-    "updatedAt": "2026-12-30T11:04:00+00:00",
-    "source": {
-      "name": "時事通信 ランキング",
-      "url": "https://www.jiji.com/jc/article?k=2026123000760&g=flash&m=rss"
-    },
-    "sources": [
-      {
-        "name": "時事通信 ランキング",
-        "url": "https://www.jiji.com/jc/article?k=2026123000760&g=flash&m=rss",
-        "publishedAt": "2026-12-30T11:04:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "smfg_acquires_indian_bank_2026-12-30"
-  },
-  {
-    "id": "auto-151572",
-    "headline": {
-      "ja": "スーダン・ゲダレフで治安悪化、1日で約800人が避難と国連移住機関",
-      "en": "Insecurity displaces nearly 800 people from Sudan's Gedaref in one day: UN migration agency"
-    },
-    "summary": {
-      "ja": "国連の移住に関する機関によると、治安悪化によりスーダンのゲダレフから1日で約800人が避難したという。",
-      "en": "The UN migration agency said insecurity displaced nearly 800 people from Sudan's Gedaref in a single day."
-    },
-    "category": "conflict",
-    "country": "スーダン",
-    "lat": 14.0349,
-    "lon": 35.3834,
-    "occurredAt": "2026-12-30T10:59:11+00:00",
-    "updatedAt": "2026-12-30T10:59:11+00:00",
-    "source": {
-      "name": "トルコ アナドル通信(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlg0azk0N2lUR2Y1Y3doSGVJdHRaQW5kZnoyTGNxR1lrWm5HbzhpdXB0Tkp5Qmx1OVFTX0lJRE1ZaHpaeXdCQ1cyTF9rQVl2SXBGRGxuSDBlZlJST2VRZXh3ZFhGZzhjd0NnZjNQejZsQ3hHNWNVMlh2THNRX0JXRzkyU0tmczAwQkp0Snh0U1pWUTVUQW1faE5VVmVxcHU5dU5ZUUVtcmJBZzhWSkp5WmlEaGtVTXNvMm8tRVlua2JqS3JfM0FyZQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlg0azk0N2lUR2Y1Y3doSGVJdHRaQW5kZnoyTGNxR1lrWm5HbzhpdXB0Tkp5Qmx1OVFTX0lJRE1ZaHpaeXdCQ1cyTF9rQVl2SXBGRGxuSDBlZlJST2VRZXh3ZFhGZzhjd0NnZjNQejZsQ3hHNWNVMlh2THNRX0JXRzkyU0tmczAwQkp0Snh0U1pWUTVUQW1faE5VVmVxcHU5dU5ZUUVtcmJBZzhWSkp5WmlEaGtVTXNvMm8tRVlua2JqS3JfM0FyZQ?oc=5",
-        "publishedAt": "2026-12-30T10:59:11+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "sudan_gedaref_displacement_800_2026-12-30"
-  },
-  {
-    "id": "auto-148637",
-    "headline": {
-      "ja": "rybarのアカウントで、北朝鮮が「キューバ方式」はアジアで通用せずという投稿があった",
-      "en": "Pro-Russian Telegram channel post claims North Korea says 'Cuba scenario' won't work in Asia"
-    },
-    "summary": {
-      "ja": "親ロシア系Telegramチャンネルrybarのアカウントで、平壌は準備を整えており、米国のキューバ攻撃のような手法はアジアでは通用しないという趣旨の投稿があった。",
-      "en": "A post on the pro-Russian Telegram channel rybar claimed Pyongyang is prepared and that a 'Cuban scenario' like the U.S. strikes on Cuba would not work in Asia."
-    },
-    "category": "conflict",
-    "country": "北朝鮮",
-    "lat": 39.0339,
-    "lon": 125.7543,
-    "occurredAt": "2026-12-30T10:06:12+00:00",
-    "updatedAt": "2026-12-30T10:06:12+00:00",
-    "source": {
-      "name": "Telegram @rybar(親ロシア・東側)",
-      "url": "https://t.me/rybar/85733"
-    },
-    "sources": [
-      {
-        "name": "Telegram @rybar(親ロシア・東側)",
-        "url": "https://t.me/rybar/85733",
-        "publishedAt": "2026-12-30T10:06:12+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "unconfirmed",
-    "auto": true,
-    "eventKey": "north_korea_pyongyang_preparedness_cuba_scenario_2026-12-30",
-    "pushScore": 6
   }
 ]
