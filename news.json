@@ -66,5 +66,47 @@
     },
     "reliability": "high",
     "severity": 3
+  },
+  {
+    "id": "2027-01-01-01",
+    "headline": {
+      "ja": "トランプ氏、精製銅の輸入に15%関税を発動 1年後に30%へ倍増予定・銅相場一時急騰",
+      "en": "Trump imposes 15% tariff on refined copper imports, set to double to 30% in a year; copper prices spike"
+    },
+    "summary": {
+      "ja": "事実: トランプ米大統領は、精製銅(銅陰極・線材・ビレット・黄銅やブロンズなどの未加工合金を含む)の輸入に対し、2027年1月1日発効で15%の関税を課す大統領令に署名した。税率は1年後に30%へ引き上げられる予定。銅鉱石・精鉱・スクラップは対象から除外された。発表を受け、ロンドン金属取引所の銅相場は一時9%超急騰した後、上げ幅を2%未満に縮小した。\n\n[信頼性: 高](ロイター配信記事として複数のメディア(BOE Report、Investing.com等)が関税の内容・発効日・価格変動を一致して報道)",
+      "en": "Fact: US President Trump signed an order imposing a 15% tariff on refined copper imports (including copper cathodes, wire bar, billets, and unwrought alloys such as brass and bronze), effective Jan 1, 2027, with the rate set to rise to 30% after one year. Copper ore, concentrate and scrap are excluded. Following the announcement, London copper prices jumped as much as 9% before paring gains to under 2%.\n\n[Reliability: High] (A Reuters wire story, reported consistently by multiple outlets including BOE Report and Investing.com, regarding the tariff's scope, effective date and the price move.)"
+    },
+    "category": "economy",
+    "country": "米国",
+    "lat": 37.0902,
+    "lon": -95.7129,
+    "occurredAt": "2026-12-31T13:00:00+00:00",
+    "source": {
+      "name": "Reuters (via BOE Report)",
+      "url": "https://boereport.com/2026/12/31/oil-and-copper-jump-as-trump-imposes-new-tariffs-and-speculation-grows-over-iran/"
+    },
+    "reliability": "high"
+  },
+  {
+    "id": "2027-01-01-02",
+    "headline": {
+      "ja": "トランプ政権高官、対イラン追加軍事行動を協議 NYT報道・原油は90ドル近辺へ上昇",
+      "en": "Trump's security team discusses next steps on Iran as NYT reports renewed strikes considered; oil nears $90"
+    },
+    "summary": {
+      "ja": "事実: 2026年12月31日、トランプ米大統領の国家安全保障担当高官らが対イラン方針について協議した。ロイターによれば、ニューヨーク・タイムズは、トランプ氏が対イランへの再度の軍事行動の実施を検討していると報じた。これを受け北海ブレント原油は一時1バレル=90ドル近辺まで上昇した。\n\n推測: なし(高官協議が行われたこと自体は事実だが、実際に新たな軍事行動の実施が決定されたとの公式発表は本稿時点で確認できていない)。\n\n[信頼性: 中](ロイターが伝えた内容で、原典のNYT報道には本稿作成時点で直接確認できておらず、「検討中」との報道内容自体も関係者の見方に基づくもので確定的な決定事項ではない)",
+      "en": "Fact: On Dec 31, 2026, President Trump's national security aides met to discuss next steps on Iran. Per Reuters, the New York Times reported that Trump was considering renewed military action against Iran. Brent crude rose to near $90 a barrel on the news.\n\nSpeculation: None (the meeting itself is a fact, but no official confirmation that a decision to strike has been made could be found as of this report).\n\n[Reliability: Medium] (Relayed via Reuters; the original NYT report could not be directly verified at the time of writing, and the 'considering' framing itself reflects sourcing on internal deliberations rather than a confirmed decision.)"
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 32.4279,
+    "lon": 53.688,
+    "occurredAt": "2026-12-31T13:00:00+00:00",
+    "source": {
+      "name": "Reuters (via BOE Report)",
+      "url": "https://boereport.com/2026/12/31/oil-and-copper-jump-as-trump-imposes-new-tariffs-and-speculation-grows-over-iran/"
+    },
+    "reliability": "medium"
   }
 ]
