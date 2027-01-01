@@ -1,5 +1,45 @@
 [
   {
+    "id": "auto-154920",
+    "headline": {
+      "ja": "イスラエルの攻撃でガザ14人死亡、子ども2人含む",
+      "en": "Israeli attacks kill 14 in Gaza, including two children"
+    },
+    "summary": {
+      "ja": "アルジャジーラは、イスラエル軍によるガザへの攻撃で子ども2人を含む14人が死亡したと報じた。死者には同通信員の親族7人が含まれるという。",
+      "en": "Al Jazeera reported that Israeli attacks in Gaza killed 14 people, including two children, among them seven relatives of an Al Jazeera correspondent."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.7834,
+    "lon": 35.2339,
+    "occurredAt": "2027-01-01T06:53:23+00:00",
+    "updatedAt": "2027-01-01T08:36:29+00:00",
+    "source": {
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
+    },
+    "sources": [
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+        "publishedAt": "2027-01-01T08:36:29+00:00"
+      },
+      {
+        "name": "パレスチナ WAFA通信(公式)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hUTc5MmdBejQzY3BPaEQ2bFFEbGM0WFZfSEt4bjZSbXRCSGtWTHF4MkNyaTB2VndEY0xweGIxR3lXM203ZmY5N21ydFMwQlF1RnJDVGN6NA?oc=5",
+        "publishedAt": "2027-01-01T06:53:23+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "israel_gaza_strikes_deaths_2027-01-01",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
     "id": "auto-154745",
     "headline": {
       "ja": "スーダン内戦、エチオピア国境へ拡大の懸念強まる",
@@ -8053,42 +8093,6 @@
       "エネルギー",
       "キューバクライシス2026",
       "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-148820",
-    "headline": {
-      "ja": "フーシ派、サウジ空爆でイエメン南部12人死亡と主張",
-      "en": "Houthis claim 12 killed in Saudi airstrike in southern Yemen"
-    },
-    "summary": {
-      "ja": "イエメンのフーシ派は、サウジアラビアによる南部での空爆により12人が死亡したと主張した。",
-      "en": "Yemen's Houthi movement claimed that a Saudi airstrike in southern Yemen killed 12 people."
-    },
-    "category": "conflict",
-    "country": "イエメン",
-    "lat": 15.3545,
-    "lon": 44.2065,
-    "occurredAt": "2026-12-30T11:31:00+00:00",
-    "updatedAt": "2026-12-30T11:31:00+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TX2RSTVVjYzY5RXk5MmU0SlZJcFdrWW9VeVVKTDYtTFRZdzZ4RWI2MmF3UF9iVTM2ejR6djdLeFlsN0h2Wk9GMjh6eU1OR0tQRFEtTW1kWlRWNE5sMFk1cTJtcUtfdVBZeFVzcXVyR3NTWENSV1B0clAzN20?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TX2RSTVVjYzY5RXk5MmU0SlZJcFdrWW9VeVVKTDYtTFRZdzZ4RWI2MmF3UF9iVTM2ejR6djdLeFlsN0h2Wk9GMjh6eU1OR0tQRFEtTW1kWlRWNE5sMFk1cTJtcUtfdVBZeFVzcXVyR3NTWENSV1B0clAzN20?oc=5",
-        "publishedAt": "2026-12-30T11:31:00+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "saudi_airstrike_yemen_houthi_casualty_claim_2026-12-30",
-    "tags": [
-      "攻撃・ミサイル",
-      "爆撃・空爆"
     ]
   }
 ]
