@@ -1,8 +1,386 @@
 {
-  "generatedAt": "2027-01-01T06:32:14.820Z",
+  "generatedAt": "2027-01-01T15:43:56.424Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 7,
+  "count": 21,
   "warnings": [
+    {
+      "id": "JAPANNW-270018",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "航路標識",
+      "number": "0018",
+      "title": "インド西岸、灯台消灯",
+      "publishedAt": "2027-01-01T22:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0018   発表日時:2027年01月01日 22時\r\n\n\r\n★ インド西岸\r\r\nDWARKA POINT灯台(22-14.3N 068-57.5E)消灯。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270018&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270017",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0017",
+      "title": "大青群島付近（Ｄ−１５３）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            124.08611111111111,
+            37.74861111111111
+          ],
+          [
+            124.6111111111111,
+            37.74861111111111
+          ],
+          [
+            124.6111111111111,
+            37.50277777777778
+          ],
+          [
+            124.08611111111111,
+            37.50388888888889
+          ]
+        ]
+      },
+      "rawText": "番号:27-0017   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島西岸、大青群島付近、\r\r\n射撃、1月4日、5日毎日0500Z-0800Z、\r\r\n37-44-55N 124-05-10E 37-44-55N 124-36-40E\r\r\n37-30-10N 124-36-40E 37-30-14N 124-05-10E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270017&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270016",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0016",
+      "title": "済州島南（Ｄ−１４７）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          126.33333333333333,
+          32.666666666666664
+        ]
+      },
+      "rawText": "番号:27-0016   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島南岸、済州島南、\r\r\n射撃、1月5日-10日毎日0300Z-0900Z、\r\r\n32-40N 126-20Eを中心とする半径6海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270016&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270015",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0015",
+      "title": "鬱陵島東（Ｄ−１４１）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          131.2,
+          37.668055555555554
+        ]
+      },
+      "rawText": "番号:27-0015   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島東岸、鬱陵島東、\r\r\n射撃、1月4日-8日毎日0000Z-0900Z、\r\r\n37-30-05N 37-40-05N \r\r\n131-12-00E 131-25-00Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270015&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270014",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0014",
+      "title": "大青群島付近（Ｄ−１３１）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            124.06944444444444,
+            37.9
+          ],
+          [
+            124.06944444444444,
+            37.983333333333334
+          ],
+          [
+            124.63611111111112,
+            37.983333333333334
+          ],
+          [
+            124.70833333333334,
+            37.98916666666667
+          ],
+          [
+            124.70833333333334,
+            37.9
+          ],
+          [
+            124.63611111111112,
+            37.9
+          ]
+        ]
+      },
+      "rawText": "番号:27-0014   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島西岸、大青群島付近、\r\r\n射撃、1月5-7日毎日0900Z-1300Z、\r\r\n37-54-00N 124-04-10E 37-59-00N 124-04-10E\r\r\n37-59-00N 124-38-10E 37-59-21N 124-42-30E\r\r\n37-54-00N 124-42-30E 37-54-00N 124-38-10E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270014&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270013",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0013",
+      "title": "群山港西（Ｄ−１２３）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          125,
+          36
+        ]
+      },
+      "rawText": "番号:27-0013   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島西岸、群山港西、\r\r\n射撃、1月3日-7日毎日2300Z-翌日0900Z、\r\r\n35-35N 36-00N 125-00E 125-30Eの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270013&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270012",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0012",
+      "title": "迎日湾北東（Ｄ−１２０）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            130.41666666666666,
+            36.733333333333334
+          ],
+          [
+            130.91666666666666,
+            36.416666666666664
+          ],
+          [
+            130.91666666666666,
+            36.28333333333333
+          ],
+          [
+            130.48333333333332,
+            36.03333333333333
+          ],
+          [
+            130.41666666666666,
+            36.03333333333333
+          ]
+        ]
+      },
+      "rawText": "番号:27-0012   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島東岸、迎日湾北東、\r\r\n射撃、1月3日、5日-7日毎日2300Z-翌日0900Z、\r\r\n36-44N 130-25E 36-25N 130-55E\r\r\n36-17N 130-55E 36-02N 130-29E\r\r\n36-02N 130-25Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270012&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270011",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0011",
+      "title": "蔚山港北東（Ｄ−１１９）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            129.66805555555555,
+            35.78333333333333
+          ],
+          [
+            130.20333333333332,
+            35.71666666666667
+          ],
+          [
+            130.20333333333332,
+            35.626666666666665
+          ],
+          [
+            129.86333333333332,
+            35.46555555555556
+          ],
+          [
+            129.66805555555555,
+            35.46666666666667
+          ]
+        ]
+      },
+      "rawText": "番号:27-0011   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島東岸、蔚山港北東、\r\r\n射撃、1月4日、6日毎日0000Z-1200Z、5日、8日毎日0000Z-\r\r\n0700Z、35-47-00N 129-40-05E\r\r\n35-43-00N 130-12-12E 35-37-36N 130-12-12E\r\r\n35-27-56N 129-51-48E 35-28-00N 129-40-05E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270011&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270010",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0010",
+      "title": "済州島東（Ｄ−１１８）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            127.66666666666667,
+            34
+          ],
+          [
+            128.5,
+            34
+          ],
+          [
+            127.83333333333333,
+            33.166666666666664
+          ],
+          [
+            127.66666666666667,
+            33.166666666666664
+          ]
+        ]
+      },
+      "rawText": "番号:27-0010   発表日時:2027年01月01日 20時\r\n\n\r\n朝鮮半島南岸、済州島東、\r\r\n射撃、1月4日0400Z-0900Z、5日-8日毎日0400Z-0500Z、\r\r\n34-00N 127-40E 34-00N 128-30E\r\r\n33-10N 127-50E 33-10N 127-40Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270010&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270009",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0009",
+      "title": "鬱陵島南西（Ｄ−１１５）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0009   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島東岸、鬱陵島南西、\r\r\n射撃、1月5日0800Z-1800Z、\r\r\n37-24.0N 129-45.0E 37-13.5N 131-00.0E\r\r\n36-49.0N 131-00.0Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270009&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270008",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0008",
+      "title": "格列飛列島北西（Ｒ−８８）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            125.6,
+            36.583333333333336
+          ],
+          [
+            124.83333333333333,
+            36.583333333333336
+          ],
+          [
+            124.83333333333333,
+            37.072500000000005
+          ],
+          [
+            125.6,
+            37.08555555555556
+          ]
+        ]
+      },
+      "rawText": "番号:27-0008   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島西岸、格列飛列島北西、\r\r\n射撃、1月4日-8日毎日0400Z-0600Z、\r\r\n36-35-00N 125-36-00E 36-35-00N 124-50-00E\r\r\n37-04-21N 124-50-00E 37-05-08N 125-36-00E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270008&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270007",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0007",
+      "title": "格列飛列島南西（ＭＯＡ−８０）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            124.83333333333333,
+            36.53333333333333
+          ],
+          [
+            125.6,
+            36.53333333333333
+          ],
+          [
+            125.60111111111111,
+            36.08361111111111
+          ],
+          [
+            124.52388888888889,
+            36.081944444444446
+          ],
+          [
+            124.52388888888889,
+            36.39888888888889
+          ]
+        ]
+      },
+      "rawText": "番号:27-0007   発表日時:2027年01月01日 20時\r\n\n\r\n★ 朝鮮半島西岸、格列飛列島南西、\r\r\n射撃、1月4日-8日毎日0400Z-0600Z、\r\r\n36-32-00N 124-50-00E 36-32-00N 125-36-00E\r\r\n36-05-01N 125-36-04E 36-04-55N 124-31-26E\r\r\n36-23-56N 124-31-26Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270007&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270006",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0006",
+      "title": "巨済島南西（Ｄ−７２）、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            128,
+            34.16138888888889
+          ],
+          [
+            128.19083333333333,
+            34.30027777777777
+          ],
+          [
+            128.58333333333334,
+            34.3
+          ],
+          [
+            128.58722222222224,
+            34.336666666666666
+          ],
+          [
+            128.71972222222223,
+            34.15361111111111
+          ],
+          [
+            128.58333333333334,
+            34
+          ],
+          [
+            128,
+            34
+          ]
+        ]
+      },
+      "rawText": "番号:27-0006   発表日時:2027年01月01日 20時\r\n\n\r\n朝鮮半島南岸、巨済島南西、\r\r\n射撃、1月4日、6日毎日0000Z-1200Z、5日、8日毎日0000Z-\r\r\n0700Z、7日0400Z-0500Z、34-09-41N 128-00-00E\r\r\n34-18-01N 128-11-27E 34-18-00N 128-35-00E\r\r\n34-20-12N 128-35-14E 34-09-13N 128-43-11E\r\r\n34-00-00N 128-35-00E 34-00-00N 128-00-00E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270006&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270005",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0005",
+      "title": "犬吠埼北、射撃",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0005   発表日時:2027年01月01日 20時\r\n\n\r\n犬吠埼北、\r\r\n射撃、1月6日(予備7日)0900-2400、\r\r\n36-13.1N 140-55.2Eを中心とする半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270005&LANG=JP"
+    },
     {
       "id": "JAPANNW-270004",
       "type": "JAPANNW",
@@ -14,18 +392,6 @@
       "geometry": null,
       "rawText": "番号:27-0004   発表日時:2027年01月01日 08時\r\n\n\r\n★ アラビア海、\r\r\nC/S MARAMによる海底線作業情報削除。\r\r\n(8年5053削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270004&LANG=JP"
-    },
-    {
-      "id": "JAPANNW-270003",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "訓練試験",
-      "number": "0003",
-      "title": "インド東岸、射撃",
-      "publishedAt": "2027-01-01T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:27-0003   発表日時:2027年01月01日 08時\r\n\n\r\n★ インド東岸、\r\r\n射撃、1月1日0430Z-0730Z、\r\r\n17-49.5N 083-43.5E 17-58.0N 083-52.0E\r\r\n17-54.0N 084-04.0E 17-45.0N 083-55.0E\r\r\nで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270003&LANG=JP"
     },
     {
       "id": "JAPANNW-270002",
@@ -40,16 +406,28 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270002&LANG=JP"
     },
     {
-      "id": "JAPANNW-270001",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "その他",
-      "number": "0001",
-      "title": "ベンガル湾、危険な訓練",
-      "publishedAt": "2027-01-01T08:00:00+09:00",
+      "id": "NAVTEX-270005",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "制限禁止",
+      "number": "0005",
+      "title": "京浜港、横浜区、川崎区、荒天に伴う錨泊自粛の勧告解除",
+      "publishedAt": "2027-01-01T21:00:00+09:00",
       "geometry": null,
-      "rawText": "番号:27-0001   発表日時:2027年01月01日 08時\r\n\n\r\n★ ベンガル湾、\r\r\n危険な訓練、1月1日0430Z-0830Zまで、\r\r\n17-49.27N 084-23.26E 17-53.82N 085-41.95E\r\r\n17-12.02N 085-42.45E 17-12.43N 084-23.36E\r\r\nで囲まれる海面。",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270001&LANG=JP"
+      "rawText": "番号:27-0005    発表日時:2027年01月01日 21時\r\n\n\r\n京浜港、横浜区、川崎区、\r\r\n錨泊自粛解除。\r\r\n(8年2517削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270005&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-270004",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "協力依頼",
+      "number": "0004",
+      "title": "北海道西岸及び本州北西岸、避難勧告",
+      "publishedAt": "2027-01-01T18:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0004    発表日時:2027年01月01日 18時\r\n\n\r\n北海道西岸及び本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(8年2511削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270004&LANG=JP"
     },
     {
       "id": "NAVTEX-270003",
