@@ -472,29 +472,5 @@
     "count": 2,
     "periodStart": "2026-11-08T00:00:00Z",
     "periodEnd": "2026-11-08T23:59:59Z"
-  },
-  {
-    "id": "2026-11-02-cn-000131",
-    "recordType": "individual",
-    "country": "CN",
-    "unitName": "GJ-21",
-    "unitNumber": null,
-    "aircraftType": "drone",
-    "position": {
-      "area": "不明",
-      "lat": null,
-      "lon": null,
-      "approximate": true
-    },
-    "activity": "中国海軍四川がステルス無人戦闘航空機GJ-21の飛行・回収作業を実施した",
-    "source": {
-      "name": "USNI News(Fleet and Marine Tracker等)",
-      "url": "https://news.usni.org/2026/11/02/chinas-new-drone-carrier-launches-recovers-first-autonomous-combat-aircraft"
-    },
-    "confidence": "media_based",
-    "lastCheckedAt": "2026-11-03T21:24:59.200855+00:00",
-    "anomalyLevel": "alert",
-    "anomalyNote": "Q2(新規装備・部隊種別の出現) + Q3(滞留期間14日超)",
-    "observedAt": "2026-11-02T00:00:00Z"
   }
 ]
