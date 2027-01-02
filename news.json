@@ -1,51 +1,5 @@
 [
   {
-    "id": "2026-12-31-01",
-    "headline": {
-      "ja": "ロシア軍、新年休戦直前にウクライナのエネルギーインフラへ大規模攻撃 死者8人超・56人超負傷",
-      "en": "Russia launches massive strike on Ukraine's energy grid hours before New Year ceasefire, killing at least 8, wounding 56+"
-    },
-    "summary": {
-      "ja": "事実: 12月30日、ロシア軍はウクライナ全土のエネルギーインフラを標的に、弾道ミサイル15発・巡航ミサイル40発・無人機約350機を投入した大規模攻撃を実施した。ウクライナ側集計で少なくとも8人の民間人が死亡、56人超が負傷(ザポリッジャ州で死者5人・負傷24人等)。ハルキウ州全域とドニプロペトロウシク州で大規模停電が発生し、リヴィウ州ストルィイ地区のエネルギー施設が「キンジャール」ミサイルで被弾、送電網被害により一部原発で発電出力の引き下げも行われた。クルィヴィーリフでは停電により炭鉱作業員300人超が一時地下に取り残されたが、全員その後救出された。攻撃は12月31日0時01分(モスクワ時間)発効の新年休戦の数時間前に行われた。EU外交担当報道官は、ロシアが合意された休戦の間に民間人・重要インフラへの攻撃を強化していると非難した。\n\n[信頼性: 高](Kyiv Independent、CNN、France24等複数の主要メディアが死者数・停電規模等を概ね一致して報道。ただし死傷者数は報道時点により変動する暫定値)",
-      "en": "Fact: On Dec 30, Russia launched a massive strike on Ukraine's energy grid nationwide using 15 ballistic missiles, 40 cruise missiles and about 350 drones. Ukrainian officials reported at least 8 civilians killed and 56+ wounded (including 5 dead, 24 injured in Zaporizhzhia). Power was cut across the entire Kharkiv region and in Dnipropetrovsk; a Kinzhal missile struck an energy facility in Lviv Oblast's Stryi district, and power generation was reduced at some nuclear plants after transmission-line damage. In Kryvyi Rih, over 300 miners were briefly trapped underground by the blackout but were later all brought to the surface. The strike came hours before the New Year ceasefire took effect at 00:01 Moscow time on Dec 31. An EU foreign affairs spokesperson accused Russia of intensifying strikes on civilians and critical infrastructure during the agreed truce period.\n\n[Reliability: High] (Multiple major outlets -- Kyiv Independent, CNN, France24 -- largely agree on casualty figures and blackout scope, though the toll is a provisional figure that has shifted as reports came in.)"
-    },
-    "category": "conflict",
-    "country": "ウクライナ",
-    "region": "全国(ハルキウ州・ドニプロペトロウシク州・リヴィウ州・ザポリッジャ州等)",
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "occurredAt": "2026-12-30T19:00:00+00:00",
-    "source": {
-      "name": "Kyiv Independent / CNN / France24",
-      "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
-    },
-    "reliability": "high",
-    "severity": 3
-  },
-  {
-    "id": "2026-12-31-02",
-    "headline": {
-      "ja": "ウクライナ軍、ロシア・クルスク州リゴフへ無人機攻撃 死者18〜19人(4歳児含む)",
-      "en": "Ukrainian drone attack on Lgov, Russia's Kursk region, kills 18-19 including a 4-year-old"
-    },
-    "summary": {
-      "ja": "事実: 同じく12月30日、ウクライナ軍の無人機がロシア・クルスク州の町リゴフの食料品店・警察署・廃校を攻撃した。クルスク州知事の発表によれば、死者数は当初3人から段階的に引き上げられ、報道時点で18〜19人(4歳の子どもと地区警察署長を含む)、負傷者は約40〜56人に上った。停電がクルスク州内100以上の町村・約35,000人に影響した。攻撃は新年休戦発効(12月31日0時01分、モスクワ時間)の数時間前に行われた。ウクライナ側からの本攻撃についての公式コメントは本稿時点で確認できていない。\n\n[信頼性: 高](The Moscow Times、TASS、Antiwar.com等複数メディアが、ロシア側当局者発表として死者数の段階的な引き上げを一致して報道。ただし発表元はロシア側当局に限られ、ウクライナ側の確認は得られていない)",
-      "en": "Fact: Also on Dec 30, a Ukrainian drone attack hit a grocery store, police station and a disused school in the town of Lgov in Russia's Kursk region. According to the regional governor, the death toll rose in stages from an initial 3 to 18-19 (including a 4-year-old child and the local police chief) as of the latest reports, with about 40-56 wounded. Power outages affected over 100 towns and villages and roughly 35,000 people across Kursk region. The attack occurred hours before the New Year ceasefire took effect at 00:01 Moscow time on Dec 31. No official Ukrainian comment on the strike had been found as of this report.\n\n[Reliability: High] (Multiple outlets -- The Moscow Times, TASS, Antiwar.com -- consistently report the staged rise in the death toll as announced by Russian officials; however, the only source is Russian officialdom, and no independent Ukrainian confirmation was found.)"
-    },
-    "category": "conflict",
-    "country": "ロシア",
-    "region": "リゴフ(クルスク州)",
-    "lat": 51.667,
-    "lon": 35.267,
-    "occurredAt": "2026-12-30T19:00:00+00:00",
-    "source": {
-      "name": "The Moscow Times / TASS / Antiwar.com",
-      "url": "https://www.themoscowtimes.com/2026/12/30/at-least-19-dead-after-ukraine-strikes-kursk-region-a812641"
-    },
-    "reliability": "high",
-    "severity": 3
-  },
-  {
     "id": "2027-01-01-01",
     "headline": {
       "ja": "トランプ氏、精製銅の輸入に15%関税を発動 1年後に30%へ倍増予定・銅相場一時急騰",
@@ -130,5 +84,28 @@
       "url": "https://www.cbsnews.com/losangeles/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses"
     },
     "reliability": "high"
+  },
+  {
+    "id": "2027-01-03-01",
+    "headline": {
+      "ja": "ウクライナ・ロシア新年休戦が終了、数分後に攻撃再開 休戦中の違反で民間人16人死亡・44人負傷(ウクライナ発表)",
+      "en": "Ukraine-Russia New Year ceasefire ends, strikes resume within minutes; 16 civilians killed, 44 wounded during truce period, Ukraine says"
+    },
+    "summary": {
+      "ja": "事実: 米国仲介による48時間の新年休戦(2026年12月31日0時01分モスクワ時間発効)が、1月1日23時01分キーウ時間(21時01分GMT)に終了した。終了直前にはウクライナ各地で空襲警報が発令され、終了直後からロシア軍のドローン・滑空爆弾による攻撃が再開した。ウクライナ軍の発表によれば、休戦期間中のロシア側違反により民間人16人が死亡、44人が負傷した。休戦終了後、北部スムィ州では9階建て集合住宅がロシア軍の夜間攻撃を受け13人が負傷、南部ザポリッジャ州では住宅が破壊され1人が死亡、7人が負傷したと報じられた。ロシア・ウクライナ双方が互いの休戦違反を主張しており、ロシア側はウクライナ側の違反を4,007件、ウクライナ側はロシア側の違反を9,775件と発表している(いずれも一方的な集計で相互検証はされていない)。次回の米国仲介による休戦は、ロシア正教のクリスマス(報道により1月6〜8日または5〜7日)に合わせて計画されているという。\n\n推測: なし。\n\n[信頼性: 高](Al Jazeera、Kyiv Post/Kyiv Independent系、Vanguard(ロイター配信)等、主要メディア複数が休戦終了の時刻・直後の攻撃再開を一致して報道。ただし死傷者数・違反件数はウクライナ側・ロシア側それぞれの発表に基づく暫定値で、今後変動しうる)",
+      "en": "Fact: The 48-hour, US-brokered New Year ceasefire (which took effect at 00:01 Moscow time on Dec 31) expired at 23:01 Kyiv time (21:01 GMT) on Jan 1. Air raid alerts sounded across Ukraine just before the deadline, and Russian drone and glide-bomb strikes resumed almost immediately after. Ukraine's military said Russian ceasefire violations during the truce killed 16 civilians and wounded 44. After the truce ended, a Russian strike reportedly hit a nine-story apartment building in northern Sumy region, wounding 13, while in southern Zaporizhzhia region a strike destroyed a house, killing 1 and wounding 7. Both sides accused each other of violations, with Russia citing 4,007 Ukrainian violations and Ukraine citing 9,775 Russian violations (both one-sided, unverified tallies). A further US-brokered truce is reportedly planned around Orthodox Christmas (variously reported as Jan 6-8 or Jan 5-7).\n\nSpeculation: None.\n\n[Reliability: High] (Multiple mainstream outlets -- Al Jazeera, Kyiv Post/Kyiv Independent, Vanguard via Reuters -- consistently report the truce's end time and the resumption of strikes. However, casualty and violation-count figures come from each side's own provisional announcements and may change.)"
+    },
+    "category": "conflict",
+    "country": "ウクライナ",
+    "region": "全国(スムィ州・ザポリッジャ州等)",
+    "lat": 48.3794,
+    "lon": 31.1656,
+    "occurredAt": "2027-01-01T21:01:00+00:00",
+    "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+    },
+    "reliability": "high",
+    "severity": 3
   }
 ]
