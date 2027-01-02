@@ -1,29 +1,66 @@
 [
   {
-    "id": "auto-156935",
+    "id": "auto-157357",
     "headline": {
-      "ja": "米とイスラエル、イランへの再攻撃を開始",
-      "en": "US and Israel launch renewed attacks on Iran"
+      "ja": "サウジ国防省、イランからのミサイル5発迎撃・破壊と発表",
+      "en": "Saudi defense ministry says it intercepted five ballistic missiles launched from Iran"
     },
     "summary": {
-      "ja": "米国とイスラエルは、イランへの攻撃を再開したと報じられた。",
-      "en": "The United States and Israel have reportedly launched renewed attacks on Iran."
+      "ja": "サウジアラビア国防省は、イランから発射された弾道ミサイル5発がアルハルジ州に向けて飛来し、迎撃・破壊したと発表した。",
+      "en": "Saudi Arabia's Ministry of Defense announced it intercepted and destroyed five ballistic missiles launched from Iran toward Al-Kharj governorate."
+    },
+    "category": "conflict",
+    "country": "サウジアラビア",
+    "lat": 24.1554,
+    "lon": 47.3346,
+    "occurredAt": "2027-01-02T03:25:36+00:00",
+    "updatedAt": "2027-01-02T03:25:36+00:00",
+    "source": {
+      "name": "サウジアラビア 国営SPA通信(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BX2tnOTFXRjN3WnZGc2gxZ3JiUGttb0pST1EtaFJreE9LVGpPNENpQ01yVXBOUmg5dGtHX3ZXSXBkRkNiZ0tGY1ZB?oc=5"
+    },
+    "sources": [
+      {
+        "name": "サウジアラビア 国営SPA通信(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BX2tnOTFXRjN3WnZGc2gxZ3JiUGttb0pST1EtaFJreE9LVGpPNENpQ01yVXBOUmg5dGtHX3ZXSXBkRkNiZ0tGY1ZB?oc=5",
+        "publishedAt": "2027-01-02T03:25:36+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "saudi_intercepts_iran_missiles_alkharj_2027-01-02",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "ミサイル攻撃"
+    ]
+  },
+  {
+    "id": "auto-157183",
+    "headline": {
+      "ja": "イラン、米・イスラエルの攻撃に報復しミサイル発射",
+      "en": "Iran fires missiles at Israel in retaliation for US-Israeli strikes"
+    },
+    "summary": {
+      "ja": "イランは、米国とイスラエルによる攻撃への報復として、イスラエルへミサイルを発射した。",
+      "en": "Iran launched missiles at Israel in retaliation for strikes carried out by the United States and Israel."
     },
     "category": "conflict",
     "country": "イラン",
     "lat": 35.6944,
     "lon": 51.4215,
     "occurredAt": "2027-01-01T12:00:00+00:00",
-    "updatedAt": "2027-01-02T00:00:00+00:00",
+    "updatedAt": "2027-01-02T02:51:18+00:00",
     "source": {
-      "name": "Yahoo!ニュース トピックス(主要)",
-      "url": "https://news.yahoo.co.jp/pickup/6608513?source=rss"
+      "name": "Al Jazeera All",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
     },
     "sources": [
       {
-        "name": "Yahoo!ニュース トピックス(主要)",
-        "url": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
-        "publishedAt": "2027-01-01T23:39:13+00:00"
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+        "publishedAt": "2027-01-02T01:29:08+00:00"
       },
       {
         "name": "中国 新華社(国営)(Google News経由)",
@@ -36,9 +73,19 @@
         "publishedAt": "2027-01-01T22:51:00+00:00"
       },
       {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+        "publishedAt": "2027-01-01T23:14:56+00:00"
+      },
+      {
         "name": "Telegram @rybar(親ロシア・東側)",
         "url": "https://t.me/rybar/85800",
         "publishedAt": "2027-01-01T23:15:32+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmVxaVB3dDBzQ0hpVXhseTBlUEJvWnYtY3dnamVnRGY2ZkhWLUdSRzR6YUllTmVkRFAzZ05jWm43TE5nMS1TR29YQTBKN3J3ZjJDakJnVzduNjJmdG95VW9zOGdhNV9wanJUUDFHT3BHYXpxcURlZTFIdDdQY3FhaG1fdGtublZQSUpVdXJGSQ?oc=5",
+        "publishedAt": "2027-01-01T23:16:55+00:00"
       },
       {
         "name": "時事通信 ランキング",
@@ -59,24 +106,333 @@
         "name": "中国 新華社(国営)(Google News経由)",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG9ocUdwNkJXWW1YZVZ2ckVhNzdzOEdJN2pYNGdOb0dtN1dJOEVOLUxNMW0wYmJzZlJva1dwcmtpY2xXcUxxbkxsM3lQR2pUWDhzQzBZX2JoTHBTaGwxcU1JbDBXeXRlell0M01aLTJOS3c4QnI4clV1MFRNZ0d2VnVyTU1qdHBBbVRSSnlB?oc=5",
         "publishedAt": "2027-01-01T23:26:15+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-        "publishedAt": "2027-01-02T00:00:00+00:00"
       }
     ],
-    "reportCount": 9,
+    "reportCount": 22,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_israel_iran_renewed_strikes_2027-01-02",
-    "severity": 4,
+    "severity": 5,
     "tags": [
       "攻撃・ミサイル",
       "ミサイル攻撃",
-      "爆撃・空爆"
+      "爆撃・空爆",
+      "キューバクライシス2026"
     ],
     "pushScore": 6
+  },
+  {
+    "id": "auto-156243",
+    "headline": {
+      "ja": "キューバ、無人機システム開発の取り組みを強化 米情報機関が指摘",
+      "en": "Cuba Ramped Up Efforts to Develop Drone Systems, US Intel Says"
+    },
+    "summary": {
+      "ja": "米情報機関によると、キューバは無人機システムの開発に向けた取り組みを強化していたとされる。",
+      "en": "Cuba ramped up its efforts to develop drone systems, according to US intelligence."
+    },
+    "category": "conflict",
+    "country": "アメリカ",
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "occurredAt": "2027-01-01T14:46:16+00:00",
+    "updatedAt": "2027-01-02T02:30:20+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXhiOGhKNm9oaDVfT21XUE1BMUdWYkhac2xyZzQxbVh2djdESHptSEtMWjZnV0huTFBrV0Itd1VrQV9OQVcwdmNMWWhTWFVZdzZ0TEYyOVNUSm42ZHJ3djRBMnB6YzJxWjBtR1hEMmpNUF9BQnU3ZnhTeE9Kd0VOckt4WFJqNTlzOGRWWU9YTFB4YkR2cDJVYW1aRU9na0pFV1E?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXhiOGhKNm9oaDVfT21XUE1BMUdWYkhac2xyZzQxbVh2djdESHptSEtMWjZnV0huTFBrV0Itd1VrQV9OQVcwdmNMWWhTWFVZdzZ0TEYyOVNUSm42ZHJ3djRBMnB6YzJxWjBtR1hEMmpNUF9BQnU3ZnhTeE9Kd0VOckt4WFJqNTlzOGRWWU9YTFB4YkR2cDJVYW1aRU9na0pFV1E?oc=5",
+        "publishedAt": "2027-01-01T18:14:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGNFTURlai1ORTNGQXRibWQ1Wjh1ZlJrVjVFSmtrZWM3VkVvdlVjYW9nQzBCTDAyUWZTZTktNGk1YUNUalRDZ2gwbmF0bzd5N2VybmNyMW5NSFpNVXdNRXJWejZ3WWxMWmlNNkpfWU81Y0t1ZWJGVHVjbEREeFo3Y1VVbEdCU19KS2fSAY8BQVVfeXFMUDVYQnYyRjlLNGRNWXJHWTBPREg1X2Y1RlBWUHhydlBPS1hCSWJaVXBBTTNFOXNQTWE2YjZCYk9lNWFmWERSQWZEbWd4TzNqTzRENmZnUVY5SHd0R09CeFJ1a0RkNTNzUmw3WmdLUkFMYkdKRWRseGFqUjc2dTVYckh5di1LY3VWTXg2a0liVzA?oc=5",
+        "publishedAt": "2027-01-01T14:46:16+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
+        "publishedAt": "2027-01-01T15:29:44+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSDR0V2NSN0pzZTh1b29Sc2YySU40NFJWUjMyWVVUZV9jWWc1dWxCN3d1THZrYnJaWjhibFRWWUJXaDZiSE9ZSWRhMWxwdUZHeDV6RG1GR2EzUHpLTEdJ?oc=5",
+        "publishedAt": "2027-01-01T15:42:16+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFVCZ1d4U3R3VG1uUXJPbFItZmdDWkVtX2dBR2ZWVHVnUUp4OVltU2QyRF80WjNqeFdldkt6V1hMSHJaazI0TGRvTGlnZEY0NkpMclJzOFlmcjJxWUF1N0M1WVZxcWo1ZHEzLTlMT29seGlYb1U2U0Q0Vlp4Q2ptQ1VGQmM4c2pMazA3eUI0NVM2NVp5Vlh3Rkhtb1BQXzM0X0gzY2ozWHI4b0g1QVNF0gG0AUFVX3lxTE9OcFF4ckpjZ05HbzJDWGQxM3A3V1FFcjEwY2JVYm5CdWpNdjlTZHBCdENTaHdZMTRWZW1PenktQklaVC1fdk5kZDE3QzRZWGoxSnZyQlRXNTlmazliSnZmTHJyOVFqSHdQMG9oZm1NbXpicHRwRGRsNkdYMHF5ekVPVEpPNlNZcll1NnJ1MWVpZ3RLZHhrb2dtX2p6M05KMFNmRlpJWk1zaEFKeWFnWVJkSkRFQw?oc=5",
+        "publishedAt": "2027-01-01T15:53:18+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQam80Y3RkQ0gzRFNaMEtmSENxQ0g3UV9LODRyTEVZQWhPclVPalhWMG9jeC1ickVSelNfM282SFdHMld4UURIdTA2dUNzVThFVEtlcWs4NGtyZS1IclVKc2NLXzVSdFY2TWtfVWV5djk4MWJfaXRsU3hfQjFpWmVXbDE4dm9OU1JJbmR0dnRocEtxX0lLeUQ3YzdTRktnenlt?oc=5",
+        "publishedAt": "2027-01-01T16:03:59+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDNyNHNWMUVSS3VacDU2QlBCY2lZQ1hlLWFSWm5JbzltYzVyVHFiaTQybEdlVF9jc1BPSWJGQjVkSFlkLTZHT0t5YVlUZzktVWtOU0wwQTdSdXphOFNXVGtwV0xGdTNYTHB0OE40dnRXTHdCVnpEblBmWDJKQVlFZA?oc=5",
+        "publishedAt": "2027-01-01T16:47:36+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+        "publishedAt": "2027-01-01T17:13:59+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGl4dTRwUDliYUFpSUpIMW0xTjBQaGVIc2l6czJ2MFpoOWoyM3o2RzZ5eGRfRUtpOVNNbXZ3dUtkQTlXeTl5MUU2NWI3ZXdCMHdhSlBwVGduUy1CYmpXZVFKb2ZSYk5mWFFObHFCNkJKSXdlWTNURE5PaUJEbHJQN1hXcDBEQ0xHeFdNaG03bmpOTHlvWEZrZl9Ma0ZCZ1pzaEE4TGxScUgzMmtWQWxLamJFel8wNGRrLWNz?oc=5",
+        "publishedAt": "2027-01-01T17:19:32+00:00"
+      },
+      {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+        "publishedAt": "2027-01-01T17:42:13+00:00"
+      }
+    ],
+    "reportCount": 14,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_intel_chiefs_warn_cuba_drone_capabilities_growing_2027-01-01",
+    "tags": [
+      "ドローン攻撃",
+      "キューバクライシス2026"
+    ]
+  },
+  {
+    "id": "auto-157399",
+    "headline": {
+      "ja": "米、対キューバ第2波空爆を準備か 複数メディアが報道",
+      "en": "US reportedly preparing possible second round of strikes on Cuba, multiple outlets say"
+    },
+    "summary": {
+      "ja": "米国がキューバへの第2波空爆を準備していると複数のメディアが報じた。",
+      "en": "Multiple media outlets reported that the United States is preparing for a possible second round of airstrikes on Cuba."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2027-01-02T01:10:09+00:00",
+    "updatedAt": "2027-01-02T01:34:28+00:00",
+    "source": {
+      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IUndKV2dodFBkbWFIb2JUSXZUTDFmSTcwbG9YVDV0MnQ5OG9lV1BBVlM1OUlYMExOWFpDMEYwYmE0MTY2NVZDVU5jTmFIZ0ZQcHZJbXNfNzMxNTQ4N1UzWGh2RlRXQUcwZmtaOWZKUXRsZDNCeldGbGRZUGsyUQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IUndKV2dodFBkbWFIb2JUSXZUTDFmSTcwbG9YVDV0MnQ5OG9lV1BBVlM1OUlYMExOWFpDMEYwYmE0MTY2NVZDVU5jTmFIZ0ZQcHZJbXNfNzMxNTQ4N1UzWGh2RlRXQUcwZmtaOWZKUXRsZDNCeldGbGRZUGsyUQ?oc=5",
+        "publishedAt": "2027-01-02T01:34:28+00:00"
+      },
+      {
+        "name": "重点ワード: カリブ海 (米軍 OR 空母 OR 艦艇 OR 派遣)",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13ZllZd052X1hacHpIS3JZb1RNMTRrSHdWUjhuN0RCekJTSjhWTUExVnhHNmdWV0IwQ2tOMGVXZDBYUjd0V0dreHNYVVUzUnhMS2RVMjlpSUdsQkVjOEk0bndDQQ?oc=5",
+        "publishedAt": "2027-01-02T01:10:09+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "us_prepares_second_round_strikes_cuba_2027-01-02",
+    "severity": 4,
+    "tags": [
+      "攻撃・ミサイル",
+      "爆撃・空爆",
+      "キューバクライシス2026"
+    ]
+  },
+  {
+    "id": "auto-157272",
+    "headline": {
+      "ja": "イラク各地で民兵組織拠点や礼拝所が攻撃される",
+      "en": "Three PMF bases and a place of worship targeted in attacks across Iraq"
+    },
+    "summary": {
+      "ja": "イラク国内の人民動員隊(PMF)拠点3カ所と礼拝所1カ所が攻撃を受けたと報じられた。",
+      "en": "Three bases belonging to Iraq's Popular Mobilization Forces and a place of worship were reportedly targeted in attacks across the country."
+    },
+    "category": "conflict",
+    "country": "イラク",
+    "lat": 33.3406,
+    "lon": 44.4009,
+    "occurredAt": "2027-01-02T01:17:14+00:00",
+    "updatedAt": "2027-01-02T01:17:14+00:00",
+    "source": {
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkxWWW9ZWmVyUDN2ZzByNkxRVE5IZ3lqZTQ5ajY1Qkg0d081OGd0TkUzSDhySHctOXdPWlc3ZDBHNzBfSW5UVHVqaU5tQ0xCM3Z2WDlNVTBpZ2x0a2VTVTlVaXRadTlCVERtSXVGRkRZUGRKNU1yNFFwYmQ3X2g0bkFwVTRMQmxjZ1VwYUJ5Skx0VmEwVnNTNnBkUVE1YjduVzFJTGU0b1dGQ3Y0dmFRQTBVQng2OHJvVlM4cGFnb0JrbXBBeC04WQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkxWWW9ZWmVyUDN2ZzByNkxRVE5IZ3lqZTQ5ajY1Qkg0d081OGd0TkUzSDhySHctOXdPWlc3ZDBHNzBfSW5UVHVqaU5tQ0xCM3Z2WDlNVTBpZ2x0a2VTVTlVaXRadTlCVERtSXVGRkRZUGRKNU1yNFFwYmQ3X2g0bkFwVTRMQmxjZ1VwYUJ5Skx0VmEwVnNTNnBkUVE1YjduVzFJTGU0b1dGQ3Y0dmFRQTBVQng2OHJvVlM4cGFnb0JrbXBBeC04WQ?oc=5",
+        "publishedAt": "2027-01-02T01:17:14+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iraq_pmf_bases_worship_site_attacked_2027-01-02",
+    "severity": 4,
+    "tags": [
+      "代理勢力",
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-156273",
+    "headline": {
+      "ja": "キューバ『米攻撃の標的となった無人機は防衛用』 施設責任者、空中30機・海上50機と説明",
+      "en": "Cuba Says Drones Targeted in US Strikes Were for 'Defensive' Use"
+    },
+    "summary": {
+      "ja": "キューバの軍事複合施設責任者は、米攻撃の標的となった無人機について、空中用30機・海上用50機を保有していたが、いずれも攻撃用ではなかったと説明した。",
+      "en": "The head of the Cuban military complex said it housed up to 30 aerial and 50 naval drones, none intended for offensive use."
+    },
+    "category": "conflict",
+    "country": "キューバ",
+    "lat": 23.133,
+    "lon": -82.383,
+    "occurredAt": "2026-12-31T00:03:09+00:00",
+    "updatedAt": "2027-01-02T00:48:00+00:00",
+    "source": {
+      "name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2027-01-01T18:18:02+00:00"
+      },
+      {
+        "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzB1dm90TEhKeWIwbkVkU0hOUVRDYlVVUzhzd19Ic3c1UVI2SWk5ZnVOV0I3YUp4MmtaQ3RxWlFqcnJ4M1hDYUlWRDQ1UUZpenhHd3k4b1g5NU5Ja1ZOTklOaWJqWi1jNlV6VWpZMEJtU1QyVTBBMUpLQUJRTVh5bE1NVDlGZi0xQ1gxWmhEdW5fUndFY1dwVmtsdmlQRXJXRWticHNEdXBpbTN0VGlRLXluSldOZ0RQLVQ1YUkyUzIyZDJONENUckY1OVFyMGdKUGxWelM1WTFMZm1zWGRN?oc=5",
+        "publishedAt": "2026-12-31T00:03:09+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WSXVRSm5peGhVa3BHcFVLa1JKNDVUR1FzYmN6Vmd0bGRtTzBPMmZSVXpSSm5kYWR3UTlmcHlOdk9fYW95U3FMQndQUXU0VXlaQTNBVzBpcGFsWDRIT1g3VzE2eUFMVFnSAXpBVV95cUxQa1k2RlBJOXZ4MW5walVNeV9tYlVxMDY0ZUhYSVp4eHcwb3FNbU5QTmMxcmxqLUZERXVRbVBsNnN4MzE3VGtjTWdGUmRtd3dWVzJOZTl6SVJ1RWJ6RlBNOW9FaVlSVURWRG1teGE4cnpKejBkUUhPdm1JUQ?oc=5",
+        "publishedAt": "2026-12-31T15:52:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5",
+        "publishedAt": "2027-01-01T06:54:07+00:00"
+      },
+      {
+        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqR3RMSVhzOVpCaEFNSjZPREthNHFjMlp0YTU1eVZ3TnRMRkt0cFg5SVMyWTgwbTU1U2Vwdko2cXRFa2x6d0IxYU5lUEZFMGpFSkpiVTZ1cGhZSXBPSmpQRDZNY1BOajUtUGhBYTgyS1pON0MxSVBoaHVYRzlNcGM?oc=5",
+        "publishedAt": "2027-01-01T07:05:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcW9jUmdFcmphWWlFN3dWYWI1V0RMZlRUcUlVQXpWYU1WM3NJaGNwT1RRSWtCNTFVTkFGc3dQTnpSejdjS2k2M2VZNmJYd1NJSkhqcVdxaHpxUXdIclduWWRKdlpxeUJJRkJyXy1UTy1ETmRJZWJIbnBxeWZLaDJHOW1xOWs3V2J4REZYZHNROHhUekI0d25DdGNXMC1zd0MwbDgtcTM3N25idw?oc=5",
+        "publishedAt": "2027-01-01T15:58:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOUNBRE5Kd2ZZNzV1QjRLOG9nQlUzYUFORFlMYm1Wb01kVExzMENCdnJlZjFDendmaXdMbG9MVmJYTmdlUGk1TkZJY0t5OGxPR0gzRzU5MlZkN2tFSGI3WXAyaWJLakRKQ2RUZGhUN014QVNFRjNYX0hGOXNES25SRTcyV2xqVzVWU2x1ZGlKSmViUHBSeFgxejlrdE5zVERjNXJXLVcxajBwLW9tcFpET0pyb0Z5WkZYd01XYmxwdl9PSkwtNHBWN0U0UE5Pck1vUER3YzBLa0I0cDY1Tmh2UDRqZ9IB_gFBVV95cUxQbVBfRE94TUhWWXRUWFdycGJIbFdTN2NpSUZjY19pR2lfUXEwbGlnTno0T0pSOFZXR2ZEbGRBS3NYa0FNX3FhWU9Cc3dZbmhMcDNTSFJjcEVWV2ZQUW9MSXRwZ201Z293Q0J6bE5vZkExNEhzeTVCRHc1X2FxNVlpMzVRODFtMzVDVnMycHZsejhZUEpHM2lFc2lBTW1rZzJWbU1YUlBVc3g1NnVHTmJ3VmY0ekQwbno0dWplOVpaNGdReGdGbVFBVVE3VW5ieVI0cFN3aThxWEQxUk5DeWNublRiQ3ZFQUI2ZXVhRjlEeXR5SVhtQXA0Z003YUszdw?oc=5",
+        "publishedAt": "2027-01-01T16:21:00+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHUycUtDN0JSQkRneHVMeVNPSGc4TFNXdjRWU3NIWHc2RFFfQk10Mm8xN1JRRXlodW9BZF92bnpmXy1CZ1RrbW4tVnVGbFRSU3JqbW55UUdVNnpqeGptVng3eHM4TnByT2xWY3RHSGV2TlptcGp5dVllNkZEWFlYUQ?oc=5",
+        "publishedAt": "2027-01-01T16:37:06+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWh0Mk1qS1huemwwUGFYZk5EQkM3TnZXeW1Xc2lpUTR6d2oxc05ncmtsQjBRa1RaODRUTmVydjRsVk1ac09nZ2ZmdlhPNTlnRnhzclNZRExJUkRvTTJqMkJMRHUzYlJJckdrWlUtS2RMVEFyZnBUSlJQZlRjXzhsQldqQWZFZXZZeW9UU0pqNk9aNUhTZDhrODJZdmZMLXdXc2k2Ym1RTERqS3FLYy1GcENEcnZxdU5ld3F5YmxDekg5bEVQNjdtU2kyN3N2amp4VzJ4WUhrWQ?oc=5",
+        "publishedAt": "2027-01-01T16:39:27+00:00"
+      },
+      {
+        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpCeTAzd0NhTXNOamk0Y3JKQlMtUE5obHNYbTdNVDg2NUZNX3k2YUpuZjhrbTA5TWRGRUhXQnp5ZkNjMzhwUTZ3Z0prYmNsYkFnS3JaaG51am1Wdl9rQWZzTDNPNjVnTkZXLWozYUt4aVJ6T29xbWNGbW8wM3RzMHlKUmJ6T0FfeUU4bnVJLW1tYkRfQm84SElUTFRISHVaVk13X1ZSSTXSAagBQVVfeXFMT3VsZUNfVGp0dEROS3dHRVJhMXdkbzRnVGxpdXRVLXZaczNfbWc0TDFmUkVXOE5jVWxKZHNZdy1fSHhLSTNQWl9vS0xZbnNQb0RLMXhMOS1GbGRteHdzRnZmXzAtaTdoT2VaaExJRWx0T0pNaDhwR3BGQUJKZmtrUHB4VkxOTUtSNnY0bGJFdGdmSjRNdlFkVl9VbmlhVDE1c0dyYjRVTGR2?oc=5",
+        "publishedAt": "2027-01-01T16:46:57+00:00"
+      }
+    ],
+    "reportCount": 18,
+    "reliability": "high",
+    "auto": true,
+    "eventKey": "trump_orders_strike_havana_shipyard_citing_drones_2027-01-01",
+    "severity": 4,
+    "tags": [
+      "ドローン攻撃",
+      "キューバクライシス2026",
+      "攻撃・ミサイル",
+      "爆撃・空爆",
+      "爆発物・自爆攻撃"
+    ]
+  },
+  {
+    "id": "auto-157085",
+    "headline": {
+      "ja": "ドバイで爆発音、新華社が速報",
+      "en": "Explosions heard in Dubai, Xinhua flash reports"
+    },
+    "summary": {
+      "ja": "中国国営新華社通信が、ドバイで爆発音が聞こえたと速報した。詳細は不明。",
+      "en": "China's state news agency Xinhua issued a flash report saying explosions were heard in Dubai; details remain unclear."
+    },
+    "category": "conflict",
+    "country": "アラブ首長国連邦",
+    "lat": 25.0772,
+    "lon": 55.3093,
+    "occurredAt": "2027-01-02T00:41:30+00:00",
+    "updatedAt": "2027-01-02T00:41:30+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0alJDRFk5NFdjcUxDNnNfOFRRMmxnUGkwYWlNV3E0RDFja1NLVjNWbDFpQ1FKSzhuZFFiUmZVMDZ3RTItYUwxNXFsdGNrZkdfdXlDRVRtUW9JMGI5MjFLTGVDSm5PV0dvNVphd1I4eUJZNklObUQ0a1ZvVU8?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0alJDRFk5NFdjcUxDNnNfOFRRMmxnUGkwYWlNV3E0RDFja1NLVjNWbDFpQ1FKSzhuZFFiUmZVMDZ3RTItYUwxNXFsdGNrZkdfdXlDRVRtUW9JMGI5MjFLTGVDSm5PV0dvNVphd1I4eUJZNklObUQ0a1ZvVU8?oc=5",
+        "publishedAt": "2027-01-02T00:41:30+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "explosions_heard_dubai_2027-01-02",
+    "tags": [
+      "攻撃・その他"
+    ]
+  },
+  {
+    "id": "auto-157092",
+    "headline": {
+      "ja": "米大使館、カタール渡航自粛を呼びかけ 武力衝突リスクで",
+      "en": "US embassy urges Americans to avoid travel to Qatar amid conflict risk"
+    },
+    "summary": {
+      "ja": "米国大使館は、武力衝突のリスクを理由に米国人へカタールへの渡航自粛を呼びかけたと報じられた。",
+      "en": "The US embassy reportedly warned Americans not to travel to Qatar, citing the risk of armed conflict in the region."
+    },
+    "category": "conflict",
+    "country": "カタール",
+    "lat": 25.2855,
+    "lon": 51.531,
+    "occurredAt": "2027-01-02T00:13:15+00:00",
+    "updatedAt": "2027-01-02T00:13:15+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHdLZGlfYjZkSXVpekFadlAteXczbERZeGtzMndzRkhXd3hLX1YzeDI3bWRsRGp6cDYwWlN3ZVBwdVJmLUhCV1JJcURtNzRYMTFDc3lmZGJWVEpPdlJWRm9fY04tbHluYTlLVFVwSUttUE1NQnFDT1ItNnlKVkJZNnJSbVJIWTFZaUhjZVF3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHdLZGlfYjZkSXVpekFadlAteXczbERZeGtzMndzRkhXd3hLX1YzeDI3bWRsRGp6cDYwWlN3ZVBwdVJmLUhCV1JJcURtNzRYMTFDc3lmZGJWVEpPdlJWRm9fY04tbHluYTlLVFVwSUttUE1NQnFDT1ItNnlKVkJZNnJSbVJIWTFZaUhjZVF3?oc=5",
+        "publishedAt": "2027-01-02T00:13:15+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "us_embassy_warns_qatar_travel_conflict_risk_2027-01-02"
   },
   {
     "id": "auto-157028",
@@ -299,91 +655,6 @@
       "退避"
     ],
     "pushScore": 8
-  },
-  {
-    "id": "auto-156273",
-    "headline": {
-      "ja": "キューバ『米攻撃の標的となった無人機は防衛用』 施設責任者、空中30機・海上50機と説明",
-      "en": "Cuba Says Drones Targeted in US Strikes Were for 'Defensive' Use"
-    },
-    "summary": {
-      "ja": "キューバの軍事複合施設責任者は、米攻撃の標的となった無人機について、空中用30機・海上用50機を保有していたが、いずれも攻撃用ではなかったと説明した。",
-      "en": "The head of the Cuban military complex said it housed up to 30 aerial and 50 naval drones, none intended for offensive use."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-31T00:03:09+00:00",
-    "updatedAt": "2027-01-01T22:22:20+00:00",
-    "source": {
-      "name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-    },
-    "sources": [
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2027-01-01T18:18:02+00:00"
-      },
-      {
-        "name": "重点ワード: Guantanamo (troops OR buildup OR deployment OR \"naval base\")",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzB1dm90TEhKeWIwbkVkU0hOUVRDYlVVUzhzd19Ic3c1UVI2SWk5ZnVOV0I3YUp4MmtaQ3RxWlFqcnJ4M1hDYUlWRDQ1UUZpenhHd3k4b1g5NU5Ja1ZOTklOaWJqWi1jNlV6VWpZMEJtU1QyVTBBMUpLQUJRTVh5bE1NVDlGZi0xQ1gxWmhEdW5fUndFY1dwVmtsdmlQRXJXRWticHNEdXBpbTN0VGlRLXluSldOZ0RQLVQ1YUkyUzIyZDJONENUckY1OVFyMGdKUGxWelM1WTFMZm1zWGRN?oc=5",
-        "publishedAt": "2026-12-31T00:03:09+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WSXVRSm5peGhVa3BHcFVLa1JKNDVUR1FzYmN6Vmd0bGRtTzBPMmZSVXpSSm5kYWR3UTlmcHlOdk9fYW95U3FMQndQUXU0VXlaQTNBVzBpcGFsWDRIT1g3VzE2eUFMVFnSAXpBVV95cUxQa1k2RlBJOXZ4MW5walVNeV9tYlVxMDY0ZUhYSVp4eHcwb3FNbU5QTmMxcmxqLUZERXVRbVBsNnN4MzE3VGtjTWdGUmRtd3dWVzJOZTl6SVJ1RWJ6RlBNOW9FaVlSVURWRG1teGE4cnpKejBkUUhPdm1JUQ?oc=5",
-        "publishedAt": "2026-12-31T15:52:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3ZzcUdjeFVyaTlGa25jV1NTZ2RvSGYyMTlQLXN2YmRKWUZiV0UyQ2luQ01KREhTaFRObjRfVE1rNEpVQTF5NGJpeWg2T1VYQ09TOWNNNEJuRThGZVRLc3djVlFncVN2ZnVwVTBiRnlLOVkwdWQ1ZVVTZEtUemxZcXpWbTRGN2gwT2F4Zm44NDJ3aGhYY0d0dQ?oc=5",
-        "publishedAt": "2027-01-01T06:54:07+00:00"
-      },
-      {
-        "name": "重点ワード: キューバ (米国 OR 軍事 OR 介入 OR グアンタナモ)",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqR3RMSVhzOVpCaEFNSjZPREthNHFjMlp0YTU1eVZ3TnRMRkt0cFg5SVMyWTgwbTU1U2Vwdko2cXRFa2x6d0IxYU5lUEZFMGpFSkpiVTZ1cGhZSXBPSmpQRDZNY1BOajUtUGhBYTgyS1pON0MxSVBoaHVYRzlNcGM?oc=5",
-        "publishedAt": "2027-01-01T07:05:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcW9jUmdFcmphWWlFN3dWYWI1V0RMZlRUcUlVQXpWYU1WM3NJaGNwT1RRSWtCNTFVTkFGc3dQTnpSejdjS2k2M2VZNmJYd1NJSkhqcVdxaHpxUXdIclduWWRKdlpxeUJJRkJyXy1UTy1ETmRJZWJIbnBxeWZLaDJHOW1xOWs3V2J4REZYZHNROHhUekI0d25DdGNXMC1zd0MwbDgtcTM3N25idw?oc=5",
-        "publishedAt": "2027-01-01T15:58:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOUNBRE5Kd2ZZNzV1QjRLOG9nQlUzYUFORFlMYm1Wb01kVExzMENCdnJlZjFDendmaXdMbG9MVmJYTmdlUGk1TkZJY0t5OGxPR0gzRzU5MlZkN2tFSGI3WXAyaWJLakRKQ2RUZGhUN014QVNFRjNYX0hGOXNES25SRTcyV2xqVzVWU2x1ZGlKSmViUHBSeFgxejlrdE5zVERjNXJXLVcxajBwLW9tcFpET0pyb0Z5WkZYd01XYmxwdl9PSkwtNHBWN0U0UE5Pck1vUER3YzBLa0I0cDY1Tmh2UDRqZ9IB_gFBVV95cUxQbVBfRE94TUhWWXRUWFdycGJIbFdTN2NpSUZjY19pR2lfUXEwbGlnTno0T0pSOFZXR2ZEbGRBS3NYa0FNX3FhWU9Cc3dZbmhMcDNTSFJjcEVWV2ZQUW9MSXRwZ201Z293Q0J6bE5vZkExNEhzeTVCRHc1X2FxNVlpMzVRODFtMzVDVnMycHZsejhZUEpHM2lFc2lBTW1rZzJWbU1YUlBVc3g1NnVHTmJ3VmY0ekQwbno0dWplOVpaNGdReGdGbVFBVVE3VW5ieVI0cFN3aThxWEQxUk5DeWNublRiQ3ZFQUI2ZXVhRjlEeXR5SVhtQXA0Z003YUszdw?oc=5",
-        "publishedAt": "2027-01-01T16:21:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHUycUtDN0JSQkRneHVMeVNPSGc4TFNXdjRWU3NIWHc2RFFfQk10Mm8xN1JRRXlodW9BZF92bnpmXy1CZ1RrbW4tVnVGbFRSU3JqbW55UUdVNnpqeGptVng3eHM4TnByT2xWY3RHSGV2TlptcGp5dVllNkZEWFlYUQ?oc=5",
-        "publishedAt": "2027-01-01T16:37:06+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWh0Mk1qS1huemwwUGFYZk5EQkM3TnZXeW1Xc2lpUTR6d2oxc05ncmtsQjBRa1RaODRUTmVydjRsVk1ac09nZ2ZmdlhPNTlnRnhzclNZRExJUkRvTTJqMkJMRHUzYlJJckdrWlUtS2RMVEFyZnBUSlJQZlRjXzhsQldqQWZFZXZZeW9UU0pqNk9aNUhTZDhrODJZdmZMLXdXc2k2Ym1RTERqS3FLYy1GcENEcnZxdU5ld3F5YmxDekg5bEVQNjdtU2kyN3N2amp4VzJ4WUhrWQ?oc=5",
-        "publishedAt": "2027-01-01T16:39:27+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpCeTAzd0NhTXNOamk0Y3JKQlMtUE5obHNYbTdNVDg2NUZNX3k2YUpuZjhrbTA5TWRGRUhXQnp5ZkNjMzhwUTZ3Z0prYmNsYkFnS3JaaG51am1Wdl9rQWZzTDNPNjVnTkZXLWozYUt4aVJ6T29xbWNGbW8wM3RzMHlKUmJ6T0FfeUU4bnVJLW1tYkRfQm84SElUTFRISHVaVk13X1ZSSTXSAagBQVVfeXFMT3VsZUNfVGp0dEROS3dHRVJhMXdkbzRnVGxpdXRVLXZaczNfbWc0TDFmUkVXOE5jVWxKZHNZdy1fSHhLSTNQWl9vS0xZbnNQb0RLMXhMOS1GbGRteHdzRnZmXzAtaTdoT2VaaExJRWx0T0pNaDhwR3BGQUJKZmtrUHB4VkxOTUtSNnY0bGJFdGdmSjRNdlFkVl9VbmlhVDE1c0dyYjRVTGR2?oc=5",
-        "publishedAt": "2027-01-01T16:46:57+00:00"
-      }
-    ],
-    "reportCount": 17,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "trump_orders_strike_havana_shipyard_citing_drones_2027-01-01",
-    "severity": 4,
-    "tags": [
-      "ドローン攻撃",
-      "キューバクライシス2026",
-      "攻撃・ミサイル",
-      "爆撃・空爆",
-      "爆発物・自爆攻撃"
-    ]
   },
   {
     "id": "auto-153770",
@@ -814,30 +1085,30 @@
     ]
   },
   {
-    "id": "auto-155965",
+    "id": "auto-157136",
     "headline": {
-      "ja": "イスラエル軍、元日にガザで18人のパレスチナ人を殺害 パレスチナ情報センター発表",
-      "en": "Israel Kills 18 Palestinians on New Year's Day, Palestinian Information Center Says"
+      "ja": "ガザへのイスラエル攻撃、元日に少なくとも19人死亡",
+      "en": "At least 19 killed in Israeli attacks on Gaza on New Year's Day"
     },
     "summary": {
-      "ja": "パレスチナ情報センターの発表によると、元日のイスラエル軍によるガザ地区への攻撃で、一家7人を含む少なくとも18人のパレスチナ人が死亡した。",
-      "en": "According to the Palestinian Information Center, Israeli attacks on the Gaza Strip on New Year's Day killed at least 18 Palestinians, including seven members of a single family."
+      "ja": "アナドル通信によると、元日のイスラエルによるガザ攻撃で少なくとも19人が死亡した。",
+      "en": "According to Anadolu Agency, at least 19 people were killed in Israeli attacks on Gaza on New Year's Day."
     },
     "category": "conflict",
     "country": "パレスチナ",
-    "lat": 31.439,
-    "lon": 34.4026,
+    "lat": 31.7834,
+    "lon": 35.2339,
     "occurredAt": "2027-01-01T12:00:00+00:00",
     "updatedAt": "2027-01-01T18:27:29+00:00",
     "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86365375/Israel-kills-18-Palestinians-on-New-Year-s-Day"
+      "name": "トルコ アナドル通信(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWtGY2x5YTg4Y1pwMko3UGVVYWhYSElMSmYwVWVuUnlaRmJKSkxqQl9fUDdtejY1Z1dEN0t5TmRISjE0bGktOExnei0xX3EzQ25mWWRQdmJSWG1La2U3cmVmbm1NaGJwTkNObmxiRkFKZTJVc3ZsQjVZU0ZNT1d1dXF6ZEFrTmR3NXViUzl1UHRJcGtseWt2bldXd1BpdmpJTFZIZEZZRQ?oc=5"
     },
     "sources": [
       {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86365375/Israel-kills-18-Palestinians-on-New-Year-s-Day",
-        "publishedAt": "2027-01-01T16:17:04+00:00"
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWtGY2x5YTg4Y1pwMko3UGVVYWhYSElMSmYwVWVuUnlaRmJKSkxqQl9fUDdtejY1Z1dEN0t5TmRISjE0bGktOExnei0xX3EzQ25mWWRQdmJSWG1La2U3cmVmbm1NaGJwTkNObmxiRkFKZTJVc3ZsQjVZU0ZNT1d1dXF6ZEFrTmR3NXViUzl1UHRJcGtseWt2bldXd1BpdmpJTFZIZEZZRQ?oc=5",
+        "publishedAt": "2027-01-01T16:41:14+00:00"
       },
       {
         "name": "パレスチナ WAFA通信(公式)(Google News経由)",
@@ -860,6 +1131,11 @@
         "publishedAt": "2027-01-01T14:06:11+00:00"
       },
       {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86365375/Israel-kills-18-Palestinians-on-New-Year-s-Day",
+        "publishedAt": "2027-01-01T16:17:04+00:00"
+      },
+      {
         "name": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2027-01-01T16:22:45+00:00"
@@ -880,7 +1156,7 @@
         "publishedAt": "2027-01-01T18:27:29+00:00"
       }
     ],
-    "reportCount": 9,
+    "reportCount": 10,
     "reliability": "high",
     "auto": true,
     "eventKey": "israel_gaza_strikes_deaths_2027-01-01",
@@ -888,87 +1164,6 @@
     "tags": [
       "銃撃・地上攻撃",
       "攻撃・ミサイル"
-    ]
-  },
-  {
-    "id": "auto-156243",
-    "headline": {
-      "ja": "キューバ、無人機システム開発の取り組みを強化 米情報機関が指摘",
-      "en": "Cuba Ramped Up Efforts to Develop Drone Systems, US Intel Says"
-    },
-    "summary": {
-      "ja": "米情報機関によると、キューバは無人機システムの開発に向けた取り組みを強化していたとされる。",
-      "en": "Cuba ramped up its efforts to develop drone systems, according to US intelligence."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2027-01-01T14:46:16+00:00",
-    "updatedAt": "2027-01-01T18:22:39+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXhiOGhKNm9oaDVfT21XUE1BMUdWYkhac2xyZzQxbVh2djdESHptSEtMWjZnV0huTFBrV0Itd1VrQV9OQVcwdmNMWWhTWFVZdzZ0TEYyOVNUSm42ZHJ3djRBMnB6YzJxWjBtR1hEMmpNUF9BQnU3ZnhTeE9Kd0VOckt4WFJqNTlzOGRWWU9YTFB4YkR2cDJVYW1aRU9na0pFV1E?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXhiOGhKNm9oaDVfT21XUE1BMUdWYkhac2xyZzQxbVh2djdESHptSEtMWjZnV0huTFBrV0Itd1VrQV9OQVcwdmNMWWhTWFVZdzZ0TEYyOVNUSm42ZHJ3djRBMnB6YzJxWjBtR1hEMmpNUF9BQnU3ZnhTeE9Kd0VOckt4WFJqNTlzOGRWWU9YTFB4YkR2cDJVYW1aRU9na0pFV1E?oc=5",
-        "publishedAt": "2027-01-01T18:14:00+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGNFTURlai1ORTNGQXRibWQ1Wjh1ZlJrVjVFSmtrZWM3VkVvdlVjYW9nQzBCTDAyUWZTZTktNGk1YUNUalRDZ2gwbmF0bzd5N2VybmNyMW5NSFpNVXdNRXJWejZ3WWxMWmlNNkpfWU81Y0t1ZWJGVHVjbEREeFo3Y1VVbEdCU19KS2fSAY8BQVVfeXFMUDVYQnYyRjlLNGRNWXJHWTBPREg1X2Y1RlBWUHhydlBPS1hCSWJaVXBBTTNFOXNQTWE2YjZCYk9lNWFmWERSQWZEbWd4TzNqTzRENmZnUVY5SHd0R09CeFJ1a0RkNTNzUmw3WmdLUkFMYkdKRWRseGFqUjc2dTVYckh5di1LY3VWTXg2a0liVzA?oc=5",
-        "publishedAt": "2027-01-01T14:46:16+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
-        "publishedAt": "2027-01-01T15:29:44+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSDR0V2NSN0pzZTh1b29Sc2YySU40NFJWUjMyWVVUZV9jWWc1dWxCN3d1THZrYnJaWjhibFRWWUJXaDZiSE9ZSWRhMWxwdUZHeDV6RG1GR2EzUHpLTEdJ?oc=5",
-        "publishedAt": "2027-01-01T15:42:16+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFVCZ1d4U3R3VG1uUXJPbFItZmdDWkVtX2dBR2ZWVHVnUUp4OVltU2QyRF80WjNqeFdldkt6V1hMSHJaazI0TGRvTGlnZEY0NkpMclJzOFlmcjJxWUF1N0M1WVZxcWo1ZHEzLTlMT29seGlYb1U2U0Q0Vlp4Q2ptQ1VGQmM4c2pMazA3eUI0NVM2NVp5Vlh3Rkhtb1BQXzM0X0gzY2ozWHI4b0g1QVNF0gG0AUFVX3lxTE9OcFF4ckpjZ05HbzJDWGQxM3A3V1FFcjEwY2JVYm5CdWpNdjlTZHBCdENTaHdZMTRWZW1PenktQklaVC1fdk5kZDE3QzRZWGoxSnZyQlRXNTlmazliSnZmTHJyOVFqSHdQMG9oZm1NbXpicHRwRGRsNkdYMHF5ekVPVEpPNlNZcll1NnJ1MWVpZ3RLZHhrb2dtX2p6M05KMFNmRlpJWk1zaEFKeWFnWVJkSkRFQw?oc=5",
-        "publishedAt": "2027-01-01T15:53:18+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQam80Y3RkQ0gzRFNaMEtmSENxQ0g3UV9LODRyTEVZQWhPclVPalhWMG9jeC1ickVSelNfM282SFdHMld4UURIdTA2dUNzVThFVEtlcWs4NGtyZS1IclVKc2NLXzVSdFY2TWtfVWV5djk4MWJfaXRsU3hfQjFpWmVXbDE4dm9OU1JJbmR0dnRocEtxX0lLeUQ3YzdTRktnenlt?oc=5",
-        "publishedAt": "2027-01-01T16:03:59+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDNyNHNWMUVSS3VacDU2QlBCY2lZQ1hlLWFSWm5JbzltYzVyVHFiaTQybEdlVF9jc1BPSWJGQjVkSFlkLTZHT0t5YVlUZzktVWtOU0wwQTdSdXphOFNXVGtwV0xGdTNYTHB0OE40dnRXTHdCVnpEblBmWDJKQVlFZA?oc=5",
-        "publishedAt": "2027-01-01T16:47:36+00:00"
-      },
-      {
-        "name": "重点ワード: Cuba (Russia OR China) (warship OR military OR base)",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-        "publishedAt": "2027-01-01T17:13:59+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGl4dTRwUDliYUFpSUpIMW0xTjBQaGVIc2l6czJ2MFpoOWoyM3o2RzZ5eGRfRUtpOVNNbXZ3dUtkQTlXeTl5MUU2NWI3ZXdCMHdhSlBwVGduUy1CYmpXZVFKb2ZSYk5mWFFObHFCNkJKSXdlWTNURE5PaUJEbHJQN1hXcDBEQ0xHeFdNaG03bmpOTHlvWEZrZl9Ma0ZCZ1pzaEE4TGxScUgzMmtWQWxLamJFel8wNGRrLWNz?oc=5",
-        "publishedAt": "2027-01-01T17:19:32+00:00"
-      },
-      {
-        "name": "Al Jazeera All",
-        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-        "publishedAt": "2027-01-01T17:42:13+00:00"
-      }
-    ],
-    "reportCount": 13,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "us_intel_chiefs_warn_cuba_drone_capabilities_growing_2027-01-01",
-    "tags": [
-      "ドローン攻撃",
-      "キューバクライシス2026"
     ]
   },
   {
@@ -2327,6 +2522,38 @@
     "tags": [
       "ドローン攻撃"
     ]
+  },
+  {
+    "id": "auto-157086",
+    "headline": {
+      "ja": "イスラエル、ガザでハマス幹部2人殺害と発表",
+      "en": "Israel says it killed two senior Hamas figures in Gaza"
+    },
+    "summary": {
+      "ja": "イスラエル政府は、ガザ地区でハマスの幹部2人を殺害したと発表した。",
+      "en": "Israel announced it had killed two senior Hamas members in the Gaza Strip."
+    },
+    "category": "conflict",
+    "country": "パレスチナ",
+    "lat": 31.5016,
+    "lon": 34.4667,
+    "occurredAt": "2027-01-01T09:43:45+00:00",
+    "updatedAt": "2027-01-01T09:43:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGeDJMc2tkLVNob0ZTZTJSc2pncVFIb0ZvQjZoQ1R2WmZWOEdrb3Q4Z3U0Zl9hRjMteEgwTHpEb05LVmJTUnBxLUx4ZjdOZmlteVZpZkxGRU05Um9RbG9ySDMySlc3YnhlTDN3TUpQaUwwdnFycFJ0cHAzSnU?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGeDJMc2tkLVNob0ZTZTJSc2pncVFIb0ZvQjZoQ1R2WmZWOEdrb3Q4Z3U0Zl9hRjMteEgwTHpEb05LVmJTUnBxLUx4ZjdOZmlteVZpZkxGRU05Um9RbG9ySDMySlc3YnhlTDN3TUpQaUwwdnFycFJ0cHAzSnU?oc=5",
+        "publishedAt": "2027-01-01T09:43:45+00:00"
+      }
+    ],
+    "reportCount": 1,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_claims_hamas_commanders_killed_gaza_2027-01-01"
   },
   {
     "id": "auto-154726",
@@ -8109,222 +8336,5 @@
       "キューバクライシス2026",
       "攻撃・その他"
     ]
-  },
-  {
-    "id": "auto-150629",
-    "headline": {
-      "ja": "米民主党議員ら、トランプ氏にキューバ攻撃の正当性説明を要求",
-      "en": "Democratic senators demand Trump justify Cuba strike"
-    },
-    "summary": {
-      "ja": "パティ・マレー上院議員ら米民主党議員は、トランプ大統領に対しキューバへの攻撃の正当性を説明するよう要求した。",
-      "en": "US Senator Patty Murray and other Democratic senators demanded that President Trump justify the strike on Cuba."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-30T23:11:01+00:00",
-    "updatedAt": "2026-12-30T23:11:01+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN2s5VDg1TWV5SFVQSVA4aTRhc0RYQzNZdEkxUE93WWdBMWFMekZlMG1xLXlKaU9jdl81NlJscWk4cXFpdG5LV1NSQzY3eHRHdG80bWpDZW1WeEVJMWU5Z0ZISmhSMU93MkxhOUZOT1dFZ2RLdzlrWTc4SXlnT2E5ZTlhdXE5S0hzaVUzU1ZvdDB4S1diZEo2RHdpb1NBcnZ5VEtHRjN6ZDZoejFsc2c?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (military OR invasion OR troops OR strike OR \"regime change\")",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN2s5VDg1TWV5SFVQSVA4aTRhc0RYQzNZdEkxUE93WWdBMWFMekZlMG1xLXlKaU9jdl81NlJscWk4cXFpdG5LV1NSQzY3eHRHdG80bWpDZW1WeEVJMWU5Z0ZISmhSMU93MkxhOUZOT1dFZ2RLdzlrWTc4SXlnT2E5ZTlhdXE5S0hzaVUzU1ZvdDB4S1diZEo2RHdpb1NBcnZ5VEtHRjN6ZDZoejFsc2c?oc=5",
-        "publishedAt": "2026-12-30T23:11:01+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_senators_demand_trump_justify_cuba_strike_2026-12-30",
-    "tags": [
-      "開戦口実",
-      "キューバクライシス2026",
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-150868",
-    "headline": {
-      "ja": "トルコ外務省、モザンビーク北部のテロ攻撃激化に声明",
-      "en": "Turkish MFA statement on escalating terrorist attacks in northern Mozambique"
-    },
-    "summary": {
-      "ja": "トルコ外務省は、モザンビーク北部で過激派によるテロ攻撃が激化しているとして声明を発表した。",
-      "en": "Turkey's Ministry of Foreign Affairs issued a statement regarding escalating terrorist attacks in the north of Mozambique."
-    },
-    "category": "conflict",
-    "country": "モザンビーク",
-    "lat": -25.9655,
-    "lon": 32.5832,
-    "occurredAt": "2026-12-30T22:53:51+00:00",
-    "updatedAt": "2026-12-30T22:53:51+00:00",
-    "source": {
-      "name": "トルコ 外務省(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDZfMDQ0MkVWOXYwTnk2VGdRTlB1NWNROVd1cXF4eXJkY00tbVR2SzRpUVZMdG82ckswRE9qQ0NFdXZNa3VHSURFdXV1ZjhfQ0VvZEMxMXRkUTg2YUo0NEtnVEV0WEdYZlFqTzJPb0Q5VjF2QWh0cklubW5PR2lscmxib2t5eHBwdjVlbmN6NkQ?oc=5"
-    },
-    "sources": [
-      {
-        "name": "トルコ 外務省(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDZfMDQ0MkVWOXYwTnk2VGdRTlB1NWNROVd1cXF4eXJkY00tbVR2SzRpUVZMdG82ckswRE9qQ0NFdXZNa3VHSURFdXV1ZjhfQ0VvZEMxMXRkUTg2YUo0NEtnVEV0WEdYZlFqTzJPb0Q5VjF2QWh0cklubW5PR2lscmxib2t5eHBwdjVlbmN6NkQ?oc=5",
-        "publishedAt": "2026-12-30T22:53:51+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "mozambique_terrorist_attacks_escalation_2026-12-30",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-151046",
-    "headline": {
-      "ja": "米大手3社、米国・キューバ間の全便を運休",
-      "en": "American, Delta, Southwest suspend all US-Cuba flights"
-    },
-    "summary": {
-      "ja": "アメリカン航空、デルタ航空、サウスウエスト航空の米大手3社は、米国とキューバを結ぶ全便の運航を停止した。",
-      "en": "Major US carriers American, Delta and Southwest have suspended all flights between the United States and Cuba."
-    },
-    "category": "conflict",
-    "country": "アメリカ",
-    "lat": 38.8951,
-    "lon": -77.0364,
-    "occurredAt": "2026-12-30T22:51:33+00:00",
-    "updatedAt": "2026-12-30T22:51:33+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGNfemtqdjgyS3VxaXRuQzFmWE5mbGlPMlI3S0FCSTg5QkFSZ05BOHRiaWJhM1JnU2ZFWEhfNXpNNVZrcWhoREhWOGRENDZoUEVLb0Mzb3o4WGlGTE9UZmFRa0Y0UkJQeWVGY0xmTmMtMlhzWHdscU41Y0RPMUtRUHVhbEo2a3l5Ym40?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (airspace OR NOTAM OR \"reconnaissance flights\" OR surveillance)",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGNfemtqdjgyS3VxaXRuQzFmWE5mbGlPMlI3S0FCSTg5QkFSZ05BOHRiaWJhM1JnU2ZFWEhfNXpNNVZrcWhoREhWOGRENDZoUEVLb0Mzb3o4WGlGTE9UZmFRa0Y0UkJQeWVGY0xmTmMtMlhzWHdscU41Y0RPMUtRUHVhbEo2a3l5Ym40?oc=5",
-        "publishedAt": "2026-12-30T22:51:33+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_airlines_suspend_cuba_flights_2026-12-31",
-    "tags": [
-      "空海封鎖"
-    ]
-  },
-  {
-    "id": "auto-156115",
-    "headline": {
-      "ja": "国連事務総長、モザンビークでの暴力激化を非難 死者を伴う攻撃相次ぐ",
-      "en": "UN Chief Condemns Escalating Violence in Mozambique After Deadly Attacks"
-    },
-    "summary": {
-      "ja": "国連事務総長は、モザンビークで死者を伴う攻撃が相次ぎ、暴力が激化していることを非難した。",
-      "en": "The UN Secretary-General condemned escalating violence in Mozambique following a series of deadly attacks."
-    },
-    "category": "conflict",
-    "country": "モザンビーク",
-    "lat": -25.9655,
-    "lon": 32.5832,
-    "occurredAt": "2026-12-30T22:48:37+00:00",
-    "updatedAt": "2026-12-30T22:48:37+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (\"US citizens\" OR Americans) (evacuate OR \"ordered departure\")",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU1M1R2gwR3FocE05R2hBeVpyQlN3VHBOX0tWeTBVM1ZPTmpQR3lrcWJxTkNJQ1kzU3lYSjNjMDNMdkJLd296aDltQnlpSFFXUVR6QldpVkItV2NEY1JJZ3BBc2JzVDFya0pNRmZ4YUhqNl9DbWlsMmhiSUQzdmNzNm5Eb2dwT0JfNmRrVThiUmtkUGFIM0tmcDdZMmVqeWVKd0VZOGg1cHAtMkpNU1RV0gG_AUFVX3lxTE5XcENxOTZleDlIYkt4cTZ5UlRUQWFhejR6RGp3MXEwZy1HQzdrSkhabWwyRjVGN3FrNVlLNEw3bHVIYy1MdGtSVGxOTFItSDBfMHFKMG5wTDlTYXNuNzd1YUw0akJlYlZ6cEc4NGhIM1RpWEFKTDlDeWRqS2pmcmVydjBKUWJrRnEzSUI5R0Y5Vm9veVU4YWVOb0VLNVJUanlLSFI3bmp6WmUxbjhpMFo3cGtWVDBmZHdFYTR5YlFB?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (\"US citizens\" OR Americans) (evacuate OR \"ordered departure\")",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU1M1R2gwR3FocE05R2hBeVpyQlN3VHBOX0tWeTBVM1ZPTmpQR3lrcWJxTkNJQ1kzU3lYSjNjMDNMdkJLd296aDltQnlpSFFXUVR6QldpVkItV2NEY1JJZ3BBc2JzVDFya0pNRmZ4YUhqNl9DbWlsMmhiSUQzdmNzNm5Eb2dwT0JfNmRrVThiUmtkUGFIM0tmcDdZMmVqeWVKd0VZOGg1cHAtMkpNU1RV0gG_AUFVX3lxTE5XcENxOTZleDlIYkt4cTZ5UlRUQWFhejR6RGp3MXEwZy1HQzdrSkhabWwyRjVGN3FrNVlLNEw3bHVIYy1MdGtSVGxOTFItSDBfMHFKMG5wTDlTYXNuNzd1YUw0akJlYlZ6cEc4NGhIM1RpWEFKTDlDeWRqS2pmcmVydjBKUWJrRnEzSUI5R0Y5Vm9veVU4YWVOb0VLNVJUanlLSFI3bmp6WmUxbjhpMFo3cGtWVDBmZHdFYTR5YlFB?oc=5",
-        "publishedAt": "2026-12-30T22:48:37+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "high",
-    "auto": true,
-    "eventKey": "mozambique_escalating_violence_un_condemnation_2026-12-30",
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
-    "id": "auto-149817",
-    "headline": {
-      "ja": "メキシコ大統領『キューバは米国への脅威でなかった』と表明",
-      "en": "Mexican President Sheinbaum says 'Cuba was not a risk to the US'"
-    },
-    "summary": {
-      "ja": "メキシコのシェインバウム大統領は、キューバは米国にとって脅威ではなかったと述べ、人道支援の継続を表明したと報じられた。",
-      "en": "Mexican President Sheinbaum said Cuba was not a threat to the United States and reaffirmed that Mexico will continue sending humanitarian aid to the island, according to reports."
-    },
-    "category": "conflict",
-    "country": "メキシコ",
-    "lat": 19.4285,
-    "lon": -99.1277,
-    "occurredAt": "2026-12-30T17:05:42+00:00",
-    "updatedAt": "2026-12-30T22:26:30+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQS1yMnZ2cmZGaU40Wm9COWZ0bk5xZTVLeTEzM1FGMjRMb2VZS19QakVkQmdPc3NWUWRVZ09iSVA5NFhSN1NfbUVkTUtaS3ozU0JvNjl5NWJlbml2Zm1LcEQ0Nzl3LVZKMFFFSEhsTURlU25CMG1fRFluODl5cWVNcldhaHhlb0ZtenExNVB1Zi0tYzdua0F4Mlp6NXkxSGxlRVQ0QW82QkhwZlNrRURuNFRRWGg4NWhOdnRTckJ1V2N3RWhOaGZNX1BmWTJ3SVlWam5JQnM3Z3NUbDg?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (EEUU OR \"Estados Unidos\") (militar OR intervención OR Guantánamo)",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQS1yMnZ2cmZGaU40Wm9COWZ0bk5xZTVLeTEzM1FGMjRMb2VZS19QakVkQmdPc3NWUWRVZ09iSVA5NFhSN1NfbUVkTUtaS3ozU0JvNjl5NWJlbml2Zm1LcEQ0Nzl3LVZKMFFFSEhsTURlU25CMG1fRFluODl5cWVNcldhaHhlb0ZtenExNVB1Zi0tYzdua0F4Mlp6NXkxSGxlRVQ0QW82QkhwZlNrRURuNFRRWGg4NWhOdnRTckJ1V2N3RWhOaGZNX1BmWTJ3SVlWam5JQnM3Z3NUbDg?oc=5",
-        "publishedAt": "2026-12-30T17:05:42+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlVQLVBCT2VFcmIxZWZBZzRkOFQ4UGg2a05RX0dMLTYxaW9YVXZzdTdFa0t6eTRWdEVGVUhjQUxLQWpfRll1QV9hNDlfanNRTFpwSk50cVAwLXFuaVRkMzlqUFlVSXc3bjROcWt4ay1SWmF4akR0VzRDUUhtcTNiclR3WHJZcTZjSzR0bnhn?oc=5",
-        "publishedAt": "2026-12-30T22:26:30+00:00"
-      }
-    ],
-    "reportCount": 2,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "mexico_sheinbaum_cuba_not_risk_us_2026-12-30",
-    "tags": [
-      "攻撃・ミサイル",
-      "開戦口実",
-      "爆撃・空爆",
-      "キューバクライシス2026"
-    ]
-  },
-  {
-    "id": "auto-153392",
-    "headline": {
-      "ja": "米、秘密交渉でキューバに経済主要部門の支配権放棄を要求と報道",
-      "en": "During secret negotiations, US demanded Cuba give up control over key economic sectors"
-    },
-    "summary": {
-      "ja": "米国は非公開の交渉の中で、キューバに経済の主要部門に対する支配権を放棄するよう要求していたと報じられた。",
-      "en": "The US reportedly demanded, during secret negotiations, that Cuba give up control over key sectors of its economy."
-    },
-    "category": "conflict",
-    "country": "キューバ",
-    "lat": 23.133,
-    "lon": -82.383,
-    "occurredAt": "2026-12-30T22:03:31+00:00",
-    "updatedAt": "2026-12-30T22:03:31+00:00",
-    "source": {
-      "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUzdKWTBmRFhUUWQ0NTJaZFlhTlBKNE9pSEhvd25DYl9XVTRPOW54MDdOMEJsMi1sNUhhZm90eG0zOEdFd2dJT0VpeFdpWkhJUlZVdUZDVUJzbHVtbVE5WU92elotSTZWNGdsUERzdGFjdjBzcFhDQVZGSVpDX1lvOXdLUC00bzVNUjhtdDh0dXFJdjVIT09RZkp2MlVOcTBnZzNDQ1NHX1A1RnBLcTAtZkw2UUt5TGRRRGd4Y0FEdENRNGhULUZOVHJxblZUeXRCZVk1aHNlbDI0QmZCTl85NmV5MA?oc=5"
-    },
-    "sources": [
-      {
-        "name": "重点ワード: Cuba (oil OR tankers OR blockade OR sanctions)",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUzdKWTBmRFhUUWQ0NTJaZFlhTlBKNE9pSEhvd25DYl9XVTRPOW54MDdOMEJsMi1sNUhhZm90eG0zOEdFd2dJT0VpeFdpWkhJUlZVdUZDVUJzbHVtbVE5WU92elotSTZWNGdsUERzdGFjdjBzcFhDQVZGSVpDX1lvOXdLUC00bzVNUjhtdDh0dXFJdjVIT09RZkp2MlVOcTBnZzNDQ1NHX1A1RnBLcTAtZkw2UUt5TGRRRGd4Y0FEdENRNGhULUZOVHJxblZUeXRCZVk1aHNlbDI0QmZCTl85NmV5MA?oc=5",
-        "publishedAt": "2026-12-30T22:03:31+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "us_secret_negotiations_demands_cuba_economy_control_2026-12-31"
   }
 ]
