@@ -1,8 +1,126 @@
 {
-  "generatedAt": "2027-01-01T22:06:02.383Z",
+  "generatedAt": "2027-01-02T03:17:55.463Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 21,
+  "count": 26,
   "warnings": [
+    {
+      "id": "JAPANNW-270024",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0024",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            68.93333333333334,
+            21.533333333333335
+          ],
+          [
+            69.4,
+            21.533333333333335
+          ],
+          [
+            69.4,
+            21.283333333333335
+          ],
+          [
+            69.1,
+            21.283333333333335
+          ]
+        ]
+      },
+      "rawText": "番号:27-0024   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、1月4日、6日、11日、13毎日0330Z-0830Z、\r\r\n21-32N 068-56E 21-32N 069-24E\r\r\n21-17N 069-24E 21-17N 069-06Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270024&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270023",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0023",
+      "title": "インド西岸、射撃",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0023   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、1月6日0400Z-7日1900Z、\r\r\n15-06.93N 073-33.72E 15-11.98N 073-56.40E\r\r\n15-11.12N 073-56.65E 15-01.85N 073-32.27E\r\r\nで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270023&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270022",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "海洋調査",
+      "number": "0022",
+      "title": "インド西岸、地質調査作業",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            70.01666666666667,
+            20.316666666666666
+          ],
+          [
+            69.23333333333333,
+            20.066666666666666
+          ],
+          [
+            69.05,
+            20.616666666666667
+          ],
+          [
+            69.83333333333333,
+            20.866666666666667
+          ]
+        ]
+      },
+      "rawText": "番号:27-0022   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド西岸、\r\r\nOCEANIC SIRIUS及びMAINPORT CEDARによる地質調査作業、\r\r\n2月16日まで、20-19N 070-01E 20-04N 069-14E\r\r\n20-37N 069-03E 20-52N 069-50Eで囲まれる海面。\r\r\n(8年4530削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270022&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270021",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0021",
+      "title": "インド東岸、射撃",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          84,
+          17.166666666666668
+        ]
+      },
+      "rawText": "番号:27-0021   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド東岸、\r\r\n射撃、1月4日-6日毎日0030Z-1030Z、\r\r\n(1)17-58.9N 084-11.7E\r\r\n   17-58.9N 084-27.3E\r\r\n   17-49.5N 084-15.7E\r\r\n   17-49.5N 083-59.6E、\r\r\n(2)17-37.00N 17-47.00N\r\r\n   083-55.00E 084-05.05Eの各線、\r\r\n(3)16-50N 17-10N 084-00E 084-20Eの各線、\r\r\nで囲まれる各海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270021&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270020",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0020",
+      "title": "インド東岸、飛しょう体発射",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0020   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド東岸、\r\r\n飛しょう体発射、1月5日、6日毎日0430Z-0630Z、0830Z-1030Z、\r\r\n21-33.72N 087-22.68E 21-28.43N 087-59.22E\r\r\n20-47.67N 088-48.30E 19-20.70N 088-12.30E\r\r\n18-04.55N 086-22.58E 19-34.62N 085-50.75E\r\r\n20-30.70N 086-56.60E 20-47.48N 087-01.77E\r\r\n20-49.18N 087-06.25E 21-12.85N 086-50.17E\r\r\nを結ぶ線及び陸岸で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270020&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270019",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0019",
+      "title": "ベンガル湾、射撃",
+      "publishedAt": "2027-01-02T08:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0019   発表日時:2027年01月02日 08時\r\n\n\r\n★ ベンガル湾、\r\r\n射撃、1月3日0645Z-0815Z、\r\r\n21-46.0N 22-06.5N 091-16.0E 091-41.0E\r\r\nの各線で囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270019&LANG=JP"
+    },
     {
       "id": "JAPANNW-270018",
       "type": "JAPANNW",
@@ -382,18 +500,6 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270005&LANG=JP"
     },
     {
-      "id": "JAPANNW-270004",
-      "type": "JAPANNW",
-      "typeLabel": "日本航行警報",
-      "category": "海底施設",
-      "number": "0004",
-      "title": "アラビア海、海底線作業情報削除",
-      "publishedAt": "2027-01-01T08:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:27-0004   発表日時:2027年01月01日 08時\r\n\n\r\n★ アラビア海、\r\r\nC/S MARAMによる海底線作業情報削除。\r\r\n(8年5053削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270004&LANG=JP"
-    },
-    {
       "id": "JAPANNW-270002",
       "type": "JAPANNW",
       "typeLabel": "日本航行警報",
@@ -406,6 +512,18 @@
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270002&LANG=JP"
     },
     {
+      "id": "NAVTEX-270006",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "協力依頼",
+      "number": "0006",
+      "title": "北海道西岸、北海道南岸及び本州北西岸、避難勧告",
+      "publishedAt": "2027-01-02T07:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0006    発表日時:2027年01月02日 07時\r\n\n\r\n北海道西岸、北海道南岸及び本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(0004削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270006&LANG=JP"
+    },
+    {
       "id": "NAVTEX-270005",
       "type": "NAVTEX",
       "typeLabel": "NAVTEX",
@@ -416,18 +534,6 @@
       "geometry": null,
       "rawText": "番号:27-0005    発表日時:2027年01月01日 21時\r\n\n\r\n京浜港、横浜区、川崎区、\r\r\n錨泊自粛解除。\r\r\n(8年2517削除)",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270005&LANG=JP"
-    },
-    {
-      "id": "NAVTEX-270004",
-      "type": "NAVTEX",
-      "typeLabel": "NAVTEX",
-      "category": "協力依頼",
-      "number": "0004",
-      "title": "北海道西岸及び本州北西岸、避難勧告",
-      "publishedAt": "2027-01-01T18:00:00+09:00",
-      "geometry": null,
-      "rawText": "番号:27-0004    発表日時:2027年01月01日 18時\r\n\n\r\n北海道西岸及び本州北西岸、\r\r\n荒天により、避難勧告が出ている港がある。\r\r\n詳細は海上保安部署に問い合わせられたい。\r\r\n(8年2511削除)",
-      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270004&LANG=JP"
     },
     {
       "id": "NAVTEX-270003",
