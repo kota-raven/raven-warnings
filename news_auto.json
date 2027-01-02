@@ -14,7 +14,7 @@
     "lat": 35.6944,
     "lon": 51.4215,
     "occurredAt": "2027-01-01T12:00:00+00:00",
-    "updatedAt": "2027-01-02T08:29:30+00:00",
+    "updatedAt": "2027-01-02T09:07:40+00:00",
     "source": {
       "name": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
@@ -71,7 +71,7 @@
         "publishedAt": "2027-01-01T23:25:45+00:00"
       }
     ],
-    "reportCount": 30,
+    "reportCount": 34,
     "reliability": "high",
     "auto": true,
     "eventKey": "us_israel_iran_renewed_strikes_2027-01-02",
@@ -83,6 +83,106 @@
       "キューバクライシス2026"
     ],
     "pushScore": 6
+  },
+  {
+    "id": "auto-157645",
+    "headline": {
+      "ja": "IRGC、米・イスラエル軍基地を攻撃と発表",
+      "en": "IRGC Says It Struck US, Israeli Bases"
+    },
+    "summary": {
+      "ja": "イラン革命防衛隊(IRGC)は、イラン攻撃に使用された米国とイスラエルの基地を弾道ミサイルと無人機で攻撃したと発表した。",
+      "en": "Iran's Revolutionary Guard Corps announced it struck U.S. and Israeli bases used to launch attacks on Iran, employing ballistic missiles and drones."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2027-01-02T05:17:21+00:00",
+    "updatedAt": "2027-01-02T08:50:48+00:00",
+    "source": {
+      "name": "イラン IRNA通信(国営)",
+      "url": "https://en.irna.ir/news/86365732/IRGC-pounds-US-Zionist-bases-launching-attacks-on-Iran"
+    },
+    "sources": [
+      {
+        "name": "イラン IRNA通信(国営)",
+        "url": "https://en.irna.ir/news/86365732/IRGC-pounds-US-Zionist-bases-launching-attacks-on-Iran",
+        "publishedAt": "2027-01-02T05:17:21+00:00"
+      },
+      {
+        "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+        "url": "https://t.me/OSINTdefender/21045",
+        "publishedAt": "2027-01-02T08:50:48+00:00"
+      }
+    ],
+    "reportCount": 2,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "iran_irgc_retaliatory_strikes_us_israel_bases_2027-01-02",
+    "severity": 5,
+    "tags": [
+      "攻撃・その他",
+      "インフラ被害"
+    ]
+  },
+  {
+    "id": "auto-157452",
+    "headline": {
+      "ja": "イスラエル、ハメネイ師死亡と推定も未確認=米メディア",
+      "en": "Israel Believes Khamenei Killed but Can't Confirm: US Media"
+    },
+    "summary": {
+      "ja": "米メディアの報道として、イスラエルはハメネイ師が死亡したとみているが確認はできていないと新華社が伝えた。",
+      "en": "U.S. media reported that Israel believes Iran's Supreme Leader Khamenei was killed in strikes but has not been able to verify it."
+    },
+    "category": "conflict",
+    "country": "イラン",
+    "lat": 35.6944,
+    "lon": 51.4215,
+    "occurredAt": "2027-01-01T23:31:15+00:00",
+    "updatedAt": "2027-01-02T08:37:45+00:00",
+    "source": {
+      "name": "中国 新華社(国営)(Google News経由)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IU2otRHVfeklpTTlFeVZNd19ET3hHclJHWXVDVzFFZEhxTDI2Wkg0R1l3OTB0Q1NqUGJ3OVZzRkR0akE4S20tZzR6anhjd3lXS0hLV2pVeEY2NEp4enozUUJUblhaU2RhUFhGT2p3eF9rRDk0OFlqbnVRV28?oc=5"
+    },
+    "sources": [
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IU2otRHVfeklpTTlFeVZNd19ET3hHclJHWXVDVzFFZEhxTDI2Wkg0R1l3OTB0Q1NqUGJ3OVZzRkR0akE4S20tZzR6anhjd3lXS0hLV2pVeEY2NEp4enozUUJUblhaU2RhUFhGT2p3eF9rRDk0OFlqbnVRV28?oc=5",
+        "publishedAt": "2027-01-02T03:19:16+00:00"
+      },
+      {
+        "name": "中国 新華社(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53bFFVQ3FMcWFrZy12WkQycWlkb2VhODZlQUtaSmg1VHZDMkQzSmdtV3RYNHBfYUE2cWMzcjhLNjA0VEgxdUZDV0c3Q0lmRjRVc0JDOS01cjFHN0pjTDhyYXZkZnNDUWFHT2Z4UFZMdm1mTWpfa2VJRTgwSWs?oc=5",
+        "publishedAt": "2027-01-01T23:31:15+00:00"
+      },
+      {
+        "name": "ロシア タス通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12RklveXJMRHl1ejgxajhxYnN4X0NHdEdIZy1fM1Z6cU9JRjhxVUxwQ0JweXIzN2p5X2l2aHdtOWlZRHJi0gFKQVVfeXFMTXFFbEduVWZUb1RiQjE3a1J0MkVYeVduSmZfY2oxUFQ3Q2tYT0FnblFELTc4aTdkeTRseGFXejFETGh3X1R2YWI4LVE?oc=5",
+        "publishedAt": "2027-01-01T23:41:39+00:00"
+      },
+      {
+        "name": "トルコ アナドル通信(国営)(Google News経由)",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW02WWgyRXZRN3RaRHhkYVlwNE81N0sxempVaW9ra19oNEVqazliWkNwWGYxdk82Skhuc1M2Q3lza19OVWM0V0Y2S1Q1a1kzVFpqQ2hJVm9EdmRPVlNOUnptekpfcnA5VDBUWE1zNnFGZjR3UHhEeXU3dnZxd1VOZkNNRlBvb0N3QzBOcE5YX25Fc3RPWldKSC02RnBoN0FmT0lmcFBBelJ1UkZWdDFUSk5OQVZPYWF4cDJxMk9RUkM1T3p2bktWZnZVdTZzNXc?oc=5",
+        "publishedAt": "2027-01-02T02:38:52+00:00"
+      },
+      {
+        "name": "Telegram @OSINTdefender(米国・NATO寄り・西側)",
+        "url": "https://t.me/OSINTdefender/21041",
+        "publishedAt": "2027-01-02T08:37:45+00:00"
+      }
+    ],
+    "reportCount": 5,
+    "reliability": "medium",
+    "auto": true,
+    "eventKey": "israel_alleged_strike_khamenei_2027-01-01",
+    "severity": 5,
+    "tags": [
+      "政変・暗殺",
+      "攻撃・ミサイル",
+      "攻撃・その他"
+    ]
   },
   {
     "id": "auto-157357",
@@ -284,42 +384,6 @@
     ]
   },
   {
-    "id": "auto-157645",
-    "headline": {
-      "ja": "IRGC、米・イスラエル軍基地を攻撃と発表",
-      "en": "IRGC Says It Struck US, Israeli Bases"
-    },
-    "summary": {
-      "ja": "イラン革命防衛隊(IRGC)は、イラン攻撃に使用された米国とイスラエルの基地を弾道ミサイルと無人機で攻撃したと発表した。",
-      "en": "Iran's Revolutionary Guard Corps announced it struck U.S. and Israeli bases used to launch attacks on Iran, employing ballistic missiles and drones."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2027-01-02T05:17:21+00:00",
-    "updatedAt": "2027-01-02T05:17:21+00:00",
-    "source": {
-      "name": "イラン IRNA通信(国営)",
-      "url": "https://en.irna.ir/news/86365732/IRGC-pounds-US-Zionist-bases-launching-attacks-on-Iran"
-    },
-    "sources": [
-      {
-        "name": "イラン IRNA通信(国営)",
-        "url": "https://en.irna.ir/news/86365732/IRGC-pounds-US-Zionist-bases-launching-attacks-on-Iran",
-        "publishedAt": "2027-01-02T05:17:21+00:00"
-      }
-    ],
-    "reportCount": 1,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "iran_irgc_retaliatory_strikes_us_israel_bases_2027-01-02",
-    "severity": 5,
-    "tags": [
-      "攻撃・その他"
-    ]
-  },
-  {
     "id": "auto-157964",
     "headline": {
       "ja": "ヨルダン、イランからの弾道ミサイル7発を破壊",
@@ -354,57 +418,6 @@
     "tags": [
       "攻撃・ミサイル",
       "ミサイル攻撃"
-    ]
-  },
-  {
-    "id": "auto-157452",
-    "headline": {
-      "ja": "イスラエル、ハメネイ師死亡と推定も未確認=米メディア",
-      "en": "Israel Believes Khamenei Killed but Can't Confirm: US Media"
-    },
-    "summary": {
-      "ja": "米メディアの報道として、イスラエルはハメネイ師が死亡したとみているが確認はできていないと新華社が伝えた。",
-      "en": "U.S. media reported that Israel believes Iran's Supreme Leader Khamenei was killed in strikes but has not been able to verify it."
-    },
-    "category": "conflict",
-    "country": "イラン",
-    "lat": 35.6944,
-    "lon": 51.4215,
-    "occurredAt": "2027-01-01T23:31:15+00:00",
-    "updatedAt": "2027-01-02T03:19:16+00:00",
-    "source": {
-      "name": "中国 新華社(国営)(Google News経由)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IU2otRHVfeklpTTlFeVZNd19ET3hHclJHWXVDVzFFZEhxTDI2Wkg0R1l3OTB0Q1NqUGJ3OVZzRkR0akE4S20tZzR6anhjd3lXS0hLV2pVeEY2NEp4enozUUJUblhaU2RhUFhGT2p3eF9rRDk0OFlqbnVRV28?oc=5"
-    },
-    "sources": [
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IU2otRHVfeklpTTlFeVZNd19ET3hHclJHWXVDVzFFZEhxTDI2Wkg0R1l3OTB0Q1NqUGJ3OVZzRkR0akE4S20tZzR6anhjd3lXS0hLV2pVeEY2NEp4enozUUJUblhaU2RhUFhGT2p3eF9rRDk0OFlqbnVRV28?oc=5",
-        "publishedAt": "2027-01-02T03:19:16+00:00"
-      },
-      {
-        "name": "中国 新華社(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53bFFVQ3FMcWFrZy12WkQycWlkb2VhODZlQUtaSmg1VHZDMkQzSmdtV3RYNHBfYUE2cWMzcjhLNjA0VEgxdUZDV0c3Q0lmRjRVc0JDOS01cjFHN0pjTDhyYXZkZnNDUWFHT2Z4UFZMdm1mTWpfa2VJRTgwSWs?oc=5",
-        "publishedAt": "2027-01-01T23:31:15+00:00"
-      },
-      {
-        "name": "ロシア タス通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12RklveXJMRHl1ejgxajhxYnN4X0NHdEdIZy1fM1Z6cU9JRjhxVUxwQ0JweXIzN2p5X2l2aHdtOWlZRHJi0gFKQVVfeXFMTXFFbEduVWZUb1RiQjE3a1J0MkVYeVduSmZfY2oxUFQ3Q2tYT0FnblFELTc4aTdkeTRseGFXejFETGh3X1R2YWI4LVE?oc=5",
-        "publishedAt": "2027-01-01T23:41:39+00:00"
-      },
-      {
-        "name": "トルコ アナドル通信(国営)(Google News経由)",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeW02WWgyRXZRN3RaRHhkYVlwNE81N0sxempVaW9ra19oNEVqazliWkNwWGYxdk82Skhuc1M2Q3lza19OVWM0V0Y2S1Q1a1kzVFpqQ2hJVm9EdmRPVlNOUnptekpfcnA5VDBUWE1zNnFGZjR3UHhEeXU3dnZxd1VOZkNNRlBvb0N3QzBOcE5YX25Fc3RPWldKSC02RnBoN0FmT0lmcFBBelJ1UkZWdDFUSk5OQVZPYWF4cDJxMk9RUkM1T3p2bktWZnZVdTZzNXc?oc=5",
-        "publishedAt": "2027-01-02T02:38:52+00:00"
-      }
-    ],
-    "reportCount": 4,
-    "reliability": "medium",
-    "auto": true,
-    "eventKey": "israel_alleged_strike_khamenei_2027-01-01",
-    "severity": 5,
-    "tags": [
-      "政変・暗殺"
     ]
   },
   {
@@ -1650,6 +1663,11 @@
         "publishedAt": "2026-12-31T10:38:30+00:00"
       },
       {
+        "name": "Al Jazeera All",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+        "publishedAt": "2026-12-31T13:28:38+00:00"
+      },
+      {
         "name": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-31T13:29:33+00:00"
@@ -1658,14 +1676,9 @@
         "name": "重点ワード: Cuba (\"US citizens\" OR Americans) (evacuate OR \"ordered departure\")",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb0g1ZUs0cy1oMnN3a3hRcWVCNE5kVmJESHgtOU84VjRsd0NOci10THhkZk5KWmJqbUZ0MF9kdHIyM0xxVGJMcFI3OXNieUxRUjNTSDFTakU2bV9IOFlFT19lMkpZV25uZlZtX3JTOXRvUnA1U0d6Wk8yQlRZaDkxYUFPT29GSmRteEp4YUR1SW1RSmplcVNUWUNsSWRlTGdRMzNnY0ZJelBMUmMyRUQ1U0ZfY1V0RzlrRmdKaDFxWnZiV1Q3ck5ZUTNnYzZ6TEdrcmlWZnZ3MkdnQkdEbHhJa19EU1paR2U4Umd4dDFwREt0YmE2YWc?oc=5",
         "publishedAt": "2027-01-01T05:15:27+00:00"
-      },
-      {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2027-01-01T13:10:09+00:00"
       }
     ],
-    "reportCount": 13,
+    "reportCount": 14,
     "reliability": "high",
     "auto": true,
     "eventKey": "kashmir_heaviest_snowfall_decades_25_deaths_2026-12-31",
