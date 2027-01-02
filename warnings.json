@@ -1,8 +1,90 @@
 {
-  "generatedAt": "2027-01-02T03:17:55.463Z",
+  "generatedAt": "2027-01-02T11:17:12.997Z",
   "disclaimer": "このデータは海上保安庁の公開ページ(航行警報)を自動で要約・構造化したものです。公式情報は必ず一次情報源(sourceUrl)でご確認ください。",
-  "count": 26,
+  "count": 34,
   "warnings": [
+    {
+      "id": "JAPANNW-270028",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0028",
+      "title": "注文津港東（Ｄ−１５６）、射撃",
+      "publishedAt": "2027-01-02T20:00:00+09:00",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          [
+            129,
+            38.233333333333334
+          ],
+          [
+            129.76666666666668,
+            38.233333333333334
+          ],
+          [
+            129.76666666666668,
+            37.8
+          ],
+          [
+            129.63333333333333,
+            37.8
+          ],
+          [
+            129.31666666666666,
+            38.166666666666664
+          ],
+          [
+            129,
+            38.166666666666664
+          ]
+        ]
+      },
+      "rawText": "番号:27-0028   発表日時:2027年01月02日 20時\r\n\n\r\n★ 朝鮮半島東岸、注文津港東、\r\r\n射撃、1月6日、7日毎日2300Z-翌日0900Z、\r\r\n38-14N 129-00E 38-14N 129-46E \r\r\n37-48N 129-46E 37-48N 129-38E \r\r\n38-10N 129-19E 38-10N 129-00Eで囲まれる海面。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270028&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270027",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0027",
+      "title": "宮古島北西、射撃",
+      "publishedAt": "2027-01-02T20:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0027   発表日時:2027年01月02日 20時\r\n\n\r\n宮古島北西、\r\r\n射撃、1月7日0800-2400、24-56.1N 124-54.3E\r\r\nを中心とする半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270027&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270026",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0026",
+      "title": "佐多岬西、射撃",
+      "publishedAt": "2027-01-02T20:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          130.31666666666666,
+          31.016666666666666
+        ]
+      },
+      "rawText": "番号:27-0026   発表日時:2027年01月02日 20時\r\n\n\r\n佐多岬西、\r\r\n射撃、1月7日(予備8日)0800-2400、\r\r\n31-01N 130-19Eを中心とする半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270026&LANG=JP"
+    },
+    {
+      "id": "JAPANNW-270025",
+      "type": "JAPANNW",
+      "typeLabel": "日本航行警報",
+      "category": "訓練試験",
+      "number": "0025",
+      "title": "相模湾、射撃",
+      "publishedAt": "2027-01-02T20:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0025   発表日時:2027年01月02日 20時\r\n\n\r\n相模湾、\r\r\n射撃、1月7日(予備8日)0930-2400、\r\r\n35-08.5N 139-26.9Eを中心とする半径3海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270025&LANG=JP"
+    },
     {
       "id": "JAPANNW-270024",
       "type": "JAPANNW",
@@ -32,7 +114,7 @@
           ]
         ]
       },
-      "rawText": "番号:27-0024   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、1月4日、6日、11日、13毎日0330Z-0830Z、\r\r\n21-32N 068-56E 21-32N 069-24E\r\r\n21-17N 069-24E 21-17N 069-06Eで囲まれる海面。",
+      "rawText": "番号:27-0024   発表日時:2027年01月02日 08時\r\n\n\r\n★ インド西岸、\r\r\n射撃、1月4日、6日、11日、13日毎日0330Z-0830Z、\r\r\n21-32N 068-56E 21-32N 069-24E\r\r\n21-17N 069-24E 21-17N 069-06Eで囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270024&LANG=JP"
     },
     {
@@ -510,6 +592,60 @@
       "geometry": null,
       "rawText": "番号:27-0002   発表日時:2027年01月01日 08時\r\n\n\r\n★ インド東岸、\r\r\n飛しょう体発射、1月4日、7日-9日、11日-13日、15日毎日0430Z-\r\r\n0630Z、0830Z-1030Z、\r\r\n21-35.67N 087-10.55E 21-28.43N 087-59.22E\r\r\n20-47.67N 088-48.80E 18-04.55N 086-22.58E\r\r\n19-34.62N 085-50.75E 20-35.10N 087-01.63E\r\r\n20-52.60N 087-03.43E 21-15.12N 086-48.73E\r\r\nを結ぶ線及び陸岸で囲まれる海面。",
       "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=JAPANNW&TANA=270002&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-270010",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "制限禁止",
+      "number": "0010",
+      "title": "苫小牧港、出域勧告解除",
+      "publishedAt": "2027-01-02T17:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0010    発表日時:2027年01月02日 17時\r\n\n\r\n苫小牧港、\r\r\n出域勧告解除。\r\r\n(8年2516削除)",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270010&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-270009",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "0009",
+      "title": "宮古島北西、射撃",
+      "publishedAt": "2027-01-02T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0009    発表日時:2027年01月02日 13時\r\n\n\r\n宮古島北西、\r\r\n射撃、1月7日0800-2400、\r\r\n24-56.1N 124-54.3Eを中心とする半径5海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270009&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-270008",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "0008",
+      "title": "佐多岬西、射撃",
+      "publishedAt": "2027-01-02T13:00:00+09:00",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          130.31666666666666,
+          31.016666666666666
+        ]
+      },
+      "rawText": "番号:27-0008    発表日時:2027年01月02日 13時\r\n\n\r\n佐多岬西、\r\r\n射撃、1月7日(予備8日)0800-2400、\r\r\n31-01N 130-19Eを中心とする半径5海里の円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270008&LANG=JP"
+    },
+    {
+      "id": "NAVTEX-270007",
+      "type": "NAVTEX",
+      "typeLabel": "NAVTEX",
+      "category": "訓練試験",
+      "number": "0007",
+      "title": "相模湾、射撃",
+      "publishedAt": "2027-01-02T13:00:00+09:00",
+      "geometry": null,
+      "rawText": "番号:27-0007    発表日時:2027年01月02日 13時\r\n\n\r\n相模湾、\r\r\n射撃、1月7日(予備8日)0930-2400、\r\r\n35-08.5N 139-26.9Eを中心とする半径3海里の\r\r\n円内。",
+      "sourceUrl": "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/disp_warnings.cgi?TYPE=NAVTEX&TANA=270007&LANG=JP"
     },
     {
       "id": "NAVTEX-270006",
